@@ -82,6 +82,12 @@ weeks[2].daily=weeks[2].daily||{};
 weeks[2].daily["2026-12-14"]={"date":"2026-12-14","summary":"COROS 截至香港時間 22:33 未有本週運動紀錄。週一原定正式休息，無紀錄與課表一致，但不代表已確認休息或完成活動度訓練。","analysis":"上週末訓練集中，本週先恢復；今天沒有新活動可作配速、功率或分段分析。全週核心課表 255 分鐘，截至週一應完成的正式訓練為 0 分鐘，完成率不適用。","advice":"週二選修 25 分鐘室內單車只在恢復良好時進行，RPE 2/10；以最新 COROS 設定 FTP 195W 為參考，約 80–105W，不強追功率。若仍疲勞則休息。週三私人泳課以技術為主，不補課。"};
 // DAILY_W2_20261214_END
 
+// DAILY_W2_20261215_BEGIN
+weeks[2].actual={"totalMinutes":50,"swimKm":0,"bikeKm":0,"runKm":7.54,"sessions":1,"completion":"20% weekly time · not adherence","notes":"截至 15 Dec 22:34 HKT：1 次跑步，精確時間 49:59。全週核心 255 分鐘，跑步已達 50/45 分鐘（111%）；截至週二無必修課，原定選修單車未有紀錄。週一無紀錄不等於確認休息。","logs":[["15 Dec","Outdoor run","7.54 km","49:59",146]]};
+weeks[2].daily=weeks[2].daily||{};
+weeks[2].daily["2026-12-15"]={"date":"2026-12-15","summary":"新增戶外跑 7.54 km，49:59，6:38/km，平均心率 146。全週目前只有跑步紀錄。","analysis":"詳細分段顯示 8 次約 60–63 秒快跑（4:09–4:53/km），間隔約 2 分鐘慢跑或步行；並非純 easy run。COROS 分類 Anaerobic，TE 4.2；地形及跑步功率有明顯疑點，不作強度處方依據。跑步時數已超過全週原定 45 分鐘。","advice":"週三泳課維持技術優先，避免補課或高強度打腿；週四建議不再加跑，若恢復良好可選輕鬆室內車，FTP 195W 僅作裝置參考，110–125W 或更低、RPE 2–3。正式課表保持不變，週末再按恢復評估。"};
+// DAILY_W2_20261215_END
+
 const ms=86400000,rt=Date.parse(race.date+'T00:00:00Z'),st=Date.parse(race.start+'T00:00:00Z');
 const esc=s=>String(s??'').replace(/[&<>"']/g,x=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[x]));
 const fmt=new Intl.DateTimeFormat('en-GB',{day:'numeric',month:'short',timeZone:'UTC'});
