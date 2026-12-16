@@ -88,6 +88,12 @@ weeks[2].daily=weeks[2].daily||{};
 weeks[2].daily["2026-12-15"]={"date":"2026-12-15","summary":"新增戶外跑 7.54 km，49:59，6:38/km，平均心率 146。全週目前只有跑步紀錄。","analysis":"詳細分段顯示 8 次約 60–63 秒快跑（4:09–4:53/km），間隔約 2 分鐘慢跑或步行；並非純 easy run。COROS 分類 Anaerobic，TE 4.2；地形及跑步功率有明顯疑點，不作強度處方依據。跑步時數已超過全週原定 45 分鐘。","advice":"週三泳課維持技術優先，避免補課或高強度打腿；週四建議不再加跑，若恢復良好可選輕鬆室內車，FTP 195W 僅作裝置參考，110–125W 或更低、RPE 2–3。正式課表保持不變，週末再按恢復評估。"};
 // DAILY_W2_20261215_END
 
+// DAILY_W2_20261216_BEGIN
+weeks[2].actual={"totalMinutes":95,"swimKm":0,"bikeKm":0,"runKm":14.89,"sessions":2,"completion":"37% weekly time · not adherence","notes":"截至 16 Dec HKT：跑步 2 次，精確總時間 1:34:48；跑步時數為全週 45 分鐘目標的 211%，全週核心 255 分鐘的 37.2%。截至週三必修 60 分鐘游泳尚無紀錄；單車、肌力亦無紀錄，並非確認未做。","logs":[["15 Dec","Outdoor run","7.54 km","49:59",146],["16 Dec","Outdoor run","7.35 km","44:49",149]]};
+weeks[2].daily=weeks[2].daily||{};
+weeks[2].daily["2026-12-16"]={"date":"2026-12-16","summary":"新增戶外跑 7.35 km，44:49，6:06/km，平均心率 149，步頻 170。累積 14.89 km，1:34:48。","analysis":"今日連續跑分段由首公里 6:31 / 131 bpm 至第七公里 5:43 / 159 bpm；後段加速伴隨心率上升，不能判定有氧漂移。COROS Anaerobic TE 4.1，連續兩日較高刺激；地形與功率資料存疑，不用等價配速判斷能力。跑量已超過上週全週 8.02 km 約 86%。","advice":"週四建議省略跑步，優先休息；若精神與雙腿恢復良好，可輕踩 20–30 分鐘，RPE 2，約 80–105W（COROS 設定 195W，非實測）。週五技術泳優先，不補課；肌力視恢復減量。正式課表不變。"};
+// DAILY_W2_20261216_END
+
 const ms=86400000,rt=Date.parse(race.date+'T00:00:00Z'),st=Date.parse(race.start+'T00:00:00Z');
 const esc=s=>String(s??'').replace(/[&<>"']/g,x=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[x]));
 const fmt=new Intl.DateTimeFormat('en-GB',{day:'numeric',month:'short',timeZone:'UTC'});
