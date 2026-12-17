@@ -94,6 +94,12 @@ weeks[2].daily=weeks[2].daily||{};
 weeks[2].daily["2026-12-16"]={"date":"2026-12-16","summary":"新增戶外跑 7.35 km，44:49，6:06/km，平均心率 149，步頻 170。累積 14.89 km，1:34:48。","analysis":"今日連續跑分段由首公里 6:31 / 131 bpm 至第七公里 5:43 / 159 bpm；後段加速伴隨心率上升，不能判定有氧漂移。COROS Anaerobic TE 4.1，連續兩日較高刺激；地形與功率資料存疑，不用等價配速判斷能力。跑量已超過上週全週 8.02 km 約 86%。","advice":"週四建議省略跑步，優先休息；若精神與雙腿恢復良好，可輕踩 20–30 分鐘，RPE 2，約 80–105W（COROS 設定 195W，非實測）。週五技術泳優先，不補課；肌力視恢復減量。正式課表不變。"};
 // DAILY_W2_20261216_END
 
+// DAILY_W2_20261217_BEGIN
+weeks[2].actual={"totalMinutes":199,"swimKm":0.9,"bikeKm":0,"runKm":14.89,"sessions":3,"completion":"78% weekly recorded time · not adherence","notes":"截至 17 Dec HKT：3 次，精確總時間 3:18:39；跑步 1:34:48、泳課紀錄 1:43:51（含休息，非連續游泳）。全週核心 255 分鐘；截至週四核心 110 分鐘。14、17 Dec 無活動紀錄，不等於確認休息；單車與肌力無紀錄。","logs":[["15 Dec","Outdoor run","7.54 km","49:59",146],["16 Dec","Outdoor run","7.35 km","44:49",149],["16 Dec","Pool swim","900 m","1:43:51",95]]};
+weeks[2].daily=weeks[2].daily||{};
+weeks[2].daily["2026-12-17"]={"date":"2026-12-17","summary":"補同步 16 Dec 泳課 900 m，紀錄時間 1:43:51；17 Dec 無新增當日活動。累積 3 次、3:18:39。","analysis":"泳課裝置平均配速 2:24/100m，18 個 50m 長度；分段有大量停頓及重疊的長度/組別資料，不可相加。部分 50m 配速異常快，分段累積時間亦與總覽不符，不推算精確有效泳時或持續耐力。跑步已達全週原定時數 211%；單車尚無紀錄。","advice":"週五以 30–45 分鐘輕鬆技術泳為主（若恢復良好），不補距離；肌力可做一輪徒手深蹲、輕阻力帶划船、bird-dog，保留餘力。週六建議不再加跑或改步行；週日按原定 60 分鐘 easy bike，RPE 2–3，FTP 195W 僅作裝置參考，約 110–135W 或更低；不追功率，不必加 brick。正式課表不變。"};
+// DAILY_W2_20261217_END
+
 const ms=86400000,rt=Date.parse(race.date+'T00:00:00Z'),st=Date.parse(race.start+'T00:00:00Z');
 const esc=s=>String(s??'').replace(/[&<>"']/g,x=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[x]));
 const fmt=new Intl.DateTimeFormat('en-GB',{day:'numeric',month:'short',timeZone:'UTC'});
