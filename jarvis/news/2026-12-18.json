@@ -454,6 +454,359 @@
       ],
       "note": "研究窗口為上一版實際發布（12月18日14:05 HKT）至本期截稿；補錄上一版遺漏的重大公開消息，已明確區分補錄與新增發展。科學、醫療及健康暫未查核到達本期新聞門檻的實質更新。 本期截稿及準備發布時間 18:06:29 HKT，較18:00時段稍延。",
       "publishedAt": "2026-12-18T18:06:29+08:00"
+    },
+    {
+      "slot": "23:00",
+      "summary": "美國第三季經常帳赤字擴大39%至3,614億美元；柏林多國航運安全會議舉行但未確認新協議；追蹤俄烏節日停火、歐洲央行政策訊號及英國建築投標調查；補錄菲律賓副總統彈劾免職、美國國會推翻透明法案否決、剛果Ebola疫情與AI晶片出口管制等重要消息。",
+      "importance": 4,
+      "highlights": [
+        "美國第三季經常帳赤字佔GDP升至4.4%，貨品貿易赤字擴大為主因。",
+        "柏林八國討論航運安全，暫無可確認的共同新協議；俄烏節日停火仍待落實。",
+        "補錄菲律賓副總統彈劾免職、美國國會推翻總統對檔案公開法案的否決。",
+        "WHO推動剛果民主共和國的人道停火以改善Ebola應對；英國CMA發表建築投標調查初步結論。",
+        "美國研擬AI晶片出口核驗要求，尚未生效。"
+      ],
+      "stories": [
+        {
+          "id": "us-current-account-2026-q3",
+          "category": "全球經濟及金融市場",
+          "importance": 4,
+          "status": "一般",
+          "confidence": "官方確認",
+          "title": "美國第三季經常帳赤字急增39%至3,614億美元",
+          "summary": "美國經濟分析局公布第三季經常帳赤字為3,614億美元，較修訂後第二季2,600億美元擴大39%，佔GDP比率由3.2%升至4.4%，主要受貨品貿易赤字擴大帶動。",
+          "background": "經常帳包括貨品、服務、初次收入及轉移收支，不等同政府財政赤字，也不只是貨品貿易差額。",
+          "analysis": "Reuters 將AI相關投資推動資本品進口列作因素之一。進口增加可以是企業擴大投資的結果，也可能增加對外融資需求；美元、債息及資金流並不由單一經常帳數字決定。",
+          "development": "18日香港時間21:30正式公布，屬晚間新增數據。",
+          "watch": "第四季貨品進口、AI設備投資、美元與美債走勢及下次數據修訂。",
+          "sources": [
+            {
+              "name": "美國 BEA｜第三季國際收支",
+              "url": "https://www.bea.gov/news/2026/us-international-transactions-and-investment-position-3rd-quarter-2026",
+              "publishedAt": "2026-12-18T13:30:00Z"
+            },
+            {
+              "name": "Reuters｜經常帳及AI進口",
+              "url": "https://www.reuters.com/business/us-current-account-widens-sharply-third-quarter-ai-spending-boosts-imports-2026-12-18/",
+              "publishedAt": "2026-12-18T14:30:34Z"
+            }
+          ]
+        },
+        {
+          "id": "philippines-duterte-impeachment-2026",
+          "category": "國際政治及地緣政治",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "菲律賓副總統 Sara Duterte 遭彈劾免職，表明接受裁決",
+          "summary": "菲律賓參議院作為彈劾法庭，17日以15票贊成、4票反對、1票棄權裁定副總統 Sara Duterte 彈劾成立，免除職務並取消日後擔任公職資格。Duterte 18日表示接受結果並呼籲支持者不要抗議。",
+          "background": "本案屬憲政彈劾程序，並不等同刑事定罪。",
+          "analysis": "裁決改變2028年總統選舉競爭格局，亦考驗 Marcos 政府的跨派系合作與制度穩定；Duterte 的支持基礎不一定因免職而消失。",
+          "development": "補錄上一期未涵蓋的17日裁決，以及18日當事人回應。",
+          "watch": "副總統繼任安排、法律挑戰和不同政治聯盟對2028年選舉的重新部署。",
+          "sources": [
+            {
+              "name": "Philippine News Agency｜12月17日彈劾裁決",
+              "url": "https://www.pna.gov.ph/article/senate-court-convicts-vp-sara-bars-her-from-public-office"
+            },
+            {
+              "name": "AP｜Duterte 接受裁決",
+              "url": "https://apnews.com/article/vice-president-sara-duterte-philippines-ccc9e38d7254a281bfc89162aca13891",
+              "publishedAt": "2026-12-18T08:40:56Z"
+            },
+            {
+              "name": "Reuters｜當事人回應",
+              "url": "https://www.reuters.com/world/asia-pacific/ousted-philippine-vp-duterte-says-she-accepts-her-conviction-did-not-lobby-votes-2026-12-18/",
+              "publishedAt": "2026-12-18T05:31:49Z"
+            }
+          ]
+        },
+        {
+          "id": "ukraine-holiday-ceasefire-2026",
+          "category": "國際政治及地緣政治",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "俄烏節日停火安排仍待落實，克里米亞交通一度受阻",
+          "summary": "俄烏此前宣布就三段節日停火時間達成安排。18日據俄方任命的地方官員稱，克里米亞交通一度受阻，其後鐵路恢復；具體受損程度及相關情況尚未獨立確認。",
+          "background": "烏克蘭總統府及媒體14日公布節日停火安排，並非永久和平協議。",
+          "analysis": "節日停火可減低短期人道風險，但實際遵守、監察方式及長期政治安排仍存在不確定性。交通事件亦說明目前尚未形成全面停火。",
+          "development": "晚間跟進：Reuters 更新報道交通恢復；早前已公布的三段停火安排另作補充背景。",
+          "watch": "12月24日起首段停火是否執行、監察及違規通報機制，以及後續外交進展。",
+          "sources": [
+            {
+              "name": "烏克蘭總統府｜12月14日節日停火安排",
+              "url": "https://www.president.gov.ua/en/news/vdalosya-uzgoditi-pripinennya-vognyu-na-tri-periodi-rizdvo-n-107821"
+            },
+            {
+              "name": "AP｜節日期間三段停火",
+              "url": "https://apnews.com/article/cfb9b9cb8f9743284b4db78fe8a37f8f",
+              "publishedAt": "2026-12-14T09:19:26Z"
+            },
+            {
+              "name": "Reuters｜18日交通狀況更新，原文發布時間",
+              "url": "https://www.reuters.com/world/europe/ukraine-attacks-crimean-bridge-moscow-installed-official-says-2026-12-18/",
+              "publishedAt": "2026-12-18T07:13:46Z"
+            }
+          ]
+        },
+        {
+          "id": "iran-hormuz-diplomacy",
+          "category": "國際政治及地緣政治",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "柏林八國舉行航運安全磋商，未確認達成新協議",
+          "summary": "Reuters 報道德國主持英國、法國、意大利、埃及、巴基斯坦、沙特阿拉伯及土耳其參與的航運安全會議，議題包括霍爾木茲海峽、紅海和黑海；AP 亦報道相關會談安排。截至截稿，未查到各國共同宣布具體新協議。",
+          "background": "此前各地航運仍受地緣政治風險影響，伊朗對相關外交措辭有所批評。",
+          "analysis": "跨區域合作可能改善商船風險資訊與協調，但與伊朗等沿岸相關方的溝通、法律基礎及可執行措施，才是降低保費、運費和能源供應風險的關鍵。會議本身不代表風險已解除。",
+          "development": "由18:00已報道的預定會議進展至媒體報道實際舉行；尚無共同協議可確認。",
+          "watch": "德國或其他參與國正式聲明、伊朗回應，以及航運保險和油價變動。",
+          "sources": [
+            {
+              "name": "Reuters｜柏林會議，原文發布時間",
+              "url": "https://www.reuters.com/world/asia-pacific/britains-miliband-visit-berlin-friday-iran-talks-2026-12-18/",
+              "publishedAt": "2026-12-18T00:04:55Z"
+            },
+            {
+              "name": "AP｜柏林磋商",
+              "url": "https://apnews.com/article/3b9c8cabeea340f2e2840462fc15b3e0",
+              "publishedAt": "2026-12-18T11:16:54Z"
+            },
+            {
+              "name": "Saudi Press Agency｜沙特及德國外交接觸",
+              "url": "https://www.spa.gov.sa/en/N2757513"
+            }
+          ]
+        },
+        {
+          "id": "us-epstein-transparency-act-ii",
+          "category": "美國及歐洲",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "美國國會推翻特朗普對 Epstein 檔案透明法案的否決",
+          "summary": "美國眾議院及參議院17日分別以415對5票、98對1票推翻總統對 Epstein Files Transparency Act II 的否決，達到憲法門檻，法案成為法律。",
+          "background": "透明度與受害者隱私、調查材料及法定保密規定需要同時處理。",
+          "analysis": "跨黨派表決反映國會對資料公開義務的重視，但文件提及任何人的姓名並不等同存在犯罪證據，不應以未經審查的資料推斷個人責任。",
+          "development": "補錄17日重大國會程序結果。",
+          "watch": "司法部如何落實法定公開要求、遮蔽受害人資料及國會相關監督。",
+          "sources": [
+            {
+              "name": "美國參議員 Luján 辦公室｜12月17日表決聲明",
+              "url": "https://www.lujan.senate.gov/newsroom/press-releases/lujan-merkley-successfully-lead-override-of-trumps-veto-of-their-bipartisan-epstein-files-transparency-bill/"
+            },
+            {
+              "name": "美國參議院｜總統否決紀錄",
+              "url": "https://www.senate.gov/legislative/vetoes/TrumpDJ2.htm"
+            },
+            {
+              "name": "AP｜國會推翻否決",
+              "url": "https://apnews.com/article/de06349c70ec020b657821abf48e9105",
+              "publishedAt": "2026-12-17T14:55:32Z"
+            }
+          ]
+        },
+        {
+          "id": "drc-ebola-2026",
+          "category": "科學、醫療及健康",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "世衞總幹事赴剛果民主共和國，推動人道停火以遏制 Ebola",
+          "summary": "WHO 17日宣布總幹事 Tedros 再赴剛果民主共和國，呼籲和平以改善 Ebola 防疫工作，18日媒體報道其抵達。ECDC 17日更新引述截至15日數據：當地共報告13,392宗病例及6,710宗死亡。",
+          "background": "持續衝突影響醫療隊伍進入部分地區、病例追蹤、社區信任及物資供應。不同機構更新截點可能有差異。",
+          "analysis": "實際病例可能受可及性和監測能力限制；人道通道、接觸者追蹤及醫療服務不中斷對壓低傳播風險尤其重要。撇除疫情規模，跨境風險仍須依各地官方風險評估判斷。",
+          "development": "補錄17日WHO及ECDC重要更新，並跟進18日世衞總幹事抵達。",
+          "watch": "人道停火及醫療通道能否達成、病例趨勢、鄰國監測和WHO後續風險評估。",
+          "sources": [
+            {
+              "name": "WHO｜12月17日總幹事訪問公告",
+              "url": "https://www.who.int/news/item/17-12-2026-who-director-general-returns-to-the-democratic-republic-of-the-congo-to-stress-need-for-peace-to-support-the-fight-against-ebola"
+            },
+            {
+              "name": "ECDC｜12月17日疫情更新",
+              "url": "https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00026/2026-12-17"
+            },
+            {
+              "name": "AP｜18日抵達報道",
+              "url": "https://apnews.com/article/583b97c3750a5f22a83e89577734a4ba",
+              "publishedAt": "2026-12-18T08:53:42Z"
+            }
+          ]
+        },
+        {
+          "id": "syria-un-peacekeepers-nepal-2026",
+          "category": "國際政治及地緣政治",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "敘利亞聯合國維和人員遇襲事件引發尼泊爾外交行動",
+          "summary": "Reuters 報道尼泊爾外交部長將前往敘利亞及以色列處理聯合國尼泊爾籍維和人員遇襲死亡事件。AP 報道以色列軍方將事件歸因於錯誤，責任與詳細情況仍需調查。",
+          "background": "聯合國維和任務的人員安全與行動自由涉及國際義務。聯合國已在安理會相關討論中提出對區域局勢的關切。",
+          "analysis": "外交交涉與獨立調查能否建立責任及防止重演，將影響維和部隊部署、區域信任與聯合國任務的可持續性。各方說法不可代替最終調查。",
+          "development": "補錄18日尼泊爾外交層面的最新反應。",
+          "watch": "聯合國調查、尼泊爾外交行程、公佈的調查結果及維和安全措施。",
+          "sources": [
+            {
+              "name": "Reuters｜尼泊爾外交回應",
+              "url": "https://www.reuters.com/world/asia-pacific/nepalis-protest-israeli-embassy-against-strike-that-killed-peacekeepers-2026-12-18/",
+              "publishedAt": "2026-12-18T06:14:31Z"
+            },
+            {
+              "name": "AP｜相關各方回應",
+              "url": "https://apnews.com/article/d7721e942494a73ffb3611967e407815"
+            },
+            {
+              "name": "UN｜12月17日安理會中東局勢",
+              "url": "https://www.un.org/en/security-council-live-golan-gaza-middle-east-remains-edge"
+            }
+          ]
+        },
+        {
+          "id": "us-ai-chip-export-tracking-2026",
+          "category": "AI、科技及網絡安全",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "美國研擬AI晶片位置核驗及未經授權轉移後的停用措施",
+          "summary": "美國商務部長 Howard Lutnick 17日在參議院聽證會上表示，正研擬受出口限制的先進晶片位置核驗及未經授權轉移時停用的要求。這是政策構想，尚非已生效的規例。",
+          "background": "先進運算晶片出口管制已牽涉製造商、分銷商、雲端服務和最終使用者。",
+          "analysis": "若實施，可能增加供應鏈可追溯性，但也將帶來設備安全、誤判停用、私隱、合規成本及跨司法管轄區執法問題。不能將部長表態等同技術已成熟或制度已落實。",
+          "development": "補錄17日聽證會中未在早前版本涵蓋的政策構想。",
+          "watch": "商務部 BIS 是否公開規則草案、適用範圍、技術要求及企業回應。",
+          "sources": [
+            {
+              "name": "美國參議院銀行委員會｜12月17日出口管制聽證",
+              "url": "https://www.banking.senate.gov/hearings/oversight-of-u-s-export-controls/"
+            },
+            {
+              "name": "Reuters 經 Investing.com｜晶片追蹤要求",
+              "url": "https://www.investing.com/news/economy-news/lutnick-says-chiptracking-requirement-in-the-works-5093632",
+              "publishedAt": "2026-12-17T21:27:00Z"
+            },
+            {
+              "name": "TechCrunch｜聽證報道",
+              "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+              "publishedAt": "2026-12-17T19:55:00Z"
+            }
+          ]
+        },
+        {
+          "id": "uk-cma-construction-bid-rigging-2026",
+          "category": "商業及企業動態",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "英國 CMA 初步認定13家建築企業涉嫌合謀操控投標",
+          "summary": "英國競爭及市場管理局18日公布初步調查結果，涉及13家企業及約1,100宗潛在受影響的建築投標，其中約800宗與學校維修工程有關。這是暫定結論，並非最終違法認定。",
+          "background": "反競爭的投標安排可能妨礙公平競爭與公共部門獲得合理價格。被調查企業可就初步結論提出陳述。",
+          "analysis": "若最終證實，公共採購成本、承包商合規及信任度均可能受影響。政府採購流程或需加強異常投標模式、共同供應商及利益衝突監察；現階段不應將個別企業視為已違法。",
+          "development": "CMA 今日公布初步調查，晚間媒體進一步報道。",
+          "watch": "企業回應、CMA最終決定或罰款、公共機構的採購審核。",
+          "sources": [
+            {
+              "name": "CMA｜12月18日初步調查公告",
+              "url": "https://www.gov.uk/government/news/cma-provisionally-finds-13-businesses-involved-in-illegal-construction-cartel"
+            },
+            {
+              "name": "The Guardian｜公共工程投標調查",
+              "url": "https://www.theguardian.com/business/2026/dec/18/13-firms-accused-of-forming-cartel-to-rig-bids-uk-construction-projects-tenders-competition-watchdog-finds",
+              "publishedAt": "2026-12-18T13:27:31Z"
+            }
+          ]
+        },
+        {
+          "id": "hk-enterprise-cloud-cyber-survey-2026",
+          "category": "香港及中國",
+          "importance": 3,
+          "status": "一般",
+          "confidence": "多方來源確認",
+          "title": "香港企業調查：外判IT及雲端服務的安全管理仍有缺口",
+          "summary": "香港媒體18日報道一項涵蓋574家企業的2026年下半年調查；使用外判IT或雲端服務的受訪企業中，約兩成達到基本安全要求，38%需緊急改善。",
+          "background": "此為同一調查的多家媒體報道，並不代表獨立的兩項研究；樣本結果不能直接外推至香港所有企業。",
+          "analysis": "第三方服務不免除企業本身的風險管理責任。供應商審查、帳戶權限、備份還原演習、事故通報及合約中的安全要求能影響企業的實際復原能力。",
+          "development": "補錄日間調查結果，與已報道的資料外洩通報數字屬不同研究。",
+          "watch": "調查完整方法、受訪產業分布、後續企業及監管機構的改善措施。",
+          "sources": [
+            {
+              "name": "RTHK｜企業網絡安全調查",
+              "url": "https://news.rthk.hk/rthk/en/component/k2/1882044-20261218.htm",
+              "publishedAt": "2026-12-18T16:02:00+08:00"
+            },
+            {
+              "name": "China Daily Hong Kong｜同項調查",
+              "url": "https://www.chinadailyasia.com/hk/article/644470",
+              "publishedAt": "2026-12-18T14:16:00+08:00"
+            }
+          ]
+        },
+        {
+          "id": "china-yuan-cross-border-settlement-2026",
+          "category": "銀行、金融科技及支付",
+          "importance": 3,
+          "status": "分析",
+          "confidence": "單一來源",
+          "title": "人民幣跨境結算使用率上升，香港離岸市場角色受關注",
+          "summary": "Reuters 18日香港時間早上發布專題，據其引述中國央行數據，2026年前11個月中國貨物貿易約30%以人民幣結算，十年前為16.9%。屬數據及政策趨勢分析，不是今日另行宣布的新措施。",
+          "background": "香港是重要離岸人民幣中心；HKEX 14日公布計劃於2027年3月1日推出港元兌離岸人民幣期貨，須視準備情況而定。",
+          "analysis": "人民幣結算可降低部分貿易方跨幣種兌換需求，但不代表人民幣取代美元。交易對手接受度、市場流動性、對沖成本、支付通道及制裁與合規義務仍影響選擇。",
+          "development": "補錄Reuters 專題；數據為其引述央行資料，未將匿名消息或政策意向當成正式新規。",
+          "watch": "人民幣結算份額後續官方數據、離岸人民幣流動性、跨境支付實際採用率及HKEX新產品準備。",
+          "sources": [
+            {
+              "name": "Reuters｜人民幣國際使用專題",
+              "url": "https://www.reuters.com/business/finance/behind-chinas-renewed-push-turn-geopolitical-turmoil-into-yuan-gains-2026-12-17/",
+              "publishedAt": "2026-12-17T23:05:14Z"
+            },
+            {
+              "name": "HKEX｜12月14日新期貨產品計劃",
+              "url": "https://www.hkex.com.hk/News/News-Release/2026/2612142news?sc_lang=en"
+            }
+          ]
+        },
+        {
+          "id": "ecb-rate-path-dec-2026",
+          "category": "全球經濟及金融市場",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "歐洲央行官員不排除進一步加息，未承諾下一次決定",
+          "summary": "歐洲央行17日加息25個基點後，Reuters 18日報道部分決策官員表示仍可能需要加息，視薪金、企業價格調整及通脹進展而定，未作新政策決定。",
+          "background": "ECB 最新預測2026及2027年通脹均為3.1%、2028年2.3%、2029年2.0%，仍反映短期價格壓力。",
+          "analysis": "政策訊號可能改變歐元區遠期利率及存貸款定價預期，但實際走勢仍取決於數據、增長放緩風險和不同官員的判斷。歐洲央行與英倫銀行的決定不應混為一談。",
+          "development": "18日有進一步政策路徑表態；未有第二次加息的新決議。",
+          "watch": "歐元區薪金、通脹數據及ECB下一次會議。",
+          "sources": [
+            {
+              "name": "ECB｜12月17日貨幣政策決定",
+              "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html"
+            },
+            {
+              "name": "Reuters｜政策官員的後續表態",
+              "url": "https://www.reuters.com/business/finance/ecb-policymakers-put-further-rate-hike-table-2026-12-18/",
+              "publishedAt": "2026-12-18T10:47:11Z"
+            }
+          ]
+        }
+      ],
+      "dailyRecap": [
+        "貨幣政策：日本央行決定加息至1.5%，歐洲央行加息25個基點，英倫銀行維持利率；美國第三季經常帳赤字上升。",
+        "國際安全：日本公布新版安全戰略；歐盟第22輪對俄制裁擴展金融限制；柏林多國會議討論航運安全，俄烏節日停火仍待驗證。",
+        "政治及監管：菲律賓副總統遭彈劾免職；美國國會推翻Epstein檔案透明法案的總統否決；國會通過聯網汽車相關限制法案，後續生效程序待確認。",
+        "香港：HKICL公開網站事件獲進一步澄清，結算服務並無受影響的確認；企業外判IT及資料保護風險仍值得留意。",
+        "經濟與企業：英國11月零售銷量月升0.3%；CMA公布建築投標初步調查；Micron業績顯示AI記憶體需求強勁。",
+        "公共衞生：WHO推動剛果民主共和國Ebola防疫所需的人道通道與停火。"
+      ],
+      "tomorrowWatch": [
+        "12月19日為星期六，留意週末地緣政治及外交公告；追查柏林會議是否有共同成果和俄烏節日停火準備。",
+        "觀察菲律賓副總統繼任程序、尼泊爾外交交涉及美國相關法律落實。",
+        "WHO後續實地工作、Ebola疫況與人道通道。",
+        "留意香港時間午夜後的美國週五股市、美元、美債及油價完整收市表現；下週一另關注中國LPR及日本新利率指引生效。",
+        "追蹤美國晶片出口要求是否有規則草案、香港離岸人民幣相關公告及英國CMA調查後續。"
+      ],
+      "publishedAt": "2026-12-18T23:06:46+08:00",
+      "note": "香港時間23:00時段夜報，實際截稿及提交發布時間為23:06:46 HKT。研究窗口自18:06:29 HKT起至截稿，另補錄此前未涵蓋的重要消息，已分別標示。美國週五交易尚未收市。"
     }
   ]
 }
