@@ -144,6 +144,316 @@
           ]
         }
       ]
+    },
+    {
+      "slot": "18:00",
+      "summary": "日本公布新版安全戰略；歐盟第22輪對俄制裁擴大銀行與加密資產限制；美國國會通過聯網汽車限制法案；英國11月零售銷量意外升0.3%。另追蹤中東航運外交、香港資料外洩及HKICL澄清、日本央行會後政策指引、Micron業績與AI基建。",
+      "importance": 4,
+      "highlights": [
+        "日本正式公布新版安全戰略，防衛及工業韌性安排進一步擴大。",
+        "歐盟第22輪對俄制裁延長至2029年底，擴及銀行及加密資產網絡。",
+        "美國國會通過聯網汽車限制法案，尚待總統簽署；中東外交會談結果未明。",
+        "英國11月零售銷量意外增長0.3%，但近三個月消費動力有限。",
+        "香港網絡安全通報增加；HKICL事件補充金管局澄清。",
+        "日本央行會後解讀、Micron業績及日本AI基建政策均有後續訊息。"
+      ],
+      "stories": [
+        {
+          "id": "japan-defense-strategy-2026",
+          "category": "國際政治及地緣政治",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "日本公布新版安全戰略，防衛準備擴展至工業與民間基建",
+          "summary": "日本政府12月18日公布新版國家安全及防衛規劃，強調工業供應鏈、關鍵基建及社會應對長期危機的能力。上周提出的五年防衛預算目標為66.3萬億日圓。",
+          "background": "日本2022年已修訂主要安全戰略文件；新一輪調整是在東亞安全局勢、俄烏戰事及日美同盟背景下推進。",
+          "analysis": "東京將其定位為提升防衛及嚇阻能力。區內其他國家可能視之為軍事擴張，增加外交摩擦。新規劃亦可能改變工業投資和財政資源配置，但支出目標與實際採購、執行能力有別。",
+          "development": "由上周提出預算目標，推進至今日公布新版戰略；具體執行細則仍待觀察。",
+          "watch": "留意正式文件、國會預算程序、實施時間及區內各方回應。",
+          "sources": [
+            {
+              "name": "Reuters｜日本新版防衛戰略",
+              "url": "https://www.reuters.com/world/china/japans-biggest-postwar-military-buildup-reaches-factories-homes-2026-12-18/",
+              "publishedAt": "2026-12-18T07:29:03Z"
+            },
+            {
+              "name": "Financial Times｜日本批准防衛改革",
+              "url": "https://www.ft.com/content/6692743e-56d1-4f27-9b7e-f1ea9cd19da5",
+              "publishedAt": "2026-12-18T08:25:55Z"
+            },
+            {
+              "name": "AP｜上周五年預算目標",
+              "url": "https://apnews.com/article/9ce8b2905c498fc68658a61d1d71f442",
+              "publishedAt": "2026-12-11T17:01:54Z"
+            }
+          ]
+        },
+        {
+          "id": "eu-russia-sanctions-22",
+          "category": "國際政治及地緣政治",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "歐盟通過第22輪對俄制裁，延長經濟制裁至2029年底",
+          "summary": "歐盟理事會12月17日通過新一輪措施，將經濟制裁期限延長36個月至2029年底；另對六家俄羅斯銀行實施資產凍結，並新增涉及63家信貸及金融機構的交易禁令，涵蓋俄羅斯及部分第三國機構，也針對加密資產及能源網絡。",
+          "background": "歐盟以經濟限制及資金流監管增加俄羅斯承受的壓力；過往多輪措施之後仍持續堵截跨境轉移及規避渠道。",
+          "analysis": "新的金融措施可能提高跨境結算、合規篩查及交易對手審查的成本。對俄能源出口和融資的實際影響取決於執行及其他市場的替代能力。歐盟表示目的是推動談判，但制裁不等同於俄方一定改變立場。",
+          "development": "補錄上一版未涵蓋的正式決議；新增銀行、加密資產措施與延長期限均已公布。",
+          "watch": "留意官方法規附件、適用及過渡安排、第三國金融機構的反應，以及俄烏談判。",
+          "sources": [
+            {
+              "name": "歐盟理事會｜第22輪制裁正式公告",
+              "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/17/22nd-package-of-sanctions-eu-extends-sanctions-for-three-more-years-and-cuts-off-russia-s-financial-networks-revenue-streams-and-access-to-the-eu/",
+              "publishedAt": "2026-12-17T11:20:00+01:00"
+            },
+            {
+              "name": "歐盟委員會｜制裁措施聲明",
+              "url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/IP_26_2867/IP_26_2867_EN.pdf"
+            }
+          ]
+        },
+        {
+          "id": "iran-hormuz-diplomacy",
+          "category": "國際政治及地緣政治",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "英國擬參與柏林伊朗問題會談，霍爾木茲海峽航運風險仍高",
+          "summary": "Reuters 引述英國政府稱，外交大臣 Ed Miliband 12月18日將赴柏林，與歐洲及中東等國代表商討外交解決方案及恢復安全航行。伊朗外長則於17日表示目前未有認真的美伊談判進程。近期商船遭襲及航運受阻亦有多家媒體報道。",
+          "background": "霍爾木茲海峽是重要能源運輸通道；中東衝突持續令航運、保險及能源市場承壓。",
+          "analysis": "多邊協調有助維持外交渠道，但會議安排不代表美伊重啟談判或已達成停火。若航運障礙持續，油價、物流及能源進口成本仍可能波動；若出現可驗證的安全通航安排，風險溢價才有機會下降。",
+          "development": "補錄今日擬舉行的外交會談，尚未查得正式成果或有效的通航協議。 會議安排目前為Reuters引述英國政府的報道；多方來源支持航運風險背景，並非獨立確認會議成果。",
+          "watch": "留意柏林會議聲明、美伊後續表態及海事機構通航資訊。",
+          "sources": [
+            {
+              "name": "Reuters｜柏林外交會談",
+              "url": "https://www.reuters.com/world/asia-pacific/britains-miliband-visit-berlin-friday-iran-talks-2026-12-18/",
+              "publishedAt": "2026-12-18T00:04:55Z"
+            },
+            {
+              "name": "Reuters｜伊朗外長對談判的表態",
+              "url": "https://www.reuters.com/world/middle-east/iran-says-no-serious-negotiation-process-with-us-underway-2026-12-17/",
+              "publishedAt": "2026-12-17T20:21:15Z"
+            },
+            {
+              "name": "Financial Times｜海峽附近航運風險",
+              "url": "https://www.ft.com/content/4cd7dc53-ae26-4334-bc1f-3c11f7c075c6",
+              "publishedAt": "2026-12-16T16:36:33Z"
+            }
+          ]
+        },
+        {
+          "id": "us-connected-vehicle-ban-2026",
+          "category": "美國及歐洲",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "美國國會通過中國聯網汽車限制法案，仍待總統簽署",
+          "summary": "美國眾議院12月17日通過 Connected Vehicle Security Act of 2026，參議院此前已通過。法案擬長期限制與中國等指定國家有關的汽車及部分聯網技術進入美國市場，限制延續至少至2042年前後；截稿時尚未確認總統簽署。",
+          "background": "美國此前已有針對部分中國、俄羅斯聯網車技術的行政限制；支持者以資料安全、產業競爭和就業為理由，北京則反對將產業及貿易問題政治化。",
+          "analysis": "若生效，將增加中國車企透過海外製造或股權架構進入美國市場的不確定性，亦可能影響供應鏈布局。對美國車企提供保護和減少安全風險的同時，限制競爭也可能減少消費者選擇；實際效果須視條款及執行而定。",
+          "development": "補錄國會兩院已完成表決的關鍵立法進展；不將法案誤作已生效法律。",
+          "watch": "總統簽署、具體生效日、企業股權及軟硬件適用條款，以及中方後續措施。",
+          "sources": [
+            {
+              "name": "Reuters｜眾議院表決及總統簽署程序",
+              "url": "https://www.reuters.com/world/us-house-votes-overwhelmingly-approve-chinese-car-ban-2026-12-17/",
+              "publishedAt": "2026-12-17T16:39:27Z"
+            },
+            {
+              "name": "AP｜國會通過聯網汽車法案",
+              "url": "https://apnews.com/article/chinese-vehicle-us-import-ban-bb606b464ce9a42ec769bfee03b49dda",
+              "publishedAt": "2026-12-17T19:28:48Z"
+            }
+          ]
+        },
+        {
+          "id": "uk-retail-sales-2026-11",
+          "category": "美國及歐洲",
+          "importance": 4,
+          "status": "一般",
+          "confidence": "官方確認",
+          "title": "英國11月零售銷量意外上升0.3%，三個月增幅僅0.1%",
+          "summary": "英國國家統計局12月18日公布，大不列顛11月經季節調整零售銷量按月升0.3%，截至11月三個月較前三個月升0.1%；剔除汽車燃料後，三個月銷量反而跌0.1%。遊戲、遊戲機、促銷及燃料銷量提供支持。",
+          "background": "英倫銀行前一日維持政策利率4%，此前多項數據顯示經濟增長動力放緩。Reuters調查原預期11月零售銷量按月跌0.2%。",
+          "analysis": "單月表現較預期好，但遊戲新品和提前促銷可能把需求集中於特定月份，三個月剔除燃料的跌幅顯示普遍消費復甦仍不穩定。對英國零售商與貨幣政策的判斷須結合工資、通脹及未來數據。",
+          "development": "今日15:00香港時間發布官方零售數據；10月按月升幅亦由0.7%修訂為0.6%。",
+          "watch": "12月聖誕消費、能源價格及下一期2027年1月22日零售數據。",
+          "sources": [
+            {
+              "name": "ONS｜2026年11月零售銷量統計公報",
+              "url": "https://www.ons.gov.uk/businessindustryandtrade/retailindustry/bulletins/retailsales/november2026/pdf#page=2",
+              "publishedAt": "2026-12-18T07:00:00Z"
+            },
+            {
+              "name": "Reuters｜英國零售數據及市場預期",
+              "url": "https://www.reuters.com/business/retail-consumer/uk-retail-sales-show-surprise-rise-november-ons-says-2026-12-18/",
+              "publishedAt": "2026-12-18T07:10:58Z"
+            },
+            {
+              "name": "Bank of England｜12月利率決議",
+              "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026"
+            }
+          ]
+        },
+        {
+          "id": "boj-rate-normalisation",
+          "category": "全球經濟及金融市場",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "日本央行加息後，植田和男未承諾下一次加息時間",
+          "summary": "上一版已確認的1.5%政策利率決定沒有改變。今天會後，日本央行行長植田和男表示政策調整步伐取決於經濟及通脹形勢。Reuters報道日圓升幅和日本國債息率均從日內高位回落。",
+          "background": "市場早已預期加息，投資者主要關注2027年利率路徑及日本與美國之間的息差。",
+          "analysis": "已被市場預期的利率上調未必會推動日圓持續升值。若央行保持漸進式調整，美元與日本政策利率差、資金流及市場風險偏好仍可能壓過單次加息的影響。",
+          "development": "新增會後記者會政策解讀及市場反應，並非第二次利率決定。",
+          "watch": "下一次政策會議、工資及通脹數據、美國利率預期、日圓與日本國債息率。",
+          "sources": [
+            {
+              "name": "日本銀行｜12月18日政策決議",
+              "url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf#page=1"
+            },
+            {
+              "name": "Reuters｜會後市場反應（文章於日內更新）",
+              "url": "https://www.reuters.com/markets/asia/yen-pares-advance-nikkei-futures-extend-gains-slightly-after-boj-rate-hike-2026-12-18/",
+              "publishedAt": "2026-12-18T03:15:13Z"
+            },
+            {
+              "name": "Financial Times｜央行加息及會後解讀",
+              "url": "https://www.ft.com/content/d7637fa3-197f-4c83-9b13-5ce3d6488898",
+              "publishedAt": "2026-12-18T03:00:05Z"
+            }
+          ]
+        },
+        {
+          "id": "hk-data-breach-notifications-2026",
+          "category": "香港及中國",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "單一來源",
+          "title": "香港私隱公署指年內收到416宗資料外洩通報，按年增76%",
+          "summary": "南華早報12月17日報道，香港個人資料私隱專員公署回覆該報，截至12月15日接獲416宗資料外洩通報，較去年同期增加76%。香港政府同日舉辦網絡安全會議，呼籲跨界合作。",
+          "background": "香港證監會12月15日通函引述截至11月29日的較早官方數字為339宗、按年升51%，並提醒持牌機構加強客戶資料保護。",
+          "analysis": "最新通報數字反映事故管理、通知及防護能力面對更大壓力，但通報增加不等同所有個案均來自黑客入侵，亦不能直接推論損失規模或攻擊次數。企業須重視供應商風險和迅速識別事件。",
+          "development": "補錄17日晚的新統計及官方活動；416宗數字目前來自公署對媒體的回覆，並非本次另找到獨立的正式統計公布。",
+          "watch": "私隱公署後續正式統計、個別事故調查、相關法例改革及證監會監管安排。",
+          "sources": [
+            {
+              "name": "South China Morning Post｜私隱公署回覆及網絡安全會議",
+              "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3378521/hong-kong-urges-stronger-collaboration-cyberattacks-surge-breaches-rise-76",
+              "publishedAt": "2026-12-17T22:04:00+08:00"
+            },
+            {
+              "name": "香港政府新聞公報｜網絡安全研討峰會",
+              "url": "https://www.info.gov.hk/gia/general/202612/17/P2026121700484.htm"
+            },
+            {
+              "name": "香港證監會｜保護客戶資料及處理資料外洩通函",
+              "url": "https://apps.sfc.hk/edistributionWeb/gateway/EN/circular/doc?refNo=26EC86"
+            }
+          ]
+        },
+        {
+          "id": "hkicl-cyber-2026-12",
+          "category": "銀行、金融科技及支付",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "單一來源",
+          "title": "補充HKICL網站事件：金管局指並非該網站受到網絡攻擊",
+          "summary": "Reuters同日報道引述香港金管局回覆，指HKICL公開網站暫停屬預防性安排，並非該網站受到網絡攻擊；金管局要求營運商全面檢視系統。公司仍稱同業結算及交收未受影響。",
+          "background": "上一版已報道網站恢復及核心服務未受影響，當時未完整呈現金管局對事件性質的澄清。",
+          "analysis": "監管機構對公開網站的澄清有助區分預防性隔離、實際攻擊及核心服務中斷，但不能以此排除所有其他可能的安全風險，更不宜將事故描述為支付系統遭黑客入侵。",
+          "development": "補充原有報道中的監管回應；並非另一次事故或聲稱金管局在本期才發布新聲明。",
+          "watch": "系統檢視結果、是否有額外服務或客戶通知；暫停確切時長及觸發原因仍不明。",
+          "sources": [
+            {
+              "name": "Reuters｜HKICL網站及香港金管局回覆",
+              "url": "https://www.reuters.com/world/asia-pacific/hong-kong-interbank-clearing-operator-briefly-suspends-website-over-2026-12-18/",
+              "publishedAt": "2026-12-18T05:24:14Z"
+            }
+          ]
+        },
+        {
+          "id": "micron-fy2027-q1-memory-outlook",
+          "category": "商業及企業動態",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "Micron季度收入創新高，次季指引未能滿足部分市場預期",
+          "summary": "Micron於美國時間12月17日公布2027財年首季收入636.1億美元，並預期次季收入約680億美元（上下15億美元）。公司指出出口管制、資料中心規管與融資，以及消費市場疲弱等因素影響需求展望；18日美股期貨承壓。",
+          "background": "AI資料中心對記憶體需求強勁，惟半導體行業周期、供應擴產及客戶投資預算可能影響利潤率。",
+          "analysis": "收入及盈利強勁與估值回落可以同時發生，因股價反映未來增長預期。近期指引與市場樂觀程度的落差，顯示AI投資者須分辨實際訂單、利潤持續性和預期，而非僅靠單一季度業績預測整個行業。",
+          "development": "補錄隔夜業績，並加入12月18日歐洲交易上午的美股期貨反應；尚非美股當日收市。",
+          "watch": "2027年記憶體需求、出口管制、資料中心投資、資本開支與公司後續盈利指引。",
+          "sources": [
+            {
+              "name": "Micron｜2027財年首季業績",
+              "url": "https://micron.gcs-web.com/index.php/news-releases/news-release-details/micron-technology-inc-reports-record-results-first-quarter",
+              "publishedAt": "2026-12-17T16:01:00-05:00"
+            },
+            {
+              "name": "Micron｜首季業績會預備講稿",
+              "url": "https://s25.q4cdn.com/621799436/files/doc_financials/2027/q1/Q1FY27-Prepared-Remarks.pdf#page=5"
+            },
+            {
+              "name": "Wall Street Journal｜18日美股期貨反應",
+              "url": "https://www.wsj.com/finance/stocks/u-s-stock-futures-slip-as-micron-earnings-pull-nasdaq-lower-de3ac9f1",
+              "publishedAt": "2026-12-18T09:45:00Z"
+            }
+          ]
+        },
+        {
+          "id": "japan-datacenter-siting-2026",
+          "category": "AI、科技及網絡安全",
+          "importance": 3,
+          "status": "一般",
+          "confidence": "官方確認",
+          "title": "日本推出資料中心選址行動方案，擬2027年中公布社區共存指引",
+          "summary": "日本內閣官房公布跨部門會議12月17日通過的資料中心選址行動方案，擬於2027年中發出針對地方政府和營運商的共存指引，並釐清土地用途、建築分類及環境影響等事宜。",
+          "background": "日本希望推動AI基建，但部分大型資料中心鄰近住宅，引起噪音和環境等方面的居民疑慮。",
+          "analysis": "明確規則可降低項目審批不確定性並保護居民利益。若地方政府缺乏執行資源，或電力和土地需求仍受限制，新指引未必能立即加速項目落地。",
+          "development": "官方行動方案已通過，18日日本經產大臣進一步解釋政策方向；實施指引尚未公布。",
+          "watch": "2027年指引、地方實施細則、電網容量及新項目審批。",
+          "sources": [
+            {
+              "name": "日本內閣官房｜資料中心選址行動方案",
+              "url": "https://www.cas.go.jp/jp/seisaku/datacenter_ricchi/pdf/20261217_kaigikettei_honbun.pdf#page=1"
+            },
+            {
+              "name": "Reuters｜日本資料中心行動方案與居民關注",
+              "url": "https://www.reuters.com/technology/japan-unveils-data-centre-action-plan-activists-stress-follow-through-2026-12-18/",
+              "publishedAt": "2026-12-18T09:38:19Z"
+            }
+          ]
+        },
+        {
+          "id": "la28-football-opening-match",
+          "category": "體育",
+          "importance": 2,
+          "status": "一般",
+          "confidence": "多方來源確認",
+          "title": "洛杉磯2028奧運足球更新賽程，首場競技賽事在紐約舉行",
+          "summary": "12月17日公布的更新賽程顯示，2028年7月10日男子足球分組賽將於紐約舉行，較洛杉磯奧運開幕禮早四天。",
+          "background": "洛杉磯奧運足球賽事安排跨美國不同城市舉行。",
+          "analysis": "賽程安排體現足球項目對多座城市場地的需求，亦意味着觀眾及球隊需要考慮跨區交通和時差；現階段仍可能有日程調整。",
+          "development": "補錄更新賽程首次競賽安排；參賽隊伍尚待資格程序。",
+          "watch": "LA28後續官方賽程、資格賽及門票資訊。",
+          "sources": [
+            {
+              "name": "Reuters｜LA28足球首場競賽",
+              "url": "https://www.reuters.com/sports/soccer/la28-competition-begin-with-mens-soccer-match-new-york-2026-12-17/",
+              "publishedAt": "2026-12-17T23:51:45Z"
+            },
+            {
+              "name": "NBC Sports｜更新奧運賽程",
+              "url": "https://www.nbcsports.com/olympics/news/2028-olympics-schedule-la",
+              "publishedAt": "2026-12-17T17:23:00Z"
+            }
+          ]
+        }
+      ],
+      "note": "研究窗口為上一版實際發布（12月18日14:05 HKT）至本期截稿；補錄上一版遺漏的重大公開消息，已明確區分補錄與新增發展。科學、醫療及健康暫未查核到達本期新聞門檻的實質更新。 本期截稿及準備發布時間 18:06:29 HKT，較18:00時段稍延。",
+      "publishedAt": "2026-12-18T18:06:29+08:00"
     }
   ]
 }
