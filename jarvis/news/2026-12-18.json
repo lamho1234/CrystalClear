@@ -1,0 +1,149 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-18",
+  "editions": [
+    {
+      "slot": "12:00",
+      "publishedAt": "2026-12-18T14:05:00+08:00",
+      "importance": 5,
+      "summary": "日本央行決定加息至1.5%；香港金融結算機構網站曾暫停；中國LPR預期及歐盟外交動態。",
+      "note": "首期手動補發：為驗證網站接駁而於12:00時段後整理，包含實際發布前已查核的資訊，並非宣稱12:00準時發布。",
+      "highlights": [
+        "日本央行決定將政策利率目標調升至約1.5%，12月21日生效。",
+        "HKICL 稱公開網站已恢復、其他服務未受影響；詳細成因仍待確認。",
+        "中國LPR下周公布；歐盟繼續討論烏克蘭安全及融資安排。"
+      ],
+      "stories": [
+        {
+          "id": "boj-rate-normalisation",
+          "category": "全球經濟及金融市場",
+          "importance": 5,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "日本央行決定加息至1.5%，全球主要央行政策分歧持續",
+          "summary": "日本銀行12月18日以7比2票決定將無抵押隔夜拆息目標調升至約1.5%，新指引於12月21日生效。同期歐洲央行加息，英倫銀行則維持利率。",
+          "background": "能源價格、通脹和貨幣政策差異仍影響匯率、債息及股票市場。",
+          "analysis": "加息或逐步增加以日圓融資的成本，減弱部分套利交易吸引力；但日圓走勢亦取決於美息及市場風險偏好，不能僅憑日本央行決定推斷匯率方向。",
+          "development": "日本央行已公布正式決定及生效日；不同央行的政策路徑仍有差異。",
+          "watch": "留意日本央行會後解讀、日圓及國債息率，以及下一輪通脹數據。",
+          "sources": [
+            {
+              "name": "日本銀行｜2026-12-18 貨幣市場操作指引",
+              "url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf#page=1"
+            },
+            {
+              "name": "Reuters｜亞洲市場及日本央行決定",
+              "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-18/",
+              "publishedAt": "2026-12-18T01:48:25Z"
+            },
+            {
+              "name": "AP｜亞洲市場及全球央行動態",
+              "url": "https://apnews.com/article/a75a8821396d828af35003cb0aafb3b7",
+              "publishedAt": "2026-12-18T04:23:27Z"
+            }
+          ]
+        },
+        {
+          "id": "hkicl-cyber-2026-12",
+          "category": "銀行、金融科技及支付",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "單一來源",
+          "title": "香港銀行同業結算公司曾暫停公開網站，稱核心結算未受影響",
+          "summary": "Reuters 於12月18日引述香港銀行同業結算有限公司（HKICL）聲明：基於網絡安全考慮，曾預防性暫停公司公開網站；網站已恢復，公司稱同業結算及交收等其他服務未受影響。",
+          "background": "公開網站和核心支付結算系統的服務範圍不同，不應將網站暫停直接推論為支付系統停擺。",
+          "analysis": "事件顯示金融基建營運商需要兼顧公眾服務韌性、事件隔離及清晰溝通。現有報道並不足以確定事故成因、影響範圍或是否存在資料外洩。",
+          "development": "公司指網站恢復；暫停時間及詳細原因仍未見獨立確認。",
+          "watch": "留意 HKICL、香港金管局及相關機構是否公布進一步調查或服務通告。",
+          "sources": [
+            {
+              "name": "Reuters｜HKICL 公開網站暫停事件",
+              "url": "https://www.reuters.com/world/asia-pacific/hong-kong-interbank-clearing-operator-briefly-suspends-website-over-2026-12-18/",
+              "publishedAt": "2026-12-18T05:24:14Z"
+            }
+          ]
+        },
+        {
+          "id": "china-lpr-dec-2026",
+          "category": "香港及中國",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "單一來源",
+          "title": "市場預期中國12月LPR維持不變，內需與中美息差受關注",
+          "summary": "Reuters 本周訪問的26名市場參與者均預測，下周一中國一年期及五年期貸款市場報價利率（LPR）分別維持3.00%及3.50%。這是調查預測，並非人民銀行已作出的決定。",
+          "background": "內地需求疲弱令市場持續關注寬鬆政策；銀行息差偏低及海外利率環境亦可能制約減息空間。",
+          "analysis": "若利率維持，市場焦點可能轉向財政支持及其他流動性措施；若意外調整，則可能影響人民幣、債市及銀行盈利預期。",
+          "development": "市場調查已更新；正式LPR尚待公布。",
+          "watch": "留意12月21日LPR正式公布及年末政策訊號。",
+          "sources": [
+            {
+              "name": "Reuters｜中國LPR調查",
+              "url": "https://www.reuters.com/markets/asia/china-seen-holding-lending-rates-19th-month-fed-tightening-looms-2026-12-18/",
+              "publishedAt": "2026-12-18T05:19:42Z"
+            }
+          ]
+        },
+        {
+          "id": "ukraine-eu-security",
+          "category": "國際政治及地緣政治",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "單一來源",
+          "title": "歐盟領袖重申支持烏克蘭，安全保障及融資仍待落實",
+          "summary": "AP 報道歐盟領袖12月17日在布魯塞爾接待烏克蘭總統澤連斯基，討論和平努力、安全保障及下一年度可能追加的財政支持。",
+          "background": "歐、美、烏及俄方的外交立場仍有差異。領袖會晤和政策表態不等於已達成有約束力的協議。",
+          "analysis": "若歐盟落實融資及保障安排，或有助提升烏克蘭財政可預測性；但仍須觀察成員國共識、資金來源和談判進程。",
+          "development": "最新會晤表明歐盟支持方向；具體融資及停戰條件仍未確定。",
+          "watch": "留意歐盟正式結論、後續談判及安全保障文本。",
+          "sources": [
+            {
+              "name": "AP｜歐盟領袖與澤連斯基會晤",
+              "url": "https://apnews.com/article/17f3e3d451d25f20d9a5e1d25f844dc5",
+              "publishedAt": "2026-12-17T10:45:26Z"
+            }
+          ]
+        },
+        {
+          "id": "korea-cybercrime-reform",
+          "category": "AI、科技及網絡安全",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "單一來源",
+          "title": "韓國計劃加強網絡犯罪刑罰與調查能力",
+          "summary": "Reuters 引述韓國官員12月18日的說明，政府擬把一般入侵電腦系統罪行最高刑期由5年提高至10年，針對關鍵資訊基建的相關最高刑期擬提高至20年，並強化調查及防禦能力。",
+          "background": "官員稱今年通報的個人資料外洩事件大幅增加，政策亦關注運用AI的攻擊。",
+          "analysis": "刑罰措施可能增加阻嚇力，但真正降低事件頻率仍倚賴企業防護、及時通報、資安人才與跨境執法合作。",
+          "development": "現階段屬政策計劃，並非已生效法例。",
+          "watch": "留意正式法案、通過程序、適用範圍及實施日期。",
+          "sources": [
+            {
+              "name": "Reuters｜韓國網絡犯罪改革計劃",
+              "url": "https://www.reuters.com/legal/government/south-korea-plans-double-hacking-prison-terms-data-breaches-surge-2026-12-18/",
+              "publishedAt": "2026-12-18T03:53:40Z"
+            }
+          ]
+        },
+        {
+          "id": "uk-ma-2026",
+          "category": "商業及企業動態",
+          "importance": 3,
+          "status": "分析",
+          "confidence": "單一來源",
+          "title": "英國企業併購金額回升至2021年以來最高水平",
+          "summary": "Reuters 報道，涉及英國企業的併購交易金額截至12月中旬約5620億美元，較上一年增加53%，為2021年以來最高，部分大型交易由海外買家推動。",
+          "background": "資產估值、匯率、企業重組及資金成本均會影響交易活動。",
+          "analysis": "大型交易可反映海外買家對個別資產的興趣，卻未必代表所有英國企業估值或內需全面回升。",
+          "development": "報道提供年結前的併購統計；個別交易仍須核查完成與審批情況。",
+          "watch": "關注2027年融資環境、監管審批以及已宣布交易的完成情況。",
+          "sources": [
+            {
+              "name": "Reuters｜英國企業併購年度觀察",
+              "url": "https://www.reuters.com/legal/transactional/uk-dealmaking-highest-since-2021-multibillion-dollar-foreign-takeovers-2026-12-18/",
+              "publishedAt": "2026-12-18T05:09:37Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
