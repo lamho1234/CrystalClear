@@ -861,6 +861,408 @@
       ],
       "publishedAt": "2026-12-19T12:10:15+08:00",
       "note": "12:00 Midday Update；香港時間實際截稿及提交發布記錄：12:10:15。研究窗口自08:10:41 HKT早報成功發布至本次截稿，另補錄此前未涵蓋的重要消息；舊版保留。"
+    },
+    {
+      "slot": "18:00",
+      "importance": 4,
+      "summary": "新疆MERS病例引致台灣提升旅遊疫情建議；日本北海道外海地震修訂M7.4，後續地震注意資訊生效；美韓峰會重申造船合作但駐軍費用尚無協議。補錄歐盟PSD3/PSR、香港FPS接通銀聯QR、Google兒童私隱和解案、英國十年改革計劃及Oklahoma州Epstein檔案訴訟。香港寒冷及強烈季候風警告生效，另有支付卡統計、啟德運輸、台灣利率及Zika防疫等更新。",
+      "highlights": [
+        "新疆3宗MERS確診，台灣升級當地旅遊疫情建議；感染來源未明、暫無已知新增病例。",
+        "日本氣象廳精查地震M7.4，北海道至三陸後續地震注意資訊並非地震預測。",
+        "美韓會後確認造船與核能磋商議程，但無新駐軍費用協議。",
+        "補錄歐盟PSD3/PSR及香港FPS × UnionPay QR、第三季支付卡數據。",
+        "補錄Google兒童私隱案10億美元和解方案、英國十年改革綱領和Oklahoma州司法訴訟。",
+        "香港寒冷及強烈季候風警告生效，未來兩日市區最低約10至11°C。"
+      ],
+      "stories": [
+        {
+          "id": "china-xinjiang-mers-2026",
+          "category": "科學、醫療及健康",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "新疆確診3宗MERS病例，台灣提升當地旅遊疫情建議",
+          "summary": "台灣疾管署19日援引烏魯木齊疾控機構通報，3宗肺炎個案已確診中東呼吸綜合症（MERS），其中1人死亡、1人康復、1人好轉；當地稱暫無新增病例，密切接觸者監測未見異常。台灣即日起將新疆旅遊疫情建議升至第一級「注意」。",
+          "background": "MERS與COVID-19由不同冠狀病毒引起，可在密切接觸、尤其醫療照護環境中傳播。",
+          "analysis": "感染來源及個案間關聯仍未釐清；目前不能推論已出現廣泛社區傳播。風險評估須依接觸者監測、病毒基因及旅行史資料。旅行建議屬預防性監察，並非封關。",
+          "development": "18日中國通報之後，19日台灣採取新風險管理措施；已向中方查詢流行病學資訊。",
+          "watch": "中國及WHO是否公布病毒來源、接觸者調查結果及後續病例；各地旅遊健康建議。",
+          "sources": [
+            {
+              "name": "台灣疾病管制署（12月19日）",
+              "url": "https://www.cdc.gov.tw/Bulletin/Detail/0aoXWw0V8DihGy5YzTwF0w?typeid=9"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/china-confirms-three-mers-cases-xinjiang-says-no-new-cases-detected-2026-12-18/",
+              "publishedAt": "2026-12-18T10:44:29Z"
+            },
+            {
+              "name": "中央社 Focus Taiwan",
+              "url": "https://focustaiwan.tw/society/202612190007",
+              "publishedAt": "2026-12-19T16:31:00+08:00"
+            }
+          ]
+        },
+        {
+          "id": "japan-hokkaido-earthquake-2026-12",
+          "category": "科學、醫療及健康",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "北海道外海地震修訂為M7.4，日本發後續地震注意資訊",
+          "summary": "日本氣象廳19日更新資料，18日北海道東面海域地震規模為M7.4、矩震級Mw7.1，最大震度5強。日本政府發布北海道至三陸外海後續地震注意資訊，提醒沿岸地區重檢防災準備。",
+          "background": "日本海溝及千島海溝周邊具大型地震風險，當局按明確震級與震源位置標準發出注意資訊。",
+          "analysis": "區內大型地震的相對風險較平時提高，但這不是對下一場地震的確定預測，亦不是現時的海嘯警報。居民、交通及旅遊業須按官方最新資訊安排應變，不宜根據社交媒體預言作決定。",
+          "development": "補錄19日凌晨注意資訊，並確認19日16:00日本時間公布的精查資料。",
+          "watch": "日本氣象廳後續地震及海嘯公告，自治體應變資訊與交通服務變化。",
+          "sources": [
+            {
+              "name": "日本氣象廳（19日發表注意資訊）",
+              "url": "https://www.jma.go.jp/jma/press/2612/19b/202612190045.html",
+              "publishedAt": "2026-12-19T00:45:00+09:00"
+            },
+            {
+              "name": "日本氣象廳（精查資料）",
+              "url": "https://www.jma.go.jp/jma/press/2612/19d/kaisetsu202612191600.pdf",
+              "publishedAt": "2026-12-19T16:00:00+09:00"
+            },
+            {
+              "name": "Associated Press",
+              "url": "https://apnews.com/article/57d880a85382001640df3bd35cbeea68",
+              "publishedAt": "2026-12-18T13:08:23Z"
+            }
+          ]
+        },
+        {
+          "id": "us-south-korea-alliance-cost-2026",
+          "category": "國際政治及地緣政治",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "美韓峰會後續：重申造船合作，駐軍分攤尚無新協議",
+          "summary": "韓國國家安保室長魏聖洛在峰會後表示，美韓同意加強造船合作、繼續磋商美方關注的貿易逆差，李在明要求加快核動力潛艇及民用核能合作談判。雙方亦重申推動與朝鮮重啟對話。",
+          "background": "中午版報道特朗普將駐韓美軍費用與貿易逆差掛鈎，韓方重申國防開支目標。",
+          "analysis": "韓方會後說明顯示合作議程並未中斷，但美方費用訴求與韓方安全自主目標仍需協商。造船及能源合作可為產業投資提供動力，但沒有公布新的駐軍費用協議、撤軍決定或朝美會談確定日期。",
+          "development": "19日下午韓國媒體刊出會後簡報詳情，確認相對中午新增加的合作議程。",
+          "watch": "正式聯合文件、雙方工作層談判日期、國防費用及貿易協議。",
+          "sources": [
+            {
+              "name": "Yonhap",
+              "url": "https://en.yna.co.kr/view/AEN20261219000655315",
+              "publishedAt": "2026-12-19T14:26:00+09:00"
+            },
+            {
+              "name": "Aju Press",
+              "url": "https://www.ajupress.com/view/20261219135527286",
+              "publishedAt": "2026-12-19T14:01:00+09:00"
+            }
+          ]
+        },
+        {
+          "id": "eu-psd3-psr-reform",
+          "category": "銀行、金融科技及支付",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "歐盟議會通過PSD3及PSR，支付防詐責任與開放銀行框架將更新",
+          "summary": "歐洲議會15日通過第三版支付服務指令（PSD3）及支付服務規例（PSR）。PSD3整合支付與電子貨幣機構的牌照及監管，PSR統一支付服務提供者的行為規則，包括收款人核對、防詐及開放銀行。",
+          "background": "制度取代PSD2，經2025年底政治協議及2026年理事會首讀後完成議會二讀。",
+          "analysis": "冒充付款人自身支付服務提供者的特定詐騙，可在符合通報等條件時獲退款；並非所有授權轉帳詐騙一律獲賠。銀行及支付機構需要評估收款人驗證、監察、客戶認證、爭議處理、資料共享及API合規。規則並非投票後立即適用；按法律分析，多數條款預計生效後21個月適用，部分更長。",
+          "development": "補錄12月15日已通過的具長期公共及產業影響的制度改革。",
+          "watch": "EU Official Journal刊登、確定生效日期、EBA技術標準及各國實施安排。",
+          "sources": [
+            {
+              "name": "歐洲議會（12月15日正式通過PSD3文本）",
+              "url": "https://data.europarl.europa.eu/distribution/doc/TA-10-2026-0414_en.pdf"
+            },
+            {
+              "name": "歐盟理事會（12月16日PSR立法文本）",
+              "url": "https://data.consilium.europa.eu/doc/document/PE-73-2026-INIT/en/pdf"
+            },
+            {
+              "name": "歐洲議會研究服務（12月7日）",
+              "url": "https://research.europarl.europa.eu/EPRS_ATA%282026%29799344"
+            },
+            {
+              "name": "Stibbe（12月15日法律分析）",
+              "url": "https://www.stibbe.com/publications-and-insights/what-changes-now-that-the-european-parliament-has-adopted-psd3-and-the"
+            }
+          ]
+        },
+        {
+          "id": "hk-fps-unionpay-qr-2026",
+          "category": "銀行、金融科技及支付",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "香港FPS接通UnionPay QR，新增逾40個市場的帳戶直接付款渠道",
+          "summary": "金管局及銀聯國際14日正式推出「FPS x UnionPay QR payment」，香港用戶可使用參與銀行或電子錢包程式掃描銀聯及合作網絡商戶的QR碼，經FPS從帳戶直接付款。官方公布覆蓋逾40個市場、逾1億商戶，初期有9間參與機構。",
+          "background": "香港FPS由本地即時轉帳逐步延伸至跨境零售支付，此次接通國際商戶網絡。",
+          "analysis": "這是與傳統卡支付並存的新渠道，市場覆蓋不代表每個商戶必然支援。對銀行、收單業者及商戶而言，競爭將涉及匯率、費率、即時交易、退款機制、欺詐控制及客戶體驗，不能假定FPS等同信用卡或借記卡的爭議保障。",
+          "development": "補錄14日已投入服務的跨境支付基建更新；並非19日下午推出。",
+          "watch": "參與機構擴展、實際交易量、匯率透明度、退款和爭議流程，以及商戶受理情況。",
+          "sources": [
+            {
+              "name": "金管局（12月11日公布）",
+              "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261211-3"
+            },
+            {
+              "name": "HKICL（12月14日服務上線）",
+              "url": "https://fps.hkicl.com.hk/eng/fps/consumers/fps_x_unionpay_qr_payment.php"
+            }
+          ]
+        },
+        {
+          "id": "us-google-gemini-coppa-settlement-2026",
+          "category": "AI、科技及網絡安全",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "美國FTC宣布Google兒童私隱案10億美元和解方案",
+          "summary": "FTC指Google在未充分通知及取得家長同意下預設開啟兒童Gemini聊天及搜尋功能，提出10億美元和解方案，並要求可關閉Gemini、提供不含相關聊天服務的搜尋選項及妥善處理兒童資料。 Reuters報道Google已同意和解，但沒有承認指控。",
+          "background": "Children’s Online Privacy Protection Rule（COPPA）對13歲以下兒童個人資料的收集與家長同意有專門要求。",
+          "analysis": "案件關鍵是預設設定、知情同意及選擇權，而非單一AI模型的內容表現。其他AI及教育科技企業可能須加強審視產品預設、年齡管理和資料治理。FTC的指控不等同法院已認定所有事實，和解命令待法官批准簽署才具法律效力。",
+          "development": "補錄12月16日對外報道的監管重大事件，核對FTC正式資料。",
+          "watch": "法院是否批准、Google實際部署家長與學校控制功能的時間，以及其他AI企業的合規行動。",
+          "sources": [
+            {
+              "name": "FTC（官方公告）",
+              "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
+              "publishedAt": "2026-12-16T15:44:00Z"
+            }
+          ]
+        },
+        {
+          "id": "uk-hope-for-britain-2026",
+          "category": "美國及歐洲",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "英國政府公布十年改革計劃，擬重整公共交通、房屋與上議院",
+          "summary": "英國首相Andy Burnham於17日發布Hope for Britain十年計劃，包括擴建公營房屋、改革鐵路票價、推動巴士公共所有、讓16至17歲人士免費乘巴士、加強供水公共控制，以及在本屆國會立法以民選議院取代House of Lords。",
+          "background": "計劃將生活成本、公共服務、地方分權與產業政策納入同一長期綱領。",
+          "analysis": "若獲立法及預算支持，公共交通與住屋負擔或受影響；中央與地方權力分配亦可能改變。政府稱方案有財政安排，但具體支出、執行能力及國會支持仍需獨立檢視，現時並非所有措施均已生效。",
+          "development": "補錄12月17日官方計劃及18日上議院改革相關公共討論。",
+          "watch": "財政文件、法案時間表、地方政府權限及交通票價實施細則。",
+          "sources": [
+            {
+              "name": "英國政府（12月17日）",
+              "url": "https://www.gov.uk/government/news/prime-minister-launches-hope-for-britain-a-ten-year-plan-to-put-people-and-places-back-in-control"
+            },
+            {
+              "name": "英國政府（政策全文，12月17日）",
+              "url": "https://www.gov.uk/government/publications/hope-for-britain"
+            },
+            {
+              "name": "The Guardian（12月18日）",
+              "url": "https://www.theguardian.com/politics/2026/dec/18/andy-burnham-plan-to-abolish-lords-charles-intervention",
+              "publishedAt": "2026-12-18T17:47:00Z"
+            }
+          ]
+        },
+        {
+          "id": "us-epstein-transparency-act-ii",
+          "category": "美國及歐洲",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "Oklahoma州起訴美國司法部，測試Epstein檔案新透明法",
+          "summary": "Oklahoma州總檢察長12月18日提出聯邦訴訟，要求司法部交代被保留或遮蓋的檔案並依法披露，並要求法院加快處理。Reuters報道該州為新法後首個已知採取此類訴訟的州。",
+          "background": "18日夜報已報道美國國會推翻特朗普否決Epstein Files Transparency Act II，賦予州總檢察長提告權限。",
+          "analysis": "訴訟把政治爭議轉為司法程序，法院須兼顧法定披露義務、受害者私隱及合法例外。司法部表示預計將挑戰法律。訴訟本身不證明檔案內的任何未經查證指控，也不代表法院已下達披露命令。",
+          "development": "補錄新法後首宗已知州級訴訟，並核對州總檢察長公告。",
+          "watch": "法院是否批准加快審理、司法部抗辯、是否有其他州提告及受害者私隱保障。",
+          "sources": [
+            {
+              "name": "Oklahoma州總檢察長（12月18日）",
+              "url": "https://oklahoma.gov/oag/news/newsroom/2026/december/drummond-sues-u-s-department-of-justice-to-force-release-of-withheld-epstein-files.html"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/legal/government/republican-led-state-becomes-first-sue-doj-over-epstein-after-trump-veto-2026-12-18/",
+              "publishedAt": "2026-12-18T22:47:00Z"
+            }
+          ]
+        },
+        {
+          "id": "hk-cold-surge-dec-2026",
+          "category": "香港及中國",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "香港寒冷天氣及強烈季候風警告生效，未來兩日市區最低約10至11度",
+          "summary": "香港天文台19日11:45發出寒冷天氣警告，下午16:45資料顯示強烈季候風警告亦生效。預測20至21日市區最低溫約10至11°C，新界部分地區更冷，高地可能接近冰點。",
+          "background": "強烈冬季季候風造成急速降溫，戶外風寒效應可使體感更低。",
+          "analysis": "短期影響以長者、慢性病患者、戶外工作及水上活動的安全為主；高地及離岸環境與市區不同。預測並不保證每個地區實際最低溫。",
+          "development": "下午確認兩個警告生效，香港電台16:22報道降溫及政府提醒。",
+          "watch": "天文台最新警告、實際氣溫及社署應變安排。",
+          "sources": [
+            {
+              "name": "香港天文台（動態警告頁，16:45更新）",
+              "url": "https://www.hko.gov.hk/hko/textonly/warning/detail.htm",
+              "publishedAt": "2026-12-19T16:45:00+08:00"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/en/component/k2/1882148-20261219.htm",
+              "publishedAt": "2026-12-19T16:22:00+08:00"
+            }
+          ]
+        },
+        {
+          "id": "hk-kai-tak-transit-2026",
+          "category": "香港及中國",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "啟德智慧綠色集體運輸項目公布更多營運安排",
+          "summary": "香港政府16日公布33億港元啟德智慧綠色集體運輸合約，預計2031年投入服務。土木工程拓展署項目主管19日表示，3.5公里高架系統設6站，極端天氣可能暫停運作，營運商預計每程約6港元。",
+          "background": "項目旨在連接啟德郵輪碼頭與港鐵啟德站。",
+          "analysis": "新連接可改善區內接駁，但實際效益取決於營運可靠性、人流、票價及與現有交通整合。極端天氣停駛是安全考量，票價仍屬估算而非最終承諾。",
+          "development": "19日下午更新極端天氣與預計票價等營運細節，並補錄16日中標公告。",
+          "watch": "最終設計、工程進度、正式收費機制與抗風雨營運安排。",
+          "sources": [
+            {
+              "name": "香港政府新聞網（12月16日）",
+              "url": "https://www.news.gov.hk/eng/2026/12/20261216/20261216_163628_134.html"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://gbcode.rthk.hk/TuniS/news.rthk.hk/rthk/en/component/k2/1882142-20261219.htm?spTabChangeable=0",
+              "publishedAt": "2026-12-19T13:13:00+08:00"
+            }
+          ]
+        },
+        {
+          "id": "taiwan-central-bank-rate-dec-2026",
+          "category": "全球經濟及金融市場",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "台灣央行加息12.5基點至2.125%，同時調整房貸信用管制",
+          "summary": "台灣央行17日一致決定將重貼現率由2%調升至2.125%，18日起生效；並放寬自然人第二筆房貸成數的央行限制，其他部分房貸成數上限由30%升至40%。",
+          "background": "央行指成本與需求端通脹壓力擴散，同時房地產貸款集中度已有下降。",
+          "analysis": "加息與調整選擇性信用管制並不矛盾：前者是整體物價政策，後者側重房地產信貸資源分配。實際房貸仍取決於銀行審查、物業及借款人風險；新台幣及資產市場亦受全球利率與科技產業影響。",
+          "development": "補錄17日政策決議及18日生效的措施。",
+          "watch": "通脹、銀行房貸審批、房屋成交及央行下一次決議。",
+          "sources": [
+            {
+              "name": "台灣中央銀行（12月17日決議）",
+              "url": "https://www.cbc.gov.tw/en/cp-448-197377-c4caa-2.html"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/markets/asia/taiwan-hikes-benchmark-interest-rate-expected-2026-12-17/",
+              "publishedAt": "2026-12-17T08:54:00Z"
+            }
+          ]
+        },
+        {
+          "id": "hk-payment-card-statistics-2026-q3",
+          "category": "銀行、金融科技及支付",
+          "importance": 3,
+          "status": "一般",
+          "confidence": "官方確認",
+          "title": "香港第三季借記卡交易量按年增10.1%，金額跌2.2%",
+          "summary": "金管局18日公布Q3支付卡統計：借記卡零售及繳費交易達5,761萬宗，總額約613億港元，按年分別增10.1%及減2.2%。信用卡流通量約3,572萬張（按年增42.4%），交易量4.121億宗（增7.7%），交易額2,915億港元（增2.1%）。",
+          "background": "官方由八個支付卡計劃營運商收集資料；借記卡因品牌重疊無流通張數統計。",
+          "analysis": "借記卡平均每宗由約1,199港元降至1,065港元（按官方數字計算），反映交易組合或金額改變，不足以單獨推斷消費轉弱。信用卡張數增長遠高於交易增幅，也不可等同活躍客戶同比增長；信用卡和借記卡數據合併時須留意重複計算。",
+          "development": "補錄18日公布的具市場意義數據。",
+          "watch": "下一季交易頻率與客單價、境外信用卡交易量與金額，以及新付款渠道對支付結構的影響。",
+          "sources": [
+            {
+              "name": "香港金管局（12月18日）",
+              "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261218-6/"
+            },
+            {
+              "name": "香港金管局（12月18日統計附件）",
+              "url": "https://www.hkma.gov.hk/media/eng/doc/key-information/press-release/2026/20261218e6a1.pdf"
+            }
+          ]
+        },
+        {
+          "id": "yotpo-data-breach-2026",
+          "category": "AI、科技及網絡安全",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "Yotpo第三方資料外洩波及多家零售商，Kmart確認客戶資料受影響",
+          "summary": "Kmart Australia稱第三方電商評論服務Yotpo遭未授權存取，涉及部分客人姓名、電郵、訂單編號及購買商品。按Kmart引述Yotpo，未涉及其客戶付款資料、密碼等，事件已受控。IKEA最大零售營運商Ingka亦於17日確認同一服務商發生資料外洩。",
+          "background": "零售商常共用商品評論及行銷服務商，供應商故障或外洩可同時影響多個品牌。",
+          "analysis": "即使付款資料未外洩，真實訂單資訊也可能被利用作針對性釣魚；外洩影響人數及完整範圍仍未確定。不能把Kmart聲明對資料類型的結論自動套用到其他商戶。",
+          "development": "補錄19日上午Kmart對外回應，並核對另一受影響企業的官方聲明。",
+          "watch": "Yotpo完整調查、其他受影響客戶公告、監管機構處理及資料保護措施。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/legal/litigation/australian-retailer-kmart-apologises-after-customers-hit-cyberattack-2026-12-19/",
+              "publishedAt": "2026-12-19T03:07:19Z"
+            },
+            {
+              "name": "ABC News",
+              "url": "https://www.abc.net.au/news/2026-12-19/kmart-yotpo-data-breach/107519640",
+              "publishedAt": "2026-12-19T09:35:00+11:00"
+            },
+            {
+              "name": "Ingka Group（12月17日更新）",
+              "url": "https://www.ingka.com/newsroom/corporate-statements/third-party-data-security-incident-yotpo/"
+            }
+          ]
+        },
+        {
+          "id": "taiwan-local-zika-2026",
+          "category": "科學、醫療及健康",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "台灣首例本土Zika感染，中央派隊進行跨部門防疫",
+          "summary": "台灣疾管署19日表示，因應首宗本土茲卡病毒感染，已聯同台中市政府、研究和環境部門進行環境風險評估、病媒蚊監測、清除孳生源及社區篩檢；捕獲的病媒蚊仍待檢驗。",
+          "background": "Zika可由病媒蚊傳播，孕期感染可對胎兒造成嚴重影響。",
+          "analysis": "這宗本土感染有助定位傳播風險，但尚不能據此推斷存在廣泛疫情。蚊媒檢驗及後續病例追蹤是判斷是否持續傳播的關鍵。",
+          "development": "19日中央公布跨部門防疫工作及病媒調查進展。",
+          "watch": "後續病例、病媒檢驗結果及官方風險評估。",
+          "sources": [
+            {
+              "name": "台灣疾管署（12月19日）",
+              "url": "https://www.cdc.gov.tw/Bulletin/Detail/fpJjLmJ_81oCKGe6mkJbsA?typeid=9"
+            },
+            {
+              "name": "台灣疾管署（12月17日初始通報）",
+              "url": "https://www.cdc.gov.tw/Bulletin/Detail/HOlgj8OO50A99G3pEYXDJQ?typeId=9"
+            }
+          ]
+        },
+        {
+          "id": "ioc-female-category-sry-policy-2026",
+          "category": "體育",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "IOC發布女子組別參賽資格SRY基因篩檢運動員指引",
+          "summary": "國際奧委會發布供運動員及隨隊人員使用的指引，說明自LA28起女子組別在IOC賽事採用一次性SRY基因篩檢的資格認定流程，以及相關政策如何實施。 LA28參賽資格須由國際單項體育聯會於2028年6月26日前確認。",
+          "background": "政策於2026年3月已通過，不追溯過往賽事，亦非對所有基層或休閒運動的一般規定。",
+          "analysis": "IOC以公平、安全與競賽完整性作為政策理由；實施仍涉及醫療私隱、特殊生理情況、申訴程序及包容性。篩檢涉及特定競賽參賽規則，不能用來簡化個人的性別認同或一般權利。",
+          "development": "18日新發布實際運動員指引，非重新制定政策。",
+          "watch": "IOC和國際單項體育聯會的操作細節、特殊案例處理、申訴及資料保密措施。",
+          "sources": [
+            {
+              "name": "IOC（12月18日運動員指引公告）",
+              "url": "https://www.olympics.com/ioc/news/ioc-publishes-athletes-guide-for-participation-in-the-female-category"
+            },
+            {
+              "name": "IOC（5月22日FAQ更新）",
+              "url": "https://www.olympics.com/ioc/athletes/medical-research/faq-ioc-policy-protection-female-category"
+            }
+          ]
+        }
+      ],
+      "publishedAt": "2026-12-19T18:07:04+08:00",
+      "note": "18:00 Evening Brief延後完成；研究窗口為2026-12-19 12:10:15 HKT至18:07:04 HKT實際截稿／發布準備時間。為補抓已往重大遺漏，部分較早消息按原始日期清楚標示補錄，並非聲稱本時段首次發生。"
     }
   ]
 }
