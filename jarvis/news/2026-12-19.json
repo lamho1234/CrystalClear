@@ -1263,6 +1263,461 @@
       ],
       "publishedAt": "2026-12-19T18:07:04+08:00",
       "note": "18:00 Evening Brief延後完成；研究窗口為2026-12-19 12:10:15 HKT至18:07:04 HKT實際截稿／發布準備時間。為補抓已往重大遺漏，部分較早消息按原始日期清楚標示補錄，並非聲稱本時段首次發生。"
+    },
+    {
+      "slot": "23:00",
+      "summary": "羅馬尼亞總統直接歸責俄羅斯涉及黑海商船遇襲，敘利亞及尼泊爾要求聯合國主導獨立調查；台灣經濟部將查核美方新增出口管制對象。WHO總幹事赴剛果東部呼籲人道停火，印度煤礦事故死亡人數據運營商增至50。法國生活成本示威及美參院伊朗戰爭聽證意向受關注。補錄歐盟入盟談判、ECB數碼歐元支付標準、SFR收購協議、Anthropic安全政策及其他重要公告；附全日總結與次日觀察。",
+      "importance": 4,
+      "highlights": [
+        "羅馬尼亞總統直接指俄羅斯須為黑海商船遇襲負責，但完整證據尚未獨立公開驗證。",
+        "台灣擬調查美國新增出口管制清單涉及的本地企業。",
+        "WHO稱剛果Ebola在衝突地區仍持續傳播；印度煤礦事故死亡數據再上修。",
+        "法國部署約7萬名警員應對生活成本抗議；美國候任參院外交委員會主席提出戰爭聽證意向。",
+        "補錄ECB數碼歐元開放支付標準及法國203.5億歐元SFR交易正式簽約。"
+      ],
+      "stories": [
+        {
+          "id": "drc-ebola-2026",
+          "category": "科學、醫療及健康",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "世衞總幹事抵達剛果東部，Ebola疫情在衝突地區持續",
+          "summary": "Tedros抵達Bunia，呼籲各方暫停戰鬥及建立人道通道。WHO 18日公布截至15日有13,392宗確診、6,710人死亡，較4日通報增加842宗確診及501宗死亡；接觸者追蹤率為74.4%。",
+          "background": "Bundibugyo病毒疫情仍屬國際關注的突發公共衞生事件。目前尚無獲批准的特異疫苗或療法，候選疫苗及療法正在臨床試驗。",
+          "analysis": "安全局勢與公共衞生能力高度相關：WHO指沒有內亂的四省已中斷傳播，仍有內亂的四省則持續傳播。人道停火有助恢復追蹤、檢測和醫療服務，但不等於疫情立即受控。WHO指尚無證據顯示剛果境外出現持續傳播。",
+          "development": "相對18日晚報，新增總幹事在東部的公開表態，以及18日WHO詳細數據。",
+          "watch": "人道通道是否落實、接觸者追蹤率、跨境病例和臨床試驗結果。",
+          "sources": [
+            {
+              "name": "WHO 疫情通報（12月18日）",
+              "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON636"
+            },
+            {
+              "name": "AP（12月19日）",
+              "url": "https://apnews.com/article/78031a8d2f121a06f79c811125fe2cee",
+              "publishedAt": "2026-12-19T11:35:47Z"
+            },
+            {
+              "name": "WHO 官方訪問公告（12月17日）",
+              "url": "https://www.who.int/news/item/17-12-2026-who-director-general-returns-to-the-democratic-republic-of-the-congo-to-stress-need-for-peace-to-support-the-fight-against-ebola"
+            }
+          ]
+        },
+        {
+          "id": "ukraine-holiday-ceasefire-2026",
+          "category": "國際政治及地緣政治",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "羅馬尼亞總統指俄羅斯須為黑海商船遇襲負責",
+          "summary": "羅馬尼亞總統 Nicușor Dan 在安全簡報後公開將日前商船遇襲歸責俄羅斯，稱掌握證據。Reuters、AP及羅馬尼亞通訊社均報道其表態。俄方此前否認針對北約國家，並指責烏克蘭加劇黑海緊張。",
+          "background": "黑海商船安全及糧食出口是節日停火外交的主要議題。羅馬尼亞屬北約成員。",
+          "analysis": "新歸責提高外交及海運保險壓力，但總統指控與責任定案不同；完整證據尚未獨立公開驗證。亦未確認北約啟動集體防衞或各方已落實停火。",
+          "development": "中午報道俄方指控及羅方譴責；本期新增羅馬尼亞總統直接歸責。",
+          "watch": "羅馬尼亞公開調查證據、俄方回應、北約磋商及節日停火安排。",
+          "sources": [
+            {
+              "name": "Reuters（12月19日）",
+              "url": "https://www.reuters.com/world/romanian-president-blames-russia-drone-strikes-ships-black-sea-2026-12-19/",
+              "publishedAt": "2026-12-19T13:11:33Z"
+            },
+            {
+              "name": "AP（12月19日）",
+              "url": "https://apnews.com/article/romania-russia-drones-black-sea-ukraine-1f1bd3bebc6cd421f1bbafe7d17d3b2b",
+              "publishedAt": "2026-12-19T14:04:14Z"
+            },
+            {
+              "name": "AGERPRES（12月19日）",
+              "url": "https://agerpres.ro/politic/2026/12/19/video-nicusor-dan-dronele-care-au-lovit-ieri-navele-comerciale-sunt-rusesti-dovada-e-traiectoria-lor--1624058"
+            }
+          ]
+        },
+        {
+          "id": "india-chinakuri-mine-disaster-2026",
+          "category": "商業及企業動態",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "單一來源",
+          "title": "印度Chinakuri煤礦事故累計死亡升至50，仍有8人失蹤",
+          "summary": "Eastern Coalfields主席向Reuters表示，救援人員再發現8具遺體，令已知死亡人數升至50，另有8人仍失蹤。部分遺體尚待移出。",
+          "background": "中午版報道當時已知42人死亡；當地媒體此前報道礦內積水影響救援，印度煤炭部已成立高層調查委員會。",
+          "analysis": "救援人員仍須面對水患及礦內危險環境；最新死亡和失蹤數據來自運營商主席直接受訪，其他當地媒體較早數字未追上更新。事故責任、完整在場人數及安全程序有待調查，不能推定成因或責任。",
+          "development": "最新報道多確認8名遇難者；並非新增8具遺體已全數運出。",
+          "watch": "失蹤者搜救、遺體確認、調查委員會報告及家屬支援。",
+          "sources": [
+            {
+              "name": "Reuters（12月19日）",
+              "url": "https://www.reuters.com/world/india/india-coal-mine-death-toll-rises-50-eight-still-missing-2026-12-19/",
+              "publishedAt": "2026-12-19T13:05:54Z"
+            },
+            {
+              "name": "Down To Earth（12月19日，較早救援報道）",
+              "url": "https://www.downtoearth.org.in/mining/chinakuri-mine-rescue-enters-sixth-day-amid-dispute-over-missing-miners"
+            },
+            {
+              "name": "Economic Times（12月19日）",
+              "url": "https://economictimes.indiatimes.com/news/india/chinakuri-mine-blast-ecl-races-to-restore-power-pumps-as-water-hampers-rescue/articleshow/136870035.cms"
+            }
+          ]
+        },
+        {
+          "id": "us-export-entity-list-2026-12",
+          "category": "AI、科技及網絡安全",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "台灣經濟部將調查美國列入出口管制清單的台灣企業",
+          "summary": "台灣經濟部稱將分析涉事企業出口資料、訪查公司及判斷是否違反本地貿易規定；美方新增47個實體，包含10家台灣公司和2名個人。部分相關對象此前已被台灣檢方起訴；不代表所有遭列名者均有罪。",
+          "background": "美國BIS於18日公布新增實體清單，旨在防止受管制技術轉移。",
+          "analysis": "由美方列名進入本地查核，意味科技供應鏈需更重視客戶、最終用途及轉售風險。台灣政府強調與美方合作，但列名、調查、起訴與定罪是不同程序；不能視為對所有企業的定案。",
+          "development": "補錄19日下午經濟部回應，晚間Reuters報道進一步核對。",
+          "watch": "本地查核結果、是否有額外處分、美方出口許可及企業回應。",
+          "sources": [
+            {
+              "name": "Reuters（12月19日）",
+              "url": "https://www.reuters.com/world/asia-pacific/taiwan-investigate-companies-named-new-us-tech-blacklist-2026-12-19/",
+              "publishedAt": "2026-12-19T13:29:50Z"
+            },
+            {
+              "name": "中央社 Focus Taiwan（12月19日）",
+              "url": "https://focustaiwan.tw/business/202612190006",
+              "publishedAt": "2026-12-19T15:27:00+08:00"
+            }
+          ]
+        },
+        {
+          "id": "syria-un-peacekeepers-nepal-2026",
+          "category": "國際政治及地緣政治",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "敘利亞與尼泊爾要求聯合國主導獨立調查維和人員死亡事件",
+          "summary": "兩國外長19日共同呼籲進行聯合國主導的獨立調查。以方稱事件非故意並展開自身調查；聯合國維和部門稱UNDOF已進行調查，將召集調查委員會。",
+          "background": "UNDOF自1974年起負責監察以敘停火安排。尼泊爾外長因維和人員死亡事件開展外交訪問。",
+          "analysis": "事件關鍵由譴責轉向調查的獨立性、證據共享及維和人員安全。以方調查及聯合國調查不應互相替代；對責任、具體法律後果及所要求的獨立程序範圍尚無定論。",
+          "development": "本期新增兩國外長共同表態，並確認聯合國已有調查及擬召集委員會。",
+          "watch": "調查委員會組成、合作、公開報告及維和安全保障。",
+          "sources": [
+            {
+              "name": "Reuters（12月19日）",
+              "url": "https://www.reuters.com/world/asia-pacific/syria-nepal-push-independent-un-probe-israeli-fire-that-killed-four-peacekeepers-2026-12-19/",
+              "publishedAt": "2026-12-19T13:39:38Z"
+            },
+            {
+              "name": "Kathmandu Post（12月19日）",
+              "url": "https://kathmandupost.com/national/2026/12/19/khanal-heads-to-syria-israel-to-seek-international-probe-into-killing-of-four-soldiers"
+            },
+            {
+              "name": "UN Peacekeeping（12月16日）",
+              "url": "https://peacekeeping.un.org/en/news/four-nepalese-peacekeepers-killed-after-israeli-military-strikes-un-position-in-the-golan"
+            }
+          ]
+        },
+        {
+          "id": "france-cost-of-living-protests-2026",
+          "category": "美國及歐洲",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "法國生活成本示威升溫，全國部署約7萬警員",
+          "summary": "法國當局因工會、學生等倡議的新一輪抗議部署約7萬名警員，部分城市限制集會，巴黎部分公共交通服務暫停。政府稱旨在防止暴力和搶掠，工會要求改善生活成本及學生支援。",
+          "background": "本日早報記錄法國2027年預算完成國會程序；社會經濟壓力並未因此消除。",
+          "analysis": "節日期間的出行與零售可能受影響，但當局部署規模不代表實際示威人數或損害。如何在公共安全、集會權利及財政約束間取得平衡，是政府後續挑戰。",
+          "development": "19日晚間新一輪抗議及官方防範措施獲報道。",
+          "watch": "實際示威情況、公共交通恢復、政府與工會對話。",
+          "sources": [
+            {
+              "name": "Reuters（12月19日）",
+              "url": "https://www.reuters.com/world/europe/french-cities-ramp-up-defences-concern-new-unrest-could-disrupt-christmas-2026-12-19/",
+              "publishedAt": "2026-12-19T10:15:51Z"
+            },
+            {
+              "name": "AP（12月19日）",
+              "url": "https://apnews.com/article/france-protests-ban-living-costs-c08e016b4dfd0b7dc234bdb1b4d6c3e7",
+              "publishedAt": "2026-12-19T12:38:29Z"
+            },
+            {
+              "name": "美國駐法使館（12月18日）",
+              "url": "https://fr.usembassy.gov/demonstration-alert-u-s-embassy-paris-france-december-18-2026/"
+            }
+          ]
+        },
+        {
+          "id": "us-iran-war-congressional-inquiry-2027",
+          "category": "美國及歐洲",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "單一來源",
+          "title": "美參院外交委員會候任主席擬就伊朗戰爭展開聽證",
+          "summary": "民主黨參議員Chris Coons向Reuters表示，明年接任主席後首要議題之一是審視美國如何捲入伊朗戰爭及未來對策。他亦強調國會的預算監督，不代表調查已正式啟動。",
+          "background": "Coons於16日官方聲明確認獲選出任下一任參院外交委員會主席。",
+          "analysis": "若聽證落實，行政部門對戰爭授權、盟友協商及開支的交代或受更大壓力；國會監督不必然導致停火、撤軍或彈劾，具體政治結果取決於程序和票數。",
+          "development": "新增候任主席在19日公開報道的具體聽證意向；目前為其直接受訪表態。",
+          "watch": "正式聽證排期、委員會議程、行政部門及共和黨回應。",
+          "sources": [
+            {
+              "name": "Reuters（12月19日，直接專訪）",
+              "url": "https://www.reuters.com/world/us/us-senate-will-probe-how-trump-took-us-war-iran-senior-lawmaker-says-2026-12-19/",
+              "publishedAt": "2026-12-19T11:03:45Z"
+            },
+            {
+              "name": "Chris Coons 參議員辦公室（12月16日）",
+              "url": "https://www.coons.senate.gov/news/press-releases/senator-coons-statement-on-being-selected-as-next-chair-of-the-senate-foreign-relations-committee/"
+            }
+          ]
+        },
+        {
+          "id": "saudi-houthi-energy-risk-2026",
+          "category": "國際政治及地緣政治",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "未經證實傳聞",
+          "title": "胡塞武裝宣稱再度針對沙特能源設施，新增說法未經證實",
+          "summary": "胡塞武裝19日宣稱再次對沙特電力設施發動攻擊。Reuters報道稱沙特尚未立即確認這次新宣稱；沙特能源部此前確認另一起事件曾造成有限供電中斷，相關供電已恢復。",
+          "background": "也門胡塞武裝與沙特的衝突是地區能源及商船安全風險之一。",
+          "analysis": "必須將武裝組織的說法與沙特已確認的早前事件分開。若重要電力及能源服務受持續影響，營運韌性、保險及供應風險可能上升，但目前不能據此推斷產量大幅下降或油價走勢。",
+          "development": "19日晚間新宣稱，未有獨立證據證實。",
+          "watch": "沙特官方狀態更新、實際供應影響及外交降溫動向。",
+          "sources": [
+            {
+              "name": "Reuters（12月19日）",
+              "url": "https://www.reuters.com/world/middle-east/yemens-houthis-say-they-hit-three-power-stations-saudi-arabias-jazan-region-no-2026-12-19/",
+              "publishedAt": "2026-12-19T13:02:07Z"
+            },
+            {
+              "name": "Saudi Gazette（12月19日，早前事件及能源部回應）",
+              "url": "https://saudigazette.com.sa/article/667073/saudi-arabia/houthis-attack-second-power-station-in-jazan"
+            },
+            {
+              "name": "Reuters（12月18日，早前事件）",
+              "url": "https://www.reuters.com/world/middle-east/yemens-houthis-say-they-targeted-energy-facilities-across-saudi-arabia-2026-12-18/",
+              "publishedAt": "2026-12-18T19:15:24Z"
+            }
+          ]
+        },
+        {
+          "id": "eu-ukraine-moldova-accession",
+          "category": "國際政治及地緣政治",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "歐盟正式開啟烏克蘭及摩爾多瓦最後兩組入盟談判",
+          "summary": "歐盟理事會18日宣布兩國入盟談判最後兩組議題正式開啟，六組談判均已開展，涵蓋全部33個談判章節。",
+          "background": "入盟談判分組開啟不等於談判結束或完成改革，更不是已加入歐盟。",
+          "analysis": "正式程序前進可提高改革及投資的政策可預測性，但實際入盟仍取決於法律調整、審查、政治批准等條件。農業及區域資源分配也可能引起現有成員國討論。",
+          "development": "補錄12月18日官方入盟會議成果，並非19日晚新增決議。",
+          "watch": "各章節基準、改革進度、成員國批准及後續會議。",
+          "sources": [
+            {
+              "name": "歐盟理事會（12月18日）",
+              "url": "https://www.consilium.europa.eu/en/press/news/20261218-moldova-and-ukraine-accession-conferences/"
+            },
+            {
+              "name": "EU EEAS（12月18日）",
+              "url": "https://www.eeas.europa.eu/delegations/ukraine/enlargement-eu-opens-accession-negotiations-ukraine-remaining-two-clusters_en?s=232"
+            }
+          ]
+        },
+        {
+          "id": "sfr-telecom-consolidation-2026",
+          "category": "商業及企業動態",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "法國三大電訊商簽訂203.5億歐元SFR收購約束性協議",
+          "summary": "Bouygues Telecom、Free–iliad及Orange與Altice France簽訂約束性收購協議及工會協議。涉及資產企業價值203.5億歐元，簽約預付款7.5億歐元；交易預計最早可於2027年底前完成，須獲監管批准。",
+          "background": "交易涉及Altice France大部分SFR資產，三買家預計分擔約42%、31%及27%價格，並可能調整。",
+          "analysis": "整合或改善網絡投資能力與重複基建，但由四大營運商趨向三家亦可能引發定價、競爭、批發服務、就業及消費者保障審查。簽訂協議不等於成交。",
+          "development": "補錄19日16:04 HKT Reuters確認的正式簽約及企業原始公告。",
+          "watch": "法國和歐盟競爭審查、可能要求的補救措施、轉移客戶服務安排。",
+          "sources": [
+            {
+              "name": "Orange 聯合公告（12月19日）",
+              "url": "https://www.orange.com/en/press-release/acquisition-of-sfr-bouygues-telecom-free-iliad-group-and-orange-sign-a-binding-agreement-with-altice-france-and-a-collective-agreement-with-trade-unions-543188"
+            },
+            {
+              "name": "Bouygues Telecom 聯合公告（12月19日）",
+              "url": "https://www.corporate.bouyguestelecom.fr/archives-communique-presse/acquisition-de-sfr-bouygues-telecom-free-groupe-iliad-et-orange-signent-un-accord-engageant-avec-altice-france-et-un-accord-social-avec-les-organisations-syndicales/"
+            },
+            {
+              "name": "Reuters（12月19日）",
+              "url": "https://www.reuters.com/markets/deals/bouygues-led-consortium-signs-2170-billion-deal-buy-sfr-altice-france-2026-12-19/",
+              "publishedAt": "2026-12-19T08:04:11Z"
+            }
+          ]
+        },
+        {
+          "id": "eu-digital-euro-standards-2026",
+          "category": "銀行、金融科技及支付",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "ECB確認數碼歐元網上支付擬採用開放標準",
+          "summary": "ECB於18日公布12月1日理事會決定：採用European Payments Council適合數碼歐元的開放前端標準，包括收款人核驗（Verification of Payee）及QR code，並批准合作備忘錄。",
+          "background": "12月10日歐盟理事會與議會談判代表就數碼歐元及現金保障達成政治協議；ECB 2日進度報告描述2027年下半年為期12個月的試點計劃，已選定36家支付服務商。",
+          "analysis": "共同開放標準可減少商戶、支付服務商及設備改造成本，令銀行帳戶支付及中央銀行數碼貨幣更易在日常場景接軌。數碼歐元並非私人穩定幣或普通存款；政治協議、技術試點、正式立法及是否發行仍是不同階段。",
+          "development": "補錄18日官方決定集及先前政治協議；不是19日宣布正式發行。",
+          "watch": "正式法律文本、試點範圍、介面標準、私隱及離線支付安排。",
+          "sources": [
+            {
+              "name": "ECB 理事會決定（12月18日）",
+              "url": "https://www.ecb.europa.eu/press/govcdec/otherdec/2026/html/ecb.gc261218~2d21328f73.en.html"
+            },
+            {
+              "name": "歐盟理事會（12月10日）",
+              "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/single-currency-package-council-and-parliament-secure-agreement-on-digital-euro-and-cash-safeguards/pdf/"
+            },
+            {
+              "name": "ECB 進度報告（12月2日）",
+              "url": "https://www.ecb.europa.eu/euro/digital_euro/progress/html/ecb.depro261202.en.html"
+            }
+          ]
+        },
+        {
+          "id": "anthropic-ai-research-safeguards-2026",
+          "category": "AI、科技及網絡安全",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "Anthropic宣布將限制下一代Opus公開版協助部分前沿AI研究",
+          "summary": "Anthropic於18日宣布，下一代Claude Opus公開版本擬對協助前沿大型語言模型預訓練研發的特定用途加設限制；一般編程及非大型語言模型機器學習用途不屬主要限制對象。",
+          "background": "企業以AI能力加速所產生的安全與治理風險解釋新措施，並承認其分類可能誤判合規用途。",
+          "analysis": "這是模型供應商自行設計的安全措施，不是通用法律禁令。可能降低某些外部研究用途可用性，亦涉及供應商與研究者間對透明度及平等存取的權衡，實際影響須待部署及獨立評估。",
+          "development": "補錄18日企業政策公告及19日Reuters報道；屬下一代模型計劃而非所有Claude已採用相同限制。",
+          "watch": "實際部署時間、誤判申訴、供應商及獨立研究評估。",
+          "sources": [
+            {
+              "name": "Anthropic（12月18日）",
+              "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+            },
+            {
+              "name": "Reuters（12月19日）",
+              "url": "https://www.reuters.com/business/anthropic-expands-claude-safeguards-block-pretraining-research-2026-12-19/",
+              "publishedAt": "2026-12-19T02:01:15Z"
+            }
+          ]
+        },
+        {
+          "id": "us-farm-bill-2026",
+          "category": "美國及歐洲",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "美國參議院通過五年期農業法案，待總統簽署",
+          "summary": "參議院18日以88票對9票通過涵蓋農業及營養援助的法案，送交總統。法案包括延後州政府分擔SNAP食品援助部分成本兩年，並擴展農業貸款安排。",
+          "background": "上一次農業法案於2023年屆滿，多年未能就新版本達成協議。",
+          "analysis": "跨黨派進展可為農戶及州政府提供較明確的政策預期，但條款如何實施取決於簽署、細則和撥款；不代表過去削減的食品援助已全面恢復。",
+          "development": "補錄18日23:58 HKT公開報道的立法進展；截至截稿未核實總統已簽署。",
+          "watch": "簽署、農業部執行指引及食品援助財政影響。",
+          "sources": [
+            {
+              "name": "美國參議院農業委員會（12月18日）",
+              "url": "https://www.agriculture.senate.gov/newsroom/dem/press/release/klobuchar-boozman-applaud-senate-passage-of-the-farm-bill"
+            },
+            {
+              "name": "Reuters（12月18日）",
+              "url": "https://www.reuters.com/legal/government/us-senate-passes-farm-bill-sending-bipartisan-legislation-trumps-desk-2026-12-18/",
+              "publishedAt": "2026-12-18T15:58:05Z"
+            },
+            {
+              "name": "AP（12月18日）",
+              "url": "https://apnews.com/article/b66ccf5bf06ad3c5d432c1cedb57c8aa",
+              "publishedAt": "2026-12-18T15:14:27Z"
+            }
+          ]
+        },
+        {
+          "id": "us-ofac-sanctions-update-2026-12-18",
+          "category": "銀行、金融科技及支付",
+          "importance": 3,
+          "status": "一般",
+          "confidence": "官方確認",
+          "title": "美國OFAC更新制裁名單，移除部分實體及船舶並新增其他措施",
+          "summary": "OFAC 18日發布多項名單變更及許可更新。Reuters 19日報道其中包括移除6家公司及9艘油輪的制裁。新公告同時涉及伊朗、古巴等其他指定及更新，未公布所有移除的理由。",
+          "background": "OFAC制裁清單與一般許可持續更新，不同措施具不同適用範圍及條件。",
+          "analysis": "個別移除不等於全面放寬制裁。金融機構應以官方清單的具體識別資料、法律依據及生效情況作判斷，避免僅憑新聞摘要作制裁篩查決定。",
+          "development": "補錄18日官方更新及19日Reuters報道。",
+          "watch": "正式名單、通用許可條件及後續監管解釋。",
+          "sources": [
+            {
+              "name": "美國財政部OFAC（12月18日）",
+              "url": "https://ofac.treasury.gov/recent-actions/20261218/"
+            },
+            {
+              "name": "Reuters（12月19日）",
+              "url": "https://www.reuters.com/world/asia-pacific/us-treasury-lifts-sanctions-six-companies-nine-tankers-2026-12-19/",
+              "publishedAt": "2026-12-19T09:16:39Z"
+            }
+          ]
+        },
+        {
+          "id": "hk-cold-surge-dec-2026",
+          "category": "香港及中國",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "香港因寒冷天氣開放18間臨時避寒中心",
+          "summary": "民政事務總署公布開放18間臨時避寒中心，提供臨時住宿、被鋪及膳食，服務維持至寒冷天氣警告取消。 查詢熱線2572 8427。",
+          "background": "傍晚版已報道寒冷天氣及強烈季候風警告生效。",
+          "analysis": "新增資訊具實際公共服務價值；市民應按官方最新警告、中心安排及交通情況作準備，而非將預報當成逐地實測。",
+          "development": "補錄19日避寒中心安排；並非第二次寒潮。",
+          "watch": "天文台警告及民政事務總署最新開放安排。",
+          "sources": [
+            {
+              "name": "香港政府新聞公報（12月19日）",
+              "url": "https://www.info.gov.hk/gia/general/202612/19/P2026121900495.htm"
+            },
+            {
+              "name": "香港政府新聞公報英文版（12月19日）",
+              "url": "https://www.info.gov.hk/gia/general/202612/19/P2026121900496.htm"
+            }
+          ]
+        },
+        {
+          "id": "jac-maextro-brake-recall-2026",
+          "category": "香港及中國",
+          "importance": 3,
+          "status": "一般",
+          "confidence": "官方確認",
+          "title": "江淮汽車召回25,321輛尊界汽車，免費更換制動踏板總成",
+          "summary": "國家市場監督管理總局19日公布召回尊界S800、V800及V680合共25,321輛汽車。公告指制動踏板總成設計在極端情況可能造成踏板功能失效，廠方將免費更換改良部件。",
+          "background": "召回在監管部門啟動缺陷調查後進行。",
+          "analysis": "事件涉及車輛安全與高端新能源汽車品牌質量控制，召回不等同所有受影響車輛已出現故障；車主應按公告及廠方確認適用車輛和安排。",
+          "development": "補錄19日上午正式召回公告。",
+          "watch": "召回完成率、用戶通知和監管後續。",
+          "sources": [
+            {
+              "name": "中國國家市場監督管理總局（12月19日）",
+              "url": "https://www.samr.gov.cn/zw/zh/art/2026/art_c149d770cdfe410d8734b52ec7fcb5b3.html",
+              "publishedAt": "2026-12-19T09:15:00+08:00"
+            },
+            {
+              "name": "Reuters（12月19日）",
+              "url": "https://www.reuters.com/legal/litigation/chinas-jac-recalls-over-25000-maextro-evs-due-brake-pedal-flaw-2026-12-19/",
+              "publishedAt": "2026-12-19T03:33:07Z"
+            }
+          ]
+        }
+      ],
+      "dailyRecap": [
+        "國際政治：柏林八國呼籲保障商船及推動黑海糧運停火。俄烏節日停火尚未落實；羅馬尼亞最新歸責令航運安全更受關注。聯合國駐黎巴嫩維和部隊撤離程序與敘利亞維和調查均有新進展。",
+        "東亞：美韓重申造船合作但駐軍分攤尚無新協議；美國擴大出口管制清單後台灣將調查本地對象。日本北海道外海地震修訂為M7.4，新疆MERS病例及台灣本土Zika引起公共衞生關注。",
+        "香港：eClass分批恢復，HKICL及銀行公會網站事件的核心結算未受影響說法已記錄。寒冷警告下開放避寒中心；李家超明日赴北京述職。",
+        "金融及支付：歐盟PSD3/PSR、ECB數碼歐元標準、香港FPS接通銀聯QR，以及香港借記卡交易量與金額背離均值得持續追蹤；另已補錄英鎊穩定幣政策及Cash App反洗錢處分。",
+        "科技：Microsoft後量子密碼遷移、OpenAI代理監督研究、Anthropic下一代安全政策，及零售商第三方資料外洩、Google兒童私隱監管案件反映不同的治理風險。",
+        "經濟：隔夜美股連升三天，但個別科技股表現分化；星期六主要現貨市場沒有新的完整交易日。"
+      ],
+      "tomorrowWatch": [
+        "12月20日香港行政長官赴京述職行程；本港寒冷及季候風警告、避寒中心安排。",
+        "俄烏節日停火是否出現雙方確認、黑海商船安全及中東能源供應相關官方更新。",
+        "台灣出口管制查核、供應鏈公司回應及美中科技政策動向。",
+        "剛果Ebola人道通道、病例追蹤及印度煤礦搜救進展。",
+        "為12月21日交易日準備：中國LPR正式公布、日本央行加息生效及市場風險評估；週末不假設有新收市價。",
+        "數碼歐元、PSD3/PSR及跨境支付規則後續正式文件；法國SFR競爭審查與生活成本抗議發展。"
+      ],
+      "publishedAt": "2026-12-19T23:05:03+08:00",
+      "note": "23:00 Night Digest；實際截稿及提交準備時間 23:05:03 HKT，較排定時段延後。主要研究窗口自本日18:07:04 HKT至截稿，另有具公共價值的較早資訊補錄。未證實的衝突方宣稱已標記；無新重大更新的分類不填充。"
     }
   ]
 }
