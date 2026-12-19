@@ -470,6 +470,397 @@
       ],
       "publishedAt": "2026-12-19T08:10:41+08:00",
       "note": "香港時間08:00 Morning Brief，實際截稿及提交發布記錄08:10:41 HKT。研究窗口為12月18日23:06:46至本期截稿，另補錄此前未涵蓋的重大公共消息（已在各則新增發展標示）；部分來源只有日期，未虛構發布時分。"
+    },
+    {
+      "slot": "12:00",
+      "summary": "黑海商船安全再受關注，俄方指控烏克蘭而羅馬尼亞譴責襲擊；聯合國批准駐黎巴嫩維和部隊2027年有序撤離。美國擬對約4,400名仍具難民身分的索馬里人展開遣返程序；美方否認中方轉述的台灣表述，美韓駐軍分攤爭議及對華晶片出口政策仍待落實。香港eClass分批恢復，李家超明日赴京述職。補錄印度煤礦救援、查戈斯談判、北都交通招標及銀行後量子密碼轉型等具公共價值的消息。",
+      "importance": 4,
+      "highlights": [
+        "黑海商船襲擊與俄烏相互指責令節日停火及航運安全面臨考驗；未有新停火協議。",
+        "聯合國安理會批准UNIFIL於2027年分階段撤離，接替機制未定。",
+        "美國國務院決定為約4,400名未取得永久居民身分的索馬里難民啟動遣返程序鋪路，並非已完成遣返。",
+        "香港eClass系統正分批重開，尚未宣布全數恢復；行政長官明日赴北京述職。",
+        "特朗普稱內閣已處理對華晶片出口政策分歧，但未公布新規則；銀行業後量子密碼遷移進度值得留意。"
+      ],
+      "stories": [
+        {
+          "id": "ukraine-holiday-ceasefire-2026",
+          "category": "國際政治及地緣政治",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "黑海商船安全再受威脅，俄方指控烏克蘭，羅馬尼亞譴責襲擊",
+          "summary": "俄羅斯外交部指責烏克蘭利用糧運航道運輸軍用物資，烏克蘭此前則稱俄方加劇海上衝突；俄方最新指控的具體內容未獲獨立核實。羅馬尼亞外交部確認譴責黑海商船遇襲事件並與北約盟友協調；路透另報道羅馬尼亞當局指三艘商船遇襲。",
+          "background": "俄方此前表示節日短期停火可涵蓋黑海，但設有對方遵守的條件；烏方希望延長為連續停火。2022年黑海糧運安排已於翌年終止。",
+          "analysis": "海上衝突的受害範圍可能擴及非交戰國的商業航運；頻繁事故會加大船員安全、戰爭險保費及糧食物流成本。各方對責任與商船用途的說法不一，不能據此確定單一事故責任，也不能將停火意向視為已生效。",
+          "development": "新一輪俄方外交指控於香港時間19日08:21獲路透報道；羅馬尼亞前一日已正式表態。",
+          "watch": "雙方公布的停火覆蓋範圍、黑海商船安全措施、羅馬尼亞及北約後續聲明、糧食航運成本。",
+          "sources": [
+            {
+              "name": "Reuters（俄方聲明及烏方既有立場）",
+              "url": "https://www.reuters.com/world/russia-accuses-ukraine-black-sea-escalation-2026-12-19/",
+              "publishedAt": "2026-12-19T00:21:56Z"
+            },
+            {
+              "name": "羅馬尼亞外交部聲明（AGERPRES）",
+              "url": "https://agerpres.ro/comunicate/2026/12/18/comunicat-de-presa---ministerul-afacerilor-externe--1623993",
+              "publishedAt": "2026-12-18T22:35:13+02:00"
+            },
+            {
+              "name": "Reuters（羅馬尼亞官員）",
+              "url": "https://www.reuters.com/world/romania-searching-missing-captain-cargo-ship-2026-12-18/",
+              "publishedAt": "2026-12-18T14:27:00Z"
+            }
+          ]
+        },
+        {
+          "id": "unifil-lebanon-withdrawal-2027",
+          "category": "國際政治及地緣政治",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "聯合國安理會批准UNIFIL於2027年逐步撤離黎巴嫩",
+          "summary": "安理會第2844號決議以13票贊成、零票反對通過，中國及俄羅斯棄權。聯合國駐黎巴嫩臨時部隊（UNIFIL）任期於12月31日屆滿，2027年將按安全情況有序撤離，期間仍可執行部分支援任務。",
+          "background": "UNIFIL自1978年起運作；黎巴嫩希望維持國際安全支援。決議並未延長現有任期或確立替代機制。",
+          "analysis": "黎巴嫩擔心出現安全真空；法國支持過渡安排，美國及以色列較側重其他安全協調渠道。撤離期間保留部分任務可降低短期風險，但當地政府能否承擔責任及衝突各方是否合作，是影響長期穩定的關鍵。",
+          "development": "補錄18日安理會已通過的具約束力程序進展，並非撤軍已完成。",
+          "watch": "2027年3月底前的後續多邊支援安排、黎巴嫩政府及各方反應、維和過渡進度。",
+          "sources": [
+            {
+              "name": "UN Peacekeeping",
+              "url": "https://peacekeeping.un.org/en/news/lebanon-warns-of-vacuum-we-must-avoid-as-un-peacekeepers-prepare-to-leave",
+              "publishedAt": "2026-12-18"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/middle-east/un-security-council-backs-phased-unifil-exit-lebanon-2026-12-18/",
+              "publishedAt": "2026-12-18T18:23:39Z"
+            }
+          ]
+        },
+        {
+          "id": "us-china-taiwan-g20-readout-2026",
+          "category": "國際政治及地緣政治",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "美方否認中方轉述特朗普涉台言論，雙方會談紀錄仍有分歧",
+          "summary": "中國外交部16日稱特朗普在G20會晤期間表示美方不支持台灣領導人的想法及行動。美國國務院官員其後表示相關引述不準確，美國對台政策不變；台灣外交部亦公開反駁中方表述。",
+          "background": "北京主張台灣是中國的一部分；美國以其自身的一中政策及相關法律和承諾處理台灣關係。",
+          "analysis": "各方均有動機透過會後敘事闡述政策立場，但尚無公開的雙方共同會談紀錄確認原話。此分歧影響政策訊號的可預測性，並非美方已改變政策的證據；台海風險仍須依實際外交、經貿及安全政策判斷。",
+          "development": "補錄18日AP及中央社報道的美方回應，與中方原始公告及台灣外交部聲明比對。",
+          "watch": "白宮是否公布會談紀錄、外交部進一步說明、實際對台政策文件。",
+          "sources": [
+            {
+              "name": "中國外交部",
+              "url": "https://www.mfa.gov.cn/web/wjb_673085/zzjg_673183/xws_674681/xgxw_674683/202612/t20261216_12080788.shtml",
+              "publishedAt": "2026-12-16T12:41:00+08:00"
+            },
+            {
+              "name": "Associated Press",
+              "url": "https://apnews.com/article/c42ac54fca202e2cbcd396376d0d84ff",
+              "publishedAt": "2026-12-18T17:17:09Z"
+            },
+            {
+              "name": "中央社 Focus Taiwan",
+              "url": "https://focustaiwan.tw/politics/202612180003",
+              "publishedAt": "2026-12-18T10:34:00+08:00"
+            },
+            {
+              "name": "台灣外交部",
+              "url": "https://en.mofa.gov.tw/News_Content.aspx?n=1328&s=123636",
+              "publishedAt": "2026-12-16"
+            }
+          ]
+        },
+        {
+          "id": "us-south-korea-alliance-cost-2026",
+          "category": "國際政治及地緣政治",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "特朗普將駐韓美軍費用與貿易逆差掛鈎，韓方重申國防開支目標",
+          "summary": "特朗普在與韓國總統李在明會晤時施壓，要求首爾承擔更多駐軍費用並縮小美國對韓貿易逆差，提及撤軍可能性。李在明重申國防開支長期目標為GDP的3.5%。尚未見雙方公布撤軍決定或新費用協議。",
+          "background": "韓國現有美軍費用分攤協議並非零付款，協議延至2030年；美韓同盟亦關乎朝鮮半島區域安全。",
+          "analysis": "將軍事承諾與貿易條件掛鈎提高了同盟談判的變數。韓國須平衡國防自主、對美投資與貿易利益；特朗普的談判立場不等同確定撤軍。",
+          "development": "補錄今早朝美會談意向報道之外的美韓雙邊安全及貿易議題。",
+          "watch": "峰會聯合聲明、既有分攤協議是否重談、貿易與國防投資具體承諾。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/asia-pacific/trump-threatens-pull-troops-south-korea-unless-seoul-pays-more-2026-12-18/",
+              "publishedAt": "2026-12-18T21:51:23Z"
+            },
+            {
+              "name": "Yonhap",
+              "url": "https://en.yna.co.kr/view/AEN20261219000653315",
+              "publishedAt": "2026-12-19T08:34:00+09:00"
+            },
+            {
+              "name": "The Korea Times",
+              "url": "https://www.koreatimes.co.kr/southkorea/politics/20261219/trump-presses-south-korea-to-pay-more-for-us-troop-presence",
+              "publishedAt": "2026-12-19T07:12:00+09:00"
+            }
+          ]
+        },
+        {
+          "id": "gaza-aid-access-eisenkot-2026",
+          "category": "國際政治及地緣政治",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "單一來源",
+          "title": "加沙救援機構指援助通行仍受限制，以方稱已有改善",
+          "summary": "以色列新政府上任後，聯合國及其他六個救援機構人員向Reuters反映藥物、食物及避難物資的通行未見顯著好轉。以方民事協調機構COGAT稱已協助大規模運送物資並改善多個領域，對部分援助機構的說法持異議。",
+          "background": "聯合國人道事務協調廳13日已敦促新政府擴大援助。避難設施不足及冬季天氣使平民風險上升。",
+          "analysis": "援助總量與實際抵達有需要家庭是不同指標。安全審查與物流協調有待平衡，須視乎可核實的通行速度、物資種類及其分配結果。最新比較由Reuters訪問多機構並刊出以方回應，聯合國13日的公告提供背景，並非獨立確認18日有否改善。",
+          "development": "補錄18日救援機構及以方的分歧。",
+          "watch": "援助通行量及獨立監測、冬季避難支援、以色列新政府的具體政策。",
+          "sources": [
+            {
+              "name": "Reuters（六個援助機構及以方回應）",
+              "url": "https://www.reuters.com/world/middle-east/aid-groups-say-gaza-aid-curbs-persist-under-new-israeli-government-2026-12-18/",
+              "publishedAt": "2026-12-18T16:23:29Z"
+            },
+            {
+              "name": "UN OCHA",
+              "url": "https://www.unocha.org/news/un-relief-chief-urges-immediate-action-seize-opening-more-aid-gaza",
+              "publishedAt": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "id": "us-somali-refugee-removal-2026",
+          "category": "美國及歐洲",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "美國國務院為約4,400名索馬里難民的遣返程序鋪路",
+          "summary": "美國國務卿Marco Rubio認定尚未取得合法永久居民身分的索馬里籍難民涉及政府所指的重大外交政策問題，容許國土安全部啟動遣返程序；白宮估計涉及逾4,400人。這是政府決定及程序起點，未證明相關人員已被裁定須遣返。",
+          "background": "美國政府援引安全及審查疑慮；難民援助團體Global Refuge指出已入境難民曾依法接受審查，部分人正等候永久居民申請處理。",
+          "analysis": "政策把原籍及移民身分作為廣泛審查範圍，可能涉及個人程序保障、行政積壓和司法覆核。政府的風險判斷不等於每名難民具有犯罪或安全風險；實際適用及法律挑戰仍未知。",
+          "development": "AP於19日08:03、Reuters於11:48 HKT報道國務院及白宮立場。",
+          "watch": "DHS具體執行文件、個案通知、法院程序及難民團體回應。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/legal/government/rubio-lays-groundwork-to-deport-somali-refugees-us-2026-12-19/",
+              "publishedAt": "2026-12-19T03:48:40Z"
+            },
+            {
+              "name": "Associated Press",
+              "url": "https://apnews.com/article/26d2aa3bf6cee21b34cc00b669b15bfb",
+              "publishedAt": "2026-12-19T00:03:29Z"
+            }
+          ]
+        },
+        {
+          "id": "hk-eclass-cyber-2026-12",
+          "category": "AI、科技及網絡安全",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "香港eClass平台分批恢復學校服務，全面復原及資料影響仍待確認",
+          "summary": "eClass遭網絡攻擊後稱自18日上午起分批恢復各校系統，19日仍在進行；每校須通過安全檢查才重開，個別通知學校。香港網絡安全事故協調中心（HKCERT）此前確認事件涉及未經授權的資料存取、約50間學校受影響；平台已報警，並與獨立網絡保安專家合作。",
+          "background": "教育局16日已要求供應商進行安全修補及風險評估，並以雲端校管系統支援受影響學校。",
+          "analysis": "服務重開不代表所有資料安全問題均已解除。學校平台集中處理未成年人及家長的敏感資料；HKCERT提醒須防範利用資料冒認學校職員或供應商的精準釣魚。實際外洩資料範圍和完整性須待調查。",
+          "development": "港台19日10:38刊出平台最新聲明，證實逐批恢復仍持續，沒有宣布全數恢復。",
+          "watch": "每校復原公告、實際資料外洩範圍、警方及私隱監管調查、修補與重設帳戶安排。",
+          "sources": [
+            {
+              "name": "香港電台（新浪轉載，平台聲明）",
+              "url": "https://portal.sina.com.hk/news-hongkong/news-realtime/rthk/2026/12/19/2020392/eclass%EF%BC%9A%E6%98%A8%E6%97%A9%E8%B5%B7%E5%88%86%E6%89%B9%E6%81%A2%E5%BE%A9%E5%85%A8%E6%B8%AF%E5%AD%B8%E6%A0%A1%E7%B3%BB%E7%B5%B1%E6%9C%8D%E5%8B%99%E3%80%80%E4%BB%8A%E6%97%A5%E4%BB%8D%E6%8C%81/",
+              "publishedAt": "2026-12-19T10:38:00+08:00"
+            },
+            {
+              "name": "香港政府新聞網",
+              "url": "https://www.news.gov.hk/chi/2026/12/20261216/20261216_111325_199.html",
+              "publishedAt": "2026-12-16"
+            },
+            {
+              "name": "有線新聞（學校復原情況）",
+              "url": "https://www.i-cable.com/%E6%96%B0%E8%81%9E%E8%B3%87%E8%A8%8A/536507/eclass%E8%A2%AB%E5%85%A5%E4%BE%B5-%E9%99%B8%E7%BA%8C%E6%81%A2%E5%BE%A9%E6%9C%8D%E5%8B%99-%E6%9C%89%E5%AD%B8%E6%A0%A1%E8%A7%80%E6%9C%9B%E6%93%AC%E5%85%88%E5%85%A7%E9%83%A8%E8%A9%A6",
+              "publishedAt": "2026-12-18"
+            },
+            {
+              "name": "HKCERT／香港生產力促進局",
+              "url": "https://www.hkpc.org/zh-HK/about-us/media-centre/media-message/2026/hkcert-warn-schools-parents-of-targeted-spear-phishing-attacks",
+              "publishedAt": "2026-12-16"
+            }
+          ]
+        },
+        {
+          "id": "india-chinakuri-mine-disaster-2026",
+          "category": "商業及企業動態",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "印度西孟加拉煤礦事故救援艱難，已知42人死亡",
+          "summary": "印度Chinakuri煤礦爆炸事故的已知死亡人數為42人，仍有人下落未明。煤礦業者Eastern Coalfields稱救援人員已到達其相信可能有失蹤工人所在區域；Reuters於19日報道救援因有毒地下環境及瓦礫受阻。",
+          "background": "事故發生於12月13日，礦場由私人營運商承包經營。印度總理18日主持會議，要求繼續救援並支援家庭；當局已宣布全國礦井安全審查。",
+          "analysis": "救援應同時保障失蹤人士與救援人員安全。事故原因及先前安全警告是否獲妥善處理須由調查確立；可能促使煤礦監管、外判營運安全責任及勞工保障加強。",
+          "development": "19日救援進展更新，失蹤人數仍有不同報道，未將不同時間的遺體回收數字混為一談。",
+          "watch": "救援最終結果、獨立事故調查、全國安全審查及受影響家庭的援助。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/india/hopes-fade-survivors-india-coal-mine-blast-with-42-dead-2026-12-19/",
+              "publishedAt": "2026-12-19T03:34:54Z"
+            },
+            {
+              "name": "Associated Press",
+              "url": "https://apnews.com/article/ac731228e358c4618576d9e6d4d056ce",
+              "publishedAt": "2026-12-18T07:24:02Z"
+            },
+            {
+              "name": "印度政府新聞局",
+              "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2351247&lang=2&reg=48",
+              "publishedAt": "2026-12-18T09:37:00+05:30"
+            }
+          ]
+        },
+        {
+          "id": "uk-mauritius-chagos-roadmap-2026",
+          "category": "國際政治及地緣政治",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "毛里裘斯總理稱與英方定出查戈斯群島爭議磋商路線圖",
+          "summary": "毛里裘斯總理Navin Ramgoolam稱英方與毛方已商定磋商路線圖，希望兩個月內找到各方可接受方案。英國首相府稱仍致力與毛方和美方尋求保障長期基地運作的外交方案；未有最終協議。",
+          "background": "2025年英方簽署主權移交安排，擬保留Diego Garcia基地長期使用權；之後因美方提出安全疑慮而停滯。",
+          "analysis": "談判須平衡主權及去殖民化、英美長期安全利益與查戈斯原居民權益。路線圖降低斷交式爭議風險，但不能保證最終條款或議會程序順利。",
+          "development": "補錄毛方18日議會發言及英方首相府回應。",
+          "watch": "2027年1月英美會談、1月底或2月初毛方赴倫敦磋商、正式協議及立法。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/uk/mauritius-pm-says-roadmap-agreed-chagos-solution-within-two-months-2026-12-18/",
+              "publishedAt": "2026-12-18T13:41:53Z"
+            },
+            {
+              "name": "ITV News（包括英國首相府回應）",
+              "url": "https://www.itv.com/news/2026-12-18/chagos-islands-dispute-could-be-resolved-by-end-of-february-mauritius-says",
+              "publishedAt": "2026-12-18T18:30:00Z"
+            },
+            {
+              "name": "毛里裘斯 L'Express",
+              "url": "https://lexpress.mu/s/navin-ramgoolam-annonce-une-feuille-de-route-sur-deux-mois-565963",
+              "publishedAt": "2026-12-18T16:42:00+04:00"
+            }
+          ]
+        },
+        {
+          "id": "hk-ce-beijing-duty-visit-2026",
+          "category": "香港及中國",
+          "importance": 3,
+          "status": "一般",
+          "confidence": "官方確認",
+          "title": "李家超12月20日至22日赴北京述職",
+          "summary": "香港特區政府19日11:00公布行政長官李家超明日至22日赴北京述職，行政長官辦公室主任葉文娟隨行；離港期間由政務司司長陳國基署任。",
+          "background": "述職為中央與特區政府之間的定期匯報安排。",
+          "analysis": "行程本身不代表新政策出台；待官方會面紀錄及其後政策宣示，才可判斷是否涉及經濟、金融或區域發展的新方向。",
+          "development": "19日上午正式公告行程。",
+          "watch": "會面公開內容、中央對香港發展的具體政策訊號。",
+          "sources": [
+            {
+              "name": "香港特區政府新聞公報",
+              "url": "https://www.info.gov.hk/gia/general/202612/19/P2026121900237.htm",
+              "publishedAt": "2026-12-19T11:00:00+08:00"
+            }
+          ]
+        },
+        {
+          "id": "hk-hung-shui-kiu-west-transit-2026",
+          "category": "香港及中國",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "北部都會區洪水橋西線正式招標，目標分兩期通車",
+          "summary": "香港政府18日宣布洪水橋／厦村智慧綠色集體運輸系統洪水橋西線獲批財務安排並公開招標，約7公里、10站，擬於2027年批出，第一期與第二期分別目標2031年及2035年啟用。截標日為2027年6月18日。",
+          "background": "該線擬接駁屯馬綫、輕鐵及未來港深西部鐵路；政府負責部分基建，營運商承擔系統融資、設計、建造、營運和維修。",
+          "analysis": "接駁基建可提升北都住宅、物流及跨境交通的長期可達性；但政府預計項目收入不足以覆蓋全部支出，將以住宅用地發展權支持專營安排。成本、需求及其他鐵路建設時間均可能影響效益。",
+          "development": "補錄18日正式公開招標及財務安排，尚未批出。",
+          "watch": "投標競爭、批出條款、整體成本及兩期工程時間表。",
+          "sources": [
+            {
+              "name": "香港特區政府新聞公報",
+              "url": "https://www.info.gov.hk/gia/general/202612/18/P2026121800680.htm",
+              "publishedAt": "2026-12-18T19:43:00+08:00"
+            }
+          ]
+        },
+        {
+          "id": "banking-pqc-transition-2026",
+          "category": "銀行、金融科技及支付",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "單一來源",
+          "title": "消息指JPMorgan擬於2027年7月推進部分後量子密碼遷移",
+          "summary": "Reuters援引兩名知情人士報道JPMorgan行政總裁Jamie Dimon向同業表示，銀行希望於2027年7月1日前在部分領域推進後量子密碼（PQC）部署；消息未獲銀行公開確認為完整遷移期限。",
+          "background": "香港金管局及科大11月已推出PQC工具包，支援銀行評估密碼技術風險與遷移進度。",
+          "analysis": "銀行需要盤點跨系統的密碼依賴、第三方供應商及服務相容性，並以分階段測試降低中斷風險。此類遷移可能提高短期技術及合規成本，但不代表量子電腦已破解現行支付系統，亦不代表全業界須於同一日期完成。",
+          "development": "補錄18日Reuters獨家報道；消息所述日期不同於已確認的正式銀行監管期限。",
+          "watch": "JPMorgan公開路線圖、監管機構政策、供應商支援與測試進展。",
+          "sources": [
+            {
+              "name": "Reuters（匿名消息人士）",
+              "url": "https://www.reuters.com/world/dimon-told-bank-ceos-jpmorgan-is-targeting-july-post-quantum-encryption-2026-12-18/",
+              "publishedAt": "2026-12-18T05:09:07Z"
+            },
+            {
+              "name": "香港金管局（PQC工具包）",
+              "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/11/20261102-6",
+              "publishedAt": "2026-11-02"
+            }
+          ]
+        },
+        {
+          "id": "us-ai-chip-export-tracking-2026",
+          "category": "AI、科技及網絡安全",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "特朗普稱已處理Bessent與Lutnick對華晶片出口政策分歧",
+          "summary": "特朗普稱財政部長Scott Bessent與商務部長Howard Lutnick在會議後已協調對華高階Nvidia晶片出口限制的分歧。公開表述並未列出任何新許可、追蹤技術要求或管制生效時間。",
+          "background": "17日參議院聽證會要求釐清晶片出口政策責任；前期報告已記錄晶片位置核驗及未授權轉移後停用措施仍屬研擬。",
+          "analysis": "內閣協調可降低政策訊號混亂，但國家安全、晶片商銷售利益及中美貿易談判間的張力仍在。企業的實際合規成本取決於正式規則及執行細則，不能據口頭表態斷定管制放寬。",
+          "development": "Reuters於19日08:31 HKT報道總統最新表態，另有Politico獨立報道。",
+          "watch": "BIS正式出口規則、許可審核政策、國會後續監督。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/us/trump-says-bessent-lutnick-straightened-out-china-chip-export-dispute-2026-12-19/",
+              "publishedAt": "2026-12-19T00:31:03Z"
+            },
+            {
+              "name": "Politico",
+              "url": "https://www.politico.com/news/2026/12/18/trump-lutnick-and-bessent-senate-hearing-01221483",
+              "publishedAt": "2026-12-18"
+            }
+          ]
+        },
+        {
+          "id": "hk-elderly-wellness-services-2026",
+          "category": "科學、醫療及健康",
+          "importance": 3,
+          "status": "一般",
+          "confidence": "官方確認",
+          "title": "香港12月30日推出長者身心健康評估服務",
+          "summary": "基層醫療署18日宣布地區康健中心將於30日起推出長者身心健康評估服務，首階段面向65至69歲長者及已參加地區康健網絡的原長者健康中心會員，涵蓋認知、活動能力、視力、營養、聽力、泌尿及心理評估。",
+          "background": "服務採用風險評估、分流及家庭醫生跟進模式。基本篩查及深入評估的專責護士診所共付額為80港元；合資格弱勢長者另有減免安排。",
+          "analysis": "及早發現功能衰退有助安排適當介入及減輕部分專科壓力；成效取決於參與率、轉介速度、服務量及跟進能力，不能將篩查等同確診或保證改善健康。",
+          "development": "補錄昨日官方正式公布啟動日期、資格及收費。",
+          "watch": "實際服務使用情況、輪候時間、成效及覆蓋範圍是否擴大。",
+          "sources": [
+            {
+              "name": "香港特區政府新聞公報",
+              "url": "https://www.info.gov.hk/gia/general/202612/18/P2026121800519.htm",
+              "publishedAt": "2026-12-18T17:20:00+08:00"
+            }
+          ]
+        }
+      ],
+      "publishedAt": "2026-12-19T12:10:15+08:00",
+      "note": "12:00 Midday Update；香港時間實際截稿及提交發布記錄：12:10:15。研究窗口自08:10:41 HKT早報成功發布至本次截稿，另補錄此前未涵蓋的重要消息；舊版保留。"
     }
   ]
 }
