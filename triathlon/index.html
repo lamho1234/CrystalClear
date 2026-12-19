@@ -100,6 +100,12 @@ weeks[2].daily=weeks[2].daily||{};
 weeks[2].daily["2026-12-17"]={"date":"2026-12-17","summary":"補同步 16 Dec 泳課 900 m，紀錄時間 1:43:51；17 Dec 無新增當日活動。累積 3 次、3:18:39。","analysis":"泳課裝置平均配速 2:24/100m，18 個 50m 長度；分段有大量停頓及重疊的長度/組別資料，不可相加。部分 50m 配速異常快，分段累積時間亦與總覽不符，不推算精確有效泳時或持續耐力。跑步已達全週原定時數 211%；單車尚無紀錄。","advice":"週五以 30–45 分鐘輕鬆技術泳為主（若恢復良好），不補距離；肌力可做一輪徒手深蹲、輕阻力帶划船、bird-dog，保留餘力。週六建議不再加跑或改步行；週日按原定 60 分鐘 easy bike，RPE 2–3，FTP 195W 僅作裝置參考，約 110–135W 或更低；不追功率，不必加 brick。正式課表不變。"};
 // DAILY_W2_20261217_END
 
+// DAILY_W2_20261219_BEGIN
+weeks[2].actual={"totalMinutes":392,"swimKm":1.75,"bikeKm":60.11,"runKm":14.89,"sessions":5,"completion":"154% weekly recorded time · not adherence","notes":"截至 19 Dec 18:00 HKT：5 次，精確總時間 6:31:39；泳課 2:49:46（含休息）、單車 2:07:05、跑步 1:34:48。全週核心 255 分鐘，截至週六 195 分鐘。泳課時數不等於有效泳時；14、17 Dec 及肌力無紀錄不等於確認休息。","logs":[["15 Dec","Outdoor run","7.54 km","49:59",146],["16 Dec","Outdoor run","7.35 km","44:49",149],["16 Dec","Pool swim","900 m","1:43:51",95],["18 Dec","Pool swim","850 m","1:05:55",104],["19 Dec","Cycling","60.11 km","2:07:05",128]]};
+weeks[2].daily=weeks[2].daily||{};
+weeks[2].daily["2026-12-19"]={"date":"2026-12-19","summary":"補同步 18 Dec 泳課 850m；19 Dec 單車 60.11km，2:07:05。累積五課、6:31:39，泳/車/跑記錄時間比例 43.3/32.4/24.2%。","analysis":"單車均功率176W、NP198W、IF1.01、步頻87；末段約6km均功率221W，並非穩定輕鬆耐力課。IF反推FTP約196W，與最新COROS設定195W相符，但不證明實測FTP或功率準確。泳課25m長度與組別重疊且有異常快速分段，不能確認有效泳時或直接比較SWOLF。全週泳/車/跑/肌力記錄分鐘約170/127/95/0，計劃105/90/45/15。","advice":"週日建議休息或輕鬆步行20–30分鐘，不補單車、不加brick；若另有足球等未記錄活動亦需計入疲勞。正式課表不變，待週日回顧再制定下週。"};
+// DAILY_W2_20261219_END
+
 const ms=86400000,rt=Date.parse(race.date+'T00:00:00Z'),st=Date.parse(race.start+'T00:00:00Z');
 const esc=s=>String(s??'').replace(/[&<>"']/g,x=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[x]));
 const fmt=new Intl.DateTimeFormat('en-GB',{day:'numeric',month:'short',timeZone:'UTC'});
