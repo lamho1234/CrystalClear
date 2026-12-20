@@ -1081,6 +1081,371 @@
       ],
       "publishedAt": "2026-12-20T18:13:39+08:00",
       "note": "18:00時段延後發布；實際截稿及提交準備時間為18:13:39 HKT。研究窗口自12:00:47 HKT至本期截稿；先前漏報的實質事件明確標為補錄，而非當日新發展。"
+    },
+    {
+      "slot": "23:00",
+      "summary": "烏方稱克里米亞大橋交通全面中斷，俄烏聖誕停火尚待執行；Reuters報道南蘇丹饑荒風險可能提前，正式評估待公布。美國參議院通過跨黨派醫療及大學體育法案；伊拉克中央與庫爾德當局達成邊境協調框架。補錄塞爾維亞爆炸調查、內地地方化債時間表、香港醫衞局研究基金資料保安事故、證監會通函、WHO德國mpox群組及bunq加拿大支付登記。並附全日總結與周一觀察。",
+      "importance": 4,
+      "highlights": [
+        "俄烏基建及民生風險上升，聖誕停火能否落實仍是焦點。",
+        "南蘇丹饑荒風險或提前，最新預測未正式發布。",
+        "美國參議院通過跨黨派醫療改革；等待簽署。",
+        "中國重申地方化債期限；香港金融持牌機構通報要求及研究基金事故值得關注。"
+      ],
+      "stories": [
+        {
+          "id": "ukraine-holiday-ceasefire-2026",
+          "category": "國際政治及地緣政治",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "烏方稱克里米亞大橋交通中斷；俄烏聖誕停火仍待落實",
+          "summary": "烏克蘭軍方表示，克里米亞大橋交通已完全中斷。俄方任命的克里米亞地方領導人亦證實鐵路交通暫停，但俄方聯邦政府尚未回應烏方最新的全面中斷說法。澤連斯基指扎波羅熱逾4萬個家庭失去電力。",
+          "background": "俄烏已同意聖誕、新年及東正教聖誕期間分段暫停戰事，教宗良十四世今日呼籲把停火轉化為持久和平。",
+          "analysis": "基建受損顯示短期停火同長期政治協議之間仍有距離；冬季供電、民生及重建成本是重要的人道風險。交通中斷程度及修復時間仍未可獨立核實，不能以一方宣布推斷整體戰局。",
+          "development": "相較昨日報告，新增烏方交通中斷聲明、俄方地方官員確認鐵路受阻及烏方停電情況；停火安排尚未開始。",
+          "watch": "停火履約及監察安排、民用電力恢復、俄方正式回應及後續外交接觸。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/europe/new-ukrainian-strikes-fully-halt-transport-across-crimean-bridge-kyiv-says-2026-12-20/",
+              "publishedAt": "2026-12-20T14:29:21Z"
+            },
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/20/ukraine-fresh-attack-kerch-bridge-russia-europe-tensions",
+              "publishedAt": "2026-12-20T14:30:00+01:00"
+            },
+            {
+              "name": "Reuters（教宗聲明）",
+              "url": "https://www.reuters.com/world/americas/pope-welcomes-christmas-ceasefires-ukraine-urges-just-lasting-peace-2026-12-20/",
+              "publishedAt": "2026-12-20T11:39:10Z"
+            }
+          ]
+        },
+        {
+          "id": "south-sudan-famine-risk-2026",
+          "category": "國際政治及地緣政治",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "單一來源",
+          "title": "南蘇丹饑荒預測或提前至本月，正式評估待公布",
+          "summary": "Reuters引述四名了解評估人士，指聯合國支持的饑荒審查委員會（FRC）預計Jonglei部分地區可能在本月至明年3月底出現饑荒。評估據報將於周一公布；委員會及政府未向Reuters回應。",
+          "background": "12月10日FAO、UNICEF及WFP已聯合警告，南蘇丹嚴重糧食不安全及兒童營養不良問題正惡化，涉及870萬人；衝突、失收及援助不足加劇風險。",
+          "analysis": "若最新預測獲確認，即意味原先較後的危機可能提前，救援調動更迫切；但匿名消息所述新預測不是已發布的IPC正式饑荒分類。糧食可及性及人道通道均取決於安全及資金情況。",
+          "development": "20日新報道將饑荒風險窗口提前；原有聯合國警告屬已公開官方資料。",
+          "watch": "12月21日FRC/IPC報告、救援資金及人道物資是否實際抵達受影響社區。",
+          "sources": [
+            {
+              "name": "Reuters（匿名消息，最新預測未正式發布）",
+              "url": "https://www.reuters.com/business/environment/parts-south-sudan-could-face-famine-early-this-month-sources-say-2026-12-20/",
+              "publishedAt": "2026-12-20T12:22:37Z"
+            },
+            {
+              "name": "FAO、UNICEF、WFP 聯合公告（12月10日）",
+              "url": "https://www.fao.org/south-sudan/news/detail/a-record-8.7-million-people-in-south-sudan-face-severe-food-insecurity-as-hunger-and-child-malnutrition-are-set-to-worsen-in-2027-unless-urgent-action-is-taken/en"
+            }
+          ]
+        },
+        {
+          "id": "serbia-factory-blasts-investigation-2026",
+          "category": "國際政治及地緣政治",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "塞爾維亞尋求國際協助調查工廠爆炸，原因未定",
+          "summary": "塞爾維亞代理總統Aleksandar Čupić宣布，國家安全委員會決定按檢方要求尋求國際專家協助調查造成嚴重破壞的工廠爆炸。當局沒有排除人為破壞，亦未公布最終原因。",
+          "background": "事件引起歐洲工業安全及跨境司法合作關注。Reuters轉述《紐約時報》引述匿名美方及盟國情報消息作出的俄方涉事評估；該歸責尚未獲塞國調查證實。",
+          "analysis": "跨國法證有助提升證據可信度。若有故意破壞的證據，將增加外交及工業保安壓力；現階段不應將傳媒轉述的評估當作已確定責任，亦不應排除其他原因。",
+          "development": "補錄19日晚政府宣布尋求外援及20日持續發展的調查消息。",
+          "watch": "國際專家參與安排、司法機關正式法證結果及政府回應。",
+          "sources": [
+            {
+              "name": "Associated Press",
+              "url": "https://apnews.com/article/e3385e10545de7a929c7022408fab150",
+              "publishedAt": "2026-12-19T18:44:00Z"
+            },
+            {
+              "name": "Vijesti／Beta",
+              "url": "https://en.vijesti.me/world-a/balkan/842311/Cupic-on-the-investigation-into-the-explosion-in-the-factory--the-first-spark-in-the-puddle--Serbia-will-ask-for-international-help.",
+              "publishedAt": "2026-12-19T20:57:00+01:00"
+            },
+            {
+              "name": "Reuters（轉述媒體情報報道）",
+              "url": "https://www.reuters.com/world/us-links-russias-gru-military-intelligence-serbia-plant-blasts-nyt-reports-2026-12-19/",
+              "publishedAt": "2026-12-19T20:21:00Z"
+            }
+          ]
+        },
+        {
+          "id": "china-2027-fiscal-debt-policy-2026",
+          "category": "香港及中國",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "中央財辦重申地方隱性債務及融資平台退出期限",
+          "summary": "中央財辦韓文秀在中國經濟年會表示，地方政府隱性債務須於2028年底前清零，地方政府融資平台須於2027年6月底前退出；同時防範變相舉債及虛假化債。",
+          "background": "財政部12月12日已公布2027年更積極有效的財政政策方向，包含地方債務化解、企業欠款清理及民生支持。",
+          "analysis": "化債有望逐步緩解地方政府及金融機構資產負債表壓力，但融資平台轉型、土地收入疲弱及再融資需求仍是挑戰。期限不代表債務已消失，也不是已公布的新財政刺激金額。",
+          "development": "補錄今日上午中央財辦對化債時間表及平台轉型政策的說明。",
+          "watch": "2027年預算及赤字安排、地方債務重組執行情況、銀行相關資產質素。",
+          "sources": [
+            {
+              "name": "央視新聞／大河財立方",
+              "url": "https://www.dahecube.com/article/296404.html",
+              "publishedAt": "2026-12-20T11:55:53+08:00"
+            },
+            {
+              "name": "中國財政部（12月12日）",
+              "url": "https://www.mof.gov.cn/zhengwuxinxi/caizhengxinwen/202612/t20261212_4006396.htm"
+            }
+          ]
+        },
+        {
+          "id": "hk-health-bureau-research-fund-breach-2026",
+          "category": "香港及中國",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "香港醫衞局研究基金系統保安事故：約5,000個帳戶受影響",
+          "summary": "醫衞局18日公布，研究項目管理系統約5,000個帳戶受影響，另約2,600名非本地評審員的收款資料被未經授權查閱，當中約1,000項紀錄含銀行帳戶號碼。局方已通知受影響人士。",
+          "background": "系統主要用於研究資助申請、審批及報告，由外判商維護。官方指系統內相關個人資料不涉及身份證號碼，系統已於14日恢復服務。",
+          "analysis": "兩組數字不宜直接相加為獨立受影響人數。聯絡及收款資料可能增加針對式欺詐風險，但並無證據顯示所有資料均被複製或已發生盜款。外判服務不免除資料持有人管理責任。",
+          "development": "補錄18日20:40詳細官方公告，並非今晚發生的新事故。",
+          "watch": "私隱專員及警方跟進、通知範圍、後續修復與權限審查。",
+          "sources": [
+            {
+              "name": "香港特區政府／醫務衞生局",
+              "url": "https://www.info.gov.hk/gia/general/202612/18/P2026121800763.htm",
+              "publishedAt": "2026-12-18T20:40:00+08:00"
+            }
+          ]
+        },
+        {
+          "id": "us-bipartisan-health-bill-2026",
+          "category": "美國及歐洲",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "美國參議院通過跨黨派醫療改革組合，待總統簽署",
+          "summary": "參議院正式紀錄確認以口頭表決通過H.R.2290 Health Care Extenders and Improvement Act。法案涉及2027年Medicare醫生付款、醫院及保險公司價格透明度，以及限制Medicaid藥品福利管理商（PBM）差價收費。",
+          "background": "眾議院14日已以大比數支持醫療方案，法案一度因國會歲末議程擠迫及部分參議員反對而停滯。",
+          "analysis": "若生效，醫療機構收入可見度或改善，醫保及藥品供應鏈議價透明度提高。但付款改革不等同全面削減保費或個人醫療成本，影響仍視乎實施細則及各州制度。",
+          "development": "20日參議院通過，同意眾議院修訂；尚未核實總統簽署。",
+          "watch": "總統簽署、各項生效日期、CMS執行指引及PBM行業回應。",
+          "sources": [
+            {
+              "name": "U.S. Senate Daily Press（12月19至20日院會紀錄）",
+              "url": "https://www.dailypress.senate.gov/saturday-december-19-2026/"
+            },
+            {
+              "name": "POLITICO",
+              "url": "https://www.politico.com/news/2026/12/20/bipartisan-health-bill-doctors-pbms-biosimilars-01222187",
+              "publishedAt": "2026-12-20T07:45:56-05:00"
+            },
+            {
+              "name": "American College of Surgeons（12月15日）",
+              "url": "https://www.facs.org/for-medical-professionals/news-publications/news-and-articles/acs-brief/december-15-2026-issue/congress-approves-stopgap-funding-bill-house-passes-healthcare-package/"
+            }
+          ]
+        },
+        {
+          "id": "hk-sfc-client-data-breach-circular-2026",
+          "category": "銀行、金融科技及支付",
+          "importance": 4,
+          "status": "一般",
+          "confidence": "官方確認",
+          "title": "香港證監會明確持牌機構資料外洩通報及客戶保障要求",
+          "summary": "證監會12月15日通函要求持牌法團及持牌虛擬資產服務商等，在知悉實際或懷疑客戶資料外洩後立即向證監會報告，並迅速通知受影響客戶；若銀行帳戶資料外洩，應考慮通知相關銀行。",
+          "background": "證監會指今年首11月接獲約10宗持牌機構資料外洩報告，部分涉及第三方服務商。通函亦列出資料清單、保存期限、身份驗證、存取控制、監察及外判治理措施。",
+          "analysis": "重要轉變是把事件通報、客戶通知、銀行協調及外判責任連接起來，降低從資料事故演變成金融欺詐的風險。這份通函適用於其明列的受規管機構，不可直接視為所有銀行或支付商的新統一規則。",
+          "development": "補錄15日正式通函26EC86；與較早報告的全港外洩統計不同，是具體監管要求。",
+          "watch": "持牌機構執行及相關銀行、監管機構間通報流程是否改善；證監會後續指引。",
+          "sources": [
+            {
+              "name": "香港證券及期貨事務監察委員會通函26EC86（12月15日）",
+              "url": "https://apps.sfc.hk/edistributionWeb/api/circular/openFile?lang=EN&refNo=26EC86#page=1"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/legal/government/hong-kong-securities-regulator-urges-tighter-client-data-safeguards-breaches-2026-12-16/",
+              "publishedAt": "2026-12-16T02:43:58Z"
+            }
+          ]
+        },
+        {
+          "id": "germany-mpox-clade-ia-2026",
+          "category": "科學、醫療及健康",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "WHO公布德國Clade Ia mpox群組，非洲以外首宗有紀錄社區傳播群組",
+          "summary": "WHO於18日公布德國5宗Clade Ia mpox個案，屬非洲以外首次有紀錄的此亞型社區傳播群組。截至16日未找出新增懷疑病例，已識別的密切接觸者亦未有報告二代個案。",
+          "background": "個案於10月出現症狀，病毒基因高度相近。WHO評估較高暴露風險群組的公共衞生風險為中等，區域及全球其他人口為低。",
+          "analysis": "這提示病原體可在非流行地區出現本地傳播，因此監測、接觸者追蹤及風險溝通重要；已知群組規模有限，感染來源未確定，不應推斷疫情已廣泛擴散。",
+          "development": "補錄WHO 18日的正式事件通報，而非今日新增5宗。",
+          "watch": "德國Robert Koch Institute及WHO後續病例、基因監測和風險評估。",
+          "sources": [
+            {
+              "name": "World Health Organization（12月18日）",
+              "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON633"
+            },
+            {
+              "name": "UK Health Security Agency（12月17日）",
+              "url": "https://www.gov.uk/government/publications/outbreaks-under-monitoring-in-2026/outbreaks-under-monitoring-week-48-week-ending-29-november-2026"
+            }
+          ]
+        },
+        {
+          "id": "iraq-kurdistan-border-coordination-2026",
+          "category": "國際政治及地緣政治",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "單一來源",
+          "title": "伊拉克中央與庫爾德自治區達成邊境安全協調協議",
+          "summary": "Reuters引述伊拉克總理辦公室指，中央政府與庫爾德當局同意協調國際邊境安全，並建立聯合協調機制及技術委員會。",
+          "background": "雙方長期就石油收入、關稅、地域及權力分配存在分歧；本月初曾就部分石油及口岸管理作原則性安排。",
+          "analysis": "若能落實，行政及軍事權限爭議可能緩和，對區域貿易與能源投資有利。自治區權限、實際收入分配及法律執行仍是重大變數。",
+          "development": "20日公布新的邊境協調框架；具體執行未確認。",
+          "watch": "技術委員會決定、庫爾德當局正式回應及2027年預算談判。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/middle-east/iraqi-kurdish-authorities-agree-coordinate-international-border-security-2026-12-20/",
+              "publishedAt": "2026-12-20T14:27:02Z"
+            },
+            {
+              "name": "Rudaw（背景，12月17日）",
+              "url": "https://www.rudaw.net/english/categories/iraq/1080643/baghdad-says-oil-customs-disputes-with-erbil-settled-border-deployment-unresolved"
+            }
+          ]
+        },
+        {
+          "id": "uk-hope-for-britain-2026",
+          "category": "美國及歐洲",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "單一來源",
+          "title": "英國首相願就上議院改革尋求妥協，細節待協商",
+          "summary": "《Guardian》報道首相Andy Burnham表示願意就2030年前改革上議院的計劃聽取各方意見；白金漢宮關注現有立法審議能力能否保存。唐寧街亦表示未獲授權的負面簡報不代表首相立場。",
+          "background": "取消或重構上議院是上周公布十年改革方案的一部分。",
+          "analysis": "清晰的替代議院權限、組成和民主問責可影響立法質素。政府須平衡改革承諾、制衡及憲政慣例；暫無最終制度設計或已通過法例。",
+          "development": "20日首相接受訪問表明妥協意向，有別於19日公布的改革方向。",
+          "watch": "2027年諮詢、替代議院的組成與權力，以及上下兩院的回應。",
+          "sources": [
+            {
+              "name": "The Guardian（12月20日）",
+              "url": "https://www.theguardian.com/politics/2026/dec/20/no-10-source-briefing-against-king-house-of-lords-row",
+              "publishedAt": "2026-12-20T11:07:07Z"
+            }
+          ]
+        },
+        {
+          "id": "gulf-markets-energy-risk-dec-2026",
+          "category": "全球經濟及金融市場",
+          "importance": 3,
+          "status": "一般",
+          "confidence": "單一來源",
+          "title": "海灣周日股市普遍回升，沙特指數升1.3%",
+          "summary": "Reuters報道沙特主要股指周日上升1.3%，Al Rajhi Bank及Saudi National Bank分別升1.5%及1.2%，Saudi Aramco升0.4%。",
+          "background": "中東能源及航運不確定性仍然存在，周五國際股市上升亦為海灣市場提供支持。",
+          "analysis": "股市反彈可反映短期風險預期及追補前一交易日升幅，不表示能源供應風險消失。利率走向、油價與區域衝突可透過流動性及信貸成本影響銀行。",
+          "development": "周日收市實際變動，非全球市場周一開市預測。",
+          "watch": "周一油價、航運保險及供應情況；海灣金融股走勢及美國利率預期。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/middle-east/most-gulf-stocks-close-higher-saudi-shares-extend-rebound-2026-12-20/",
+              "publishedAt": "2026-12-20T13:25:54Z"
+            }
+          ]
+        },
+        {
+          "id": "bunq-canada-payment-registration-2026",
+          "category": "銀行、金融科技及支付",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "歐洲數碼銀行bunq宣布取得加拿大MSB及PSP登記",
+          "summary": "bunq宣布加拿大子公司已取得Money Services Business（MSB）及Payment Service Provider（PSP）資格，計劃面向跨國生活及工作的客戶提供當地及跨境支付、支付卡與帳戶服務。",
+          "background": "這是公司進入加拿大支付市場的首階段，MSB及PSP監管與完整零售銀行牌照並非同一事物。",
+          "analysis": "跨境客戶有機會獲得更多匯兌與支付競爭，但實際定價、資金保障、交易限額及本地支付網絡接入才決定產品吸引力。公司公告不足以證實完整銀行牌照、服務已上線或存款保障狀況。",
+          "development": "補錄18日公司公告；未取得獨立監管登記記錄或正式上線日期。",
+          "watch": "加拿大監管登記詳情、實際推出時間、卡組織及當地清算合作、費用和保障條款。",
+          "sources": [
+            {
+              "name": "bunq Newsroom（12月18日公司公告）",
+              "url": "https://press.bunq.com/releases/278591-bunq-gets-first-green-light-for-canada"
+            },
+            {
+              "name": "Fintech.ca（12月18日，根據公司公告）",
+              "url": "https://www.fintech.ca/2026/12/18/european-neobank-bunq-sets-its-sights-on-canada/"
+            }
+          ]
+        },
+        {
+          "id": "libya-government-cyberattack-2026",
+          "category": "AI、科技及網絡安全",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "單一來源",
+          "title": "利比亞多個政府網站受網絡事故影響",
+          "summary": "Reuters引述利比亞國家資訊安全機構稱，國營電訊服務受網絡攻擊，令部分政府網站無法正常存取，當局已啟動緊急應對及復修。",
+          "background": "政府公共服務依賴電訊及第三方基礎設施，服務中斷可造成跨部門影響。",
+          "analysis": "共同服務供應商故障可能放大網絡事件的連鎖影響，強調業務持續性和服務分隔的重要性。現有資訊不足以判定攻擊者、全面影響範圍或資料是否外洩。",
+          "development": "20日當局通報及復修安排；未核實全面恢復。",
+          "watch": "官方恢復公告、受影響部門、是否涉及資料外洩及調查結果。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/africa/cyberattack-disrupts-libyan-state-websites-2026-12-20/",
+              "publishedAt": "2026-12-20T12:18:42Z"
+            }
+          ]
+        },
+        {
+          "id": "us-college-sports-reform-2026",
+          "category": "體育",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "美國參議院71比27通過大學體育改革法案",
+          "summary": "美國參議院正式紀錄確認College Sports Act獲71票支持、27票反對並通過。法案對NIL運動員商業收入、轉校、教練合約及國際運動員比例等設限制，仍待總統簽署。",
+          "background": "美國大學體育自2021年起逐步開放運動員商業收入，相關規則、資源分配及競爭公平一直存在爭議。",
+          "analysis": "支持者認為措施可令賽事財務及競爭環境更穩定；反對者擔憂削弱運動員議價能力和國際學生機會，亦關注女子體育及資源較少的院校。影響取決於最終法例及實施過渡。",
+          "development": "補錄今日參議院通過眾議院修訂版本的正式表決。",
+          "watch": "總統簽署、NCAA細則、院校招生與獎學金安排。",
+          "sources": [
+            {
+              "name": "U.S. Senate Daily Press（12月19至20日院會紀錄）",
+              "url": "https://www.dailypress.senate.gov/saturday-december-19-2026/"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/us/us-senate-sends-college-sports-overhaul-trump-2026-12-20/",
+              "publishedAt": "2026-12-20T06:49:00Z"
+            }
+          ]
+        }
+      ],
+      "dailyRecap": [
+        "地緣政治：紅海、沙特及霍爾木茲海峽風險與俄烏民用基建受損是全日焦點；歸責及停航情況須按官方最新公告核實。",
+        "美國政治：國防授權案未能推進、FISA續期及醫療、體育等法案獲參議院通過，各法案須分別核實最終立法狀態。",
+        "經貿：歐盟與印度簽署自貿協議但仍待批准；中國地方債務處置及財政政策影響信貸與內需。",
+        "香港及支付：強積金全自由行首階段明日生效，批發e-HKD按金支付、內地澳門跨境支付通、FedNow跨境交易本地環節、英國開放銀行及NFC競爭是值得追蹤的市場基建改革。",
+        "網絡安全：澳洲政府服務、法國銀行及香港研究基金事件顯示服務韌性、第三方治理、快速通知與資產保護十分重要。",
+        "人道及健康：南蘇丹糧食危機、剛果Ebola應對、厄瓜多爾洪災及WHO德國mpox群組需維持監測；重症流感試驗結果不應自行外推至一般門診病人。"
+      ],
+      "tomorrowWatch": [
+        "南蘇丹：留意預計周一發布的FRC／IPC正式饑荒評估。",
+        "香港：12月21日強積金全自由行首階段生效的實際流程、服務及收費；行政長官北京述職行程的官方發布。",
+        "內地：12月21日LPR報價結果及金融市場反應，區分市場預期與正式報價。",
+        "全球市場：周一油價、航運、金融股及能源供應；慎防將周末股市反彈視為風險解除。",
+        "地緣政治：俄烏停火前的外交及人道消息、塞爾維亞跨國調查、伊拉克及中東安全局勢。",
+        "美國：年末法案簽署狀態、醫療法案細則及國防授權案後續。"
+      ],
+      "publishedAt": "2026-12-20T23:12:43+08:00",
+      "note": "23:00 Night Digest 延後截稿及提交；實際截稿／發布準備時間 2026-12-20 23:12:43 HKT。研究窗口自上一成功版 2026-12-20 18:13:39 HKT 至本次截稿，較早未收錄的實質重大消息明確標記補錄。商業及企業動態未見需獨立刊載的重大新增消息。"
     }
   ]
 }
