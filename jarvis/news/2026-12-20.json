@@ -727,6 +727,360 @@
       ],
       "publishedAt": "2026-12-20T12:00:47+08:00",
       "note": "香港時間12:00版；實際截稿及提交準備時間12:00:47 HKT。研究窗口自今晨08:01:36 HKT至本期截稿；本期另明確標記補錄未收載的重要公開消息。未確認事件不作事實陳述。"
+    },
+    {
+      "slot": "18:00",
+      "summary": "美國參議院未能推進國防授權法案、另通過FISA續期；法國Crédit Mutuel Arkéa銀行盜款案檢方估算升至2.2億歐元。沙特主導聯盟公布吉達能源設施遇襲，以色列新總理回應示威暴力，印巴互相召見外交官。補錄歐印自貿協議正式簽署、香港批發e-HKD夜間按金支付、內地金融消費投訴新規及重症流感臨床試驗等重要資訊。",
+      "importance": 4,
+      "highlights": [
+        "美國國防授權法案未能達到參議院推進門檻，外國情報監察權續期另獲通過。",
+        "法國大型銀行網絡盜款案檢方將被盜金額估算調高至2.2億歐元。",
+        "沙特能源設施遇襲屬沙特聯盟方面的聲明，責任與損害仍待獨立核實；以色列新政府譴責示威暴力。",
+        "補錄歐印FTA正式簽署，待批准；香港批發e-HKD推出衍生品夜間按金支付。",
+        "補錄內地投訴新規，以及重症流感隨機試驗對既有治療的警示。"
+      ],
+      "stories": [
+        {
+          "id": "us-ndaa-fisa-dec-2026",
+          "category": "美國及歐洲",
+          "importance": 4,
+          "status": "突發",
+          "confidence": "多方來源確認",
+          "title": "美國參議院未能推進2027財年國防授權法案，另通過FISA監察權續期",
+          "summary": "參議院以56票贊成、42票反對的結果，未達到推進國防授權法案所需的60票；約1.15萬億美元的法案仍未通過。另一項延長《外國情報監察法》第702條的法案獲73比25票通過。",
+          "background": "NDAA自1961年設立以來每年獲通過。民主黨反對伊朗戰事的成本及授權安排，國會即將換屆。",
+          "analysis": "國防政策、軍人薪酬及部分附帶措施的不確定性上升；但授權法案未通過不等於國防部即時停止運作。監察權續期是獨立立法進展，情報收集與公民私隱的爭議仍未解決。",
+          "development": "20日參議院投票結果，非早前法案停滯的重複報道。",
+          "watch": "國會是否再安排投票、新一屆國會版本及FISA續期是否完成簽署。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/us/us-senate-blocks-defense-policy-bill-approves-fisa-renewal-2026-12-20/",
+              "publishedAt": "2026-12-20T08:46:20Z"
+            },
+            {
+              "name": "Associated Press",
+              "url": "https://apnews.com/article/a05558a7b161da1850f05771858df0cc",
+              "publishedAt": "2026-12-20T09:24:21Z"
+            },
+            {
+              "name": "Politico",
+              "url": "https://www.politico.com/news/2026/12/20/senate-final-votes-2026-01222122",
+              "publishedAt": "2026-12-20T04:27:09-05:00"
+            }
+          ]
+        },
+        {
+          "id": "credit-mutuel-arkea-cyber-heist-2026",
+          "category": "銀行、金融科技及支付",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "法國Crédit Mutuel Arkéa網絡盜款案：檢方估算損失增至2.2億歐元",
+          "summary": "巴黎檢方19日向AFP表示，銀行網絡事故涉嫌造成約2.2億歐元資金被盜，9人已進入正式司法調查程序，其中5人被羈押候審。Reuters今日報道Les Echos引述檢方的同一修訂金額。",
+          "background": "銀行上月曾估計被盜資金約1億歐元；最新司法估算約為原先數字的兩倍。",
+          "analysis": "案件顯示金融機構網絡風險不限於私隱或服務中斷，也可涉及直接資金損失與跨機構反洗錢調查。檢方估算並非銀行最終淨損失；追回資金、保險及責任分配仍不明。被調查者未被判有罪。",
+          "development": "補錄19日晚檢方披露，並核對20日Reuters後續。",
+          "watch": "銀行正式更新、被盜資金追回、第三方控制與司法程序。",
+          "sources": [
+            {
+              "name": "AFP／Europe 1（引述巴黎檢方）",
+              "url": "https://www.europe1.fr/police-justice/cyberattaque-visant-le-credit-mutuel-arkea-neuf-personnes-mises-en-examen-le-prejudice-estime-a-220-millions-deuros-1261871",
+              "publishedAt": "2026-12-19T20:04:00+01:00"
+            },
+            {
+              "name": "Reuters（引述Les Echos）",
+              "url": "https://www.reuters.com/legal/government/nbull-french-prosecutors-put-credit-mutuel-arkea-cyber-heist-220-million-euros-2026-12-20/",
+              "publishedAt": "2026-12-20T09:21:00Z"
+            }
+          ]
+        },
+        {
+          "id": "saudi-houthi-energy-risk-2026",
+          "category": "國際政治及地緣政治",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "單一來源",
+          "title": "沙特主導聯盟稱吉達天然氣設施遇襲，歸責仍待獨立核實",
+          "summary": "沙特主導聯盟20日稱吉達一處天然氣設施遇襲，指責也門胡塞武裝，並表示相關部門正在應對。截至Reuters報道，胡塞方面尚未對這宗事件承認責任，損害程度亦未獨立確認。",
+          "background": "此前胡塞一方已向沙特紅海港口發出威脅；沙特能源設施及紅海航運風險持續受關注。",
+          "analysis": "由口頭威脅轉為聯盟公布的實際事故，若獲核實，能源儲運、航運保險及商船安全可能承受進一步壓力。現不能據此斷言港口全面停運或能源出口已中斷。",
+          "development": "早報之後出現沙特聯盟對新事件的說法；僅確認該方已作出聲明。",
+          "watch": "胡塞方面回應、設施營運情況、獨立核實及航運安全通告。",
+          "sources": [
+            {
+              "name": "Reuters（引述沙特主導聯盟）",
+              "url": "https://www.reuters.com/world/middle-east/saudi-led-coalition-says-houthi-drone-struck-gas-company-jeddah-2026-12-20/",
+              "publishedAt": "2026-12-20T07:00:31Z"
+            },
+            {
+              "name": "Al Jazeera（19日背景）",
+              "url": "https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations"
+            }
+          ]
+        },
+        {
+          "id": "israel-eisenkot-government-protests-2026",
+          "category": "國際政治及地緣政治",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "以色列總理Eisenkot譴責示威暴力，籲反對派負責任",
+          "summary": "總理Gadi Eisenkot在20日內閣會議譴責示威中的暴力，呼籲反對派領袖負責任。多家媒體報道警方已拘捕多名示威人士。",
+          "background": "前總理Benjamin Netanyahu支持者反對新政府；新執政聯盟依靠不同政治光譜及阿拉伯裔議員的支持。",
+          "analysis": "一方認為新政府缺乏足夠代表性，政府則強調議會授權與和平示威權利，反對暴力。若政治動員持續，聯盟協調、國內治安及外交議程可能更加耗費政治資源，但並無新政府倒台的已確認消息。",
+          "development": "午報已報道示威，此次新增Eisenkot在內閣的公開回應。",
+          "watch": "反對派後續行動、議會支持度、政府對族群安全的措施。",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/20/gadi-eisenkot-condemns-violence-rightwing-protests-israel-police-injured",
+              "publishedAt": "2026-12-20T08:58:49Z"
+            },
+            {
+              "name": "The Times",
+              "url": "https://www.thetimes.com/world/middle-east/article/israel-protests-tel-aviv-netanyahu-262pmx8pf",
+              "publishedAt": "2026-12-20T09:25:00Z"
+            }
+          ]
+        },
+        {
+          "id": "eu-india-fta-2026",
+          "category": "全球經濟及金融市場",
+          "importance": 4,
+          "status": "一般",
+          "confidence": "官方確認",
+          "title": "歐盟與印度簽署自由貿易協議，仍待批准",
+          "summary": "歐盟與印度16日正式簽署FTA。歐盟委員會稱，協議將取消或降低96.6%歐盟對印貨物出口所涉及的關稅；涵蓋金融、電訊、海運等服務及數碼貿易。雙方現有貨物與服務年度貿易額逾1,800億歐元。",
+          "background": "談判始於2007年、2022年重啟，2026年1月完成談判。簽署不等於立即生效。",
+          "analysis": "協議有助企業分散出口市場及供應來源，印度勞動密集型製造與歐洲工業出口可能受惠；敏感農業、原產地規則、配額及分階段降稅限制短期收益。金融服務仍須符合當地牌照及監管。",
+          "development": "補錄16日正式簽署及17日印度政府說明，非20日才簽署。",
+          "watch": "歐洲議會同意、雙方批准及生效日、行業細則。",
+          "sources": [
+            {
+              "name": "歐盟委員會（12月16日）",
+              "url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_26_2838/IP_26_2838_EN.pdf#page=1"
+            },
+            {
+              "name": "印度政府新聞資訊局",
+              "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2351082&lang=2&reg=48",
+              "publishedAt": "2026-12-17T18:22:00+05:30"
+            }
+          ]
+        },
+        {
+          "id": "hk-wholesale-cbdc-derivatives-margin-2026",
+          "category": "銀行、金融科技及支付",
+          "importance": 4,
+          "status": "一般",
+          "confidence": "官方確認",
+          "title": "港交所與金管局推出批發e-HKD衍生產品夜間按金支付方案",
+          "summary": "港交所及金管局15日宣布，合資格期交所結算參與者可利用24小時運作的批發央行數碼貨幣e-HKD，在收市後交易時段預繳按金；已完成實值試驗交易並推出方案。",
+          "background": "傳統銀行服務時間與衍生產品夜市不完全重疊；港交所計劃於2027年3月起延長衍生產品夜市，仍須監管批准及市場準備。",
+          "analysis": "批發CBDC有望減少非銀行營業時間的流動性摩擦，提高結算參與者管理風險限額的彈性。能否進一步擴大使用需視參與銀行、技術互通、合規及營運安排；不代表香港已向大眾發行零售數碼港元。",
+          "development": "補錄15日正式推出的實值業務安排。",
+          "watch": "合資格參與者採用率、夜市延期安排、其他批發結算場景。",
+          "sources": [
+            {
+              "name": "香港金管局（12月15日）",
+              "url": "https://www.hkma.gov.hk/chi/news-and-media/press-releases/2026/12/20261215-5/"
+            },
+            {
+              "name": "香港交易所（12月15日）",
+              "url": "https://www.hkex.com.hk/News/Market-Communications/2026/2612152news?sc_lang=en"
+            }
+          ]
+        },
+        {
+          "id": "china-financial-consumer-complaints-2027",
+          "category": "銀行、金融科技及支付",
+          "importance": 4,
+          "status": "一般",
+          "confidence": "官方確認",
+          "title": "內地銀行保險金融消費投訴新規將於2027年4月1日生效",
+          "summary": "國家金融監督管理總局16日公布修訂辦法，普通投訴須在收到後10個工作日內答覆；複雜案件經批准可延至30日，特別複雜情況依法再延30日並通知投訴人。要求完善董事會監督、溯源整改及第三方合作投訴責任。",
+          "background": "現行投訴處理辦法自2020年施行，新規回應金融產品及合作模式日益多元。",
+          "analysis": "銀行及保險機構須檢查工單流程、時限計算、第三方合作協議及管理報告。消費者獲更清晰的回覆及核查安排，但補交材料、外部評估等可能影響時限。適用於規定列明的內地機構，不直接等同香港或其他司法管轄區的制度。",
+          "development": "補錄16日監管令及18日官方解讀。",
+          "watch": "各機構實施細則、外包合作協議、投訴時效及監管執行情況。",
+          "sources": [
+            {
+              "name": "黑龍江省委金融辦（轉載金融監管總局令）",
+              "url": "https://dfjrjgj.hlj.gov.cn/hljjrjd/c113136/202612/c00_32006123.shtml",
+              "publishedAt": "2026-12-18T19:57:00+08:00"
+            },
+            {
+              "name": "金融監管總局答記者問／北京日報",
+              "url": "https://xinwen.bjd.com.cn/content/s6b24ff89e4b039a8e2f4fa56.html",
+              "publishedAt": "2026-12-18T17:40:00+08:00"
+            }
+          ]
+        },
+        {
+          "id": "ecuador-el-nino-floods-2026",
+          "category": "科學、醫療及健康",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "厄瓜多爾El Niño相關洪災持續，聯合國指逾26萬人受影響",
+          "summary": "聯合國人道事務協調廳18日指，厄瓜多爾自8月底起洪水及山泥傾瀉已影響263,858人，63人死亡，逾7萬所住宅及142所醫療設施受損。政府13日宣布全國90日緊急狀態。",
+          "background": "El Niño可改變地區降雨分布；巴拉圭同期亦受洪水侵襲。",
+          "analysis": "災害損害房屋、醫療服務及交通，亦增加感染、飲水安全及農業損失風險。官方總數是18日累計快照，不能當成20日即時統計。",
+          "development": "補錄18日聯合國區域災情報告，AP於19日另報局部洪災。",
+          "watch": "新一輪降雨、撤離及救援、基建修復與最新官方累計。",
+          "sources": [
+            {
+              "name": "聯合國OCHA（12月18日）",
+              "url": "https://www.unocha.org/publications/report/ecuador/latin-america-caribbean-weekly-situation-update-18-december-2026"
+            },
+            {
+              "name": "Associated Press",
+              "url": "https://apnews.com/article/f1d18667e016db512d30bfd39027476e",
+              "publishedAt": "2026-12-19T17:00:37Z"
+            }
+          ]
+        },
+        {
+          "id": "remap-cap-oseltamivir-icu-influenza-2026",
+          "category": "科學、醫療及健康",
+          "importance": 4,
+          "status": "分析",
+          "confidence": "單一來源",
+          "title": "重症流感隨機試驗發現Oseltamivir未帶來生存利益，出現潛在危害訊號",
+          "summary": "REMAP-CAP跨18國、139個研究中心的隨機試驗納入442名需器官支持的重症流感患者。90日死亡率在無抗病毒藥組約14%，Oseltamivir五日及十日組分別約20%及19%；研究團隊判定兩方案未顯示療效並有危害訊號。",
+          "background": "Oseltamivir (Tamiflu)已有用於輕症流感及預防的研究證據，此試驗專門研究危重患者。",
+          "analysis": "研究對深切治療指引有重要影響，但不可將結果外推至所有流感患者或不同病程；研究結果不構成個人停藥指示。需由臨床專業人員按當地指引與患者狀況評估。",
+          "development": "補錄16日研究及17日Monash大學公告；結果已在The Lancet發表。",
+          "watch": "各國臨床指引修訂、後續研究、哪些患者及治療時機可能有不同結果。",
+          "sources": [
+            {
+              "name": "REMAP-CAP研究團隊（12月16日）",
+              "url": "https://www.remapcap.eu/2026/12/17/oseltamivir-for-critically-ill-patients-with-influenza-remap-cap-an-open-label-randomised-controlled-adaptive-platform-trial/"
+            },
+            {
+              "name": "Monash University（12月17日）",
+              "url": "https://www.monash.edu/newsroom/news/2026/monash-study-finds-commonly-used-icu-flu-treatment-ineffective"
+            },
+            {
+              "name": "The Lancet（論文DOI）",
+              "url": "https://doi.org/10.1016/S0140-6736(26)02249-X"
+            }
+          ]
+        },
+        {
+          "id": "india-pakistan-border-diplomacy-2026",
+          "category": "國際政治及地緣政治",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "印度與巴基斯坦就邊境事件互相召見外交官",
+          "summary": "印度外交部20日稱已召見巴方高級外交官，指涉及跨境事件；巴基斯坦亦召見印度外交代表，抗議一名巴方人士死亡。雙方對事件性質及責任有不同說法。",
+          "background": "印巴邊境安全問題長期影響外交關係。",
+          "analysis": "外交抗議確認出現，惟兩國對責任的說法不能互相代替獨立證據。目前未有證據顯示事件必然演變為更大規模衝突。",
+          "development": "20日雙方外交交涉。",
+          "watch": "外交部後續聲明、調查及邊境通報。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/india/india-summons-pakistan-diplomat-over-border-incident-2026-12-20/",
+              "publishedAt": "2026-12-20T08:57:00Z"
+            },
+            {
+              "name": "The Indian Express",
+              "url": "https://indianexpress.com/article/india/pakistan-summons-indian-deputy-high-commissioner-day-after-bsf-rejects-border-killing-claims-11013608/",
+              "publishedAt": "2026-12-20T13:13:38+05:30"
+            }
+          ]
+        },
+        {
+          "id": "spain-migration-regularization-2026",
+          "category": "美國及歐洲",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "單一來源",
+          "title": "西班牙移民團體要求看守政府加快處理身份合法化申請",
+          "summary": "The Guardian報道，移民權益團體促請看守政府Pedro Sánchez加快處理尚未完成的合法化申請及身分證辦理。7月官方數據顯示共有1,174,978份申請，而非現時尚未處理的數量。",
+          "background": "新政府組建前，移民政策面臨政治不確定性；PP與Vox對合法化安排持反對立場。",
+          "analysis": "申請延誤可能影響工作權、僱主用工及社會保障；支持者強調勞動市場與權利保障，反對者則關注移民政策與規管。現未獲確認已有新命令取消已授予的居留資格。",
+          "development": "20日團體的呼籲，未有新法規確認。",
+          "watch": "政府交接後的正式政策、批核與發證數量、居留續期規則。",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/20/spanish-activists-urge-outgoing-government-to-clear-backlog-of-migration-applications",
+              "publishedAt": "2026-12-20T06:00:59Z"
+            },
+            {
+              "name": "西班牙移民部（7月2日官方總數）",
+              "url": "https://www.inclusion.gob.es/en/w/el-plazo-de-presentacion-de-solicitud-para-la-regularizacion-extraordinaria-concluye-con-1.174.978-solicitudes-recibidas"
+            }
+          ]
+        },
+        {
+          "id": "canada-psp-pqc-readiness-2026",
+          "category": "銀行、金融科技及支付",
+          "importance": 3,
+          "status": "一般",
+          "confidence": "官方確認",
+          "title": "加拿大央行提醒支付服務商準備後量子密碼遷移",
+          "summary": "加拿大央行17日向支付服務商發函，期望機構盤點加密資產及依賴、排序遷移優先事項、聯同供應商測試，提升密碼演算法切換能力。加拿大網絡安全中心風險導向指引提出高優先系統2031年、其餘2035年的遷移目標。",
+          "background": "支付服務商已須按Retail Payment Activities Act管理營運風險；後量子遷移涉及硬件、軟件及第三方。",
+          "analysis": "尤其須重視長期保密資料、供應商依賴及互通性。新函不表示現行加密已被破解，也不是央行為全部支付服務商新增劃一法定期限。",
+          "development": "補錄17日央行向支付業界發出的專門信函。",
+          "watch": "更新的技術標準、供應商支援與測試、央行後續指引。",
+          "sources": [
+            {
+              "name": "Bank of Canada（12月17日）",
+              "url": "https://www.bankofcanada.ca/2026/12/letter-to-industry-preparing-for-threats-to-widely-used-cryptographic-methods/"
+            }
+          ]
+        },
+        {
+          "id": "eu-dora-critical-ict-2026",
+          "category": "AI、科技及網絡安全",
+          "importance": 3,
+          "status": "一般",
+          "confidence": "官方確認",
+          "title": "歐洲監管機構公布2026年DORA關鍵ICT服務商名單",
+          "summary": "EBA、EIOPA及ESMA於16日公布19家對歐盟金融體系屬關鍵的ICT第三方服務商。2027年起兩個集團內指定實體有調整：Oracle EMEA Holdings及Digital Realty Trust分別取代原指定實體。",
+          "background": "DORA旨在強化金融機構數碼營運韌性，涵蓋集中度與外包風險。",
+          "analysis": "共同監管有助評估跨金融機構的供應商依賴；入選並非監管機構認定該企業已發生安全事故，也不免除金融機構本身的風險管理責任。",
+          "development": "補錄16日年度名單及2027年調整。",
+          "watch": "2027年聯合監督、風險管理評估及金融機構外包安排。",
+          "sources": [
+            {
+              "name": "ESMA／EBA／EIOPA（12月16日）",
+              "url": "https://www.esma.europa.eu/press-news/esma-news/eba-eiopa-and-esma-designate-19-ict-third-party-providers-critical-based-their"
+            }
+          ]
+        },
+        {
+          "id": "epl-haaland-150-goal-involvements-2026",
+          "category": "體育",
+          "importance": 3,
+          "status": "一般",
+          "confidence": "官方確認",
+          "title": "Haaland以148場英超達150次入球參與，追平Shearer紀錄",
+          "summary": "Manchester City在19日以2比1擊敗Hull City，Erling Haaland梅開二度。首球令他僅用148場達到150次入球參與（126球、24助攻），追平Alan Shearer最快紀錄；完場累計151次。",
+          "background": "Haaland自2022年加入英超，曾三次獲英超金靴。",
+          "analysis": "紀錄反映其穩定射門效率與球隊創造機會的能力，但單場勝仗不足以證明曼城近期整體表現問題已解決。",
+          "development": "補錄19日晚英超官方紀錄，香港時間20日凌晨。",
+          "watch": "後續入球紀錄、曼城聯賽表現及球季爭標。",
+          "sources": [
+            {
+              "name": "Premier League（12月19日）",
+              "url": "https://www.premierleague.com/en/news/4798387/haaland-becomes-joint-fastest-to-150-premier-league-goal-involvements"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/sports/soccer/haaland-equals-shearer-record-with-double-man-city-survive-hull-scare-2026-12-19/",
+              "publishedAt": "2026-12-19T18:17:43Z"
+            }
+          ]
+        }
+      ],
+      "publishedAt": "2026-12-20T18:13:39+08:00",
+      "note": "18:00時段延後發布；實際截稿及提交準備時間為18:13:39 HKT。研究窗口自12:00:47 HKT至本期截稿；先前漏報的實質事件明確標為補錄，而非當日新發展。"
     }
   ]
 }
