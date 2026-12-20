@@ -1,0 +1,412 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-20",
+  "editions": [
+    {
+      "slot": "08:00",
+      "summary": "胡塞武裝新威脅沙特紅海港口，孟加拉政治衝突、法國抗議拘捕統計及印度煤礦安全審核有新進展；美國海上軍事行動後確認有生還者。補錄美國對以軍售、IMF剛果融資、哈爾濱食品安全調查、英國治安方案與iPhone NFC競爭及AI代理開放銀行指引、FedNow跨境支付本地環節、內地澳門跨境支付通及Google資安模型等具公共價值消息。",
+      "importance": 4,
+      "highlights": [
+        "紅海航運風險升高：胡塞武裝新威脅尚非已發生的港口事件。",
+        "孟加拉政治衝突及法國示威拘捕數據有進展；印度煤礦事故將進入企業安全及合約檢討。",
+        "美國海上軍事行動及對以色列軍售面臨法律、政治監督問題。",
+        "支付產業補錄：英國iPhone NFC及Open Banking AI代理指引、FedNow境內支付環節、內地澳門跨境支付通。",
+        "IMF批准剛果約7.55億美元融資，並增加疫情應對相關融資額度。"
+      ],
+      "stories": [
+        {
+          "id": "saudi-houthi-energy-risk-2026",
+          "category": "國際政治及地緣政治",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "單一來源",
+          "title": "胡塞武裝對沙特港口發出新威脅，紅海航運風險升高",
+          "summary": "沙特主導的聯軍稱已採取行動，指有船舶違反也門水域許可及聯合國查驗機制；胡塞武裝隨後公開威脅沙特紅海港口。Reuters於香港時間20日03:47報道雙方聲明。",
+          "background": "昨晚已有沙特能源設施受威脅的相關消息，紅海與霍爾木茲海峽均是全球能源和貨物運輸的重要航道。",
+          "analysis": "此次新訊息是航運威脅擴大，不代表港口已遭襲、封閉或實際運量下降。聯軍關於船舶的指控仍待獨立查證。若風險持續，船公司可能調整航線和保險安排，並影響交付時效及成本。",
+          "development": "由19日晚的能源設施宣稱，進展至20日凌晨對港口的公開威脅。",
+          "watch": "沙特及港務當局公告、船公司和保險商資訊、外交降溫動向。",
+          "sources": [
+            {
+              "name": "Reuters（12月19日UTC）",
+              "url": "https://www.reuters.com/world/middle-east/yemens-houthis-threaten-saudi-ports-after-ras-isa-operation-2026-12-19/",
+              "publishedAt": "2026-12-19T19:47:27Z"
+            }
+          ]
+        },
+        {
+          "id": "bangladesh-hasina-return-unrest-2026",
+          "category": "國際政治及地緣政治",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "孟加拉前總理Hasina支持者與保安部隊衝突，政局再受考驗",
+          "summary": "孟加拉19日出現涉及前總理Sheikh Hasina支持者及保安部隊的嚴重衝突，造成多人死傷。AP、Reuters及孟加拉當地媒體均有報道，但各方統計仍有差異。",
+          "background": "Hasina流亡印度，並多次表示希望回國；其政黨Awami League活動受限制，國內政治對立仍深。",
+          "analysis": "政治排斥與公共秩序問題交織，可能加重政府維穩、法治及國內和解的難度。若示威持續，交通及營商活動亦可能受影響；不應將尚未證實的未來回國計劃視為已成事實。",
+          "development": "AP於19日22:53 HKT報道，Reuters於23:51 HKT刊出後續，補足上一版未涵蓋事件。",
+          "watch": "官方核實傷亡、調查、公眾安全、前總理及政府的政治表態。",
+          "sources": [
+            {
+              "name": "Reuters（12月19日UTC）",
+              "url": "https://www.reuters.com/world/asia-pacific/five-people-killed-scores-hurt-bangladesh-clashes-ap-reports-2026-12-19/",
+              "publishedAt": "2026-12-19T15:51:19Z"
+            },
+            {
+              "name": "AP（12月19日）",
+              "url": "https://apnews.com/article/db8cfa6577cbd3b181e208b493a5ccf2",
+              "publishedAt": "2026-12-19T14:53:39Z"
+            },
+            {
+              "name": "The Business Standard（12月19日）",
+              "url": "https://www.tbsnews.net/bangladesh/4-killed-62-injured-al-activists-security-forces-clash-gopalganj-madaripur-1637221"
+            }
+          ]
+        },
+        {
+          "id": "france-cost-of-living-protests-2026",
+          "category": "美國及歐洲",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "法國內政部公布生活成本示威初步結果：估計7.3萬人參與、662人被捕",
+          "summary": "法國內政部長於19日晚記者會表示全國約73,000人參與示威，警方拘捕662人。當局稱未有重大暴力或搶掠事件，部分地區仍有秩序衝突。Reuters、Washington Post及Le Monde報道晚間更新。",
+          "background": "昨日23:00版報道當局事前部署約70,000名警員；這是事後初步統計，兩項數字性質不同。",
+          "analysis": "當局稱部署有效減低嚴重事故，示威者及工會則關注生活成本及集會權利。應分開評估拘捕、其後起訴，以及實際經濟影響；高拘捕數不等於同等數量的刑事定罪。",
+          "development": "新增晚間內政部初步統計及各地媒體後續報道。",
+          "watch": "正式司法處理、工會動向、零售旅遊影響及政府回應。",
+          "sources": [
+            {
+              "name": "Reuters（12月19日，晚間更新；原刊時分）",
+              "url": "https://www.reuters.com/world/europe/french-cities-ramp-up-defences-concern-new-unrest-could-disrupt-christmas-2026-12-19/",
+              "publishedAt": "2026-12-19T10:15:51Z"
+            },
+            {
+              "name": "Washington Post（12月19日UTC）",
+              "url": "https://www.washingtonpost.com/world/2026/12/19/france-deploys-70000-police-staunch-protests-over-high-costs/",
+              "publishedAt": "2026-12-19T21:45:00Z"
+            },
+            {
+              "name": "Le Monde（12月20日法國時間）",
+              "url": "https://www.lemonde.fr/politique/article/2026/12/20/mobilisations-du-19-decembre-partout-en-france-des-manifestations-empechees-et-eclatees-en-corteges-spontanes_6823480_823448.html",
+              "publishedAt": "2026-12-19T23:25:51Z"
+            }
+          ]
+        },
+        {
+          "id": "india-chinakuri-mine-disaster-2026",
+          "category": "商業及企業動態",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "單一來源",
+          "title": "印度煤礦事故後，ECL擬暫停私營承包商合約及全面安全審核",
+          "summary": "Eastern Coalfields（ECL）主席表示已通知相關承包商擬暫停合約，計劃檢討私營礦場營運安排及對地下煤礦進行新的安全審核。事件已造成50人死亡，搜救仍未完成。",
+          "background": "印度煤炭部此前成立高層委員會調查事故；涉事煤礦由私人公司依收入分成安排營運。",
+          "analysis": "事故由救援階段進入監管與企業責任檢討。此次是ECL主席公開說法，承包商未向Reuters回應，合約尚未確認正式終止。對外判模式的檢討可能改變安全管理和問責安排，但不代表私營模式本身已被判定為事故原因。",
+          "development": "20日01:12 HKT報道擬暫停合約及安全審核，補充昨晚死亡數據更新以外的企業管治進展。",
+          "watch": "正式合約處理、事故調查、安全審核及家屬支援。",
+          "sources": [
+            {
+              "name": "Reuters（12月19日UTC）",
+              "url": "https://www.reuters.com/world/india/india-coal-mine-disaster-prompts-review-private-mining-contract-safety-audits-2026-12-19/",
+              "publishedAt": "2026-12-19T17:12:36Z"
+            },
+            {
+              "name": "印度新聞資訊局（12月18日，調查公告）",
+              "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2351340&lang=1&reg=3"
+            }
+          ]
+        },
+        {
+          "id": "us-latin-america-maritime-drug-strikes-2026",
+          "category": "國際政治及地緣政治",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "美國對疑涉販毒船隻採取軍事行動，海岸警衞隊確認救起生還者",
+          "summary": "AP引述美國南方司令部及海岸警衞隊各自聲明，證實最新海上軍事行動後有生還者獲救，狀況穩定；美方正與哥倫比亞協調後續安排。美方認為船隻與販毒活動有關，尚無獨立公開證據核實所有指控。",
+          "background": "美國政府持續對疑涉拉丁美洲販毒活動的船隻採取軍事行動，引起執法權限及國際法爭議。",
+          "analysis": "救援證實有人生還並不證明涉案者有罪。後續可能涉及司法程序、證據公開、人道保障及與地區政府的協作；不能由軍方聲明推定全部法律問題已解決。",
+          "development": "20日04:31 HKT AP報道救援及後續協調。",
+          "watch": "生還者安排、司法或調查程序、國會與地區政府回應。",
+          "sources": [
+            {
+              "name": "AP（12月19日UTC，引述兩個美方機構聲明）",
+              "url": "https://apnews.com/article/9d7dab04c8464eff230a96249c904351",
+              "publishedAt": "2026-12-19T20:31:48Z"
+            }
+          ]
+        },
+        {
+          "id": "us-israel-arms-sale-dec-2026",
+          "category": "國際政治及地緣政治",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "美國推進近70億美元對以色列軍售，國會議員提出反對",
+          "summary": "美國國務院發言人向Reuters確認，已向國會通知涉及以色列等四國、總值77.75億美元的13宗軍售個案。Reuters引述美方官員指以色列部分接近70億美元；參議院外交委員會民主黨資深議員Jeanne Shaheen公開反對。",
+          "background": "通知程序與實際交付不同。美方以支持安全伙伴及補充庫存為理由，國會反對者則關注監督程序和地區人道情況。",
+          "analysis": "此舉反映美國行政與立法部門對中東政策的分歧。交易有可能影響盟友關係及未來國會監督，但仍不能推斷武器已交付或衝突走向。",
+          "development": "補錄19日官方回應及國會公開聲明，非20日凌晨新軍售。",
+          "watch": "正式軍售程序、國會後續及美以領導人會談。",
+          "sources": [
+            {
+              "name": "Reuters（12月19日）",
+              "url": "https://www.reuters.com/legal/government/trump-administration-moved-send-7-billion-arms-israel-ny-times-reports-2026-12-19/",
+              "publishedAt": "2026-12-19T02:32:53Z"
+            },
+            {
+              "name": "美國參議院外交委員會民主黨（12月18日）",
+              "url": "https://www.foreign.senate.gov/press/dem/release/ranking-member-shaheen-condemns-state-departments-6-billion-offensive-weapons-sale-to-israel-despite-congressional-objections"
+            }
+          ]
+        },
+        {
+          "id": "drc-ebola-2026",
+          "category": "科學、醫療及健康",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "IMF批准剛果約7.55億美元融資，另增加Ebola應對資金額度",
+          "summary": "IMF完成對剛果民主共和國兩項融資計劃的審查，讓約7.55億美元款項可供撥付，並增加合共3.9975億特別提款權的融資額度，以應對Ebola衝擊及加強日後防疫準備。",
+          "background": "19日23:00版追蹤WHO總幹事在剛果東部呼籲人道停火；此次補充財政層面的政策工具。",
+          "analysis": "融資有助應付國際收支及公共衞生體系壓力，但7.55億美元不是全數直接劃作防疫，更不表示所有新增額度已即時動用。當地衝突、執行能力及財政透明度仍是關鍵。",
+          "development": "補錄18日IMF決定及19日07:14 HKT Reuters報道。",
+          "watch": "款項撥付與分配、公共衞生服務恢復、財政改革及疫情走勢。",
+          "sources": [
+            {
+              "name": "Reuters（12月18日UTC）",
+              "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/imf-unlocks-755-million-congo-ebola-outbreak-spreads-2026-12-18/",
+              "publishedAt": "2026-12-18T23:14:44Z"
+            },
+            {
+              "name": "Mirage News（IMF公告轉載，12月19日澳洲時間）",
+              "url": "https://www.miragenews.com/imf-approves-more-congo-funding-to-address-1797790/",
+              "publishedAt": "2026-12-18T22:26:00Z"
+            }
+          ]
+        },
+        {
+          "id": "uk-antisocial-behaviour-crackdown-2026",
+          "category": "美國及歐洲",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "英國公布英格蘭及威爾斯反社會行為整治方案",
+          "summary": "英國首相府公布政策方向：在治安問題達指定嚴重程度時，增加警務資源和專責力量，並與地方政府合作減少重複違法行為；另外研究在部分公共交通網絡使用即時人臉辨識及乘客禁制措施。",
+          "background": "政府表示計劃參照部分地方既有試點，擴大警務與地方治理協作。",
+          "analysis": "增強地方執法與資源協調可能改善公共安全，但資源來源、介入門檻、成效衡量及資料私隱保障仍需落實。人臉辨識只是可能措施，並非已全國推行。",
+          "development": "補錄18日政府公告及19日媒體報道。",
+          "watch": "具體執行指引、地方警隊資源、預算及資料保障規範。",
+          "sources": [
+            {
+              "name": "英國政府（12月18日）",
+              "url": "https://www.gov.uk/government/news/new-crackdown-on-antisocial-behaviour-18-december-2026"
+            },
+            {
+              "name": "ITV News（12月19日）",
+              "url": "https://www.itv.com/news/2026-12-19/pm-announces-extra-police-and-new-powers-in-antisocial-behaviour-crackdown",
+              "publishedAt": "2026-12-19T08:53:00Z"
+            }
+          ]
+        },
+        {
+          "id": "china-harbin-pork-food-safety-2026",
+          "category": "香港及中國",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "中國四部門約談哈爾濱政府負責人，要求徹查涉病豬肉案件",
+          "summary": "國務院食安辦、公安部、農業農村部及市場監管總局19日針對哈爾濱涉嫌非法屠宰、銷售患病瀕死豬隻案件約談市政府主要負責人，要求徹查和追責。",
+          "background": "國務院食安辦17日已對相關案件掛牌督辦，要求黑龍江省調查處理。",
+          "analysis": "中央監督由督辦進一步升級至約談地方政府，食品安全執法、屠宰檢疫和產品追溯制度受到關注。污染產品實際流向、影響範圍及個別責任仍應以正式調查結果為準，不等於全國豬肉供應受影響。",
+          "development": "補錄19日11:35 HKT市場監管總局公告；早前17日督辦為背景。",
+          "watch": "地方調查、產品追溯、處分及官方食品安全資訊。",
+          "sources": [
+            {
+              "name": "中國市場監管總局（12月19日）",
+              "url": "https://www.samr.gov.cn/xw/zj/art/2026/art_23f618e2a0df47fcba444e03e883946e.html",
+              "publishedAt": "2026-12-19T11:35:00+08:00"
+            },
+            {
+              "name": "Reuters（12月19日）",
+              "url": "https://www.reuters.com/markets/commodities/china-summons-city-officials-over-alleged-sale-sick-pig-meat-2026-12-19/",
+              "publishedAt": "2026-12-19T07:21:28Z"
+            },
+            {
+              "name": "中國市場監管總局（12月17日）",
+              "url": "https://www.samr.gov.cn/xw/zj/art/2026/art_882f17f251fd4735bb3e1b0fcf76bcf2.html",
+              "publishedAt": "2026-12-17T20:00:00+08:00"
+            }
+          ]
+        },
+        {
+          "id": "uk-iphone-nfc-competition-2026",
+          "category": "銀行、金融科技及支付",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "UK Finance等四個團體促CMA訂明iPhone非接觸式支付開放時間表",
+          "summary": "UK Finance、Open Finance Association、UKHospitality及Which?聯名致函英國競爭及市場管理局（CMA），支持開放iPhone的NFC接入，要求具競爭性的技術條件、消費者保障、公平商業條款及清晰時間表。",
+          "background": "CMA於10月20日提出諮詢方案，探索改善第三方非接觸式技術接入及收費條件。",
+          "analysis": "若日後落實，銀行和其他錢包服務商可能在iPhone上有更多支付產品選擇，商戶及消費者或受益於競爭；但安全、認證、退款和服務責任等安排仍須具體設計。聯名信本身未改變規則，也不表示第三方錢包已可使用各項功能。",
+          "development": "補錄12月18日聯名信；並非本日CMA最終決定。",
+          "watch": "CMA最終決定、技術要求、實施時間表及Apple回應。",
+          "sources": [
+            {
+              "name": "UK Finance 聯名信（12月18日）",
+              "url": "https://www.ukfinance.org.uk/policy-and-guidance/consultation-responses/uk-finance-letter-competition-and-markets-authority-cma"
+            },
+            {
+              "name": "CMA 官方諮詢公告（10月20日）",
+              "url": "https://www.gov.uk/government/news/cma-outlines-proposals-to-unlock-contactless-technology-on-apple-iphone"
+            }
+          ]
+        },
+        {
+          "id": "uk-open-banking-ai-agent-guidance-2026",
+          "category": "銀行、金融科技及支付",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "Open Banking Limited公布AI代理使用開放銀行的臨時自願指引",
+          "summary": "英國Open Banking Limited（OBL）發布臨時自願指引，涵蓋AI代理識別、透明度、同意及撤回、客戶控制、保安與責任。目的為支援業界在既有開放銀行基建上測試讀取財務資料及啟動帳戶支付等服務。",
+          "background": "OBL指出現有監管安排並非為自主代理設計，需要業界與監管者繼續研議。",
+          "analysis": "指引明確不新增監管責任，亦不改變原有支付責任或爭議處理安排。若代理可執行支付，銀行與第三方平台須能區分用戶授權、代理權限和每筆交易責任。對消費者而言，清晰授權及撤回機制比自動化程度更重要。",
+          "development": "補錄12月18日官方指引。",
+          "watch": "是否引入正式標準、授權及撤回流程、交易責任、FCA後續政策。",
+          "sources": [
+            {
+              "name": "Open Banking Limited（12月18日）",
+              "url": "https://www.openbanking.org.uk/news/supporting-the-use-of-ai-agents-in-open-banking/"
+            },
+            {
+              "name": "OBL 指引全文",
+              "url": "https://docs.openbanking.org.uk/docs/good-practice-guidance-regarding-the-use-of-ai-agents"
+            }
+          ]
+        },
+        {
+          "id": "fednow-cross-border-domestic-leg-2027",
+          "category": "銀行、金融科技及支付",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "FedNow將於2027年1月4日起支援若干跨境支付的美國本地環節",
+          "summary": "Federal Reserve Financial Services確認，2027年1月4日起參與機構可利用FedNow處理部分國際付款的美國境內支付環節，國際部分仍透過既有代理銀行安排，並採用強化ISO 20022訊息格式。",
+          "background": "聯儲局此前已完成允許中介銀行協助國際付款的相關規則修訂，FRFS於12月17日重申實施安排。",
+          "analysis": "此舉可能加快美元跨境支付的境內最後或最初一段，改善交易資料及可追蹤性，但不是全球FedNow即時跨境結算網絡，亦不保證所有外幣交換或國際銀行均即時完成。",
+          "development": "補錄17日官方說明；開始日期為2027年1月4日。",
+          "watch": "參與銀行、產品覆蓋、實際速度、費用及代理銀行安排。",
+          "sources": [
+            {
+              "name": "Federal Reserve Financial Services（12月17日）",
+              "url": "https://www.frbservices.org/news/fed360/issues/fednow-service-enables-cross-border-transaction-capabilities/"
+            },
+            {
+              "name": "FRFS 原始公告（12月4日）",
+              "url": "https://www.frbservices.org/news/press-releases/fednow-enables-cross-border-capabilities/"
+            }
+          ]
+        },
+        {
+          "id": "mainland-macao-payment-connect-2026",
+          "category": "銀行、金融科技及支付",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "內地與澳門跨境支付通已推出，支援人民幣及澳門元雙向即時轉帳",
+          "summary": "中國人民銀行與澳門金融管理局聯合公告，內地快速支付系統與澳門FPS互聯服務於12月14日上線，首批分別10家及12家參與機構。支持部分個人及民生跨境轉帳；澳門地區港幣支援將於後續推出。",
+          "background": "此為獨立於香港FPS接通銀聯QR的快付系統互聯項目，並非同一服務。",
+          "analysis": "連接本地即時支付基建可為跨境匯款及民生繳費提供更多選擇，但仍受各地合規、用途、參與機構及外匯安排限制，不能直接視為國際卡組織的等同替代。",
+          "development": "補錄12月11日聯合公告及14日啟用報道。",
+          "watch": "參與銀行與支付場景擴大、港幣啟用、實際交易成本和營運穩定性。",
+          "sources": [
+            {
+              "name": "中國人民銀行、澳門金融管理局聯合公告（12月11日17:10 HKT）",
+              "url": "https://www.gov.mo/zh-hans/news/957139/",
+              "publishedAt": "2026-12-11T17:10:00+08:00"
+            },
+            {
+              "name": "Macau Daily Times（12月14日）",
+              "url": "https://macaudailytimes.com.mo/macau-mainland-launch-real-time-cross-border-payment-service.html"
+            }
+          ]
+        },
+        {
+          "id": "google-gemini-titanium-cyber-defense-2026",
+          "category": "AI、科技及網絡安全",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "Google推出面向獲審批合作夥伴的Gemini Titanium網絡防禦模型",
+          "summary": "Google DeepMind公布專用網絡安全模型Gemini Titanium，透過受嚴格審核的Fairwind Beacon計劃向合資格合作夥伴開放，同時逐步用於內部安全防禦。",
+          "background": "此為專門資安模型，並非一般消費者版本Gemini全面開放。",
+          "analysis": "供應商自行評估指向自動化安全工作潛力，仍需獨立測試可靠性與誤判率。資安能力提升同時具有雙重用途，故存取控制、合法授權、人員覆核和部署治理尤其重要。",
+          "development": "補錄16日企業發布，與此前Anthropic安全限制屬不同事件。",
+          "watch": "獨立評估、實際部署、權限管控及企業安全治理。",
+          "sources": [
+            {
+              "name": "Google 官方公告（12月16日）",
+              "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+            },
+            {
+              "name": "The Information（12月16日）",
+              "url": "https://www.theinformation.com/briefings/google-unveils-new-cybersecurity-model-gemini-titanium/",
+              "publishedAt": "2026-12-16T16:01:00Z"
+            }
+          ]
+        },
+        {
+          "id": "hk-legco-motion-research-2027",
+          "category": "香港及中國",
+          "importance": 3,
+          "status": "一般",
+          "confidence": "多方來源確認",
+          "title": "香港立法會明年起要求非立法效力議案附初步調研及倡議",
+          "summary": "立法會主席李慧琼表示，明年起議員提出無立法效力議案，須附初步調研成果及具體倡議；明年1月首場大會兩項議員議案已提交調研內容。",
+          "background": "立法會希望增強議案研究及討論質素。",
+          "analysis": "新要求或令議案更有實證基礎，實際影響取決於調研標準、議員資源及審閱安排；不應混淆非立法效力議案與法案表決。",
+          "development": "補錄19日主席公開說明及晚間香港電台報道。",
+          "watch": "明年1月實際議案流程、調研要求及議員回應。",
+          "sources": [
+            {
+              "name": "香港電台（12月19日18:59 HKT）",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882159-20261219.htm?archive_date=2026-12-19",
+              "publishedAt": "2026-12-19T18:59:00+08:00"
+            },
+            {
+              "name": "巴士的報（12月19日）",
+              "url": "https://www.bastillepost.com/hongkong/article/17428055-%E7%AB%8B%E6%B3%95%E6%9C%83%E6%98%8E%E5%B9%B4%E8%B5%B7%E8%A6%81%E6%B1%82%E8%AD%B0%E5%93%A1%E8%AD%B0%E6%A1%88%E9%99%84%E8%AA%BF%E7%A0%94%E6%88%90%E6%9E%9C%E3%80%80%E6%9D%8E%E6%85%A7%E7%90%BC%EF%BC%9A"
+            }
+          ]
+        },
+        {
+          "id": "mls-cup-2026-vancouver-first-title",
+          "category": "體育",
+          "importance": 3,
+          "status": "一般",
+          "confidence": "官方確認",
+          "title": "溫哥華白帽首奪MLS Cup，以1比0擊敗新英格蘭革命",
+          "summary": "溫哥華白帽於當地12月18日的決賽以1比0擊敗New England Revolution，首次取得MLS Cup冠軍。",
+          "background": "兩隊賽前均未曾贏得MLS Cup，故本季必然誕生首次冠軍的球隊。",
+          "analysis": "這是加拿大球會歷史性里程碑，對球迷及球會發展具有意義；不應將單季奪冠直接等同長期聯賽優勢。",
+          "development": "補錄19日香港時間上午完成的冠軍賽結果。",
+          "watch": "球會冬季轉會、下季陣容及聯賽安排。",
+          "sources": [
+            {
+              "name": "MLS 官方（12月18日當地時間）",
+              "url": "https://www.mlssoccer.com/news/vancouver-whitecaps-fc-win-2026-mls-cup-presented-by-audi"
+            },
+            {
+              "name": "MLS 官方比賽報道（12月19日）",
+              "url": "https://www.mlssoccer.com/playoffs/2026/news/champions-vancouver-whitecaps-bring-home-mls-cup-2026-title"
+            }
+          ]
+        }
+      ],
+      "publishedAt": "2026-12-20T08:01:36+08:00",
+      "note": "08:00 Morning Brief；實際截稿及提交準備時間 08:01:36 HKT。主要研究窗口自12月19日23:05:03 HKT至截稿；較早具公共價值消息以補錄標記。部分信源無可核實發布時分，只列日期或原刊時間。"
+    }
+  ]
+}
