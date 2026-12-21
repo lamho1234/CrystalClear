@@ -701,6 +701,408 @@
       ],
       "publishedAt": "2026-12-21T12:03:17+08:00",
       "note": "12:00版於12:03:17 HKT實際截稿及提交，比時段稍延。研究窗口自上一成功發布版2026-12-21 08:13:30 HKT起，另補錄此前未涵蓋的重要公告。已區分已確認事實、單一來源聲明及預測；部分原始聲明尚未直接取得。"
+    },
+    {
+      "slot": "18:00",
+      "summary": "馬來西亞國陣退出後安華表示仍握國會多數；香港行政長官完成述職，證監會披露未授權股票交易涉3,582萬港元，新私隱修例獲進一步澄清。金管局正式啟動港印尼IDR/CNH直接結算並確認赴印尼QR付款，另成立量子金融專家小組。菲律賓提名新副總統、沙特港口及孟加拉局勢有更新；韓國股市穩定機制已準備但實際入市不確定，Kakao Pay與Coinbase進行韓元穩定幣研究。另追蹤剛果Ebola新數據、Imperial Brands併購、香港通脹及AI晶片出口管制。",
+      "importance": 4,
+      "highlights": [
+        "安華稱仍具國會多數，國陣退出削弱修憲能力但未令政府倒台。",
+        "證監會確認涉及約3,582萬港元的未授權交易，未取消交易的所得款項99.9%暫被凍結。",
+        "金管局與印尼央行實施直接IDR/CNH結算框架，並確認香港赴印尼QR付款已連接。",
+        "香港私隱修例澄清先通報後調查；量子金融專家小組正式成立，PQC工具包開放授權。",
+        "韓國監管方澄清股市穩定基金入市機制就緒，未證實實際買入；Kakao Pay與Coinbase合作研究韓元穩定幣。"
+      ],
+      "stories": [
+        {
+          "id": "malaysia-bn-unity-government-2026",
+          "category": "國際政治及地緣政治",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "馬來西亞安華稱政府仍有穩定多數，國陣退出不等於倒閣",
+          "summary": "國陣（BN）主席宣布退出執政聯盟後，首相安華在電視講話中表示政府仍有足夠議席完成任期，包括沙巴及砂拉越議員支持。Reuters估算退出後原有支持降至約126席（國會222席）；AP亦報道政府仍握多數。",
+          "background": "BN有30席，原為2022年大選後團結政府重要夥伴；退出將削弱原有執政優勢。",
+          "analysis": "普通法案與政府存續不必然受阻，但修憲需要三分之二支持，改革較難推進。國陣提出重新尋求選民授權，安華強調維持任期；提前選舉及其時間仍未確認。",
+          "development": "由中午國陣退出公告發展至首相公開回應、國會議席評估及其他議員表態。",
+          "watch": "內閣改組、小型盟黨立場、信任投票或解散國會的正式決定。",
+          "sources": [
+            {
+              "name": "Reuters（持續更新）",
+              "url": "https://www.reuters.com/world/asia-pacific/malaysias-barisan-nasional-coalition-withdraws-support-pm-ministers-resign-2026-12-21/",
+              "publishedAt": "2026-12-21T01:36:23Z"
+            },
+            {
+              "name": "AP",
+              "url": "https://apnews.com/article/0808ff89a3b66483c08d2ddfe1ddcb8c",
+              "publishedAt": "2026-12-21T05:02:30Z"
+            },
+            {
+              "name": "Reuters 國會形勢分析",
+              "url": "https://www.reuters.com/world/asia-pacific/is-malaysia-headed-an-early-election-2026-12-21/",
+              "publishedAt": "2026-12-21T09:04:37Z"
+            }
+          ]
+        },
+        {
+          "id": "hk-hung-sing-securities-cyber-2026",
+          "category": "銀行、金融科技及支付",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "證監會：券商未授權交易涉3,582萬港元，未取消交易款項99.9%已暫凍結",
+          "summary": "證監會發言人表示，13家券商合共出售約3,582萬港元環球戰略集團（8007）股份，兩家經雙方同意取消約765萬元交易。餘下11家已同意向警方聯合財富情報組提交可疑交易報告，並暫凍結約2,815萬元所得款項。",
+          "background": "早前鴻昇證券披露客戶帳戶出現未授權交易，暫停網上交易；港交所確認正跟進個別參與者的網絡安全問題。",
+          "analysis": "暫凍結大部分款項有助防止潛在損失擴大，但交易總值不等於最終客戶損失，亦不代表全部交易已撤銷或款項已返還。涉事股份停牌與公司的獨立財務調查不應自行推定因果或責任。",
+          "development": "相對中午版，新增監管方公布的交易、取消及凍結金額，以及券商後續處理情況。",
+          "watch": "警方及證監會調查、交易撤銷和賠償安排、客戶服務恢復與獨立核查結果。",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882327-20261221.htm?spTabChangeable=0",
+              "publishedAt": "2026-12-21T15:34:00+08:00"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882308-20261221.htm?spTabChangeable=0",
+              "publishedAt": "2026-12-21T13:27:00+08:00"
+            }
+          ]
+        },
+        {
+          "id": "hk-ce-beijing-duty-visit-2026",
+          "category": "香港及中國",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "習近平聽取李家超述職，要求落實香港首個五年規劃",
+          "summary": "習近平今日聽取行政長官李家超述職，肯定特區政府工作，要求維持穩定、協調發展與安全，落實五年規劃並鞏固既有經濟優勢。李家超表示，香港今年9月公布首個五年規劃，旨在對接國家十五五規劃。",
+          "background": "19日已報道本次訪京安排；今次為實際述職及中央對施政的公開評價。",
+          "analysis": "政策方向延續既有規劃，具體影響取決於香港政府後續財政、基建、金融及產業措施。公開講話未宣布新的資金額、政策細則或時間表，不宜將方向性支持視為已落地項目。",
+          "development": "19日預告的述職已舉行，新增雙方公開講話。",
+          "watch": "李家超述職後見傳媒、五年規劃具體執行指標、財政預算及各項政策落實。",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882338-20261221.htm?spTabChangeable=0",
+              "publishedAt": "2026-12-21T17:00:00+08:00"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882339-20261221.htm?spTabChangeable=0",
+              "publishedAt": "2026-12-21T17:05:00+08:00"
+            }
+          ]
+        },
+        {
+          "id": "hk-pdpo-reform-2026",
+          "category": "香港及中國",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "香港私隱修例：政府澄清合理懷疑外洩可先通報，毋須等待完整調查",
+          "summary": "立法會委員會今日討論擬議48小時強制通報及行政罰款。政制及內地事務局局長謝小華表示，機構有合理懷疑時可先通報，再調查外洩範圍及源頭，制度擬涵蓋政府部門及學校等公營機構。",
+          "background": "早報已涵蓋48小時通報及最高800萬元或適用機構本地營業額10%的罰款建議。",
+          "analysis": "及早通報有助監管方評估風險，但機構須平衡速度、準確度及告知受影響人士的需要。政府稱罰款指引會考量事故程度、資料敏感性及防護措施等，不單以營業額決定。目前仍屬建議，並非已生效法例。",
+          "development": "新增官員對通報觸發、適用範圍及罰款因素的說明；目標2027年上半年提交草案，私隱公署擬明年1月發布資料收集及保留實務指引。",
+          "watch": "草案最終門檻、通報對象、行政罰款程序、過渡期與行業規則的關係。",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882332-20261221.htm?spTabChangeable=0",
+              "publishedAt": "2026-12-21T16:24:00+08:00"
+            },
+            {
+              "name": "香港政府（12月15日立法會發言）",
+              "url": "https://www.info.gov.hk/gia/general/202612/15/P2026121500321.htm"
+            }
+          ]
+        },
+        {
+          "id": "hk-indonesia-qris-cross-border-2026",
+          "category": "銀行、金融科技及支付",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "港印尼直接貨幣結算框架正式實施，金管局確認香港赴印尼QR付款已落地",
+          "summary": "金管局與印尼央行在雅加達宣布實施印尼盾（IDR）與離岸人民幣（CNH）的直接兌換及結算框架，指定香港19家、印尼17家銀行為跨幣種交易商。雙方同時確認香港用戶已可透過FPS x UnionPay QR服務在印尼QRIS商戶付款，並將推進雙向連接。",
+          "background": "中午版追蹤印尼央行的香港赴印尼QRIS計劃；貨幣結算框架源於6月央行合作備忘錄。",
+          "analysis": "直接結算可增加跨境貿易與投資的結算幣種選擇，可能降低部分美元中轉需要，但匯差與成本取決於流動性和銀行定價。商戶QR付款屬零售支付，與銀行間IDR/CNH結算是兩個相關但獨立的機制。",
+          "development": "17:45官方公告確認框架已實施，以及此前尚待確認的香港赴印尼QR付款可用性；印尼赴港反向安排仍待推進。",
+          "watch": "指定銀行實際報價、結算量、參與零售應用程式、商戶覆蓋及雙向支付時間表。",
+          "sources": [
+            {
+              "name": "金管局／印尼央行聯合公告（香港政府）",
+              "url": "https://www.info.gov.hk/gia/general/202612/21/P2026122100516.htm",
+              "publishedAt": "2026-12-21T17:45:00+08:00"
+            }
+          ]
+        },
+        {
+          "id": "hk-quantum-finance-expert-group-2026",
+          "category": "銀行、金融科技及支付",
+          "importance": 4,
+          "status": "一般",
+          "confidence": "官方確認",
+          "title": "金管局成立量子金融專家小組，開放後量子密碼工具包",
+          "summary": "金管局宣布跨金融業、監管機構、科技及學術界的專家小組，初期工作包括後量子密碼學（PQC）遷移與密碼敏捷性、量子密鑰分發（QKD）先導研究，以及量子運算的金融應用測試。PQC工具包將以開放授權免費推廣至銀行以外機構。",
+          "background": "金管局此前已推出量子準備度指數，並與香港科技大學開發PQC工具包。",
+          "analysis": "金融基建更新周期長且依賴供應鏈，提早盤點加密依賴並測試兼容性有助降低遷移中斷風險。QKD仍需評估成本和網絡改造；量子運算效益須與傳統方法比較。現時沒有已知量子電腦可破解銀行普遍使用的公鑰密碼，公告並無指定強制遷移期限。",
+          "development": "新成立專家小組及工具包開放授權，將準備工作擴至更廣金融生態。",
+          "watch": "分階段遷移指引、跨機構互通測試、供應商支援與成本分攤。",
+          "sources": [
+            {
+              "name": "金管局官方公告",
+              "url": "https://www.info.gov.hk/gia/general/202612/21/P2026122100316.htm",
+              "publishedAt": "2026-12-21T14:16:00+08:00"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882315-20261221.htm?spTabChangeable=0",
+              "publishedAt": "2026-12-21T14:38:00+08:00"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/business/media-telecom/hong-kong-banking-regulator-forms-group-tackle-quantum-computing-risks-2026-12-21/",
+              "publishedAt": "2026-12-21T07:50:30Z"
+            }
+          ]
+        },
+        {
+          "id": "philippines-duterte-impeachment-2026",
+          "category": "國際政治及地緣政治",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "菲律賓總統提名參議員Vicente Sotto III接任副總統",
+          "summary": "總統Marcos Jr.宣布提名資深參議員Vicente Sotto III填補Sara Duterte遭彈劾免職後的空缺。Sotto已接受提名，仍須兩院確認，尚未正式就任。",
+          "background": "18日夜報追蹤副總統彈劾裁決；Duterte稱會遵從裁決但認為事件有政治因素。",
+          "analysis": "提名與總統立場較接近的人選，有利行政部門協調，但不代表Duterte家族政治影響力消失，也不代表2028年大選已有明確結果。兩院確認是現階段的實質憲政步驟。",
+          "development": "補錄今日上午提名及Sotto接受提名的消息。",
+          "watch": "參眾兩院表決、法律後續、2028年政治聯盟發展。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/asia-pacific/philippines-marcos-nominates-vicente-sotto-vice-president-2026-12-21/",
+              "publishedAt": "2026-12-21T03:04:21Z"
+            },
+            {
+              "name": "AP",
+              "url": "https://apnews.com/article/7154c9a45aa3f0826cc4eaba2c3d4905",
+              "publishedAt": "2026-12-21T05:57:11Z"
+            }
+          ]
+        },
+        {
+          "id": "saudi-houthi-energy-risk-2026",
+          "category": "國際政治及地緣政治",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "單一來源",
+          "title": "沙特能源部確認賈贊港事故有人員傷亡，稱港口營運未受影響",
+          "summary": "Reuters引述沙特官方通訊社SPA及能源部官員，確認賈贊港事件造成人員傷亡，火勢已受控，港口目前仍正常營運。沙特主導聯盟此前指涉胡塞武裝；能源部此次未指明責任方。",
+          "background": "沙特與也門胡塞武裝的衝突今年再度升溫，紅海能源及商業航運面臨持續不確定性。",
+          "analysis": "港口仍正常營運說明尚未確認該事件導致實物流量中斷，但保險、運輸安排及市場風險溢價仍可能受局勢影響。歸責仍屬沙特聯盟說法，未獲獨立核實。",
+          "development": "新增能源部發布的人員傷亡與港口營運情況；原有歸責未獲新獨立證據。",
+          "watch": "港口實際通航、能源出口量、外交降溫安排及獨立核實。",
+          "sources": [
+            {
+              "name": "Reuters（引述SPA及沙特能源部）",
+              "url": "https://www.reuters.com/world/saudi-arabia-says-one-killed-two-wounded-attack-jazan-port-2026-12-21/",
+              "publishedAt": "2026-12-21T09:16:17Z"
+            }
+          ]
+        },
+        {
+          "id": "bangladesh-hasina-return-unrest-2026",
+          "category": "國際政治及地緣政治",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "孟加拉擴大部分邊防部隊軍官的行政司法權限至明年6月",
+          "summary": "Reuters與孟加拉媒體bdnews24報道，政府12月20日發通知，賦予在邊防部隊（BGB）服務的特定軍官全國性行政裁判官權限，至2027年6月19日。前總理Sheikh Hasina此前表示擬年底前從印度返回，未確認成行。",
+          "background": "20日早報追蹤政治緊張及衝突。新通知為政府在相關政治局勢下的正式行政安排。",
+          "analysis": "政府以維持公共安全為理由；擴大權限亦使程序保障及監督、和平集會權利和政治對話更值得關注。Hasina是否回國及相關各方反應仍具不確定性。",
+          "development": "補錄20日政府通知，新增今日雙方媒體交叉核實之有效期和適用範圍。",
+          "watch": "法院及政府後續措施、政治對話、Hasina是否實際回國與公共安全情況。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/asia-pacific/bangladesh-tightens-security-ahead-hasinas-possible-return-2026-12-21/",
+              "publishedAt": "2026-12-21T05:59:25Z"
+            },
+            {
+              "name": "bdnews24（孟加拉時間12月20日22:26）",
+              "url": "https://bdnews24.com/bangladesh/gkg6zd8trm",
+              "publishedAt": "2026-12-20T22:26:00+06:00"
+            }
+          ]
+        },
+        {
+          "id": "korea-stock-stabilisation-fund-2026",
+          "category": "全球經濟及金融市場",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "韓國金融監管方稱股市穩定基金機制已運作，其後澄清未確認實際入市",
+          "summary": "韓國金融監督院（FSS）院長Lee Chan-jin稱股市穩定基金已在運作，業界討論擴充規模；副院長其後澄清是已具備入市機制，FSS未能確認是否已實際買入。上月政府表示約80億美元基金可待命。",
+          "background": "韓國股市此前由AI晶片相關股份推動急升，其後大幅回落，集中度與槓桿ETF波動引起監管關注。",
+          "analysis": "預備機制有助緩和流動性壓力，但不能等同實際資金已投放市場，更不是股價保證。單一產業集中度仍是結構性風險，資助規模及退市政策未定。",
+          "development": "今日監管方更新基金狀態，其後明確區分機制就緒和實際入市。",
+          "watch": "基金實際投入及披露、業界出資、槓桿ETF處理規則及科技股波動。",
+          "sources": [
+            {
+              "name": "Reuters（包括FSS副院長澄清）",
+              "url": "https://www.reuters.com/sustainability/boards-policy-regulation/south-korean-stock-stabilisation-fund-has-been-activated-says-market-watchdog-2026-12-21/",
+              "publishedAt": "2026-12-21T06:30:56Z"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882324-20261221.htm?spTabChangeable=0",
+              "publishedAt": "2026-12-21T16:54:00+08:00"
+            }
+          ]
+        },
+        {
+          "id": "kakao-pay-coinbase-krw-stablecoin-2026",
+          "category": "銀行、金融科技及支付",
+          "importance": 4,
+          "status": "一般",
+          "confidence": "多方來源確認",
+          "title": "Kakao Pay與Coinbase研究韓元穩定幣跨境支付合作",
+          "summary": "Kakao Pay表示已與Coinbase展開合作，研究韓元計價穩定幣用於國際付款及轉帳的基建與海外場景，尚未公開商用路線圖或推出日期。",
+          "background": "韓國仍在擬訂數碼資產法律架構，監管方11月曾提出由銀行主導的聯盟發行模式構想。",
+          "analysis": "本地幣種鏈上支付可能提供新的跨境結算選擇，但可行性取決於發行及儲備規管、韓元兌換、流動性、反洗錢、商戶受理及退款／爭議機制。合作公告不表示已獲發牌或開始服務。",
+          "development": "新增今日合作協議，由Reuters與韓國每日經濟報道交叉核實；非已推出產品。",
+          "watch": "韓國最終法例、發行主體、試驗範圍、支付成本與跨境商業伙伴。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/asia-pacific/south-koreas-kakao-pay-partners-with-coinbase-won-backed-stablecoin-initiative-2026-12-21/",
+              "publishedAt": "2026-12-21T04:44:22Z"
+            },
+            {
+              "name": "매일경제 每日經濟（韓國時間）",
+              "url": "https://stock.mk.co.kr/news/view/1221030",
+              "publishedAt": "2026-12-21T11:21:23+09:00"
+            }
+          ]
+        },
+        {
+          "id": "drc-ebola-2026",
+          "category": "科學、醫療及健康",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "WHO結束剛果訪問：Ebola確診增至13,566宗，新增疫苗試驗點",
+          "summary": "WHO於12月20日公布，剛果民主共和國截至18日有13,566宗確診、6,800人死亡；總幹事Tedros見證Ituri省第五個Tumaini候選疫苗試驗點啟用，促請衝突各方提供至少六個月人道停火安排。",
+          "background": "19日夜報追蹤WHO截至15日數據（13,392宗確診、6,710人死亡），20日早報另涵蓋IMF融資。",
+          "analysis": "安全可達地區的疫情控制相對有進展；衝突及流離失所則妨礙早期診斷、治療及接觸追蹤。擴大研究有助累積候選疫苗證據，但不代表已證實有效或已獲批准。",
+          "development": "補錄12月20日WHO正式訪問總結，較上次數據增加174宗確診及90宗死亡，並新增試驗點。",
+          "watch": "人道通道能否落實、病例及接觸者追蹤變化、試驗結果和跨境監測。",
+          "sources": [
+            {
+              "name": "WHO（12月20日公告）",
+              "url": "https://www.who.int/news/item/20-12-2026-who-chief-concludes-dr-congo-visit-with-urgent-appeal-for-peace-to-stop-ebola"
+            }
+          ]
+        },
+        {
+          "id": "imperial-brands-altria-jt-takeover-2026",
+          "category": "商業及企業動態",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "單一來源",
+          "title": "Altria與Japan Tobacco第四度提高Imperial Brands收購建議",
+          "summary": "據Reuters報道，Altria與Japan Tobacco提高對英國Imperial Brands的收購建議，估值約298.7億英鎊，每股最高39.77英鎊（38.50英鎊現金加最多1.27英鎊股息）。尚未達成正式收購協議。",
+          "background": "Altria於16日公告曾提出三個非約束性方案；目標公司董事會拒絕此前建議，認為未能反映價值。",
+          "analysis": "新條件能提高股東考慮交易的誘因，但買方回報、董事會立場、反壟斷審查、融資及煙草監管仍可能阻礙完成。新價值包含股息，不能直接視作全部現金收購價。",
+          "development": "第四次修訂方案由Reuters報道；16日買方公告可確認早前談判背景，但非今日第四次方案的獨立確認。",
+          "watch": "Imperial董事會正式回應、英國收購規則下24日的限期是否延長、最終條款及監管審批。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/legal/transactional/altria-japan-tobacco-submit-fourth-sweetened-bid-uks-imperial-brands-2026-12-21/",
+              "publishedAt": "2026-12-21T07:09:58Z"
+            },
+            {
+              "name": "Altria（12月16日公告，背景）",
+              "url": "https://investor.altria.com/press-releases/news-details/2026/Altria-Update-on-Possible-Offer-for-Imperial-Brands-plc/"
+            }
+          ]
+        },
+        {
+          "id": "poland-hybrid-security-investigation-2026",
+          "category": "美國及歐洲",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "單一來源",
+          "title": "波蘭國安部門指阻止涉嫌與俄羅斯有關的破壞圖謀",
+          "summary": "Reuters引述波蘭負責情報部門的部長Tomasz Siemoniak今日公布，國安機關挫敗涉嫌境外策動的破壞圖謀，並已有人被起訴；波方指與俄羅斯有關。相關指控仍待司法及獨立核實，俄方未即時就本案回應。",
+          "background": "波蘭長期關注跨境安全、關鍵基建保護及俄烏戰事外溢風險。",
+          "analysis": "應區分波方已公布的調查進展與尚未獨立確認的國家歸責。案件可能加強歐洲對關鍵物流及基建保護的重視，但不能單憑指控推論北約軍事政策將改變。",
+          "development": "新增部長公布的案件進展，不推定被告有罪。",
+          "watch": "司法證據及審理、俄方回應與盟友公開安全評估。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/poland-foils-russian-ordered-arson-plot-gdansk-2026-12-21/",
+              "publishedAt": "2026-12-21T08:29:31Z"
+            }
+          ]
+        },
+        {
+          "id": "hk-cpi-2026-11",
+          "category": "全球經濟及金融市場",
+          "importance": 3,
+          "status": "一般",
+          "confidence": "官方確認",
+          "title": "香港11月通脹維持2.2%，能源相關價格升幅較突出",
+          "summary": "政府統計處公布11月綜合消費物價指數按年升2.2%，與上月相同；基本通脹2.1%，較10月增0.1個百分點。電力、燃氣及水價格按年升14.5%，交通升4.8%，基本食品跌0.8%。",
+          "background": "早前國際能源價格上升，家庭與企業面對成本傳導。",
+          "analysis": "整體數字溫和但不同開支項目差異顯著；政府預料油價傳導主要集中燃料相關項目。其他價格是否受帶動仍取決於能源供應、匯率、工資及內需。",
+          "development": "16:30公布正式11月數據及政府評估。",
+          "watch": "能源價格、交通和公用事業收費、基本通脹及零售消費。",
+          "sources": [
+            {
+              "name": "政府統計處",
+              "url": "https://www.info.gov.hk/gia/general/202612/21/P2026122100337.htm",
+              "publishedAt": "2026-12-21T16:30:00+08:00"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882336-20261221.htm?spTabChangeable=0",
+              "publishedAt": "2026-12-21T16:58:00+08:00"
+            }
+          ]
+        },
+        {
+          "id": "us-ai-chip-export-tracking-2026",
+          "category": "AI、科技及網絡安全",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "北京回應美國參議院AI晶片出口管制法案，未公布具體反制",
+          "summary": "中國外交部發言人郭嘉昆今日批評美方以國家安全為由擴大出口限制，表示將保護中國企業正當權益，未公布新反制措施。",
+          "background": "早報已確認美國參議院通過相關法案；眾議院及後續法律程序尚待完成。",
+          "analysis": "出口限制支持者著眼技術安全與執法，中方則主張維持市場合作。企業的實際合規成本取決於法案能否通過、涵蓋範圍與執行細則；外交表態本身不等於政策已改變。",
+          "development": "新增中方對參議院結果的公開回應。",
+          "watch": "美國眾議院程序、最終條文、行政細則與中方正式政策。",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882328-20261221.htm?spTabChangeable=0",
+              "publishedAt": "2026-12-21T15:47:00+08:00"
+            },
+            {
+              "name": "美國參議院議事紀錄（12月19至20日，背景）",
+              "url": "https://www.dailypress.senate.gov/saturday-december-19-2026/"
+            }
+          ]
+        }
+      ],
+      "publishedAt": "2026-12-21T18:08:42+08:00",
+      "note": "18:00版於18:08:42 HKT實際截稿及提交，較原時段稍延。研究窗口自上一成功發布版2026-12-21 12:03:17 HKT起至本次截稿；另標示補錄此前未涵蓋的具公共價值消息。Reuters持續更新稿的時間若列首發時間，不代表後續修訂時間。"
     }
   ]
 }
