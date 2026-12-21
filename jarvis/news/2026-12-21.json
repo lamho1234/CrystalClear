@@ -1103,6 +1103,451 @@
       ],
       "publishedAt": "2026-12-21T18:08:42+08:00",
       "note": "18:00版於18:08:42 HKT實際截稿及提交，較原時段稍延。研究窗口自上一成功發布版2026-12-21 12:03:17 HKT起至本次截稿；另標示補錄此前未涵蓋的具公共價值消息。Reuters持續更新稿的時間若列首發時間，不代表後續修訂時間。"
+    },
+    {
+      "slot": "23:00",
+      "summary": "IPC正式預計南蘇丹三縣於2027年3月底前出現饑荒；證監會公布三份網絡安全通函及事故立即通報、12／24小時及30日跟進框架。OpenAI啟動Voyager、向指定伙伴提供GPT-Ada；滙豐擬整合恒生投資。法國外長協調加沙人道援助，Imperial Brands據報拒絕第四次收購建議。補錄英國FCA對Equifax處分、Eurostar及哈爾濱事故、新加坡晶片企業調查、Revolut信用卡等重要發展。",
+      "importance": 5,
+      "highlights": [
+        "南蘇丹IPC正式預測三縣於2027年3月底前進入饑荒，並非已宣布全數處於饑荒。",
+        "香港證監會公布三份網絡安全通函，疑似事故亦須立即報告並按時跟進。",
+        "OpenAI公布Voyager及GPT-Ada伙伴計劃；並非全面公開發布。",
+        "滙豐擬將香港投資管理業務與恒生投資合併，待2027年監管及法定程序。",
+        "法國外長協調加沙救援；Imperial Brands據報拒絕第四次收購建議。"
+      ],
+      "stories": [
+        {
+          "id": "south-sudan-famine-risk-2026",
+          "category": "國際政治及地緣政治",
+          "importance": 5,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "南蘇丹正式糧食評估：三縣料於2027年3月底前出現饑荒",
+          "summary": "IPC於21日公布，預計Nyirol、Uror及Akobo West在2027年3月底前進入區域性饑荒（第5級）。12月至翌年3月約730萬人面臨第3級或以上糧食不安全，約15.2萬人處境達第5級災難。這是預測，並非宣布三縣現已全部進入饑荒。",
+          "background": "20日晚報曾引述Reuters消息人士預警，當時正式報告尚未發布。衝突、流離失所、乾旱、經濟困境及援助不足正互相加劇。",
+          "analysis": "第5級家庭災難與區域性饑荒是不同的分類。正式評估將風險從消息人士預警提升為專業機構確認的前瞻判斷；若人道通行及資金沒有改善，4至7月糧荒期預計更嚴重。改善通行與援助仍能改變結果。",
+          "development": "由昨日未公布的預警更新為正式IPC評估；預計4至7月逾870萬人達第3級或以上。",
+          "watch": "救援通行、資金到位、糧食及營養治療覆蓋率，以及IPC後續實地評估。",
+          "sources": [
+            {
+              "name": "IPC正式糧食安全評估",
+              "url": "https://www.ipcinfo.org/ipc-country-analysis/details-map/en/c/1165514/?iso3=SSD",
+              "publishedAt": "2026-12-21"
+            },
+            {
+              "name": "Reuters（昨日先行報道）",
+              "url": "https://www.reuters.com/business/environment/parts-south-sudan-could-face-famine-early-this-month-sources-say-2026-12-20/",
+              "publishedAt": "2026-12-20T12:22:37Z"
+            }
+          ]
+        },
+        {
+          "id": "hk-sfc-client-data-breach-circular-2026",
+          "category": "銀行、金融科技及支付",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "證監會發三份網絡安全通函：疑似事故亦須立即匯報",
+          "summary": "證監會要求相關持牌或註冊機構識別實際或疑似網絡事故後立即通知，12小時內初步通報、24小時內書面跟進，30日內交中期或最終報告。即使無財務損失、服務未中斷或事故已遏制亦不能以此為由不報。另指導網上交易系統及虛擬資產業務加強防護。",
+          "background": "12月15日資料外洩通函已明確客戶資料保護；近期未授權證券交易及虛擬資產提取事件促使監管方進一步具體化要求。",
+          "analysis": "這是事故決策、升級通報、資產保護及客戶通知的整體治理要求，而非單一IT補救。機構需在事實未齊全時有能力啟動程序；與全港私隱修例建議的48小時安排範圍不同，不應混同。",
+          "development": "21日新的三份通函及報告時間框架；高級管理層違規可能面臨監管行動。",
+          "watch": "通函原文及適用範圍、具體執法、跨機構協調、客戶通知與交易偵測成效。",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882345-20261221.htm?spTabChangeable=0",
+              "publishedAt": "2026-12-21T17:57:00+08:00"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882350-20261221.htm?spTabChangeable=0",
+              "publishedAt": "2026-12-21T18:59:00+08:00"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/sustainability/boards-policy-regulation/hong-kong-securities-regulator-warns-action-against-firms-over-cybersecurity-2026-12-21/",
+              "publishedAt": "2026-12-21T12:15:16Z"
+            }
+          ]
+        },
+        {
+          "id": "openai-voyager-gpt-ada-2026",
+          "category": "AI、科技及網絡安全",
+          "importance": 4,
+          "status": "突發",
+          "confidence": "官方確認",
+          "title": "OpenAI推出Voyager，向指定合作方開放GPT-Ada",
+          "summary": "OpenAI公布Voyager計劃，首個提供的模型為GPT-Ada，AMD、Shopify及Epic Games等參與。公司展示晶片設計、GPU軟件優化及工程方面的早期成果；不是一般用戶全面公開發布。",
+          "background": "前沿模型的研究及商業部署愈趨重疊，同日較早報道曾提到OpenAI內部代理實驗的監督問題。",
+          "analysis": "限定合作可縮短技術驗證與應用差距，亦可讓研究方取得更強能力；但公司展示及伙伴案例不等同所有任務的獨立驗證。安全測試、存取隔離、人工審核及成本仍需看實際部署。",
+          "development": "正式公布計劃、模型名稱及首批公開伙伴。",
+          "watch": "伙伴名單及存取條款、獨立測試、成果能否量產、風險控制及普及時間。",
+          "sources": [
+            {
+              "name": "OpenAI",
+              "url": "https://openai.com/index/voyager/",
+              "publishedAt": "2026-12-21"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/business/retail-consumer/openai-offers-select-firms-access-powerful-internal-ai-models-days-after-agents-2026-12-21/",
+              "publishedAt": "2026-12-21T13:54:36Z"
+            }
+          ]
+        },
+        {
+          "id": "hsbc-hang-seng-asset-management-merger-2026",
+          "category": "銀行、金融科技及支付",
+          "importance": 4,
+          "status": "一般",
+          "confidence": "官方確認",
+          "title": "滙豐擬合併香港投資管理業務與恒生投資",
+          "summary": "滙豐宣布擬把恒生投資與滙豐投資管理香港合併，以滙豐環球投資管理（香港）名義營運，待監管及法定程序完成，預計2027年完成。兩項業務截至9月全球管理資產合計9,480億美元，並非單指香港資產。滙豐稱恒生銀行將繼續以獨立牌照、品牌及分行網絡經營。",
+          "background": "恒生銀行今年1月私有化，此為其後主要業務整合之一。",
+          "analysis": "合併可能帶來基金分銷、ETF資源及營運規模效益；但產品變更、費用及人員安排尚待確認。這次公告不等於恒生銀行牌照、零售帳戶、信用卡或借記卡已合併。",
+          "development": "補錄17:57公告及稍後Reuters報道。",
+          "watch": "監管批准、基金及ETF持有人通知、整合後費用與產品安排。",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882342-20261221.htm?spTabChangeable=0",
+              "publishedAt": "2026-12-21T17:57:00+08:00"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/business/finance/hsbc-absorb-hang-seng-investment-arm-first-major-post-buyout-integration-2026-12-21/",
+              "publishedAt": "2026-12-21T10:14:48Z"
+            }
+          ]
+        },
+        {
+          "id": "gaza-aid-access-eisenkot-2026",
+          "category": "國際政治及地緣政治",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "法國外長到加沙協調人道援助，更多援助尚待抵達",
+          "summary": "法國外長Jean-Noël Barrot到訪加沙，稱已協調運送帳篷及撤離部分與法國有聯繫的巴勒斯坦人，未來數日預計另有約90噸援助物資及救護車進入。後者屬計劃，不代表已送達。",
+          "background": "本日早報追蹤以色列提出解除武裝期限，救援組織仍憂慮通行限制、冬季住房與醫護需求。",
+          "analysis": "外交斡旋帶來具體援助，但單次車隊不足以衡量長期准入。法國要求持續開放，以方安全要求與救援機構運送需要仍需協調；實際受惠規模及持續性未明。",
+          "development": "新增法國外交與救援行動，而非新的停火協議。",
+          "watch": "援助實際抵達及分配、長期准入、醫療和冬季庇護安排。",
+          "sources": [
+            {
+              "name": "Associated Press",
+              "url": "https://apnews.com/article/b10a84fb9b0d4e5a3e0a7d70a3e9bfd7",
+              "publishedAt": "2026-12-21T10:55:31Z"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882372-20261221.htm?spTabChangeable=0",
+              "publishedAt": "2026-12-21T21:42:00+08:00"
+            },
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/21/gaza-french-foreign-minister-baby-girl-hypothermia",
+              "publishedAt": "2026-12-21T14:31:00Z"
+            }
+          ]
+        },
+        {
+          "id": "imperial-brands-altria-jt-takeover-2026",
+          "category": "商業及企業動態",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "單一來源",
+          "title": "Imperial Brands拒絕Altria與Japan Tobacco第四次收購建議",
+          "summary": "據Guardian於英國14:55引述董事會聲明，Imperial Brands一致拒絕第四次收購建議，認為估值仍偏低。最新建議為每股38.50英鎊現金，另可有最多1.27英鎊股息，合計最多39.77英鎊；非正式具約束力要約。",
+          "background": "18:00晚報已報道第四次加價，當時仍在研究。",
+          "analysis": "買方看重互補地域及業務規模，董事會則認為獨立發展價值較高。股息本身並非全屬買方額外支付；交易未必成事，投資者需區分現金價格與含股息口徑。",
+          "development": "董事會由考慮轉為拒絕；截至截稿，拒絕聲明由Guardian引述，較早Reuters確認提案但未報拒絕，最新拒絕未獨立取得公司原文。",
+          "watch": "12月24日英國時間17:00要約期限是否延長或會有新建議。",
+          "sources": [
+            {
+              "name": "The Guardian（14:55 GMT更新）",
+              "url": "https://www.theguardian.com/business/live/2026/dec/21/stock-markets-us-clampdown-chip-exports-china-nvidia-latest-news-updates",
+              "publishedAt": "2026-12-21T14:55:00Z"
+            },
+            {
+              "name": "Reuters（較早報道第四次建議）",
+              "url": "https://www.reuters.com/legal/transactional/altria-japan-tobacco-submit-fourth-sweetened-bid-uks-imperial-brands-2026-12-21/",
+              "publishedAt": "2026-12-21T07:09:58Z"
+            },
+            {
+              "name": "Altria及JT的RNS公告（較早提案）",
+              "url": "https://markets.ft.markitdigital.com/data/announce/detail?dockey=1323-6428531-6557IKT532L3LUO3SIVM074KTV",
+              "publishedAt": "2026-12-21T07:00:00Z"
+            }
+          ]
+        },
+        {
+          "id": "china-harbin-pork-food-safety-2026",
+          "category": "香港及中國",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "黑龍江省提級調查哈爾濱病豬肉案，15名疑犯獲批准逮捕",
+          "summary": "據官方通報及媒體報道，省級聯合調查組接手，60人被採取刑事強制措施，另通報15名疑犯獲批准逮捕；人員數不應相加。涉事產品流向及案件細節仍待查清，未經審判不代表定罪。",
+          "background": "此前中央四部門已約談哈爾濱負責人，要求徹查食品安全問題。",
+          "analysis": "調查升級可加強跨地區溯源及監管問責，並影響相關屠宰、批發和零售鏈信任。最重要的是可核實的產品流向、召回及檢驗結果，而非把個別案件推及全部供應商。",
+          "development": "補錄20日下午及晚間省級接手和刑事程序進展。",
+          "watch": "追溯與召回範圍、檢驗結果、司法程序及監管改革。",
+          "sources": [
+            {
+              "name": "聯合早報",
+              "url": "https://www.zaobao.com.sg/news/china/story20261220-10181741",
+              "publishedAt": "2026-12-20T16:55:00+08:00"
+            },
+            {
+              "name": "China Daily／The Star",
+              "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/20/china-approves-arrests-of-15-suspects-in-harbin-sick-pig-meat-probe",
+              "publishedAt": "2026-12-20T22:52:00+08:00"
+            }
+          ]
+        },
+        {
+          "id": "eurostar-supplier-data-breach-2026",
+          "category": "AI、科技及網絡安全",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "Eurostar確認第三方軟件事故，客戶旅程資料可能外洩",
+          "summary": "Eurostar稱17日發生涉及第三方軟件的資料安全事故，客戶姓名、電郵、訂位編號及旅程資料可能受影響；公司表示支付資料、護照和密碼未受影響，並已通知受影響人士。涉及人數未公布。",
+          "background": "歐洲交通及零售業的供應商事故增加，聖誕旅遊旺季亦令假冒行程通知更具迷惑性。",
+          "analysis": "即使卡號未外洩，旅程資料仍可被用於有針對性的假冒退款或付款訊息。公司對影響範圍的聲明仍待調查驗證；供應商資料最小化以及通知機制同等重要。",
+          "development": "補錄20日晚Reuters及21日Guardian更新。",
+          "watch": "受影響人數、監管機構調查、第三方補救和後續客戶通知。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/technology/eurostar-reports-data-security-incident-involving-supplier-app-2026-12-20/",
+              "publishedAt": "2026-12-20T20:40:08Z"
+            },
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/business/2026/dec/21/eurostar-cyber-attack-customer-travel-details-rail-renfe",
+              "publishedAt": "2026-12-21T08:31:35Z"
+            }
+          ]
+        },
+        {
+          "id": "hk-ce-beijing-duty-visit-2026",
+          "category": "香港及中國",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "李家超述職後交代宏福苑善後及樓宇維修改革方向",
+          "summary": "李家超21日晚稱已向習近平匯報宏福苑善後，政府將繼續提供經濟和生活支援、推長遠住宿安排、由獨立委員會審視成因，並推動樓宇維修系統改革、修訂6條法例及打擊圍標。",
+          "background": "18:00晚報已報習近平要求落實香港首個五年規劃。",
+          "analysis": "政策方向涉及災民長期安置、工程採購治理和問責。要衡量效果，需要法例具體草案、執行權責及長遠住宿時間表，而非單憑述職表述；不能據此確定連任安排。",
+          "development": "晚間傳媒會公布匯報的具體善後及改革重點；並非當晚已完成立法。",
+          "watch": "安置方案、獨立委員會進展、修例文本及反圍標實施。",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882368-20261221.htm?spTabChangeable=0",
+              "publishedAt": "2026-12-21T21:07:00+08:00"
+            }
+          ]
+        },
+        {
+          "id": "uk-equifax-fca-consumer-data-2026",
+          "category": "銀行、金融科技及支付",
+          "importance": 4,
+          "status": "一般",
+          "confidence": "官方確認",
+          "title": "英國FCA罰Equifax 78.1萬英鎊，涉不當消費者信用資料查詢",
+          "summary": "FCA於18日公布，Equifax因未充分保護消費者信用資料被罰78.1萬英鎊，涉及一家未受規管海外科技企業未獲適當授權而進行逾6.1萬次查詢，與歷史汽車融資相關。查詢次數不等於獨立受害者人數，亦不代表已發生欺詐。",
+          "background": "汽車融資索償市場的資料搜尋需求，令信用資料存取、授權及第三方治理成為監管焦點。",
+          "analysis": "核心並非只有黑客攻擊，也包括正式渠道被不當使用；金融資料供應商需核驗客戶身份和查詢目的，持續監測異常使用並限制資料存取。",
+          "development": "補錄18日FCA正式處分。",
+          "watch": "相關機構整改、消費者通知、索償行業授權及資料使用監管。",
+          "sources": [
+            {
+              "name": "FCA",
+              "url": "https://www.fca.org.uk/news/press-releases/fca-fines-equifax-failures-protect-consumer-credit-data",
+              "publishedAt": "2026-12-18"
+            },
+            {
+              "name": "FCA Final Notice",
+              "url": "https://www.fca.org.uk/publication/final-notices/equifax-limited-2026.pdf#page=1",
+              "publishedAt": "2026-12-17"
+            }
+          ]
+        },
+        {
+          "id": "singapore-megaspeed-export-control-investigation-2026",
+          "category": "AI、科技及網絡安全",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "新加坡委任調查員審視Megaspeed及另外三家企業",
+          "summary": "新加坡宣布依公司法委任獨立調查員，審視Megaspeed及另外三家公司的業務，範圍包括公司帳目及其他事務。部長表示政府有法律依據採取相關行動。",
+          "background": "此事處於高端AI晶片跨境流通及美國出口管制監督趨嚴的背景。",
+          "analysis": "跨國晶片交易需核實終端用途、客戶及轉售鏈條。公司法調查比單一刑事程序範圍更廣，但調查及法律依據不等同已證明涉案企業違法。",
+          "development": "補錄21日上午官報公布委任及企業名單。",
+          "watch": "調查報告、處分或起訴是否出現、合規核驗要求是否擴大。",
+          "sources": [
+            {
+              "name": "Singapore Government Gazette（21日電子刊登）",
+              "url": "https://www.sgpbusiness.com/get-pdf/eg/ab9e37a8-fce9-11f1-90e9-f8bc1255ffa2#page=1",
+              "publishedAt": "2026-12-21T10:30:00+08:00"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/legal/litigation/singapore-has-legal-basis-action-against-megaspeed-minister-says-2026-12-21/",
+              "publishedAt": "2026-12-21T05:43:46Z"
+            }
+          ]
+        },
+        {
+          "id": "anglo-american-los-bronces-pollution-2026",
+          "category": "商業及企業動態",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "Anglo American智利銅礦因污染暫停運作10日",
+          "summary": "Anglo American於19日確認，按智利環境監管機構SMA決定，Los Bronces銅礦停運10日，因廠房再有排放物進入附近河流。21日英國市場再關注事件。公司尚未量化產量及成本影響。",
+          "background": "公司稱積雪融化令礦場水量異常，近周多次排放，正與當局和供水商合作處理。",
+          "analysis": "銅供應、企業環境責任及居民用水安全均受關注。停產期限不等同保證復工，供應衝擊取決於事故持續、清理及監管安排。",
+          "development": "補錄19日正式聲明及21日市場反應。",
+          "watch": "監管決定、水質檢測、復工條件、產量與成本披露。",
+          "sources": [
+            {
+              "name": "Anglo American",
+              "url": "https://www.angloamerican.com/media/press-releases/2026/19-12-2026",
+              "publishedAt": "2026-12-19"
+            },
+            {
+              "name": "The Guardian（13:54 GMT更新）",
+              "url": "https://www.theguardian.com/business/live/2026/dec/21/stock-markets-us-clampdown-chip-exports-china-nvidia-latest-news-updates",
+              "publishedAt": "2026-12-21T13:54:00Z"
+            }
+          ]
+        },
+        {
+          "id": "hk-primary-school-merger-2026",
+          "category": "香港及中國",
+          "importance": 3,
+          "status": "一般",
+          "confidence": "官方確認",
+          "title": "香港教育局公布小學合併資助及申請安排",
+          "summary": "資助小學可申請與其他資助或直資小學合併；官立只可與官立合併。每宗可獲200萬港元額外津貼及最多300萬港元配對基金；原資助小學學生若繼續在合併後直資校就讀，至畢業毋須繳學費。",
+          "background": "教育局以優化學校規模及教育資源為目標，首階段面向公帑資助小學。",
+          "analysis": "資助有助降低合併初期成本，但個別學校的交通、校舍、師資及學生適應需要實際方案評估，未有具體合併名單。",
+          "development": "公布計劃細節，意向回條及詳細計劃書分別於2027年2月12日及4月30日前提交。",
+          "watch": "學校申請、家長諮詢、校舍安排及中學階段細則。",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882357-20261221.htm?spTabChangeable=0",
+              "publishedAt": "2026-12-21T19:25:00+08:00"
+            }
+          ]
+        },
+        {
+          "id": "uk-retail-demand-2026-12",
+          "category": "全球經濟及金融市場",
+          "importance": 3,
+          "status": "一般",
+          "confidence": "單一來源",
+          "title": "英國CBI零售調查12月轉弱，商戶對1月更審慎",
+          "summary": "Reuters引述CBI分銷業調查，12月零售銷售按年變化的淨差額由11月正9轉為負16；1月預期差額由正1跌至負35。此為受訪商戶回答的差額指標，並非零售額下跌16%。",
+          "background": "11月ONS官方零售量曾錄小幅增長；CBI調查與官方實際銷量的口徑不同。調查由48家零售連鎖商在11月24日至12月11日間作答。",
+          "analysis": "調查顯示節日期間商戶預期逆轉，若持續可影響補貨、促銷及消費軌跡；仍需官方資料確認實際支出、價格和品類差異。",
+          "development": "12月新民調及1月預期。",
+          "watch": "ONS實際零售數據、消費者信心及節後折扣。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/markets/europe/uk-retail-sales-slide-december-following-bumper-month-cbi-says-2026-12-21/",
+              "publishedAt": "2026-12-21T11:06:31Z"
+            }
+          ]
+        },
+        {
+          "id": "us-market-rebound-2026-12-18",
+          "category": "全球經濟及金融市場",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "美股周一早段上揚，國際油價仍受供應風險影響",
+          "summary": "香港電台22:52報道美股早段道指升0.29%、Nasdaq升0.48%、標普500升0.46%；Reuters較早報道14:00 UTC左右布蘭特油價90.72美元、升0.8%，WTI 82.37美元、升1.4%。以上均非收市價。",
+          "background": "上周美股反彈，霍爾木茲及紅海航運不確定性仍影響能源供應預期。",
+          "analysis": "股票回升與油價走高可以並存，不代表市場已消化地緣風險。能源價格若持續升高，可能令成本及通脹預期承壓；節前成交及價格波動需審慎解讀。",
+          "development": "周一歐美交易時段新快照，未報收市。",
+          "watch": "美股正式收市、油價曲線及航運實際運作。",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882377-20261221.htm?spTabChangeable=0",
+              "publishedAt": "2026-12-21T22:52:00+08:00"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/business/energy/oil-prices-rise-supply-worries-stoked-by-middle-east-attacks-2026-12-21/",
+              "publishedAt": "2026-12-21"
+            }
+          ]
+        },
+        {
+          "id": "uk-revolut-credit-cards-2026",
+          "category": "銀行、金融科技及支付",
+          "importance": 3,
+          "status": "一般",
+          "confidence": "官方確認",
+          "title": "Revolut英國推出五款信用卡，分階段邀請客戶",
+          "summary": "Revolut Bank UK於17日宣布為五個方案等級逐步推出信用卡，按現有方案提供不同RevPoints獎賞，境外兌換費豁免受公平使用及條款約束；代表性年利率24.9%浮動，申請須接受資格、負擔能力和信用評估。",
+          "background": "Revolut由日常帳戶及借記卡向信用卡延伸；現階段以應用程式邀請部分現有客戶。",
+          "analysis": "這反映數碼銀行從交易及會員收入向消費信貸拓展。獎賞吸引力要與利息、會籍成本、信用風險及使用條款比較，並非免費借貸，也不是借記卡升級。",
+          "development": "補錄17日正式產品公告。",
+          "watch": "邀請範圍、實際信貸條款、獎賞成本及市場競爭反應。",
+          "sources": [
+            {
+              "name": "Revolut",
+              "url": "https://www.revolut.com/news/revolut_launches_credit_cards_in_the_uk_with_up_to_50_000_revpoints_welcome_bonus/",
+              "publishedAt": "2026-12-17"
+            }
+          ]
+        },
+        {
+          "id": "drc-ebola-2026",
+          "category": "科學、醫療及健康",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "WHO與烏干達副總統會談，強調剛果Ebola跨境監測",
+          "summary": "WHO總幹事21日在Kampala與烏干達副總統Jessica Alupo會談，肯定烏方跨境協議及派遣醫療隊伍、流動實驗室和治療設施，並強調維持邊境監測。WHO指烏干達自8月27日起已正式結束本國Ebola疫情，呼籲撤銷仍存在的不必要旅遊限制。",
+          "background": "剛果東部疫情仍持續，18:00晚報已報WHO疫苗試驗及疫情數據。",
+          "analysis": "跨境偵測、社區信任及快速應對有助阻斷傳播；鄰國疫情結束不代表區域無風險。WHO的旅遊限制呼籲也不等同各國已變更規則。",
+          "development": "新增跨境合作會議與WHO對烏干達限制的正式表態。",
+          "watch": "跨境監測、援助執行、各國旅行規定及剛果疫情趨勢。",
+          "sources": [
+            {
+              "name": "WHO總幹事聲明",
+              "url": "https://www.who.int/tuvalu/news/detail-global/21-12-2026-statement-by-who-director-general--dr-tedros-adhanom-ghebreyesus--after-meeting-ugandan-vice-president-jessica-alupo",
+              "publishedAt": "2026-12-21"
+            }
+          ]
+        }
+      ],
+      "dailyRecap": [
+        "地緣政治：霍爾木茲與沙特港口安全風險未解除；馬來西亞國陣撤回支持，但安華稱多數仍在；菲律賓總統提名新副總統。",
+        "香港及中國：香港強積金首階段全自由行生效，李家超北京述職；私隱修例建議48小時通報，證監會另有立即事故通報規則。11月通脹2.2%，中國LPR連續19個月不變。",
+        "金融與支付：香港與印尼直接IDR/CNH結算及赴印尼QR付款落地；Instarem宣布退出消費者業務，PayNet採臨時支付限額，Kakao Pay與Coinbase研究韓元穩定幣。",
+        "AI及網安：美國參議院通過AI晶片出口管制一攬子法案，仍待後續程序；香港成立量子金融小組；OpenAI新伙伴模式及代理監督、Eurostar供應商事故、新加坡調查均值得追蹤。",
+        "人道及健康：南蘇丹IPC正式發布嚴重饑荒預測；法國協調加沙援助；剛果Ebola仍在持續，WHO加強跨境協作。"
+      ],
+      "tomorrowWatch": [
+        "追蹤霍爾木茲及紅海航運、能源價格和俄烏聖誕停火磋商，區分單方消息與實際協議。",
+        "留意南蘇丹人道准入、加沙援助實際送達及WHO疫情監測。",
+        "關注馬來西亞政府多數與後續內閣安排、香港述職後善後和改革落實。",
+        "觀察香港證監會指引執行、券商客戶資產保護及印尼跨境支付實際營運。",
+        "確認周一美股正式收市及油價，跟進美國AI出口法案後續程序及Imperial Brands 12月24日要約期限。"
+      ],
+      "publishedAt": "2026-12-21T23:12:10+08:00",
+      "note": "23:00為原定香港時間時段，實際截稿及提交時間約23:12:10 HKT。研究窗口自上一成功發布18:08:42 HKT至本次截稿，另補錄未收載的重要公開消息；原文發布時分不詳者僅列日期。美股仍在交易，未報收市價。"
     }
   ]
 }
