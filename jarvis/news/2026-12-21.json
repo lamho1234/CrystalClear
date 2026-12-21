@@ -1,0 +1,376 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-21",
+  "editions": [
+    {
+      "slot": "08:00",
+      "summary": "霍爾木茲海峽商船遇襲起火及沙特賈贊港口遇襲有新通報，責任與通航影響仍待核實；美國參議院通過AI晶片出口管制法案，以色列防長提出加沙解除武裝三個月期限，烏克蘭稱加拿大決策可協助2027年財政融資。香港強積金首階段全自由行今日生效，私隱修例今擬提交立法會討論；補錄日本majica外洩、代理式支付控制及香港兒童重症流感，另追蹤伊朗能源限制、Nasdaq-100調整、Nvidia醫療研究及英超。",
+      "importance": 4,
+      "highlights": [
+        "霍爾木茲海峽再傳商船遇襲起火；沙特主導聯盟亦公布新的港口安全事件，均不代表整條航道已封閉。",
+        "美國參議院已通過AI晶片出口管制一攬子法案，但眾議院及總統簽署程序仍待完成。",
+        "以色列提出加沙解除武裝期限；烏克蘭表示加拿大決策可協助籌集2027年預算資金。",
+        "香港強積金首階段全自由行今日生效；私隱修例建議包括48小時通報及行政罰款，今日擬提交立法會討論。",
+        "日本majica外洩涉及約74.85萬名客戶的查詢紀錄；另補錄Emirates NBD的AI代理支付控制及信用卡passkey。"
+      ],
+      "stories": [
+        {
+          "id": "iran-hormuz-diplomacy",
+          "category": "國際政治及地緣政治",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "單一來源",
+          "title": "霍爾木茲海峽再有商船遇襲起火",
+          "summary": "Reuters引述英國海事貿易行動辦公室（UKMTO）通報，霍爾木茲海峽一艘散貨船遇襲並起火。責任方及完整損害情況尚待核實。",
+          "background": "19日伊朗地方當局曾因惡劣海況宣布臨時停航；18日柏林八國已呼籲保障航運安全。",
+          "analysis": "新安全通報增加船東、承保商及貨主對風險的關注，可能推高保費和航運成本；不能由一宗事件推論整條航道已封閉或石油供應中斷。",
+          "development": "21日晨新增商船事件的公開報道，與此前氣象性停航不同；暫未找到第二個獨立消息來源確認本宗事故。",
+          "watch": "UKMTO後續通報、航道實際流量、船隻損害評估及能源出口情況。",
+          "sources": [
+            {
+              "name": "Reuters（引述UKMTO）",
+              "url": "https://www.reuters.com/world/middle-east/bulk-carrier-struck-by-projectile-strait-hormuz-ukmto-says-2026-12-20/",
+              "publishedAt": "2026-12-20T23:35:22Z"
+            },
+            {
+              "name": "UKMTO（14日較早事件背景）",
+              "url": "https://www.ukmto.org/-/media/ukmto/products/20261214-ukmto_warning_245-26.pdf#page=1"
+            }
+          ]
+        },
+        {
+          "id": "saudi-houthi-energy-risk-2026",
+          "category": "國際政治及地緣政治",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "單一來源",
+          "title": "沙特主導聯盟稱賈贊工業港遇襲",
+          "summary": "Reuters援引沙特主導聯盟，指也門胡塞武裝涉及沙特賈贊工業港遇襲事件。暫未核實胡塞方面回應、損害程度及對港口營運的影響。",
+          "background": "昨晚報道的是吉達能源設施遇襲；本期是另一宗新通報。過去亦有沙特官方公布賈贊地區安全事件。",
+          "analysis": "若工業設施或港口服務受持續干擾，區內物流和能源保險風險可能升高；但尚無證據顯示大規模營運中斷，也不可將單方歸責視為獨立調查結論。",
+          "development": "21日晨的新報道，現有可靠來源為Reuters轉述聯盟聲明。",
+          "watch": "港務及能源公司營運公告、各方回應及獨立核實。",
+          "sources": [
+            {
+              "name": "Reuters（聯盟聲明）",
+              "url": "https://www.reuters.com/world/middle-east/saudi-led-coalition-says-houthis-attack-pier-jazan-city-industrial-port-2026-12-20/",
+              "publishedAt": "2026-12-20T23:01:10Z"
+            },
+            {
+              "name": "Saudi Press Agency（16日背景）",
+              "url": "https://spa.gov.sa/en/N2756501"
+            }
+          ]
+        },
+        {
+          "id": "us-ai-chip-export-tracking-2026",
+          "category": "AI、科技及網絡安全",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "美國參議院通過AI晶片出口管制一攬子法案",
+          "summary": "美國參議院議事紀錄確認通過S.6088出口管制現代化法案。方案涉及先進AI晶片出口監督、流向核驗及與盟友協調晶片製造設備限制。眾議院預計周一審議，尚未成為法律。",
+          "background": "此前商務部長曾提出流向核驗構想；國防授權法案未能推進後，議員另行通過這套跨黨派措施。",
+          "analysis": "支持者認為措施能減少受限制技術轉移及改善執法；出口商、雲端服務商和設備商或面對合規、供貨及盟友協調成本。最終條文、實施細則和豁免仍未確定。",
+          "development": "由行政部門政策構想，進展至參議院正式通過；補錄議事結果及凌晨報道。",
+          "watch": "眾議院表決、最終兩院文本、總統簽署及後續商務部規則。",
+          "sources": [
+            {
+              "name": "美國參議院議事紀錄（12月19至20日）",
+              "url": "https://www.dailypress.senate.gov/saturday-december-19-2026/"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/legal/government/us-senate-passes-export-control-legislation-amid-nvidia-concerns-2026-12-20/",
+              "publishedAt": "2026-12-20T19:55:36Z"
+            },
+            {
+              "name": "AP",
+              "url": "https://apnews.com/article/154d0d0aa1d72b540fdd49ca5e1e7cac",
+              "publishedAt": "2026-12-20T19:46:38Z"
+            }
+          ]
+        },
+        {
+          "id": "gaza-aid-access-eisenkot-2026",
+          "category": "國際政治及地緣政治",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "以色列防長提出加沙解除武裝三個月期限",
+          "summary": "以色列國防部長Avigdor Lieberman向美國支持的和平委員會（Board of Peace）表示，要求哈馬斯於三個月內解除武裝，否則以方將自行行動。委員會領導人則強調應讓非軍事化和治理安排有實際推進的機會。",
+          "background": "新政府此前承諾與美方停火方案合作，救援機構則仍關注援助通行受限。",
+          "analysis": "期限反映以方希望把安全條件轉化為具體進程；但若各方對程序和保障欠缺共識，停火和救援通行仍可能受影響。這是以方提出的要求，不等於各方已共同接受。",
+          "development": "AP及香港電台報道防長最新表態。",
+          "watch": "哈馬斯及委員會回應、以美領袖預定會面、停火監察及援助進入情況。",
+          "sources": [
+            {
+              "name": "AP（20日報道，含後續更新）",
+              "url": "https://apnews.com/article/0efe534fcfd665b91bb13676cf8f85ee",
+              "publishedAt": "2026-12-20T09:05:02Z"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882258-20261221.htm?spTabChangeable=0",
+              "publishedAt": "2026-12-21T04:39:00+08:00"
+            }
+          ]
+        },
+        {
+          "id": "ukraine-eu-security",
+          "category": "美國及歐洲",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "單一來源",
+          "title": "烏克蘭稱加拿大決策有助籌集約31.5億美元2027年預算資金",
+          "summary": "烏克蘭總統澤連斯基稱，加拿大一項決策可讓烏方取得約31.5億美元2027年預算支援；他亦稱預期本周收到歐盟98億歐元一批資金。尚未獨立核實加拿大具體承擔、融資機制或款項到帳。",
+          "background": "加拿大10月曾承諾向歐盟烏克蘭支援貸款提供5億歐元；烏方仍面對2027年財政缺口。",
+          "analysis": "多邊融資可改善公共財政現金流及減輕預算缺口，但效果視乎實際撥款時間、條件、資金性質及支出需要。不能把宣布的融資能力直接當作加拿大已支付的現金援助。",
+          "development": "21日凌晨新增烏方關於加拿大及預期歐盟撥款的公開表述。",
+          "watch": "加拿大官方文件、歐盟實際付款及烏方財政部確認。",
+          "sources": [
+            {
+              "name": "Reuters（引述烏克蘭總統）",
+              "url": "https://www.reuters.com/world/americas/ukraine-secures-315-billion-from-canada-2027-budget-zelenskiy-says-2026-12-20/",
+              "publishedAt": "2026-12-20T19:14:43Z"
+            }
+          ]
+        },
+        {
+          "id": "hk-pdpo-reform-2026",
+          "category": "香港及中國",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "香港私隱修例今擬上立法會：48小時外洩通報及最高行政罰款",
+          "summary": "政府建議強制資料使用者在察覺個人資料外洩事故後48小時內向私隱專員通報，並引入行政罰款：最高800萬港元；如全年營業額逾8,000萬港元，最高可達營業額10%。另建議加強直接規管資料處理者及制定資料保留時限政策。相關建議今日擬交立法會政制事務委員會討論。",
+          "background": "香港近期多宗資料外洩事故引發監管討論；現有通報制度、法定要求和行業監管責任需分開理解。",
+          "analysis": "強制通報能改善事故可見性及促使機構提早建立應變程序；中小企、外判服務商和持有大量個資的企業將面對額外流程與技術成本。觸發門檻、罰款計算及過渡安排仍須看最終草案。",
+          "development": "補錄16日政府文件所載具體建議，並提示21日預定的諮詢；尚未確認會議結果或修例生效。",
+          "watch": "立法會討論結果、法案文本、適用範圍及實施時間。",
+          "sources": [
+            {
+              "name": "香港政府（15日立法會發言）",
+              "url": "https://www.info.gov.hk/gia/general/202612/15/P2026121500321.htm"
+            },
+            {
+              "name": "香港電台（16日政府文件報道）",
+              "url": "https://gbcode.rthk.hk/TuniS/news.rthk.hk/rthk/ch/component/k2/1881748-20261216.htm",
+              "publishedAt": "2026-12-16T14:28:00+08:00"
+            },
+            {
+              "name": "工業貿易署SUCCESS（預定21日諮詢）",
+              "url": "https://www.success.tid.gov.hk/success_enews/enews/enews558/enews_eng_web.html"
+            }
+          ]
+        },
+        {
+          "id": "hk-mpf-fee-portability-2026",
+          "category": "香港及中國",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "強積金首階段全自由行今日正式生效",
+          "summary": "按已公布的生效安排，2025年5月1日或之後開始新工作的僱員，今日起可按年將現職僱主強制供款的累算權益轉往自行選擇的強積金計劃；計劃條款可容許較頻密轉移。較早開始現職的僱員須等待下一階段。",
+          "background": "昨日已報道首階段生效日期及積金局減費建議；本期僅記錄制度進入實施日。",
+          "analysis": "轉移選擇增加有助鼓勵基金費用及服務競爭，但不代表所有僱員即時適用或基金費用自動下調。成員需比較費用、投資風險及轉移時間。",
+          "development": "由預定生效進入正式生效日；尚未驗證首日服務處理情況。",
+          "watch": "積金易平台運作、轉移量及下一階段時間表。",
+          "sources": [
+            {
+              "name": "香港政府（10月16日生效公告）",
+              "url": "https://www.info.gov.hk/gia/general/202610/16/P2026101500569p.htm",
+              "publishedAt": "2026-10-16T11:00:00+08:00"
+            },
+            {
+              "name": "積金局（全自由行指南）",
+              "url": "https://www.mpfa.org.hk/mpf-system/mpf-full-portability/introduction-to-mpf-full-portability"
+            }
+          ]
+        },
+        {
+          "id": "japan-majica-payment-data-breach-2026",
+          "category": "銀行、金融科技及支付",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "日本電子貨幣majica資料外洩，約74.85萬名客戶查詢紀錄受影響",
+          "summary": "PPIH集團及金融服務子公司公布，majica相關系統被未授權存取，涉及748,515名客戶的查詢紀錄；其中包括547項信用卡號碼、582項銀行帳戶號碼及1,212項Visa預付卡號碼，數字可重疊。企業稱截至18日15:00日本時間未接獲確認的衍生損害報告，其後情況尚待更新。",
+          "background": "受影響資料包括客服查詢、活動系統和商業聯絡資料；信用卡號碼一項不含安全碼及有效期。",
+          "analysis": "支付安全不只限於交易系統；客服管理、資料保留及非核心系統若保存金融識別資料，同樣可能成為風險來源。外洩資料亦可能加大具針對性的冒認及社交工程風險，實際損失仍待確認。",
+          "development": "補錄18日企業披露及20日媒體報道。",
+          "watch": "公司通知範圍、調查結果、監管回應和金融機構後續防詐處理。",
+          "sources": [
+            {
+              "name": "PPIH及金融服務子公司（12月18日公告）",
+              "url": "https://ppih.co.jp/pdf/20261218_release.pdf#page=1"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882221-20261220.htm?spTabChangeable=0",
+              "publishedAt": "2026-12-20T15:46:00+08:00"
+            },
+            {
+              "name": "TBS News DIG",
+              "url": "https://newsdig.tbs.co.jp/articles/withbloomberg/3170279?display=1",
+              "publishedAt": "2026-12-20T15:25:00+09:00"
+            }
+          ]
+        },
+        {
+          "id": "iran-domestic-energy-rationing-2026",
+          "category": "全球經濟及金融市場",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "伊朗宣布周二暫停多數政府機構辦公以節省能源",
+          "summary": "伊朗政府宣布12月22日多數政府機構暫停辦公，教育改以遙距方式進行，部分必要服務及銀行除外。",
+          "background": "伊朗冬季能源供應承壓，近期地緣政治風險亦升高。",
+          "analysis": "有關安排可降低短期公共用能，但反映能源供應穩定性及經濟活動面對壓力；未有充分證據可量化對全球原油供應的直接影響。",
+          "development": "21日晨報道最新節能安排。",
+          "watch": "措施是否延長、供電供氣及工業營運狀況。",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882256-20261221.htm?spTabChangeable=0",
+              "publishedAt": "2026-12-21T03:36:00+08:00"
+            },
+            {
+              "name": "AP（20日中東報道）",
+              "url": "https://apnews.com/article/0efe534fcfd665b91bb13676cf8f85ee",
+              "publishedAt": "2026-12-20T09:05:02Z"
+            }
+          ]
+        },
+        {
+          "id": "nasdaq-100-reconstitution-dec-2026",
+          "category": "全球經濟及金融市場",
+          "importance": 3,
+          "status": "一般",
+          "confidence": "官方確認",
+          "title": "Nasdaq-100年度成分股調整將於今日美股開市前生效",
+          "summary": "Nasdaq公布納入Anthropic（ANT）、General Motors、Hilton、Kimberly-Clark及Medline，同時剔除Alnylam、CoreWeave、DexCom、Microchip Technology及Old Dominion Freight Line；調整於今日美股開市前生效。",
+          "background": "Nasdaq-100由多種追蹤產品採用；Anthropic按快速納入條款加入。",
+          "analysis": "指數基金可能調整權重和持股，形成短期被動交易需求；進出指數本身不等於公司基本面改善或惡化。",
+          "development": "21日將進入預定生效時點；早市截稿時美股尚未開市。",
+          "watch": "開市後成交量、追蹤基金調整及本周美國PCE數據。",
+          "sources": [
+            {
+              "name": "Nasdaq（年度調整正式公告）",
+              "url": "https://www.nasdaq.com/press-release/nasdaq-announces-annual-reconstitution-nasdaq-100-indexr-2026-12-12",
+              "publishedAt": "2026-12-11T20:00:00-05:00"
+            },
+            {
+              "name": "香港電台（本周市場展望）",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882260-20261221.htm?spTabChangeable=0",
+              "publishedAt": "2026-12-21T06:11:00+08:00"
+            }
+          ]
+        },
+        {
+          "id": "emirates-nbd-agentic-card-controls-2026",
+          "category": "銀行、金融科技及支付",
+          "importance": 3,
+          "status": "一般",
+          "confidence": "官方確認",
+          "title": "Emirates NBD推出AI代理購物管理及信用卡支付passkey",
+          "summary": "Emirates NBD公布在ENBD X應用程式提供Agentic Control Centre，持卡人可管理已連接的購物代理、設定每月及每宗交易限額並查看交易；同時為Visa和Mastercard信用卡提供payment passkey。",
+          "background": "代理式購物正由推薦商品延伸至代客付款，銀行需處理授權與客戶控制。",
+          "analysis": "身分驗證與代理授權是兩個不同層次；限額、暫停及撤銷可降低部分風險，但仍須處理錯誤交易、退款、爭議及跨境商戶受理。信用卡passkey公告不等同所有借記卡已支援。",
+          "development": "補錄14日銀行公告及公開產品文件；並非本日新啟用。",
+          "watch": "支援卡種、實際受理範圍、撤銷授權及爭議處理實務。",
+          "sources": [
+            {
+              "name": "Emirates NBD（12月14日公告）",
+              "url": "https://www.emiratesnbd.com/en/media-center/emirates-nbd-becomes-first-bank-in-the-region-to-launch-agentic-commerce-capabilities"
+            },
+            {
+              "name": "Emirates NBD（產品說明）",
+              "url": "https://www.emiratesnbd.com/en/cards/payment-passkey"
+            },
+            {
+              "name": "Emirates News Agency",
+              "url": "https://www.wam.ae/en/article/c3qxja4-emirates-nbd-first-bank-region-launch-agentic",
+              "publishedAt": "2026-12-14T12:21:44+04:00"
+            }
+          ]
+        },
+        {
+          "id": "nvidia-sheba-health-research-2026",
+          "category": "商業及企業動態",
+          "importance": 3,
+          "status": "一般",
+          "confidence": "多方來源確認",
+          "title": "Nvidia與以色列Sheba醫療中心合作籌建AI健康研究中心",
+          "summary": "Sheba宣布與Nvidia等合作籌建研究中心，擬開發健康與精神健康風險預測模型，長期研究目標約10,000名居民。研究仍處於籌建階段。",
+          "background": "醫療AI研發結合長期健康觀察、臨床知識與計算資源。",
+          "analysis": "有機會加速預防醫學研究，但模型是否具有臨床效用須經驗證；資料同意、用途限制、樣本代表性及私隱治理亦是關鍵。Nvidia具體投入金額未披露。",
+          "development": "20日宣布計劃，Reuters於21日凌晨報道。",
+          "watch": "招募、研究倫理安排、實際投資及模型臨床驗證。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/nvidia-help-develop-research-centre-with-israels-sheba-medical-center-2026-12-20/",
+              "publishedAt": "2026-12-20T18:33:59Z"
+            },
+            {
+              "name": "Globes（12月20日）",
+              "url": "https://en.globes.co.il/en/article-nvidia-teams-with-sheba-on-sderot-ai-health-project-1001568203"
+            },
+            {
+              "name": "Calcalist CTech（12月20日）",
+              "url": "https://www.calcalistech.com/ctechnews/article/3uev3yg8z"
+            }
+          ]
+        },
+        {
+          "id": "hk-influenza-winter-2026",
+          "category": "科學、醫療及健康",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "香港再錄兒童重症甲型流感，流感活躍程度回升",
+          "summary": "衞生防護中心20日公布一名六歲女童感染甲型流感並併發腦病變，當時情況危殆。本季累計31宗兒童重症流感；整體流感活躍程度最近回升並高於基線。",
+          "background": "本季自6月底持續近六個月，中心表示或與明年初的流感季節重疊。",
+          "analysis": "長時間病毒流行及節日聚會或增加醫療服務需求；不能由單一病例推算所有兒童風險。中心呼籲合資格人士及早接種季節性流感疫苗、注意個人衞生。",
+          "development": "補錄20日18:55的正式通報及最新監測趨勢。",
+          "watch": "衞生防護中心的每周監測、兒童重症及醫療服務需求。",
+          "sources": [
+            {
+              "name": "香港衞生防護中心",
+              "url": "https://www.info.gov.hk/gia/general/202612/20/P2026122000529.htm",
+              "publishedAt": "2026-12-20T18:55:00+08:00"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882232-20261220.htm?spTabChangeable=0",
+              "publishedAt": "2026-12-20T19:15:00+08:00"
+            }
+          ]
+        },
+        {
+          "id": "epl-arsenal-man-utd-dec-2026",
+          "category": "體育",
+          "importance": 3,
+          "status": "一般",
+          "confidence": "單一來源",
+          "title": "英超：阿仙奴3比2擊敗曼聯，聖誕前領先六分",
+          "summary": "Reuters報道阿仙奴主場3比2擊敗曼聯，16戰37分，領先曼城6分；曼聯16戰11分，排名榜尾，為90年來首次在聖誕期間處於聯賽榜尾。",
+          "background": "聖誕賽程前的榜首競爭及曼聯護級壓力均受關注。",
+          "analysis": "阿仙奴擴大領先優勢，但本季賽程尚長；曼聯能否改善積分走勢將取決於後續賽事。",
+          "development": "香港時間21日凌晨的賽果。",
+          "watch": "節日期間密集賽程、榜首及護級差距。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/sports/soccer/leaders-arsenal-hang-win-over-man-utd-leave-visitors-bottom-2026-12-20/",
+              "publishedAt": "2026-12-20T18:39:32Z"
+            }
+          ]
+        }
+      ],
+      "publishedAt": "2026-12-21T08:13:30+08:00",
+      "note": "08:00版延後截稿及提交：2026-12-21 08:13:30 HKT。研究窗口自2026-12-20 23:12:43 HKT上一成功發布版起，另補錄此前未涵蓋的重要公告。消息仍待獨立核實者已標示單一來源；今日預定事項不當作已完成結果。"
+    }
+  ]
+}
