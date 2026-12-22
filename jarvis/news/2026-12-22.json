@@ -1,0 +1,496 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-22",
+  "editions": [
+    {
+      "slot": "08:00",
+      "summary": "美國眾院331比0通過AI晶片出口管制法案，聯合國安理會推薦暫任秘書長；Commerzbank四名高層同意離任，馬來西亞內閣改組。科威特、烏克蘭及加沙局勢有新通報；美股收高、十年期美債息一度逾5%。Anthropic發布Claude 5.6，Stripe旗下Bridge宣布獲OCC最終信託銀行授權，SpaceX星艦試飛達成部分目標。補錄Klarna買家保障監管、RBI跨境穩定幣試點、Fiserv後量子安全及港大收生評估。",
+      "importance": 4,
+      "highlights": [
+        "美國AI晶片出口管制法案兩院通過，待總統簽署。",
+        "聯合國安理會一致推薦臨時秘書長，永久人選仍未解決。",
+        "Commerzbank管理層交接加速；Stripe旗下Bridge獲最終信託銀行授權。",
+        "美股三大指數收高，十年美債孳息一度逾5%。",
+        "Anthropic正式推Claude 5.6；科威特與俄烏安全風險持續。"
+      ],
+      "stories": [
+        {
+          "id": "us-ai-chip-export-tracking-2026",
+          "category": "美國及歐洲",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "美國眾院331比0通過AI晶片出口管制法案，待總統簽署",
+          "summary": "眾議院通過參議院已通過的AI晶片出口管制措施，包括強化先進晶片位置核驗及出口執法。兩院通過不等於已生效。",
+          "background": "昨日已追蹤參議院通過相關法案；高效能運算晶片的轉運與最終使用者是出口管制難點。",
+          "analysis": "支持者希望堵塞轉運漏洞並協調盟友；晶片商及雲端服務商可能需承擔更高合規、部署和驗證成本。具體技術標準、境外執法與豁免範圍仍取決於後續行政措施，不能據此斷定對華所有出口停止。",
+          "development": "新增眾議院一致通過，立法程序推進至總統簽署階段。",
+          "watch": "總統簽署、商務部執行細則、盟友配合及企業披露。",
+          "sources": [
+            {
+              "name": "AP",
+              "url": "https://apnews.com/article/c9e2cf6aa5d50855eb8328f43faa74f7",
+              "publishedAt": "2026-12-21T21:35:04Z"
+            },
+            {
+              "name": "The Verge",
+              "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+              "publishedAt": "2026-12-21T23:05:26Z"
+            }
+          ]
+        },
+        {
+          "id": "un-secretary-general-caretaker-2027",
+          "category": "國際政治及地緣政治",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "聯合國安理會一致推薦Catherine Pollard出任暫任秘書長",
+          "summary": "安理會推薦Pollard於2027年1月1日至2月28日暫時接任，仍需聯大確認；若獲批准，她將成為首位出任該職的女性，即使屬過渡安排。",
+          "background": "現任秘書長António Guterres任期於12月底屆滿，永久繼任人選仍未達成共識。 安理會臨時安排排除Pollard成為下一任正式秘書長候選人。",
+          "analysis": "短期安排有助維持聯合國行政運作，而非解決大國之間的永久繼任人選分歧。暫任者的政治授權和長期政策推動空間可能有限。",
+          "development": "安理會就臨時方案取得一致。",
+          "watch": "聯大表決結果、永久人選磋商及過渡期權責。",
+          "sources": [
+            {
+              "name": "AP",
+              "url": "https://apnews.com/article/fbb80c64c40c1ef6858bf903caf2fe25",
+              "publishedAt": "2026-12-21T21:09:30Z"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/china/un-security-council-recommends-insider-caretaker-leader-after-deadlock-2026-12-21/",
+              "publishedAt": "2026-12-21"
+            }
+          ]
+        },
+        {
+          "id": "commerzbank-unicredit-integration-2026",
+          "category": "銀行、金融科技及支付",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "UniCredit推進整合，Commerzbank行政總裁及三名管理層同意離任",
+          "summary": "Commerzbank行政總裁Bettina Orlopp與另外三名高層同意待繼任安排就緒後離任；UniCredit撤回原擬於2月提出的不信任動議要求。",
+          "background": "意大利UniCredit對德國Commerzbank的控制及整合計劃此前引發治理和跨境銀行整合爭議。",
+          "analysis": "UniCredit可藉管理層交接降低管治摩擦，但企業文化、員工、監管及客戶系統整合仍具成本。管理層更替並不等於法律實體、支付系統或存款及卡產品已完成合併。",
+          "development": "雙方就管理層交接達成安排。",
+          "watch": "繼任管理團隊、整合計劃、監管審批及客戶服務安排。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/business/finance/commerzbank-ceo-three-board-members-agree-step-down-unicredit-takes-control-2026-12-21/",
+              "publishedAt": "2026-12-21"
+            },
+            {
+              "name": "The Wall Street Journal",
+              "url": "https://www.wsj.com/business/commerzbank-ceo-board-members-to-step-down-after-unicredit-push-for-no-confidence-vote-3dc0a68f",
+              "publishedAt": "2026-12-21T22:14:00Z"
+            },
+            {
+              "name": "Commerzbank（背景）",
+              "url": "https://www.commerzbank.de/group/what-drives-us/commerzbank-as-a-company/2026-unicredit-position-faq.html"
+            }
+          ]
+        },
+        {
+          "id": "malaysia-bn-unity-government-2026",
+          "category": "國際政治及地緣政治",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "馬來西亞內閣改組：國民陣線仍有部長留任，首相轉掌內政",
+          "summary": "國家元首批准扎希德離任，Khaled Nordin接任副首相，其他國陣部長留任。安華卸任財長並轉掌內政，Johan Mahmood Merican獲安排出任財長。",
+          "background": "國陣主席已宣布撤回對安華政府支持，安華稱政府仍有國會多數。",
+          "analysis": "新安排顯示部分國陣人士留在政府，有助緩和短期執政危機，但並不意味聯盟內部矛盾完全解決。財政政策、人事穩定性與預算執行仍需觀察。",
+          "development": "補錄改組方案及今晨港台報道；宣誓預定22日。",
+          "watch": "宣誓、國會議員實際支持及財政政策延續性。",
+          "sources": [
+            {
+              "name": "Bernama",
+              "url": "https://www.bernama.com/en/general/news.php?id=2650559",
+              "publishedAt": "2026-12-21T18:35:00+08:00"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882383-20261222.htm?spTabChangeable=0",
+              "publishedAt": "2026-12-22T00:49:00+08:00"
+            }
+          ]
+        },
+        {
+          "id": "iran-gulf-regional-conflict-2026",
+          "category": "國際政治及地緣政治",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "單一來源",
+          "title": "科威特通報安全威脅，伊朗聲稱負責；伊拉克另啟調查",
+          "summary": "科威特軍方確認正應對安全威脅；伊朗方面聲稱針對美方相關軍事目標，但科威特未確認責任及損失。伊拉克政府亦就另一起安全事件下令調查。",
+          "background": "伊朗與美以衝突已對海灣安全、能源及商業活動造成外溢風險。",
+          "analysis": "海灣國家面臨安全、商業運作及外交平衡壓力；目前不能把各方聲稱視為已核證的戰果，亦不能據此認定能源出口或通航已中斷。兩宗事件責任有待調查。",
+          "development": "新通報顯示地區安全風險尚未消退；目前報道來自Reuters援引各國聲明。",
+          "watch": "科威特官方更新、伊拉克調查、航運與能源業實際營運情況。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/middle-east/kuwaits-army-says-it-is-responding-hostile-drone-missile-threats-2026-12-21/",
+              "publishedAt": "2026-12-21T22:06:26Z"
+            },
+            {
+              "name": "Reuters（伊拉克）",
+              "url": "https://www.reuters.com/world/iraq-opens-probe-after-four-charred-bodies-found-burned-vehicle-2026-12-21/",
+              "publishedAt": "2026-12-21"
+            }
+          ]
+        },
+        {
+          "id": "ukraine-holiday-ceasefire-2026",
+          "category": "國際政治及地緣政治",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "烏克蘭電力再受破壞，聖誕停火延長仍未獲俄方確認",
+          "summary": "烏克蘭多地電力供應受影響，總統澤連斯基要求增加電力進口；克里姆林宮發言人稱不知道烏方提出延長節日停火的要求。",
+          "background": "俄烏此前有節日期間的有限停火安排，未等同全面持久停火。",
+          "analysis": "冬季電力風險波及民生及工商業，增加跨境能源支援需求。停火是否延長取決於雙方具體承諾和執行，不能由單方提議推斷已達成協議。",
+          "development": "新增電力中斷及俄方回應。",
+          "watch": "電網恢復、進口電力安排、停火條款和實際進展。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/russian-strikes-cause-power-cuts-across-ukraine-2026-12-21/",
+              "publishedAt": "2026-12-21T20:08:04Z"
+            },
+            {
+              "name": "Anadolu",
+              "url": "https://www.aa.com.tr/en/russia-ukraine-war/russia-says-unaware-of-ukrainian-request-to-extend-holiday-ceasefires/4166074",
+              "publishedAt": "2026-12-21"
+            }
+          ]
+        },
+        {
+          "id": "gaza-aid-access-eisenkot-2026",
+          "category": "國際政治及地緣政治",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "加沙治理磋商繼續，埃及促不受阻礙的人道援助",
+          "summary": "Board of Peace表示與以色列總理會面後，外交途徑解除武裝有機會推進，但時間有限；以軍撤出與重建仍被置於可核實解除武裝的條件下。埃及總統促確保援助不受阻礙並推動政治解決。",
+          "background": "此前已追蹤援助通道、解除武裝期限及外交磋商。",
+          "analysis": "以色列側重安全保障，埃及強調援助和政治出路。若安全、治理及援助問題無法協調，重建融資與平民生活改善或持續延誤；目前未公布具體新執行期限。",
+          "development": "新增Board of Peace會面後立場及埃及呼籲，未見已完成解除武裝的證據。",
+          "watch": "22日美方會談、援助實際進入情況及各方承諾。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/middle-east/board-peace-says-gaza-demilitarisation-has-chance-succeed-after-eisenkot-meeting-2026-12-21/",
+              "publishedAt": "2026-12-21"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882386-20261222.htm?spTabChangeable=0",
+              "publishedAt": "2026-12-22T01:31:00+08:00"
+            },
+            {
+              "name": "AP",
+              "url": "https://apnews.com/article/israel-eisenkot-trump-meeting-florida-gaza-iran-17e3e9f318774927f2a19b21ecb55fc3",
+              "publishedAt": "2026-12-21"
+            }
+          ]
+        },
+        {
+          "id": "north-korea-nuclear-policy-2026",
+          "category": "國際政治及地緣政治",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "單一來源",
+          "title": "朝鮮稱採取新措施強化核力量",
+          "summary": "朝鮮官方媒體引述金正恩表示，年底會議已採納加強核力量的新措施；措施細節和實際能力變化未有獨立核實。",
+          "background": "朝鮮核政策一直影響朝鮮半島及周邊國家的安全部署與外交。",
+          "analysis": "聲明反映平壤維持核威懾的政策方向，但不代表能力已在短期內出現可驗證提升。區內安全回應與談判空間值得觀察。",
+          "development": "新增年底會議的政策表述。",
+          "watch": "後續正式政策文件、韓美日回應及外交訊號。",
+          "sources": [
+            {
+              "name": "Reuters（引述朝中社）",
+              "url": "https://www.reuters.com/world/asia-pacific/north-korea-adopts-new-measures-bolster-nuclear-forces-kim-says-2026-12-21/",
+              "publishedAt": "2026-12-21T22:30:16Z"
+            }
+          ]
+        },
+        {
+          "id": "lebanon-beirut-port-blast-inquiry-2026",
+          "category": "國際政治及地緣政治",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "貝魯特港爆炸刑事調查向前推進，多名前高官面對司法程序",
+          "summary": "黎巴嫩調查法官Bitar據報向包括前總理Hassan Diab在內的前高官發出新司法命令，調查聚焦失職責任；相關起訴文件未全面公開，部分人士否認責任。",
+          "background": "2020年貝魯特港爆炸後，司法調查長期受政治及程序爭議阻礙。",
+          "analysis": "司法進展對受影響家庭、公共機構問責及法治公信力具意義；不能把訴訟程序當作定罪，執行及審判仍可能面對法律挑戰。",
+          "development": "21日新聞更新及22日香港電台報道，補錄司法程序的新進展。",
+          "watch": "正式司法文件、被告回應和法院審理安排。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/middle-east/lebanese-judge-issues-new-arrest-warrants-over-2020-port-blast-including-former-2026-12-21/",
+              "publishedAt": "2026-12-21"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882388-20261222.htm?spTabChangeable=0",
+              "publishedAt": "2026-12-22T01:37:00+08:00"
+            }
+          ]
+        },
+        {
+          "id": "us-market-rebound-2026-12-18",
+          "category": "全球經濟及金融市場",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "美股三大指數收高，但十年期美債孳息升越5厘",
+          "summary": "標普500收7,349.16（+0.66%），道指49,799.83（+0.45%），Nasdaq綜合25,017.28（+0.52%）。十年期美債孳息盤中高見5.032%；布蘭特2月期油收每桶90.61美元，WTI 1月期油81.94美元。",
+          "background": "昨晚報告涵蓋美股盤中及油市風險；本次補上收市數據。",
+          "analysis": "科技股回升與高息並存，反映企業增長預期與融資成本之間的拉鋸。能源價格及高長息將影響通脹預期和估值，但不能單憑一日走勢斷言市場方向。",
+          "development": "美股正式收市、債息及期油結算。",
+          "watch": "美國下一批通脹數據、國債息率、能源供應及成交量。",
+          "sources": [
+            {
+              "name": "AP",
+              "url": "https://apnews.com/article/716b4025c51d5d07e58a6dbe9dd2dd18",
+              "publishedAt": "2026-12-21T21:18:54Z"
+            },
+            {
+              "name": "香港電台（股市）",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882394-20261222.htm?spTabChangeable=0",
+              "publishedAt": "2026-12-22T05:53:00+08:00"
+            },
+            {
+              "name": "香港電台（債息）",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882404-20261222.htm?spTabChangeable=0",
+              "publishedAt": "2026-12-22T07:02:00+08:00"
+            },
+            {
+              "name": "香港電台（期油）",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882401-20261222.htm?spTabChangeable=0",
+              "publishedAt": "2026-12-22T06:31:00+08:00"
+            }
+          ]
+        },
+        {
+          "id": "anthropic-ai-research-safeguards-2026",
+          "category": "AI、科技及網絡安全",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "Anthropic推出Claude Opus 5.6及Sonnet 5.6，更新高風險任務限制",
+          "summary": "Anthropic正式推出兩款5.6模型，Sonnet成為免費用戶預設模型，公布價格維持不變，並更新模型行為規範及高風險任務限制。",
+          "background": "此前已追蹤Anthropic預告對部分AI研發及其他敏感任務收緊保障措施。",
+          "analysis": "對企業而言，能力提升與較嚴格行為限制同時出現，可能影響agent工作流、權限及確認步驟。模型拒絕策略不能取代員工授權、監察、審計和情境測試；安全效果仍須持續驗證。",
+          "development": "正式發布及公布新版模型規範，並非只有預告。",
+          "watch": "實際基準測試、API遷移、企業工作流和限制的實際效果。",
+          "sources": [
+            {
+              "name": "Anthropic",
+              "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+              "publishedAt": "2026-12-21"
+            },
+            {
+              "name": "Anthropic",
+              "url": "https://www.anthropic.com/news/updating-claudes-constitution",
+              "publishedAt": "2026-12-21"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/technology/anthropic-launches-claude-56-models-with-tighter-safeguards-2026-12-21/",
+              "publishedAt": "2026-12-21T19:39:03Z"
+            }
+          ]
+        },
+        {
+          "id": "bridge-occ-national-trust-bank-2026",
+          "category": "銀行、金融科技及支付",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "Stripe旗下Bridge宣布獲OCC最終許可成立全國性信託銀行",
+          "summary": "Stripe宣布Bridge National Trust Bank獲美國OCC最終授權，將提供美元穩定幣發行、託管錢包及合資格法幣轉換服務，並稱未來數周移轉新舊穩定幣發行業務。",
+          "background": "Bridge先前已獲有條件批准。信託銀行牌照的業務範圍與一般吸收存款的商業銀行不同。",
+          "analysis": "支付平台把部分穩定幣基礎設施納入聯邦監管實體，可能降低部分合作機構的監管不確定性，亦加強與傳統銀行的競爭。但牌照不代表所有產品獲批、具有存款保障或已可全球使用。",
+          "development": "由有條件批准進至公司宣布最終授權，服務遷移尚未全部完成。",
+          "watch": "OCC公開文件、實際遷移、合作銀行及各地牌照適用範圍。",
+          "sources": [
+            {
+              "name": "Stripe",
+              "url": "https://stripe.com/newsroom/news/bridge-national-trust-bank-receives-final-occ-approval",
+              "publishedAt": "2026-12-21"
+            },
+            {
+              "name": "PYMNTS",
+              "url": "https://www.pymnts.com/news/banking/2026/stripe-owned-bridge-gets-occ-clearance-launch-bank/",
+              "publishedAt": "2026-12-21"
+            }
+          ]
+        },
+        {
+          "id": "ftc-klarna-buyer-protection-2026",
+          "category": "銀行、金融科技及支付",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "補錄：美國FTC就Klarna買家保障提出1,600萬美元和解命令",
+          "summary": "FTC於15日公布擬議命令，指Klarna買家保障宣傳可能誤導消費者，包括一次性虛擬Visa卡購買某些不受保障的產品；擬議和解金額1,600萬美元，仍須法院程序。",
+          "background": "Klarna提供先買後付及卡式購物服務，其自有買家保障和付款卡的爭議處理機制不能混為一談。",
+          "analysis": "監管重點在宣傳承諾、例外條款和退款實際履行是否一致。對銀行、卡組織及金融科技公司而言，清楚披露責任及申訴路徑可減低消費者損害；指控不等同法院已裁定違法。",
+          "development": "補抓15日尚未列入近期報告的具公共價值監管消息，非本晨新裁決。",
+          "watch": "法院批准狀態、退款與披露要求的落實。",
+          "sources": [
+            {
+              "name": "FTC",
+              "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-secures-16-million-order-against-buy-now-pay-later-fintech-klarna-falsely-promising-buyer",
+              "publishedAt": "2026-12-15"
+            }
+          ]
+        },
+        {
+          "id": "spacex-starship-flight16-2026",
+          "category": "科學、醫療及健康",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "SpaceX Starship第16次試飛達成部分目標",
+          "summary": "Starship進入軌道並搭載24枚Starlink衛星，第一級助推器成功回收；衛星部署及第二級飛船回收結果截至截稿尚待進一步確認。",
+          "background": "Starship測試旨在逐步驗證可重用大型航天運輸系統。",
+          "analysis": "入軌與第一級回收是技術里程碑，但完整可重用性、可靠度和成本優勢仍需更多測試及監管許可，不能把一次試飛視為成熟商業服務。",
+          "development": "新增試飛結果及尚未完成的回收目標。",
+          "watch": "衛星部署、第二級回收結果、監管審查與下一次測試。",
+          "sources": [
+            {
+              "name": "AP",
+              "url": "https://apnews.com/article/74ddebe477905fd61b3e78effe7e0a41",
+              "publishedAt": "2026-12-21T21:14:31Z"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/business/media-telecom/spacex-launches-16th-starship-aiming-first-tower-catch-entire-vehicle-2026-12-21/",
+              "publishedAt": "2026-12-21"
+            }
+          ]
+        },
+        {
+          "id": "us-ftc-roblox-child-safety-2026",
+          "category": "商業及企業動態",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "單一來源",
+          "title": "Reuters：FTC對Roblox兒童安全宣傳提出訴訟",
+          "summary": "Reuters引述美國FTC官員稱，FTC就Roblox涉嫌誤導家長有關兒童安全的宣傳提起訴訟，賓夕法尼亞州及猶他州參與。原始起訴文件截至截稿尚未核實。",
+          "background": "Roblox是大型網上遊戲平台，已推行年齡核實等安全措施並對部分批評提出反駁。",
+          "analysis": "監管重點涉及平台實際安全機制與對家長的承諾是否一致。措施效果、平台責任及可能補救方案須待法庭文件和公司回應；指控並未獲法院證實。",
+          "development": "新增FTC官員宣布訴訟的新聞。",
+          "watch": "正式起訴文件、平台回應、可能的合規或和解要求。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/legal/litigation/ftc-suing-roblox-misleading-parents-child-safety-2026-12-21/",
+              "publishedAt": "2026-12-21T21:13:36Z"
+            }
+          ]
+        },
+        {
+          "id": "hk-hku-mainland-international-admissions-2026",
+          "category": "香港及中國",
+          "importance": 3,
+          "status": "一般",
+          "confidence": "官方確認",
+          "title": "港大增設部分內地國際考試渠道申請人網上評估，延後至26–27日",
+          "summary": "港大回覆指申請人數超過相關課程學額，部分申請人需接受學術及語言評估，原定19或20日改至26或27日。",
+          "background": "部分申請人批評首輪申請截止後才通知額外考核。",
+          "analysis": "校方希望區分成績接近的申請人，但臨時變動可能增加考生準備及公平性疑慮。評估權重與正式收生整體結果仍未知。",
+          "development": "補錄港大21日晚直接回應及延期安排。",
+          "watch": "透明度、實際考核安排及申請人回應。",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882373-20261221.htm?spTabChangeable=0",
+              "publishedAt": "2026-12-21T22:24:00+08:00"
+            },
+            {
+              "name": "SCMP",
+              "url": "https://www.scmp.com/news/hong-kong/education/article/3378832/mainland-applicants-cry-foul-over-hkus-last-minute-online-admission-test?pgtype=podcast",
+              "publishedAt": "2026-12-21"
+            }
+          ]
+        },
+        {
+          "id": "rbi-cross-border-stablecoin-pilot-2026",
+          "category": "銀行、金融科技及支付",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "Raiffeisen Bank International測試穩定幣跨境結算，收款端保持法幣",
+          "summary": "RBI與Infobip試行以美元計價、由USDC作中間結算，收款端使用加元及波蘭茲羅提的跨境支付方案，客戶毋須持有穩定幣。",
+          "background": "跨境支付業界嘗試把區塊鏈結算接入現有銀行及本地付款渠道。",
+          "analysis": "若試點可行，可能改善部分走廊的結算時間與預先備付資金使用；實際總成本仍包括外匯、法幣出入金、合規及對帳。試驗並非全球正式商用。",
+          "development": "18日官宣、21日Finextra報道，補錄試點的具體支付結構。",
+          "watch": "正式商用時間、走廊數量、費用、合規及結算最終性。",
+          "sources": [
+            {
+              "name": "Raiffeisen Bank International",
+              "url": "https://www.rbinternational.com/en/raiffeisen/media-hub/press-releases/2026/stablecoin-pilot.html",
+              "publishedAt": "2026-12-18T12:00:00+01:00"
+            },
+            {
+              "name": "Finextra",
+              "url": "https://www.finextra.com/newsarticle/48920/raiffeisen-bank-international-pilots-cross-border-stablecoin-payments",
+              "publishedAt": "2026-12-21"
+            }
+          ]
+        },
+        {
+          "id": "fiserv-post-quantum-security-2026",
+          "category": "銀行、金融科技及支付",
+          "importance": 3,
+          "status": "一般",
+          "confidence": "官方確認",
+          "title": "補錄：Fiserv成立後量子密碼安全服務，涵蓋銀行及卡發行",
+          "summary": "Fiserv公布針對銀行、信用合作社及相關支付業務的後量子安全服務，包括準備度評估、風險排序及測試。",
+          "background": "支付系統長期依賴加密技術，銀行須規劃跨供應商的密碼演進。",
+          "analysis": "服務可協助金融機構盤點加密資產及制定遷移次序。不代表量子電腦已可破解現有系統，亦不代表所有支付機構已完成後量子遷移。",
+          "development": "18日公告補錄。",
+          "watch": "實際產品範圍、卡組織標準、供應商相容性及銀行遷移時間表。",
+          "sources": [
+            {
+              "name": "Fiserv",
+              "url": "https://fiserv.gcs-web.com/news-releases/news-release-details/fiserv-takes-quantum-cyber-threat-new-security-practice",
+              "publishedAt": "2026-12-18"
+            }
+          ]
+        },
+        {
+          "id": "usps-cybersecurity-incident-2026",
+          "category": "AI、科技及網絡安全",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "單一來源",
+          "title": "美國郵政確認正處理網絡安全事故，系統仍運作",
+          "summary": "Reuters引述USPS發言人稱正調查及圍堵網絡安全事故，目前系統仍運作。外界聲稱取得資料的說法未核實。",
+          "background": "郵政系統處理大量地址、物流及其他敏感資料，事故範圍的確認需技術調查。",
+          "analysis": "服務暫未見全面中斷，不代表不存在資料外洩或局部影響。需以USPS進一步通知為準，避免傳播未證實的資料失竊聲稱。",
+          "development": "新增USPS回應。",
+          "watch": "事故範圍、受影響人士通知及服務是否維持。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/us/us-postal-service-tackles-cyber-incident-wake-hacking-group-claims-2026-12-21/",
+              "publishedAt": "2026-12-21T23:40:19Z"
+            }
+          ]
+        }
+      ],
+      "publishedAt": "2026-12-22T08:05:19+08:00",
+      "note": "資料截稿：2026-12-22 08:04:59 HKT。研究窗口：2026-12-21 23:12:10 HKT 至實際截稿；補錄此前未涵蓋的重要資料，並標明日期。08:00期延後發布。來源時間以原文或搜尋結果可核實資料為準，僅有日期者不推算時間。"
+    }
+  ]
+}

@@ -2,6 +2,17 @@
   "schemaVersion": 1,
   "days": [
     {
+      "date": "2026-12-22",
+      "editions": [
+        {
+          "slot": "08:00",
+          "publishedAt": "2026-12-22T08:05:19+08:00",
+          "summary": "美國眾院331比0通過AI晶片出口管制法案，聯合國安理會推薦暫任秘書長；Commerzbank四名高層同意離任，馬來西亞內閣改組。科威特、烏克蘭及加沙局勢有新通報；美股收高、十年期美債息一度逾5%。Anthropic發布Claude 5.6，Stripe旗下Bridge宣布獲OCC最終信託銀行授權，SpaceX星艦試飛達成部分目標。補錄Klarna買家保障監管、RBI跨境穩定幣試點、Fiserv後量子安全及港大收生評估。",
+          "importance": 4
+        }
+      ]
+    },
+    {
       "date": "2026-12-21",
       "editions": [
         {
