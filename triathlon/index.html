@@ -124,6 +124,12 @@ weeks[3].daily=weeks[3].daily||{};
 weeks[3].daily["2026-12-21"]={"date":"2026-12-21","summary":"室內單車 14.27km，30:19；平均功率157W、NP174W、IF0.89、步頻90rpm。完成原定時數，但強度高於 recovery 目標。","analysis":"以確認的FTP設定195W計，平均功率81%、NP89%；COROS分類Tempo，VI1.11。只有整課分段，不能確認各階段功率或心率漂移。全週記錄時間100%為單車，30:19/215分鐘約14.1%，不等於課表完成率。","advice":"週二原定75分鐘耐力車，若恢復良好才做，主課110–135W、RPE2–3；建議先以110–120W穩定踩踏，疲勞則縮短45–60分鐘或休息。週三維持輕鬆，不補課、不加速。正式計劃不變。"};
 // DAILY_W3_20261221_END
 
+// DAILY_W3_20261222_BEGIN
+weeks[3].actual={"totalMinutes":30,"swimKm":0,"bikeKm":14.27,"runKm":0,"sessions":1,"completion":"14.1% weekly recorded time · not adherence","notes":"截至 22 Dec 22:26 HKT：1 次室內單車，精確時間 30:19；截至週二原定105分鐘，記錄時數28.9%；全週核心215分鐘，單車145分鐘。週二及其他運動暫無新增紀錄，不等於確認休息。室內距離為裝置估算。","logs":[["21 Dec","Indoor cycling","14.27 km","30:19",130]]};
+weeks[3].daily=weeks[3].daily||{};
+weeks[3].daily["2026-12-22"]={"date":"2026-12-22","summary":"週二暫無新增 COROS 運動紀錄；累積1次單車、14.27km、30:19。","analysis":"截至週二記錄時數30:19/105分鐘（28.9%），全週14.1%；單車佔記錄時數100%。週一NP174W、IF0.89，反推FTP約195.5W，支持195W設定但非實測。","advice":"週三維持原定40分鐘輕鬆單車，主課105–125W、RPE2–3；時間不足可縮短20–25分鐘或休息，不補週二75分鐘。假期跑步以談話強度為主。正式計劃不變。"};
+// DAILY_W3_20261222_END
+
 const ms=86400000,rt=Date.parse(race.date+'T00:00:00Z'),st=Date.parse(race.start+'T00:00:00Z');
 const esc=s=>String(s??'').replace(/[&<>"']/g,x=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[x]));
 const fmt=new Intl.DateTimeFormat('en-GB',{day:'numeric',month:'short',timeZone:'UTC'});
