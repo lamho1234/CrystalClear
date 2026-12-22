@@ -1406,6 +1406,492 @@
       ],
       "publishedAt": "2026-12-22T18:12:23+08:00",
       "note": "原定香港時間18:00晚報，延後完成查核。實際研究截稿：2026-12-22 18:12:06 HKT；主要窗口由12:14:05 HKT上一期發布起，另補錄此前未收錄的重要公開資訊。來源日期或時間不明時不推測。"
+    },
+    {
+      "slot": "23:00",
+      "publishedAt": "2026-12-22T23:14:28+08:00",
+      "summary": "海灣再有油輪安全通報，布蘭特油價升穿93美元；歐盟宣布向烏克蘭轉撥約98.2億歐元，俄方稱節日停火安排不變；聯合國上調巴勒斯坦人道募款。歐盟及日本回應晶片出口及算力規管，白宮AI工作組主張執行現行法律。黎智英據報住院但病況未獲確認；美股早段晶片股領跌。英國Persia International Bank申請司法管理，澳洲補錄兩宗資料外洩，另追蹤中歐外交、英歐電動車、香港黃金共保池、葡萄牙消費金融併購、意大利薪金戶口規則及劍擊賽程。",
+      "importance": 4,
+      "highlights": [
+        "海灣商船通報增加，布蘭特油價晚間約93美元；部分責任聲稱未經獨立證實。",
+        "歐盟公布近100億歐元對烏轉撥，俄方維持原有節日停火安排。",
+        "美股早段下跌，晶片企業承壓；英國個別受制裁銀行申請司法管理。",
+        "美國AI監管方向與晶片出口立法分開追蹤；澳洲兩宗外洩突顯第三方風險。",
+        "黎智英據報住院，官方未確認個案；不推斷病況。",
+        "聯合國提高巴勒斯坦被佔領土人道募款至46億美元；歐盟與日本就出口及算力規管公布不同政策方向。"
+      ],
+      "stories": [
+        {
+          "id": "iran-hormuz-diplomacy",
+          "category": "國際政治及地緣政治",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "海灣商船安全風險升高，布蘭特油價升穿93美元",
+          "summary": "海灣地區再有多宗油輪安全事件通報。Reuters午後更新引述地區當局及海事通報；也門胡塞武裝聲稱再次針對沙特能源設施，伊朗方面另外聲稱涉及更多油輪事件，兩方部分說法仍未獲獨立核實。Reuters報道香港時間21:29布蘭特原油報每桶93.35美元（升3.02%），WTI約84.30美元（升3.22%）。",
+          "background": "此前霍爾木茲海峽商船安全已成為國際外交及能源供應議題。",
+          "analysis": "即使沒有全面斷航，保險、船運及融資成本亦可能增加。產油國和進口國承受不同壓力；油價同時受庫存及供給預期影響，不宜把升幅全部歸因於任何一宗事件。",
+          "development": "相較昨日兩宗商船事件及今日傍晚報道的區域警告，新增更多海事通報及市場反應。未證實的責任歸屬或損失不作定論。",
+          "watch": "官方航行通告、實際裝運量、戰爭險附加費、產油國供應及外交進展。",
+          "sources": [
+            {
+              "name": "Reuters｜海事報道",
+              "url": "https://www.reuters.com/world/middle-east/ukmto-says-tanker-hit-off-iraq-monday-iraq-says-oil-tanker-struck-by-projectile-2026-12-22/",
+              "publishedAt": "2026-12-22T17:14:00+08:00"
+            },
+            {
+              "name": "Reuters｜原油市場",
+              "url": "https://www.reuters.com/business/energy/oil-holds-steady-middle-east-risks-offset-rising-supply-2026-12-22/"
+            },
+            {
+              "name": "AP｜市場",
+              "url": "https://apnews.com/article/stock-markets-ai-earnings-oil-chips-c6868dc9f41bfd4c81ebe09fdf5faa8b",
+              "publishedAt": "2026-12-22T22:35:00+08:00"
+            },
+            {
+              "name": "MarketWatch",
+              "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-fourth-day-gains-chip-stocks-inflation-data/card/oil-jumps-to-two-week-high-as-middle-east-tanker-attacks-continue-weSSJfSUV3phPGgLPsEF",
+              "publishedAt": "2026-12-22T21:16:00+08:00"
+            }
+          ]
+        },
+        {
+          "id": "ukraine-eu-security",
+          "category": "國際政治及地緣政治",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "歐盟宣布向烏克蘭轉撥約98.2億歐元",
+          "summary": "歐盟22日表示正向烏克蘭轉撥近100億歐元。Reuters引述歐盟委員會，約83.7億歐元用於國防支持、14.5億歐元屬宏觀財政援助。",
+          "background": "歐盟於17日已公布另一筆29億歐元撥款，烏克蘭此前預期年底前獲近100億歐元支援。",
+          "analysis": "本輪轉撥可減輕烏克蘭短期財政及國防資金壓力，但不等於解決整個2027年融資缺口。援助國仍面對預算及政治問責；撥付用途與實際到帳仍須追蹤。",
+          "development": "此前為預期金額，現在歐盟公布正在轉撥；並未獨立確認全部到帳。",
+          "watch": "資金交付、用途披露、烏克蘭2027年預算及其他援助承諾。",
+          "sources": [
+            {
+              "name": "Reuters（引述歐盟委員會）",
+              "url": "https://www.reuters.com/world/eu-transfers-nearly-10-billion-ukraine-2026-12-22/",
+              "publishedAt": "2026-12-22T19:19:26+08:00"
+            },
+            {
+              "name": "歐盟委員會（17日背景）",
+              "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2860"
+            },
+            {
+              "name": "Ukrinform（此前預期）",
+              "url": "https://www.ukrinform.net/rubric-polytics/4197263-zelensky-we-expect-to-receive-nearly-10-billion-in-aid-from-the-european-union.html"
+            }
+          ]
+        },
+        {
+          "id": "ukraine-holiday-ceasefire-2026",
+          "category": "國際政治及地緣政治",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "克里姆林宮指原定節日停火安排未變，延長仍未達共識",
+          "summary": "克里姆林宮22日表示，先前商定的節日暫停敵對行動安排沒有改變；仍無確認雙方同意延長。",
+          "background": "此前烏方提出較長暫停安排，俄方則稱未接獲有關正式要求。",
+          "analysis": "短暫停火可提供人道喘息，但能否落實取決於雙方指令、監察及對適用範圍的理解。這不是全面和平協議，亦不能據此推斷後續談判必然成功。",
+          "development": "新增俄方明確表示原安排不變；未證實有額外停火承諾。",
+          "watch": "雙方正式通告、實際遵守、延長安排及人道通道。",
+          "sources": [
+            {
+              "name": "AP",
+              "url": "https://apnews.com/article/6780ecf6eed37dc81bbe8c2d88cee46b",
+              "publishedAt": "2026-12-22T19:16:00+08:00"
+            },
+            {
+              "name": "Anadolu（21日背景）",
+              "url": "https://www.aa.com.tr/en/russia-ukraine-war/russia-says-unaware-of-ukrainian-request-to-extend-holiday-ceasefires/4166074"
+            }
+          ]
+        },
+        {
+          "id": "gaza-aid-access-eisenkot-2026",
+          "category": "國際政治及地緣政治",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "聯合國上調2027年巴勒斯坦被佔領土人道募款至46億美元",
+          "summary": "聯合國22日提出2027年46億美元援助需求，較2026年的40.6億美元增加逾10%。聯合國表示，今年呼籲目前僅約37%獲資助，加沙仍有逾140萬人住在帳篷，援助通行障礙推高成本。",
+          "background": "以色列與哈馬斯停火後，援助及重建仍面對重大困難。以方此前稱已促進大量物資進入加沙並改善公共服務。",
+          "analysis": "資金缺口及通行障礙是兩項不同問題：增加捐款不必然解決物流限制，放寬通行亦不足以填補財政缺口。聯合國和以色列官方對援助成效評估存在分歧，須追蹤實際物資及服務覆蓋。",
+          "development": "相較傍晚的以美磋商前瞻，新增聯合國公布2027年募款目標及2026年實際資助比例。",
+          "watch": "募款承諾、援助實際通行、以美會談及人道機構回報。",
+          "sources": [
+            {
+              "name": "Reuters（引述聯合國文件及簡報）",
+              "url": "https://www.reuters.com/world/middle-east/un-raises-gaza-appeal-citing-immense-needs-costly-restrictions-2026-12-22/",
+              "publishedAt": "2026-12-22T22:08:32+08:00"
+            }
+          ]
+        },
+        {
+          "id": "hk-jimmy-lai-detention-health-2026",
+          "category": "香港及中國",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "單一來源",
+          "title": "黎智英據報住院，英國政界要求交代健康情況",
+          "summary": "明報引述消息稱在囚壹傳媒創辦人黎智英近日住院；懲教署以私隱為由未確認個案，表示會按需要安排在囚人士接受院外醫療。英國部分議員及團體晚間要求政府跟進。",
+          "background": "黎智英今年2月被判監20年，英國方面此前曾就其健康及待遇表示關注。",
+          "analysis": "不同報道可能依賴相同香港消息，故住院與具體病況不視為官方確認。香港當局強調私隱保障，英國關注領事及人道議題；宜把兩者立場與可核實醫療事實分開。",
+          "development": "補錄日間住院報道及晚間英國政治反應；沒有核實診斷或病況。",
+          "watch": "懲教署、家人或法律代表可公開核實的聲明，以及英國政府回應。",
+          "sources": [
+            {
+              "name": "中央社（引述明報）",
+              "url": "https://www.cna.com.tw/news/acn/202612220032.aspx",
+              "publishedAt": "2026-12-22T09:45:00+08:00"
+            },
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/22/andy-burnham-urged-to-act-jimmy-lai-hong-kong-media-tycoon-hospital",
+              "publishedAt": "2026-12-22T22:11:48+08:00"
+            },
+            {
+              "name": "The Straits Times／AFP（引述明報）",
+              "url": "https://www.straitstimes.com/asia/east-asia/hong-kong-media-tycoon-jimmy-lai-hospitalised-local-media",
+              "publishedAt": "2026-12-22T11:30:00+08:00"
+            }
+          ]
+        },
+        {
+          "id": "us-market-rebound-2026-12-18",
+          "category": "全球經濟及金融市場",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "美股反彈遇阻，晶片股領跌；美債息仍在5%附近",
+          "summary": "AP報道香港時間22:35市場快照，標普500跌約0.6%、道指跌約0.1%、納指跌約1.2%，Nvidia、Broadcom、AMD分別跌約4.5%、3.8%、7.3%。美國十年期國債息約5.01%，早前曾報5.03%左右。這是交易時段快照，不是收市。",
+          "background": "美國國會通過收緊AI晶片出口限制的法案，仍待總統處理；市場亦等待新的通脹數據。",
+          "analysis": "AI晶片企業的亞洲銷售預期、高折現率及假期前流動性均可能放大波動。油價回升亦令通脹風險更值得關注。單日價格變動並不代表需求趨勢已反轉。",
+          "development": "由傍晚亞洲市場下跌進一步發展至美股早段回落。12月消費信心數值截至截稿未取得可靠新公布。",
+          "watch": "美股收市、白宮對晶片法案的決定、23日美國PCE及GDP修訂值。",
+          "sources": [
+            {
+              "name": "AP",
+              "url": "https://apnews.com/article/stock-markets-ai-earnings-oil-chips-c6868dc9f41bfd4c81ebe09fdf5faa8b",
+              "publishedAt": "2026-12-22T22:35:00+08:00"
+            },
+            {
+              "name": "MarketWatch",
+              "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-fourth-day-gains-chip-stocks-inflation-data/card/stocks-see-mixed-start-as-4-day-rebound-runs-out-of-steam-h2FdWYaPqotZEGSPIqk0",
+              "publishedAt": "2026-12-22T22:32:00+08:00"
+            },
+            {
+              "name": "Investopedia",
+              "url": "https://www.investopedia.com/5-things-to-know-stock-market-december-22-2026-12402346",
+              "publishedAt": "2026-12-22T21:25:10+08:00"
+            },
+            {
+              "name": "美國BEA（公布日程）",
+              "url": "https://www.bea.gov/news/schedule?full=1"
+            }
+          ]
+        },
+        {
+          "id": "uk-persia-international-bank-administration-2026",
+          "category": "銀行、金融科技及支付",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "英國Persia International Bank董事會申請司法管理",
+          "summary": "英倫銀行表示，Persia International Bank董事會已向法院提出administration申請，理由涉及英國去年重新實施制裁後的營運困難；英倫銀行及PRA目前傾向不反對申請。這不是法院已頒令。",
+          "background": "該倫敦銀行由兩家伊朗銀行的倫敦分行合併成立；英國2025年重新施加制裁及限制部分業務。",
+          "analysis": "個別銀行退出或重整可牽涉清盤優先次序、代理銀行及跨境資金處理。其成因具制裁背景，不應推廣為英國銀行體系普遍危機；當局立場與法院最終處置須分開。",
+          "development": "新增董事會正式申請及監管機構初步立場。",
+          "watch": "法院決定、管理人公告、存款與債權處置及相關制裁許可。",
+          "sources": [
+            {
+              "name": "Reuters（引述英倫銀行/PRA）",
+              "url": "https://www.reuters.com/business/finance/uks-persia-international-bank-seeks-court-administration-order-boe-says-2026-12-22/",
+              "publishedAt": "2026-12-22T20:23:22+08:00"
+            },
+            {
+              "name": "The Guardian（20:13更新）",
+              "url": "https://www.theguardian.com/business/live/2026/dec/22/uk-economy-living-standards-growth-downgraded-government-borrowing-latest-news-updatesness-live"
+            },
+            {
+              "name": "英國OFSI（制裁背景）",
+              "url": "https://content.govdelivery.com/accounts/UKORGESO/bulletins/42c2857"
+            }
+          ]
+        },
+        {
+          "id": "us-ai-regulatory-framework-2026",
+          "category": "AI、科技及網絡安全",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "白宮AI工作組主張先執行現行法律，國會規管方向仍存分歧",
+          "summary": "Reuters及The Guardian報道白宮AI工作組備忘錄認為現有美國法律已涵蓋不少AI相關風險，應積極執法並研究有需要的規則修訂；部分AI企業則向國會倡議更具體安全測試及監管框架。",
+          "background": "美國國會即將換屆，AI出口、消費者保障、侵權責任及安全規範分屬不同政策議題。",
+          "analysis": "行政部門以現有權限執法能減少立法等待，但跨部門標準與責任歸屬仍可能不一致。新法可提升清晰度，亦可能增加合規門檻或壓抑競爭。備忘錄並非新法律。",
+          "development": "新一輪政策方向討論，與晶片出口法案屬不同監管範疇。",
+          "watch": "正式公開文件、聯邦機構執法安排、新國會提案、AI開發商責任及測試規則。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/legal/litigation/white-house-ai-task-force-says-us-already-has-laws-protect-americans-2026-12-22/",
+              "publishedAt": "2026-12-22T21:59:00+08:00"
+            },
+            {
+              "name": "Reuters｜業界立法建議",
+              "url": "https://www.reuters.com/legal/litigation/ai-giants-seek-shape-us-rules-ahead-democratic-takeover-congress-2026-12-22/",
+              "publishedAt": "2026-12-22T19:04:00+08:00"
+            },
+            {
+              "name": "The Guardian（實時報道）",
+              "url": "https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates",
+              "publishedAt": "2026-12-22T23:01:22+08:00"
+            }
+          ]
+        },
+        {
+          "id": "australia-cyber-incidents-dec-2026",
+          "category": "AI、科技及網絡安全",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "澳洲追加兩宗資料外洩披露：昆士蘭衞生部門及保險商nib",
+          "summary": "昆士蘭衞生部門表示第三方MAPLE牌照及合規平台外洩，涉及28,965名人士及6,841間企業；當局指沒有證據顯示醫療病歷或其本身網絡受侵。nib另公布調查未授權取用會員資料，估計約6萬名保單持有人受影響。",
+          "background": "同日澳洲國家內閣討論多宗網絡事故，但上述個案涉及不同機構及系統。",
+          "analysis": "第三方服務商成為重要風險來源。即使不是病歷或所有支付資料，姓名、聯絡方式、日期等亦可能被利用作欺詐。事件彼此是否相關未知，不能推斷由同一攻擊者引致。",
+          "development": "補錄此前時段遺漏的兩宗具體機構披露及受影響範圍，並非聲稱同一宗新攻擊。",
+          "watch": "通知受影響人士、獨立調查、私隱監管及第三方風控改善。",
+          "sources": [
+            {
+              "name": "The Australian",
+              "url": "https://www.theaustralian.com.au/nation/queenslands-health-department-waited-weeks-to-tell-victims-their-data-had-been-hacked/news-story/55b3feed9b0da4a95aa42db0f2b4cd90",
+              "publishedAt": "2026-12-22T17:31:00+08:00"
+            },
+            {
+              "name": "Brisbane Times",
+              "url": "https://www.brisbanetimes.com.au/national/queensland/queensland-health-confirms-data-hack-personal-information-breached-20261222-p61obv.html",
+              "publishedAt": "2026-12-22T15:20:00+08:00"
+            },
+            {
+              "name": "Reuters｜nib",
+              "url": "https://www.reuters.com/legal/litigation/australian-insurer-nib-probes-unauthorised-access-member-data-2026-12-22/",
+              "publishedAt": "2026-12-22T14:36:00+08:00"
+            }
+          ]
+        },
+        {
+          "id": "us-ai-chip-export-tracking-2026",
+          "category": "AI、科技及網絡安全",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "歐盟表明將捍衛利益，日本擬把海外算力使用納入出口監管",
+          "summary": "歐盟委員會發言人表示，將與美國行政部門及國會交涉MATCH Act，準備採取必要措施保障歐盟利益。日本經濟產業部門官員表示，日本擬明年修訂相關法律，規管境外客戶使用境內先進數據中心算力，普通商業用途非目標。",
+          "background": "美國國會通過收緊AI晶片及相關技術出口的法案，中方已表示反對；美國總統是否簽署仍待確認。",
+          "analysis": "算力服務與實體晶片的規管邊界正在擴大。日本方案可降低敏感用途風險，但服務商需面對客戶用途核查及合規成本。歐盟強調避免域外限制損害經貿關係，未宣布具體反制。",
+          "development": "相較傍晚中國商務部及ASML回應，新增歐盟及日本官方表態。",
+          "watch": "美方簽署、歐盟與美國磋商、日本法律草案、服務規管門檻。",
+          "sources": [
+            {
+              "name": "Reuters｜歐盟委員會",
+              "url": "https://www.reuters.com/world/china/eu-ready-act-response-us-match-act-commission-says-2026-12-22/",
+              "publishedAt": "2026-12-22T19:43:56+08:00"
+            },
+            {
+              "name": "Reuters｜日本經濟產業部門",
+              "url": "https://www.reuters.com/technology/japan-plans-curbs-overseas-access-data-centre-computing-power-2026-12-22/"
+            }
+          ]
+        },
+        {
+          "id": "china-eu-strategic-dialogue-2026",
+          "category": "香港及中國",
+          "importance": 3,
+          "status": "一般",
+          "confidence": "單一來源",
+          "title": "王毅與歐盟外交代表通話，稱中歐應視彼此為夥伴",
+          "summary": "Reuters引述新華社，王毅22日與歐盟外交與安全政策高級代表Kaja Kallas通話，主張歐盟客觀理性看待中國並支持歐盟戰略自主。雙方亦交換烏克蘭及黑海議題意見。",
+          "background": "中歐經貿、產業政策及地緣安全立場存在摩擦。",
+          "analysis": "通話顯示溝通仍在進行，但中方表述不等同歐盟同意。未有共同聲明或具體貿易措施公布。",
+          "development": "新增外交通話；未見雙方宣布新協議。",
+          "watch": "歐盟方面通報、實際經貿談判及政策變動。",
+          "sources": [
+            {
+              "name": "Reuters（引述新華社）",
+              "url": "https://www.reuters.com/world/china/chinas-foreign-minister-urges-eu-view-beijing-partner-not-rival-2026-12-22/",
+              "publishedAt": "2026-12-22T22:11:32+08:00"
+            }
+          ]
+        },
+        {
+          "id": "uk-eu-ev-origin-rules-2026",
+          "category": "美國及歐洲",
+          "importance": 3,
+          "status": "一般",
+          "confidence": "官方確認",
+          "title": "英歐同意延長電動車原產地規則過渡安排",
+          "summary": "英國政府21日公布，英國與歐盟同意延長電動車相關原產地核算過渡措施至2028年底，以避免因部分電池及車輛原產地門檻而適用10%關稅。",
+          "background": "英歐貿易合作協定下，免關稅待遇仍以符合原產地要求為前提。",
+          "analysis": "措施讓車企及電池供應鏈有更長調整時間，可降低符合條件車輛的貿易摩擦；並非所有電動車均免稅，也未解決長遠本地電池產能挑戰。",
+          "development": "補錄21日正式公布的安排。",
+          "watch": "企業原產地證明、2028年底後規則及歐英電池投資。",
+          "sources": [
+            {
+              "name": "英國政府",
+              "url": "https://www.gov.uk/government/news/support-for-vital-auto-industry-as-uk-and-eu-agree-electric-vehicles-will-avoid-tariffs"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/business/retail-consumer/eu-britain-delay-ev-trade-rules-avoid-10-tariffs-2026-12-21/",
+              "publishedAt": "2026-12-21T22:27:00+08:00"
+            },
+            {
+              "name": "歐盟委員會｜正式決定",
+              "url": "https://commission.europa.eu/document/download/ee1eaa3e-f555-4226-ba93-a934bbae30b1_en?filename=Decision-2-2026-application-accounting-segregation-batteries-electrified-vehicles-battery-cells-origin-documents_en.pdf"
+            }
+          ]
+        },
+        {
+          "id": "hk-gold-precious-insurance-pool-2026",
+          "category": "銀行、金融科技及支付",
+          "importance": 3,
+          "status": "一般",
+          "confidence": "多方來源確認",
+          "title": "香港成立黃金及貴重物品共保池，單一地址承保上限10億美元",
+          "summary": "中銀集團保險及AXA XL任聯席首席承保人，聯同其他保險機構簽署共保池框架，計劃2027年1月1日起運作，單一風險地址總承保限額10億美元。",
+          "background": "香港正發展黃金交易中心及倉儲、交割等配套能力。",
+          "analysis": "大型承保能力有助倉儲及物流企業管理集中風險；但保額上限不代表保單已批出或實際承保額，仍取決於安全、估值、條款及再保安排。",
+          "development": "補錄22日午後公布的框架協議。",
+          "watch": "正式運作後的承保容量、費率、參與機構及跨境交割配套。",
+          "sources": [
+            {
+              "name": "經濟通",
+              "url": "https://www.etnet.com.hk/www/tc/news/news-article.php?ad_step=2&category=latest&newsid=20261222502&section=categorized",
+              "publishedAt": "2026-12-22T15:47:00+08:00"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882466-20261222.htm?spTabChangeable=0",
+              "publishedAt": "2026-12-22T16:32:00+08:00"
+            }
+          ]
+        },
+        {
+          "id": "caixabank-bnp-portugal-consumer-finance-2026",
+          "category": "銀行、金融科技及支付",
+          "importance": 3,
+          "status": "一般",
+          "confidence": "官方確認",
+          "title": "CaixaBank擬以6.2億歐元收購BNP Paribas葡萄牙消費金融業務",
+          "summary": "CaixaBank與BNP Paribas披露葡萄牙個人金融業務交易的獨家安排，擬議價格6.2億歐元，預期2027年中完成，仍須完成文件及監管程序。 CaixaBank預計成交後在葡萄牙消費金融市場份額增至約12%，屬公司估計。",
+          "background": "該業務包括Cetelem品牌消費融資。",
+          "analysis": "銀行可藉收購擴大分銷、貸款規模及客戶基礎，但整合、資產品質、資金成本及競爭審查會影響實際回報；目前仍非完成交易。",
+          "development": "補錄21日交易公告。",
+          "watch": "最終協議、監管批准、資本影響、整合及客戶安排。",
+          "sources": [
+            {
+              "name": "西班牙CNMV｜公司公告",
+              "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7B8d9a43b1-2707-449d-bdea-83e6e7313b5b%7D"
+            },
+            {
+              "name": "BNP Paribas｜公告",
+              "url": "https://invest.bnpparibas/document/cession-des-activites-bnp-paribas-au-portugal-protocole-daccord-exclusif-avec-caixabank"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/business/finance/caixabank-buy-bnp-paribas-personal-finance-business-portugal-2026-12-21/",
+              "publishedAt": "2026-12-21T14:39:00+08:00"
+            }
+          ]
+        },
+        {
+          "id": "italy-payroll-joint-account-rule-2026",
+          "category": "銀行、金融科技及支付",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "意大利執政聯盟擬撤回禁止薪金存入聯名戶口措施",
+          "summary": "Reuters報道意大利執政聯盟擬逆轉2027年度預算案中一項措施，原建議僱主將薪金支付至僱員個人戶口而非聯名戶口。預算處理時限令政府可能透過後續立法修訂、暫停或延後規則。",
+          "background": "措施原意在減少伴侶控制另一方收入的經濟虐待風險。",
+          "analysis": "個人戶口可有助維護財務自主，但強制個人戶口可能增加費用及限制家庭財務選擇。銀行及僱主須待最終法律文本再決定薪金收款戶口驗證方式，不能將政治承諾視為規則已撤銷。",
+          "development": "21日意媒報道議案，22日執政聯盟表態擬逆轉。",
+          "watch": "預算案通過後的具體修法、有效日期、戶口驗證及收費。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/business/finance/italy-backtracks-initiative-empower-women-bank-accounts-2026-12-22/",
+              "publishedAt": "2026-12-22T22:34:32+08:00"
+            },
+            {
+              "name": "Sky TG24（21日原議案）",
+              "url": "https://tg24.sky.it/economia/2026/12/21/stipendio-conto-cointestato-manovra-2027"
+            },
+            {
+              "name": "Adnkronos（21日原議案）",
+              "url": "https://www.reggiotv.it/notizie/adnkronos/economia-manovra-2027-stop-stipendio-in-conto-cointestato-come-funziona_6bpUx8Hbk4DcSrenZ9pA6C"
+            }
+          ]
+        },
+        {
+          "id": "global-ma-megadeals-2026",
+          "category": "商業及企業動態",
+          "importance": 3,
+          "status": "分析",
+          "confidence": "單一來源",
+          "title": "全球併購金額約5.1萬億美元，大型交易推動增長",
+          "summary": "Reuters引述LSEG數據，2026年迄今全球併購金額約5.1萬億美元，較去年增約16%，其中大型交易活躍。受訪銀行家預期2027年延續勢頭。",
+          "background": "跨國企業透過併購整合技術、規模及市場份額，交易金額不等於交易宗數。",
+          "analysis": "大型交易帶動顧問及融資收入，但集中於少數交易可能遮掩中小交易疲弱。2027年展望是從業者預測，並非已簽交易；監管與高息仍可能制約成交。",
+          "development": "補錄今日統計及展望。",
+          "watch": "交易完成率、反壟斷審查、融資成本及2027年新公告。",
+          "sources": [
+            {
+              "name": "Reuters／LSEG",
+              "url": "https://www.reuters.com/world/megadeals-drive-global-ma-surge-into-2027-bankers-say-2026-12-22/",
+              "publishedAt": "2026-12-22T13:03:00+08:00"
+            }
+          ]
+        },
+        {
+          "id": "fie-russia-belarus-hosting-2026",
+          "category": "體育",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "國際劍擊聯會調整歐洲賽事主辦安排",
+          "summary": "國際劍擊聯會就多個原定歐洲賽事修改主辦安排；Reuters報道法國失去男子花劍世界盃主辦權，原因涉及主辦方未能保證符合資格的所有選手參賽，包括俄羅斯及白俄羅斯選手。",
+          "background": "國際體育組織對兩國運動員參賽資格的政策與部分主辦國立場有分歧。",
+          "analysis": "聯會重視參賽資格一致性，主辦國可能面對簽證、政策及安全考量。賽程調整影響運動員備戰及主辦城市收入，不能推論其他體育聯會必然採取相同政策。",
+          "development": "新增主辦權調整。",
+          "watch": "替代主辦地、參賽資格細則、各國協會回應及賽程。",
+          "sources": [
+            {
+              "name": "FIE｜21日通知",
+              "url": "https://static.fie.org/uploads/42/213759-lettre%20information%2022-26%20ANG.pdf#page=1"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/sports/france-stripped-mens-foil-world-cup-over-russian-belarusian-participation-2026-12-22/",
+              "publishedAt": "2026-12-22T19:16:00+08:00"
+            }
+          ]
+        }
+      ],
+      "note": "23:00 Night Digest 延後截稿及提交：23:14:28 HKT。研究窗口自18:12:23 HKT上次成功發布至本次截稿，另補錄此前未報的重大或具實質新聞價值發展。美股與油價為文中標示的交易時段快照，非收市；12月美國消費信心新數據尚未取得可驗證公布。",
+      "dailyRecap": [
+        "地緣：海灣風險延續，歐盟公布對烏撥款，節日停火延長未獲確認；以美將磋商加沙及伊朗。 聯合國上調2027年巴勒斯坦人道援助需求。",
+        "宏觀：亞洲科技股走弱，美股早段反彈遇阻；英國第三季GDP下修至季增0.6%，美債息仍約5%。",
+        "AI：美國國會通過AI晶片出口限制，中方警告反制；ASML維持擴產計劃，Anthropic公布Claude 5.6，美國AI工作組探討現有法律執行。 歐盟表示將與美方交涉，日本計劃規管敏感海外算力服務。",
+        "金融支付：Stripe旗下Bridge宣布獲OCC最終信託銀行授權；Mox與Mastercard卡優惠、Airwallex整合、MoonPay穩定幣卡，以及香港金融科技網安基準和轉數快偽冒風險受關注。",
+        "香港及健康：私隱修例、兒童重症流感，以及WHO更新新疆MERS接觸者調查均為今日重要公共資訊。"
+      ],
+      "tomorrowWatch": [
+        "美國BEA預定23日21:30香港時間公布11月個人收入與支出（含PCE）及第三季GDP第三次估算；留意美股收市和12月消費信心正式數據。",
+        "以色列總理Eisenkot及美國總統Trump會晤，關注加沙人道援助、伊朗與區域降溫有否具體安排。",
+        "海灣商船通航、原油供應及油價；烏克蘭節日停火是否遵守，是否延長。",
+        "美國晶片立法有否正式簽署，以及盟友與中國回應。",
+        "英國Persia International Bank法院程序；澳洲資料外洩調查；香港金融網安和私隱規則後續公布。"
+      ]
     }
   ]
 }
