@@ -491,6 +491,443 @@
       ],
       "publishedAt": "2026-12-22T08:05:19+08:00",
       "note": "資料截稿：2026-12-22 08:04:59 HKT。研究窗口：2026-12-21 23:12:10 HKT 至實際截稿；補錄此前未涵蓋的重要資料，並標明日期。08:00期延後發布。來源時間以原文或搜尋結果可核實資料為準，僅有日期者不推算時間。"
+    },
+    {
+      "slot": "12:00",
+      "summary": "澳洲國家內閣協調網攻與供應鏈應對，旭輝披露滙豐清盤呈請；WHO更新新疆MERS接觸者調查，韓國大幅上調2027年增長預測，澳洲央行會議紀錄仍關注通脹，中阿貨幣互換提款及中國證監會AI風控方向受注目。另錄香港私隱修例及公共債券報告、Mox卡優惠、Airwallex會計整合與Amazon AI購物合作。",
+      "importance": 4,
+      "highlights": [
+        "澳洲網攻造成的零售供應壓力持續；政府公布協調措施及初步歸因。",
+        "旭輝披露滙豐清盤呈請，首場聆訊排期2027年3月；並非已頒清盤令。",
+        "WHO更新新疆MERS：367名接觸者已識別，完成跟進者暫無二代病例。",
+        "韓國將2027年GDP增長預測上調至3.9%；澳洲央行紀錄顯示對通脹仍審慎。",
+        "阿根廷央行動用120億元人民幣互換額度；中國證監會官員倡金融AI安全評估。"
+      ],
+      "stories": [
+        {
+          "id": "australia-cyber-incidents-dec-2026",
+          "category": "AI、科技及網絡安全",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "澳洲召開國家內閣會議應對網攻，聖誕供應鏈仍受影響",
+          "summary": "總理 Albanese 表示聯邦及州政府將協調保障供應鏈；Woolworths 門店仍營業、配送逐步改善，但部分貨架短缺，網購服務料難於新年前恢復。澳洲網絡情報部門初步認為多宗事件涉及境外網絡罪犯，未見針對澳洲的統一行動策略。",
+          "background": "20日報告已追蹤澳洲內政部及零售商網絡事故。",
+          "analysis": "目前風險已由資料安全延伸至庫存、物流及消費服務。政府協調或有助維持基本供應，但手動流程成本、替代渠道容量及第三方依賴仍是限制。歸因屬當局初步判斷，不能視為所有事件已破案。",
+          "development": "22日國家內閣會後公布供應及初步歸因情況。",
+          "watch": "恢復網購時間、供應短缺、受影響資料及各事件獨立調查結果。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/asia-pacific/australias-albanese-vows-protect-supply-chains-amid-wave-cyberattacks-2026-12-22/",
+              "publishedAt": "2026-12-22T01:53:01Z"
+            },
+            {
+              "name": "ABC News",
+              "url": "https://www.abc.net.au/news/2026-12-22/national-cabinet-cyber-attacks-artificial-intelligence/107524604",
+              "publishedAt": "2026-12-22"
+            },
+            {
+              "name": "news.com.au",
+              "url": "https://www.news.com.au/finance/business/finance-cybersecurity-live-woolworths-restoring-core-systems-prioritising-christmas-stock/live-coverage/67b7f0101eba3654907e94087ebf85c3",
+              "publishedAt": "2026-12-22"
+            }
+          ]
+        },
+        {
+          "id": "cifi-hsbc-winding-up-petition-2026",
+          "category": "香港及中國",
+          "importance": 4,
+          "status": "突發",
+          "confidence": "官方確認",
+          "title": "旭輝披露滙豐提出清盤呈請，首次聆訊排期2027年3月17日",
+          "summary": "旭輝控股表示從媒體及法院紀錄得悉滙豐銀行已向香港高等法院針對公司提出清盤呈請；截至公告時公司尚未收到呈請副本，認為不會對其營運造成重大影響。",
+          "background": "旭輝在2025年底完成境外債務重組的重要階段，公司現稱仍在進行重組程序。",
+          "analysis": "呈請不等於法院頒令清盤，亦不等於滙豐已錄得某一金額損失。事件反映大型房企重組後仍可能有債權人爭議，需關注債務條款、實際現金流及法律程序；公司對營運影響的判斷不等於獨立核證。",
+          "development": "補錄今早港交所公告及早報後香港電台報道。",
+          "watch": "呈請送達、債權性質、是否和解及2027年3月17日聆訊。",
+          "sources": [
+            {
+              "name": "旭輝控股／香港交易所",
+              "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1222/2026122200009.pdf",
+              "publishedAt": "2026-12-22T06:33:00+08:00"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882412-20261222.htm?spTabChangeable=0",
+              "publishedAt": "2026-12-22T08:41:00+08:00"
+            },
+            {
+              "name": "Kirkland & Ellis（重組背景）",
+              "url": "https://www.kirkland.com/news/press-release/2026/01/kirkland-advises-noteholders-on-cifi-holdings-successful-restructuring",
+              "publishedAt": "2026-01-08"
+            }
+          ]
+        },
+        {
+          "id": "china-xinjiang-mers-2026",
+          "category": "科學、醫療及健康",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "WHO更新新疆MERS調查：367名接觸者已識別，暫未發現二代病例",
+          "summary": "WHO 21日更新指烏魯木齊三宗確診（一人死亡）中，已識別367名接觸者；完成跟進者暫無二代病例。三名患者未報告近期境外或烏魯木齊以外旅行、接觸已知病例或駱駝產品，尚未發現共同流行病學聯繫。",
+          "background": "19日報告已追蹤首批三病例。WHO於2026年1月的全球MERS風險評級為中等。",
+          "analysis": "未見二代病例是有利訊號，但部分調查仍在進行，感染來源未明；不能由此推斷已出現廣泛傳播或疫情完全受控。WHO將按後續調查更新風險評估。",
+          "development": "補錄21日WHO更新及接觸者調查的實質資料。",
+          "watch": "其餘接觸者追蹤、暴露來源、病毒流行病學及WHO風險更新。",
+          "sources": [
+            {
+              "name": "WHO",
+              "url": "https://www.who.int/china/news/detail/21-12-2026-who-update-on-three-cases-of-middle-east-respiratory-syndrome-%28mers%29-reported-in-urumqi",
+              "publishedAt": "2026-12-21"
+            },
+            {
+              "name": "WHO Disease Outbreak News",
+              "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON638",
+              "publishedAt": "2026-12-20"
+            }
+          ]
+        },
+        {
+          "id": "korea-2027-growth-forecast-2026",
+          "category": "全球經濟及金融市場",
+          "importance": 4,
+          "status": "一般",
+          "confidence": "多方來源確認",
+          "title": "韓國將2027年經濟增長預測大幅上調至3.9%",
+          "summary": "韓國財政部將2027年GDP增長預測由2.2%上調至3.9%，2026年由3.0%上調至3.8%；預計2027年通脹2.4%，高於原估2.2%。政府提出就業、信貸與住房措施。",
+          "background": "AI晶片需求推升出口與投資，但內需仍受利率與物價制約。",
+          "analysis": "半導體繁榮可帶動出口、就業及稅收，未必均等惠及中小企業和家庭。預測對全球晶片週期及出口限制敏感，並非已實現的增長。",
+          "development": "22日發布新一輪經濟及政策預測。",
+          "watch": "晶片出口、內需回暖、家庭信貸與央行政策。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/asia-pacific/south-korea-sees-stronger-economic-growth-next-year-aims-target-inequality-2026-12-22/",
+              "publishedAt": "2026-12-22"
+            },
+            {
+              "name": "The Wall Street Journal",
+              "url": "https://www.wsj.com/economy/south-korea-raises-growth-inflation-forecasts-for-2026-2027-e711cf84",
+              "publishedAt": "2026-12-22T02:04:00Z"
+            }
+          ]
+        },
+        {
+          "id": "rba-rate-path-dec-2026",
+          "category": "全球經濟及金融市場",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "澳洲央行會議紀錄：4.85%利率暫維持，通脹風險未解除",
+          "summary": "澳洲央行22日公開12月8日會議紀錄：目前金融條件有限制性，可能足以讓通脹回歸目標，但仍有不確定性；委員同時關注經濟及就業放緩風險。",
+          "background": "12月會議維持現金利率4.85%，此前已多次收緊。",
+          "analysis": "暫停加息並非承諾降息。紀錄亦指出部分商戶在禁止卡附加費生效後重訂價格，對市場服務通脹有所影響；這不代表全部通脹由支付改革造成。",
+          "development": "新增議息紀錄及政策風險權衡。",
+          "watch": "通脹、工資、就業及商戶價格調整數據。",
+          "sources": [
+            {
+              "name": "Reserve Bank of Australia",
+              "url": "https://www.rba.gov.au/monetary-policy/rba-board-minutes/2026/2026-12-08.html",
+              "publishedAt": "2026-12-22"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882426-20261222.htm?spTabChangeable=0",
+              "publishedAt": "2026-12-22T10:01:00+08:00"
+            }
+          ]
+        },
+        {
+          "id": "argentina-china-currency-swap-2026",
+          "category": "全球經濟及金融市場",
+          "importance": 4,
+          "status": "一般",
+          "confidence": "官方確認",
+          "title": "阿根廷央行動用120億元人民幣中阿互換額度",
+          "summary": "阿根廷央行21日確認動用已啟用中阿貨幣互換額度中的120億元人民幣，約17.88億美元等值；資金存入離岸人民幣帳戶，旨在提高翌年1月到期付款的流動性。",
+          "background": "雙方早前啟用了350億元人民幣額度；央行稱使用後仍有約34.28億美元等值可用額度。",
+          "analysis": "互換改善短期外幣資金安排，但不是無須償還的援助，也不代表阿根廷淨外匯資產同幅增加。實際償債仍涉及負債、幣種與換匯安排。",
+          "development": "補錄21日央行正式提款公告。",
+          "watch": "1月付款完成情況、互換使用與到期條款、外匯儲備及其他融資。",
+          "sources": [
+            {
+              "name": "Banco Central de la República Argentina",
+              "url": "https://www.bcra.gob.ar/en/news/the-bcra-strengthens-its-liquidity-by-drawing-on-part-of-the-activated-tranche-of-its-swap-with-the-peoples-bank-of-china/",
+              "publishedAt": "2026-12-21"
+            },
+            {
+              "name": "Financial Times",
+              "url": "https://www.ft.com/content/88969316-94c9-46b3-8f46-048ba145a61b",
+              "publishedAt": "2026-12-21T17:23:49Z"
+            }
+          ]
+        },
+        {
+          "id": "china-csrc-ai-agent-risk-2026",
+          "category": "AI、科技及網絡安全",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "中國證監會官員倡核心金融AI代理上線前安全評估及人類否決權",
+          "summary": "中國證監會科技監管官員劉鐵斌在行業會議表示，應加強AI風險管理、維持人的責任與對模型決策的否決權，核心業務部署或升級AI代理前應進行安全評估，防止違規薦股及虛假資訊。",
+          "background": "金融AI可提升分析與營運效率，亦擴大資料、模型及市場操縱等風險。",
+          "analysis": "明確的人類責任與可審計控制有助減少高風險自動決策，但若要求落實，金融機構可能增加測試、審批與持續監測成本。這是官員公開政策方向，並非新規已制定或生效。",
+          "development": "22日Reuters報道，補充21日內地媒體對會議的報道。",
+          "watch": "證監會正式文件、適用業務範圍、模型安全評估要求與過渡時間。",
+          "sources": [
+            {
+              "name": "上海證券報",
+              "url": "https://www.cnstock.com/commonDetail/845678",
+              "publishedAt": "2026-12-21T21:22:00+08:00"
+            },
+            {
+              "name": "Reuters（引述中國證券報）",
+              "url": "https://www.reuters.com/legal/government/chinas-securities-regulator-vows-step-up-efforts-against-ai-risks-state-media-2026-12-22/",
+              "publishedAt": "2026-12-22T03:48:42Z"
+            }
+          ]
+        },
+        {
+          "id": "us-saudi-defense-sale-dec-2026",
+          "category": "國際政治及地緣政治",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "單一來源",
+          "title": "Reuters：美國批准向沙特出售約120億美元的可能防務交易",
+          "summary": "Reuters引述美國國務院表示，已批准一項估值約120億美元的可能對沙特防務交易，並於18日向國會送交所需通知。",
+          "background": "中東區內局勢緊張，沙特與美國長期存在安全合作。",
+          "analysis": "可能交易反映區域安全壓力及雙邊合作，但國會通知及行政批准不等於簽署最終合約或實際交付；它亦不能證明短期區域衝突將降溫。此次未另取得美方一手公告，保留單一來源標籤。",
+          "development": "22日Reuters公布國務院說法。",
+          "watch": "美國官方文件、國會程序、最終交易條款及區域外交反應。",
+          "sources": [
+            {
+              "name": "Reuters（引述美國國務院）",
+              "url": "https://www.reuters.com/world/middle-east/us-approves-possible-sale-saudi-ballistic-missile-warning-satellite-2026-12-22/",
+              "publishedAt": "2026-12-22T00:27:39Z"
+            }
+          ]
+        },
+        {
+          "id": "fiji-election-referendum-2027",
+          "category": "國際政治及地緣政治",
+          "importance": 3,
+          "status": "一般",
+          "confidence": "官方確認",
+          "title": "斐濟定於2027年2月3日舉行大選及憲法公投",
+          "summary": "總統已發出選舉令，選舉機構確認將首次同時舉辦全國大選及公投；Reuters報道投票日為2027年2月3日。",
+          "background": "兩項投票同日舉行，涉及政府組成及憲制安排。",
+          "analysis": "聯合投票有助集中行政資源，也提高選務教育及計票要求。結果可能影響政局與政策連續性，仍待選民投票。",
+          "development": "選舉機構確認正式進入選務階段。",
+          "watch": "候選人提名、公投內容、選務透明與政黨反應。",
+          "sources": [
+            {
+              "name": "Fijian Elections Office",
+              "url": "https://www.feo.org.fj/feo-ready-to-deliver-the-2027-general-election-and-national-referendum/"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/asia-pacific/fiji-set-vote-new-government-february-3-2026-12-22/",
+              "publishedAt": "2026-12-22T00:56:00Z"
+            }
+          ]
+        },
+        {
+          "id": "hk-pdpo-reform-2026",
+          "category": "香港及中國",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "香港私隱專員解釋48小時通報初衷及行政罰款酌情因素",
+          "summary": "私隱專員鍾麗玲表示，擬議48小時通報是為及早減少資料外洩後的詐騙損失；評估行政罰款時會考慮受影響人數、資料性質、外洩量及機構規模，並指出採取切實可行預防措施而仍遇襲未必構成違例。",
+          "background": "21日已報道政府建議強制通報及最高800萬元或適用機構上財年本地營業額10%的行政罰款。",
+          "analysis": "風險判斷、合規及事故應變能力將影響機構處理方式。被入侵與違反法律不是同一概念；最終通報門檻、抗辯、程序及生效日仍須待立法。本期不把建議當現行法。",
+          "development": "新增私隱專員解釋，以及對已採取合理防護措施情況的澄清。",
+          "watch": "正式法案、重大損害風險門檻、機構與監管方的通報準則。",
+          "sources": [
+            {
+              "name": "香港電台（私隱專員訪問）",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882433-20261222.htm?spTabChangeable=0",
+              "publishedAt": "2026-12-22T10:46:00+08:00"
+            },
+            {
+              "name": "香港政府（修例背景）",
+              "url": "https://www.info.gov.hk/gia/general/202612/15/P2026121500321.htm",
+              "publishedAt": "2026-12-15"
+            }
+          ]
+        },
+        {
+          "id": "hk-infrastructure-green-bond-reports-2026",
+          "category": "香港及中國",
+          "importance": 3,
+          "status": "一般",
+          "confidence": "官方確認",
+          "title": "香港公布基建債券及綠色債券2026年報告",
+          "summary": "政府11:45發布報告：截至2026年3月已發行約2,293億港元等值基建債券；歷來綠債發行額約2,780億港元等值。所得款項已分配或預留予相關基建及綠色項目。",
+          "background": "政府以基建及可持續債券計劃為公共投資籌資。",
+          "analysis": "報告增加資金用途透明度，但發行總額為累計數字，不是今日新集資。項目執行進度、回報及財政可持續性仍須另行評估。",
+          "development": "22日公布兩份報告及最新累計披露。",
+          "watch": "項目實際支出、環境成果、發債計劃及公共財政。",
+          "sources": [
+            {
+              "name": "香港政府新聞公報",
+              "url": "https://www.info.gov.hk/gia/general/202612/22/P2026122200234.htm",
+              "publishedAt": "2026-12-22T11:45:00+08:00"
+            }
+          ]
+        },
+        {
+          "id": "senegal-imf-ecf-2026",
+          "category": "全球經濟及金融市場",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "單一來源",
+          "title": "Reuters：IMF批准塞內加爾20億美元貸款安排",
+          "summary": "Reuters引述IMF表示，其董事會批准為期36個月的約20億美元貸款安排，塞內加爾可即時取得約3.656億美元。",
+          "background": "IMF與塞內加爾9月達成工作人員級協議，涉及解決過往債務失實申報及財政改革。",
+          "analysis": "融資可改善短期流動性及帶動其他開發融資，但不等於債務被豁免或財政已恢復可持續。未找到最新董事會原始新聞稿，具體方案條款仍待核實。",
+          "development": "22日有關董事會批准的新報道。",
+          "watch": "IMF正式公告、後續改革條件、債務處置及實際提款。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/africa/imf-approves-2-billion-loan-arrangement-senegal-2026-12-22/",
+              "publishedAt": "2026-12-22T01:42:56Z"
+            },
+            {
+              "name": "IMF（9月工作人員級協議背景）",
+              "url": "https://www.imf.org/en/news/articles/2026/09/01/pr26282-senegal-imf-reaches-sla-ecf-arrangement",
+              "publishedAt": "2026-09-01"
+            }
+          ]
+        },
+        {
+          "id": "asia-market-chip-risk-2026-12-22",
+          "category": "全球經濟及金融市場",
+          "importance": 3,
+          "status": "分析",
+          "confidence": "單一來源",
+          "title": "亞洲早市：AI出口限制疑慮再起，韓股領跌",
+          "summary": "Reuters 22日09:30香港時間報道早市快照，MSCI亞太區日本以外指數跌0.8%，韓國KOSPI跌2%；美國10年期國債孳息約5.02%。",
+          "background": "本日早報已涵蓋美國晶片出口限制法案及隔夜美股表現。",
+          "analysis": "早市股價反映投資者對AI供應鏈政策與假期流動性的憂慮；不能把全部跌幅歸因於單一法案。這是早段數據，非午市收市價格。",
+          "development": "新增亞洲早市交易反應，未重複法案本身。",
+          "watch": "亞洲收市、法案程序、美國翌日PCE數據及美元利率。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-22/",
+              "publishedAt": "2026-12-22T01:30:36Z"
+            }
+          ]
+        },
+        {
+          "id": "mox-mastercard-card-linked-offers-2026",
+          "category": "銀行、金融科技及支付",
+          "importance": 3,
+          "status": "一般",
+          "confidence": "官方確認",
+          "title": "補錄：Mox與Mastercard整合個人化卡優惠及跨境旅遊獎賞",
+          "summary": "Mox Earn將 Mastercard Offers API 嵌入銀行App，客戶可加入個人化卡優惠及旅遊獎賞、查找及啟用適用優惠，以Mox Card消費後按條款獲回贈；平台宣傳逾500項海外優惠。Mox FAQ顯示借記卡獎賞可存入銀行帳戶。",
+          "background": "這是近期公布的合作及已推出服務，並非22日才開始。",
+          "analysis": "卡優惠與交易渠道整合可改善客戶參與與商戶推廣效率；交易資料用途、客戶同意、回贈成本分配、貨幣及交易資格透明度會影響實際效果。尚無交易量或盈利成果可供驗證。",
+          "development": "21日專業媒體報道，補錄近期未收載的合作。",
+          "watch": "商戶覆蓋、獎賞條款、客戶使用率及增量交易。",
+          "sources": [
+            {
+              "name": "Mox Earn FAQ",
+              "url": "https://mox.com/faqs/faqs-mox-earn/"
+            },
+            {
+              "name": "Mox官方服務頁",
+              "url": "https://mox.com/promotions/mox-earn/"
+            },
+            {
+              "name": "The Paypers",
+              "url": "https://thepaypers.com/payments/news/mox-and-mastercard-launch-mox-earn-card-linked-rewards-service",
+              "publishedAt": "2026-12-21"
+            }
+          ]
+        },
+        {
+          "id": "airwallex-dualentry-erp-integration-2026",
+          "category": "銀行、金融科技及支付",
+          "importance": 3,
+          "status": "一般",
+          "confidence": "官方確認",
+          "title": "補錄：Airwallex與DualEntry連接跨境付款及多幣種會計系統",
+          "summary": "DualEntry宣佈與Airwallex原生雙向整合，可把付款、外匯兌換、費用、存款等財務活動同步到總帳，按幣種映射會計帳戶，並同步部分會計分類。",
+          "background": "跨市場企業在付款完成後仍要處理對帳、外匯及月結。",
+          "analysis": "付款服務與ERP打通可減少人手入帳與錯誤，提升企業付款產品黏性，但資料同步頻率、交易狀態、例外處理及權限仍會影響自動化水平。這不是新跨境支付網絡，也未證實節省成本的程度。",
+          "development": "21日專業媒體報道，補錄近期產品整合。",
+          "watch": "客戶採用、同步準確度、支援地區與對帳例外處理。",
+          "sources": [
+            {
+              "name": "DualEntry官方公告",
+              "url": "https://www.dualentry.com/blog/dualentry-and-airwallex-bring-global-payments-and-accounting-together"
+            },
+            {
+              "name": "The Paypers",
+              "url": "https://thepaypers.com/payments/news/dualentry-launches-native-integration-with-airwallex",
+              "publishedAt": "2026-12-21"
+            }
+          ]
+        },
+        {
+          "id": "tradewindow-origin-cyber-incident-2026",
+          "category": "AI、科技及網絡安全",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "紐西蘭TradeWindow披露貿易文件平台資料外洩",
+          "summary": "TradeWindow向NZX披露其Origin平台事故初步涉及2,443筆用戶紀錄（包括電郵及密碼雜湊值）及約8,200筆證明資料，不包括正式原產地證明PDF、簽名及影像。公司稱未發現金融資料或信用卡資料被存取，平台仍運作，已要求用戶重設密碼及通知相關方面。",
+          "background": "Origin處理跨境貿易所需的原產地證明等文件。",
+          "analysis": "即使付款資料未受影響，身份及貿易文件仍具敏感性，可能帶來欺詐或營運風險。公司判斷及範圍屬初步調查，不宜外推至整個平台或所有客戶。",
+          "development": "補錄22日紐西蘭公告（早報前公布）。",
+          "watch": "調查結論、客戶補救、貿易資料暴露的具體範圍及其他系統安全。",
+          "sources": [
+            {
+              "name": "TradeWindow／NZX",
+              "url": "https://beta.nzx.com/announcements/486006",
+              "publishedAt": "2026-12-22"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/legal/litigation/new-zealands-trade-window-says-cyber-incident-exposed-2443-user-records-2026-12-21/",
+              "publishedAt": "2026-12-21"
+            }
+          ]
+        },
+        {
+          "id": "amazon-instinct-agentic-commerce-2026",
+          "category": "商業及企業動態",
+          "importance": 3,
+          "status": "一般",
+          "confidence": "官方確認",
+          "title": "補錄：Amazon向外部AI代理Instinct開放商品推薦，結帳仍在Amazon",
+          "summary": "Amazon宣佈美國Instinct用戶可透過AI助手探索Amazon商品；不必先連結Amazon帳戶，但下單結帳須轉往Amazon網站或App，登入後由Amazon完成。",
+          "background": "AI購物代理正成為商品發現及電商轉化的新入口。",
+          "analysis": "這是分階段開放而非向第三方提供全自主交易權。Amazon保留結帳、帳戶及購買流程控制；外部助手增加客戶接觸渠道，但商業條款與轉化成效未公開。",
+          "development": "補錄21日官方合作公告。",
+          "watch": "是否擴至其他市場或代理、交易授權、分潤、退款與責任。",
+          "sources": [
+            {
+              "name": "Amazon",
+              "url": "https://www.aboutamazon.com/news/retail/amazon-instinct-alexa-for-shopping",
+              "publishedAt": "2026-12-21"
+            },
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
+              "publishedAt": "2026-12-21T06:52:00-08:00"
+            }
+          ]
+        }
+      ],
+      "note": "12:00期延後截稿；實際截稿 2026-12-22T12:13:48+08:00。研究窗口自上一成功公開版（2026-12-22 08:05:19 HKT）至截稿，另標明較早遺漏的重大或具實質新聞價值的補錄。市場數字為各來源所列時間的快照。",
+      "publishedAt": "2026-12-22T12:14:05+08:00"
     }
   ]
 }
