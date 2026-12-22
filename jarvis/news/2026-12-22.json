@@ -928,6 +928,484 @@
       ],
       "note": "12:00期延後截稿；實際截稿 2026-12-22T12:13:48+08:00。研究窗口自上一成功公開版（2026-12-22 08:05:19 HKT）至截稿，另標明較早遺漏的重大或具實質新聞價值的補錄。市場數字為各來源所列時間的快照。",
       "publishedAt": "2026-12-22T12:14:05+08:00"
+    },
+    {
+      "slot": "18:00",
+      "summary": "美中AI晶片管制爭議升級，ASML維持擴產；伊朗發出報復警告，以美將磋商加沙與伊朗；亞洲科技股收低，英國第三季GDP下修至0.6%；中國人大常委會擬審議AI及金融法律，香港金融科技網絡安全基準及兒童重症流感值得關注。另追蹤轉數快偽冒警示、穩定幣卡及支付監管。",
+      "importance": 4,
+      "highlights": [
+        "中國商務部警告可能反制美國AI晶片限制；ASML維持2027年DUV擴產。",
+        "海灣航運安全及伊朗報復警告增添不確定性；Trump與Eisenkot會面結果待公布。",
+        "英國第三季GDP下修至0.6%；亞洲科技股收低，恒生科技指數跌近3%。",
+        "全國人大月底審議AI及金融立法；香港擬推出金融科技網絡安全基準。",
+        "香港再錄兒童重症流感；金管局警示偽冒HKICL及銀行網站。"
+      ],
+      "stories": [
+        {
+          "id": "us-ai-chip-export-tracking-2026",
+          "category": "AI、科技及網絡安全",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "中國商務部警告反制美國AI晶片限制，ASML維持2027年擴產計劃",
+          "summary": "中國商務部22日批評美國國會通過的AI晶片出口限制，表示如美方繼續推進將採取措施維護權益，暫未公布具體反制。ASML同日表示，維持2027年浸沒式DUV設備產能增加30%的計劃，並研究2028年進一步擴產。",
+          "background": "美國國會已通過包含Chip Security Act、AI Overwatch Act及MATCH Act的措施，涉及晶片出口及盟友管制協調。",
+          "analysis": "美方希望限制先進算力及製造設備流入中國；中方反對以國家安全為由擴大限制。ASML擔心售後服務受限及供應鏈受損，但全球設備需求仍支持擴產。立法、盟友協商與實際許可規則之間仍有時間差，不能將投票當作已全面禁運。",
+          "development": "相較早報國會表決，新增商務部聲明及ASML營運回應。",
+          "watch": "總統簽署、荷蘭及日本政府協商、出口許可細則、中方實際反制措施。",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882461-20261222.htm?spTabChangeable=0",
+              "publishedAt": "2026-12-22T14:55:00+08:00"
+            },
+            {
+              "name": "AP",
+              "url": "https://apnews.com/article/29ab5417399aa13a38c2d23db64baa0e",
+              "publishedAt": "2026-12-22T17:16:59+08:00"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/china/asml-continue-expansion-plans-despite-us-match-act-2026-12-22/",
+              "publishedAt": "2026-12-22T15:21:56+08:00"
+            }
+          ]
+        },
+        {
+          "id": "iran-gulf-regional-conflict-2026",
+          "category": "國際政治及地緣政治",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "伊朗安全官員揚言報復，海灣航運風險未解除",
+          "summary": "Reuters報道伊朗安全官員Mohsen Rezaei公開發出報復警告；英國海事貿易行動辦公室及伊拉克方面另發布商船安全事件資訊。個別事件歸因及相互關聯仍未完全確認。",
+          "background": "此前海灣已有多宗商船安全事件及地區安全通報，能源運輸仍面臨不確定性。",
+          "analysis": "報復言論不等於已採取行動。船東及保險公司可能調整風險評估，增加燃油、保費與運輸成本；地區衝突各方的政治表態與經獨立核實的事件須分開。",
+          "development": "新增官員公開警告及海事通報；未證實新的報復行動。",
+          "watch": "各國官方後續聲明、商船通行與運費、停火談判進展。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/middle-east/irans-security-chief-promises-revenge-hasty-assassinations-2026-12-22/",
+              "publishedAt": "2026-12-22T15:01:38+08:00"
+            },
+            {
+              "name": "Reuters（海事通報）",
+              "url": "https://www.reuters.com/world/middle-east/ukmto-says-tanker-hit-off-iraq-monday-iraq-says-oil-tanker-struck-by-projectile-2026-12-22/",
+              "publishedAt": "2026-12-22"
+            },
+            {
+              "name": "AP",
+              "url": "https://apnews.com/article/f4588a3c3f08d6a562619f0c82bbe310",
+              "publishedAt": "2026-12-22T15:57:55+08:00"
+            }
+          ]
+        },
+        {
+          "id": "gaza-aid-access-eisenkot-2026",
+          "category": "國際政治及地緣政治",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "特朗普與以色列新總理將首次面談，伊朗與加沙為重點",
+          "summary": "AP與Reuters報道，美國總統Trump將與以色列總理Gadi Eisenkot首次面對面會談，討論伊朗、加沙和區域外交。Eisenkot稱伊朗將是首要議題；美方推動加沙治理方案，惟截至截稿尚無會談結果。",
+          "background": "以色列換屆後，新政府承諾推進既有加沙和平方案，但解除武裝、撤軍、人道援助與重建的先後及條件仍有分歧。",
+          "analysis": "華盛頓希望透過新領導層推進外交協議，以方則重視安全保證。加沙平民利益取決於援助是否持續進入及重建能否落實，而非會晤本身。",
+          "development": "補充首次面談的多項議程及以方公開優先事項，未重複早報的Board of Peace磋商結果。",
+          "watch": "兩方會後聲明、援助通行安排、解除武裝核驗機制及區域外交。",
+          "sources": [
+            {
+              "name": "AP",
+              "url": "https://apnews.com/article/661aee895953eaab69243c6b619f54e3",
+              "publishedAt": "2026-12-22T13:02:38+08:00"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/middle-east/trump-israels-eisenkot-meet-first-time-with-iran-gaza-agenda-2026-12-22/",
+              "publishedAt": "2026-12-22T14:03:50+08:00"
+            }
+          ]
+        },
+        {
+          "id": "china-npc-ai-financial-legislation-dec-2026",
+          "category": "香港及中國",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "全國人大常委會月底審議AI、金融及銀行監管法律草案",
+          "summary": "全國人大常委會第二十六次會議擬於12月28日至31日舉行，議程包括人工智能法草案、金融法草案、銀行業監督管理法及中國人民銀行法修訂草案，以及港澳區全國人大代表選舉辦法草案等。",
+          "background": "這是立法議程，不是上述法律已獲通過或生效。",
+          "analysis": "AI與金融立法同時進入重要程序，可能逐漸確立監管責任、科技治理及金融風險處置框架。對業界具體影響取決於條文、適用範圍及實施過渡安排。",
+          "development": "補錄21日公布議程及22日下午香港電台報道；屬早前遺漏的重要立法日程。",
+          "watch": "草案全文、審議結果、是否公開徵詢意見及生效安排。",
+          "sources": [
+            {
+              "name": "新華社",
+              "url": "https://www.xinhuanet.com/politics/20261221/faae36f31b9f4bc19f499dafa0bf7d4f/c.html",
+              "publishedAt": "2026-12-21T16:25:53+08:00"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882462-20261222.htm?spTabChangeable=0",
+              "publishedAt": "2026-12-22T14:57:00+08:00"
+            }
+          ]
+        },
+        {
+          "id": "uk-gdp-q3-2026",
+          "category": "全球經濟及金融市場",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "英國第三季GDP增長下修至0.6%，家庭實質可支配收入停滯",
+          "summary": "ONS公布第三季實質GDP按季增0.6%，較初值0.7%低0.1個百分點，第二季增0.5%。人均實質家庭可支配收入第三季無增長，家庭儲蓄率降至7.9%。",
+          "background": "英國近期能源成本、通脹及利率走勢仍制約家庭支出，英倫銀行上周維持利率。",
+          "analysis": "經濟仍有正增長，但收入停滯及儲蓄下降顯示家庭感受未必跟上GDP。企業投資及科技服務提供支持；消費轉弱與能源通脹同時出現，貨幣政策的取捨更困難。單次數據修訂不等於衰退。",
+          "development": "22日國民帳正式修訂。",
+          "watch": "第四季GDP、通脹與就業、英倫銀行下次利率決定。",
+          "sources": [
+            {
+              "name": "英國ONS",
+              "url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/bulletins/quarterlynationalaccounts/julytoseptember2026",
+              "publishedAt": "2026-12-22T07:00:00Z"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/uk/uk-economic-growth-q3-revised-down-06-official-data-shows-2026-12-22/",
+              "publishedAt": "2026-12-22T15:10:36+08:00"
+            }
+          ]
+        },
+        {
+          "id": "asia-market-chip-risk-2026-12-22",
+          "category": "全球經濟及金融市場",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "亞洲晶片及科技股重挫，恒生科技指數跌近3%",
+          "summary": "恒指收22,230點，升15點；恒生科技指數收3,545點，跌近3%。上證綜指收3,603點，跌0.59%，深證成指跌1.95%，創業板指跌3.4%；韓國及台灣股市亦跌逾2%。",
+          "background": "午報已報道亞洲早市科技板塊走弱。",
+          "analysis": "出口政策不確定性、估值、利率及年末流動性均可能影響科技股。恒指與科指走勢分歧顯示板塊輪動，並非所有市場同步崩跌。跌幅本身不能證明唯一原因。",
+          "development": "加入22日正式收市數據，取代午報盤中快照。",
+          "watch": "美股科技股開市反應、美國通脹數據與出口管制政策細節。",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882470-20261222.htm?spTabChangeable=0",
+              "publishedAt": "2026-12-22T16:40:00+08:00"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882464-20261222.htm?spTabChangeable=0",
+              "publishedAt": "2026-12-22T15:26:00+08:00"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882458-20261222.htm?spTabChangeable=0",
+              "publishedAt": "2026-12-22T14:46:00+08:00"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882456-20261222.htm?spTabChangeable=0",
+              "publishedAt": "2026-12-22T14:27:00+08:00"
+            },
+            {
+              "name": "AP",
+              "url": "https://apnews.com/article/c6868dc9f41bfd4c81ebe09fdf5faa8b"
+            }
+          ]
+        },
+        {
+          "id": "hk-fintech-cybersecurity-baseline-2027",
+          "category": "銀行、金融科技及支付",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "香港金管局及銀行公會擬2027年1月推出金融科技網絡安全基準",
+          "summary": "21日多家媒體引述金管局發言人，金管局與銀行公會計劃在明年1月推出Fintech Cybersecurity Baseline，供銀行評估科技供應商；報道指涵蓋47個核心管控範疇，另有AI代理與智能合約的選用控制措施。金管局亦要求銀行檢視網絡連接點。",
+          "background": "近期香港及海外企業的資料外洩引發監管機構對第三方科技服務韌性的關注。金管局2月金融科技藍圖已提及建立基準。",
+          "analysis": "共同基準可降低供應商審查的重複成本，亦可能提高未達標供應商的合規成本。AI防禦工具仍需監督、權限管理與事件響應；尚不能將媒體披露當成正式生效規則。",
+          "development": "補錄21日傍晚重大監管消息；正式基準文件仍待公布。",
+          "watch": "正式基準、實施日期、適用服務商、審查證據及過渡期。",
+          "sources": [
+            {
+              "name": "南華早報",
+              "url": "https://www.scmp.com/business/banking-finance/article/3378875/hkma-launches-push-bolster-banks-ai-defences-against-cyberattacks",
+              "publishedAt": "2026-12-21T19:24:00+08:00"
+            },
+            {
+              "name": "GMT Eight",
+              "url": "https://gmteight.com/content/detail/466249",
+              "publishedAt": "2026-12-21T16:32:00+08:00"
+            },
+            {
+              "name": "金管局金融科技推廣藍圖",
+              "url": "https://www.hkma.gov.hk/media/eng/doc/key-information/press-release/2026/20260203e3a1.pdf",
+              "publishedAt": "2026-02-03"
+            }
+          ]
+        },
+        {
+          "id": "hk-influenza-winter-2026",
+          "category": "科學、醫療及健康",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "香港再錄3歲女童甲型流感重症，情況危殆",
+          "summary": "衞生防護中心22日確認一名有長期病患、未接種本季流感疫苗的3歲女童感染甲型流感，出現急性壞死性腦病，情況危殆。本季錄得32宗兒童嚴重流感個案，包括5宗死亡；自10月起錄得的12宗嚴重個案均未接種本季流感疫苗。",
+          "background": "香港流感活躍程度回升，21日已另有兒童重症通報。",
+          "analysis": "單宗病例不能判定個別感染者的未來病情，但季節病例數與疫苗接種狀況是公共衞生監測的重要訊號。疫苗並非完全防止感染，仍有減少重症風險的公共衞生作用。",
+          "development": "22日下午新增一宗官方確認的重症個案及累計更新。",
+          "watch": "衞生防護中心後續周報、兒童住院趨勢、學校及社區感染監測。",
+          "sources": [
+            {
+              "name": "香港衞生防護中心",
+              "url": "https://www.info.gov.hk/gia/general/202612/22/P2026122200291.htm",
+              "publishedAt": "2026-12-22T16:45:00+08:00"
+            }
+          ]
+        },
+        {
+          "id": "nigeria-niger-border-refugees-2026",
+          "category": "國際政治及地緣政治",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "尼日利亞因被逐出尼日爾的群體流入關閉部分口岸",
+          "summary": "Reuters引述尼日利亞內政部長稱，總統下令關閉與尼日爾接壤的部分口岸，超過2萬名抵達者已登記。被逐出尼日爾的Mahamid阿拉伯社群正面臨人道危機。",
+          "background": "尼日爾當局要求該社群於12月底前離境，尼日利亞面臨跨境安置與邊境管理壓力。",
+          "analysis": "政府強調邊境安全；人權團體則關注阻止難民及遣返風險。對特定群體的犯罪指控缺乏獨立核實，不宜由此推斷難民本身構成威脅。",
+          "development": "新增部分口岸關閉及政府登記資訊。",
+          "watch": "人道通道、聯合國援助、口岸政策及難民保護措施。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/africa/nigeria-shuts-some-niger-border-crossings-over-refugee-influx-2026-12-22/",
+              "publishedAt": "2026-12-22"
+            },
+            {
+              "name": "AP",
+              "url": "https://apnews.com/article/ff8f023560b1520124050f85604036a1",
+              "publishedAt": "2026-12-21T21:21:00Z"
+            }
+          ]
+        },
+        {
+          "id": "china-gansu-huining-earthquake-2026",
+          "category": "香港及中國",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "甘肅會寧地震後續：中央要求災損評估及重建",
+          "summary": "新華社報道中共中央政治局常委會22日研究甘肅會寧抗震救災，要求評估災害損失、安排安置並推進重建。",
+          "background": "12月14日甘肅會寧發生5.8級地震；重建工作由救援與臨時安置階段逐步轉入較長期安排。",
+          "analysis": "冬季安置、安全住房、基礎設施恢復與資金落地是較長期民生焦點。政策部署不等於重建已完成。",
+          "development": "新增政治局常委會對救災及災後重建的政策部署。",
+          "watch": "地方重建方案、受災居民安置、資金及工程進展。",
+          "sources": [
+            {
+              "name": "新華社",
+              "url": "https://www1.xinhuanet.com/politics/leaders/20261222/d3cb20e0d3bd4c91a34f7a723e5473d8/c.html",
+              "publishedAt": "2026-12-22T13:48:49+08:00"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882465-20261222.htm?spTabChangeable=0",
+              "publishedAt": "2026-12-22T15:27:00+08:00"
+            }
+          ]
+        },
+        {
+          "id": "uk-ai-tax-ippr-2026",
+          "category": "美國及歐洲",
+          "importance": 3,
+          "status": "分析",
+          "confidence": "多方來源確認",
+          "title": "英國IPPR推演AI普及或改變稅基，極端情境下稅收或減1100億英鎊",
+          "summary": "智庫IPPR的情境模型指出：若AI大幅降低工資佔經濟比重，且大量額外利潤在海外徵稅，即使GDP上升，2036/37年度稅收或較基線低約1100億英鎊；較樂觀情境則可能增加稅收。",
+          "background": "英國現有稅制高度依賴勞動收入，AI可能令收入在工資、資本與跨境利潤之間重新分配。",
+          "analysis": "這是條件式推演，不是官方財政預測。勞動市場適應、AI產生的新業務、企業稅及國際稅務合作均可改變結果。",
+          "development": "IPPR發布研究，Reuters同日報道。",
+          "watch": "政策是否改革勞動與資本課稅、OBR後續估算及實際生產力數據。",
+          "sources": [
+            {
+              "name": "IPPR",
+              "url": "https://www.ippr.org/articles/how-to-tax-the-ai-economy"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/uk/britain-public-finances-risk-huge-hit-ai-rollout-think-tank-warns-2026-12-22/",
+              "publishedAt": "2026-12-22T15:25:42+08:00"
+            }
+          ]
+        },
+        {
+          "id": "hkex-advanced-manufacturing-index-2026",
+          "category": "全球經濟及金融市場",
+          "importance": 3,
+          "status": "一般",
+          "confidence": "官方確認",
+          "title": "港交所推出先進製造指數，已授權相關ETF",
+          "summary": "港交所先進製造指數涵蓋40隻具備A股上市及南向港股通資格的香港上市H股，涉及半導體、電子、工業機械及汽車等行業。22日香港電台報道港交所已與富國基金管理公司簽署授權協議，於內地開發及推出相關ETF。",
+          "background": "指數官方資料列明發布日期為12月18日，並按季檢討成分。",
+          "analysis": "新指數有助形成行業投資基準，但主題基金仍可能承受政策、估值及集中度風險。授權不等於ETF已上市或已錄得資金流入。",
+          "development": "新增ETF授權消息並補充18日指數推出。",
+          "watch": "ETF正式上市日、費率、追蹤誤差及實際資金流。",
+          "sources": [
+            {
+              "name": "港交所",
+              "url": "https://www.hkex.com.hk/Services/Market-Data-Services/Index-Services/HKEX-Advanced-Manufacturing-Index?sc_lang=en",
+              "publishedAt": "2026-12-18"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882480-20261222.htm?spTabChangeable=0",
+              "publishedAt": "2026-12-22T17:55:00+08:00"
+            }
+          ]
+        },
+        {
+          "id": "hk-fps-bank-impersonation-fraud-dec-2026",
+          "category": "銀行、金融科技及支付",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "香港金管局警示偽冒香港銀行同業結算及東亞銀行網站",
+          "summary": "金管局22日發布兩則警示，涉及偽冒香港銀行同業結算有限公司（HKICL）網站以轉數快買家保障及退款為名索取資料，以及偽冒東亞銀行網站。HKICL澄清其不直接向零售客戶提供轉數快服務。",
+          "background": "早前HKICL曾出現網站網絡安全事故；本次偽冒警示不證明兩者相關，也不證明轉數快核心系統被入侵。",
+          "analysis": "假借支付品牌及退款流程可增加消費者受騙機會。銀行與支付業者需要清晰說明官方退款及交易爭議渠道；公開警示不代表已確認損失規模。",
+          "development": "新增兩則金管局官方警示。",
+          "watch": "相關機構跟進、詐騙通報及客戶教育。",
+          "sources": [
+            {
+              "name": "香港金管局（HKICL警示）",
+              "url": "https://www.info.gov.hk/gia/general/202612/22/P2026122200409.htm",
+              "publishedAt": "2026-12-22T16:35:00+08:00"
+            },
+            {
+              "name": "香港金管局（東亞銀行警示）",
+              "url": "https://www.info.gov.hk/gia/general/202612/22/P2026122200426.htm",
+              "publishedAt": "2026-12-22T16:35:00+08:00"
+            }
+          ]
+        },
+        {
+          "id": "moonpay-stablecoin-visa-cards-2026",
+          "category": "銀行、金融科技及支付",
+          "importance": 3,
+          "status": "一般",
+          "confidence": "官方確認",
+          "title": "MoonPay推出穩定幣連接Visa卡方案",
+          "summary": "MoonPay於21日公布MoonPay Cards，讓錢包、金融科技、匯款及薪酬平台透過MoonPay及發卡銀行伙伴向用戶提供與穩定幣資金連接的Visa卡；首批合作包括Flutterwave與Nuvion、Mesh Payments及SquareFi。",
+          "background": "MoonPay擔任卡項目管理方，卡由持牌發卡銀行根據Visa許可發行；已驗證客戶仍須符合資格及卡項目驗證要求。",
+          "analysis": "這類產品以傳統卡受理網絡連接數字資產資金來源，降低伙伴整合工作量。商戶不一定收取穩定幣；匯率、轉換、資金保管、交易爭議和合規責任仍依各產品安排。",
+          "development": "補錄21日美國時間公布的新產品。",
+          "watch": "首批市場、客戶資格、發卡銀行、結算幣別、收費及實際上線。",
+          "sources": [
+            {
+              "name": "MoonPay公司新聞稿",
+              "url": "https://www.prnewswire.com/news-releases/moonpay-launches-moonpay-cards-adding-stablecoin-card-programs-to-its-full-payments-stack-302972253.html",
+              "publishedAt": "2026-12-21T09:00:00-05:00"
+            },
+            {
+              "name": "Digital Transactions",
+              "url": "https://www.digitaltransactions.net/moonpay-cards-debut/"
+            }
+          ]
+        },
+        {
+          "id": "brazil-payment-infrastructure-law-2026",
+          "category": "銀行、金融科技及支付",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "巴西支付及金融市場基礎設施法案送交總統審批",
+          "summary": "巴西參議院15日通過PL 2,926/2023，為支付、資金轉移及金融資產相關基礎設施建立法律框架，已送總統審批；The Paypers於21日分析其結算及抵押品規則。",
+          "background": "現有Pix、卡應收帳款及其他金融市場產品依賴結算、登記與中央對手方等基礎設施。",
+          "analysis": "擬議規則包括違約風險管理、結算保障資產及復原計劃，可能提高法律確定性與營運韌性，同時要求機構調整合規與系統。法案仍未等同生效法律。",
+          "development": "補錄早前立法進度及21日專業媒體解讀。",
+          "watch": "總統簽署、央行及證券監管細則、既有機構過渡期限。",
+          "sources": [
+            {
+              "name": "巴西參議院",
+              "url": "https://www12.senado.leg.br/noticias/materias/2026/12/15/projeto-que-moderniza-sistema-de-pagamentos-brasileiro-vai-a-sancao",
+              "publishedAt": "2026-12-15T22:44:00-03:00"
+            },
+            {
+              "name": "The Paypers",
+              "url": "https://thepaypers.com/regulations/news/brazils-senate-approves-new-legal-framework-for-payment-system",
+              "publishedAt": "2026-12-21"
+            }
+          ]
+        },
+        {
+          "id": "us-bank-liquidity-rule-review-2026",
+          "category": "銀行、金融科技及支付",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "單一來源",
+          "title": "Reuters：美國銀行流動性新規討論據報擱置，未獲監管機構確認",
+          "summary": "Reuters引述五名知情人士稱，美國監管機構長期討論的銀行流動性規則改革據報暫停推進。美聯儲拒絕評論，財政部未作回應。",
+          "background": "2023年銀行危機後，美國監管討論涉及流動性準備、央行融資渠道及合資格抵押品。",
+          "analysis": "若改革延後，銀行資產負債管理仍須遵循現行規則，但未來改革時間表的不確定性增加。匿名消息並非政策撤回或已降低監管標準的證明。",
+          "development": "補錄21日Reuters獨家消息。",
+          "watch": "美聯儲、FDIC、OCC的正式文件及公開議程。",
+          "sources": [
+            {
+              "name": "Reuters（獨家）",
+              "url": "https://www.reuters.com/business/finance/us-bank-regulators-shelve-long-awaited-liquidity-rules-sources-say-2026-12-21/",
+              "publishedAt": "2026-12-21"
+            }
+          ]
+        },
+        {
+          "id": "whatsapp-ai-agent-antitrust-2026",
+          "category": "AI、科技及網絡安全",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "單一來源",
+          "title": "Reuters：WhatsApp限制第三方AI代理面臨印度競爭審查風險",
+          "summary": "Reuters引述文件報道，印度競爭監管機構將審視一份有關WhatsApp限制競爭AI代理的投訴。Meta未有即時評論，印度方面尚未公開確認正式調查結果。",
+          "background": "英國CMA已在12月14日公布臨時措施，要求Meta在調查期間讓競爭AI代理繼續按原有條件運作。",
+          "analysis": "平台可主張安全及服務品質需要，但限制外部代理也可能令自家服務取得分發優勢。各地程序與法律不同，英國臨時措施並不等於印度已認定違法。",
+          "development": "新增印度投訴及Reuters報道，英國決定僅為背景。",
+          "watch": "印度監管機構正式公告、Meta回應及英國調查結果。",
+          "sources": [
+            {
+              "name": "Reuters（獨家）",
+              "url": "https://www.reuters.com/world/whatsapp-hit-with-india-antitrust-scrutiny-over-its-blocking-rival-ai-agents-2026-12-22/",
+              "publishedAt": "2026-12-22T16:40:00+08:00"
+            },
+            {
+              "name": "英國CMA",
+              "url": "https://www.gov.uk/government/news/cma-orders-meta-to-allow-rival-ai-agents-access-to-whatsapp",
+              "publishedAt": "2026-12-14"
+            }
+          ]
+        },
+        {
+          "id": "intel-china-ai-chip-commitments-2026",
+          "category": "商業及企業動態",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "單一來源",
+          "title": "Reuters：Intel據報取得中國AI晶片採購意向，正式訂單仍未確認",
+          "summary": "Reuters引述匿名消息報道，Intel獲多家中國企業對AI晶片的潛在採購承諾，但消息人士對正式訂單及規模的描述存在差異；Intel未確認客戶名單。",
+          "background": "中國AI企業在出口管制環境下尋找可用算力，Intel希望擴大資料中心晶片份額。",
+          "analysis": "即使採購意向存在，也可能受出口許可、產品性能、交付及客戶資本開支影響。未確認的承諾不應作已實現收入或確定市場份額。",
+          "development": "22日Reuters獨家報道，尚未獲獨立確認。",
+          "watch": "Intel正式披露、合約、實際交付及監管許可。",
+          "sources": [
+            {
+              "name": "Reuters（獨家）",
+              "url": "https://www.reuters.com/world/china/intel-wins-major-china-ai-chip-commitments-nvidia-falters-2026-12-22/",
+              "publishedAt": "2026-12-22"
+            }
+          ]
+        }
+      ],
+      "publishedAt": "2026-12-22T18:12:23+08:00",
+      "note": "原定香港時間18:00晚報，延後完成查核。實際研究截稿：2026-12-22 18:12:06 HKT；主要窗口由12:14:05 HKT上一期發布起，另補錄此前未收錄的重要公開資訊。來源日期或時間不明時不推測。"
     }
   ]
 }
