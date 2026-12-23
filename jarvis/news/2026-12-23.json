@@ -577,6 +577,455 @@
         }
       ],
       "note": "08:00 Morning Brief 延後截稿及提交：08:10:26 HKT。研究窗口自12月22日23:14:28 HKT起，並補錄前期遺漏的重大公開消息；來源時間以已知發布時間為準。未列日期或時間者未有可靠精確資料。"
+    },
+    {
+      "slot": "12:00",
+      "summary": "韓國公布央行在內174家公共機構遷移方案，日本央行10月紀錄顯示加息方向共識，亞洲早市回穩但晶片政策仍有風險。補錄IMF批准烏克蘭16億美元融資及Nvidia信貸評級下調；香港離岸人民幣7天流動資金投標機制按安排啟動，首輪結果待查。補錄澳洲A2A支付路線圖、香港SVF統計、Checkout.com代理付款與Coinbase身份驗證供應商事故；WMO預測強烈El Niño於1月見頂，Merck與Moderna個人化癌症療法獲優先審查，另追蹤印度資本市場、SAP磋商及馬勒當拿案裁決。",
+      "importance": 4,
+      "highlights": [
+        "韓國政府公布央行搬遷計劃；日本央行公布10月加息方向及中性利率討論。",
+        "IMF新批准烏克蘭16億美元融資，警告經濟及債務風險；補錄Nvidia信貸降級。",
+        "香港7天離岸人民幣流動資金競爭投標機制按安排啟動，結果待公布。",
+        "澳洲A2A路線圖涉及PayTo及直接扣帳；Checkout.com為代理購物提供受限支付憑證。",
+        "Coinbase終止與AU10TIX合作；WMO更新El Niño預測，Merck與Moderna療法獲FDA優先審查。"
+      ],
+      "stories": [
+        {
+          "id": "ukraine-eu-security",
+          "category": "國際政治及地緣政治",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "IMF批准烏克蘭16億美元新融資，警告債務仍需重組",
+          "summary": "IMF執行董事會完成烏克蘭81億美元四年期貸款計劃第二及第三次審查，批准約16億美元新融資，累計撥款約39億美元。IMF預測烏克蘭2026及2027年經濟分別收縮0.8%及1%，2026至2029年累計融資缺口提高至1,655億美元。",
+          "background": "此前歐盟宣布向烏克蘭轉撥約98.2億歐元；IMF融資屬另項安排。",
+          "analysis": "短期融資有助維持政府公共服務及宏觀穩定，但電力和物流受損、出口受阻及高債務可能延後復甦。IMF警告需進一步債務重組；預測取決於戰事及援助假設，不能視為確定結果。",
+          "development": "補錄23日凌晨Reuters報道及烏方確認，新增IMF實際審查結果而非此前預期。",
+          "watch": "撥款到帳、債務重組、國際承諾履行及2027年預算。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/europe/imf-approves-16-billion-ukraine-russian-attacks-strain-economy-2026-12-22/",
+              "publishedAt": "2026-12-23T03:30:14+08:00"
+            },
+            {
+              "name": "Ukrinform（引述總理）",
+              "url": "https://www.ukrinform.net/amp/rubric-economy/4198030-ukraine-to-receive-nearly-16-bn-from-imf-koretskyi.html"
+            }
+          ]
+        },
+        {
+          "id": "south-korea-bok-relocation-2026",
+          "category": "全球經濟及金融市場",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "韓國政府公布174家公共機構遷移方案，央行擬遷往世宗",
+          "summary": "韓國政府宣布將韓國央行（BOK）等174家公共機構遷出首都圈，涉及約3.5萬名員工；央行擬遷往世宗，預計整體搬遷自2027年下半年開始。央行工會反對並警告可能發起工業行動，尚未落實罷工日程。",
+          "background": "政府早前表明希望縮小地區發展差距；央行管理層此前反對搬遷。",
+          "analysis": "政府着眼區域均衡發展，央行則擔憂獨立性、與金融機構協調及危機應變。實際搬遷涉及修法、營運連續性及人才保留。政府承諾磋商，不能因搬遷計劃推定政策獨立性已被削弱。",
+          "development": "23日上午政府正式將央行納入搬遷名單，較此前傳聞取得實質進展。",
+          "watch": "立法、具體時間、工會行動及央行營運保障。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/markets/asia/south-korea-move-central-bank-outside-seoul-relocation-drive-2026-12-23/",
+              "publishedAt": "2026-12-23T09:07:27+08:00"
+            },
+            {
+              "name": "Financial Times",
+              "url": "https://www.ft.com/content/14b9284d-d695-4181-9170-3ea171a21ad4",
+              "publishedAt": "2026-12-23T10:50:32+08:00"
+            }
+          ]
+        },
+        {
+          "id": "boj-rate-normalisation",
+          "category": "全球經濟及金融市場",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "日本央行10月議息紀錄：委員同意繼續加息方向",
+          "summary": "日本央行今日公布10月29至30日會議紀錄。委員普遍認為基本通脹已達2%目標、弱日圓可推高進口價格，部分委員希望較快將利率提高至中性水平。當時利率維持1.25%，12月已提高至1.5%。",
+          "background": "此前已追蹤12月加息及植田和男未承諾下次加息時間。",
+          "analysis": "紀錄顯示正常化方向具共識，但中性利率估計及加息速度仍有分歧。日圓、日債及跨境資金成本可能對利率預期敏感；10月紀錄不是新一輪加息決定。",
+          "development": "新增今日正式公布之10月會議內容。",
+          "watch": "工資、通脹、日圓、中性利率估算及下次議息。",
+          "sources": [
+            {
+              "name": "日本央行｜10月會議紀錄",
+              "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/minu_2026/g261030.pdf",
+              "publishedAt": "2026-12-23T07:50:00+08:00"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/markets/us/boj-board-agreed-keep-hiking-rates-october-minutes-show-2026-12-23/",
+              "publishedAt": "2026-12-23T08:04:50+08:00"
+            }
+          ]
+        },
+        {
+          "id": "nvidia-credit-rating-governance-2026",
+          "category": "AI、科技及網絡安全",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "標普下調Nvidia長期信貸評級至AA−，展望負面",
+          "summary": "S&P Global Ratings將Nvidia長期發行人信貸評級由AA降至AA−，維持負面展望，理由包括管理監督和內部控制不足，以及正在進行的出口管制相關調查。評級機構仍認為公司的業務及財務基本面強健。",
+          "background": "美國國會通過收緊AI晶片出口管制的法案，但總統尚未宣布簽署。",
+          "analysis": "信用降級與股價下跌不同，反映評級機構對治理、法律和未來信用風險的評估。AA−仍屬投資級，不能推論公司即時出現融資危機。若治理問題或調查惡化，融資條件及產業合作方承擔風險的意願可能受影響。",
+          "development": "補錄22日美國時段評級行動；今早亞洲市場報道凸顯其影響。",
+          "watch": "調查結果、公司整改、信貸利差與評級展望。",
+          "sources": [
+            {
+              "name": "S&P Global Ratings（22日12:02 EST）",
+              "url": "https://spratings.spglobal.com/ratings/%5Blang%5D/regulatory/article/-/view/type/HTML/id/3679945",
+              "publishedAt": "2026-12-23T01:02:00+08:00"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/technology/sp-downgrades-nvidia-rating-aa--2026-12-22/",
+              "publishedAt": "2026-12-23T01:12:41+08:00"
+            },
+            {
+              "name": "Wall Street Journal",
+              "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-22-2026/card/s-p-lowers-nvidia-credit-rating-to-aa--7VkLbKjZdoDseq1rS5sD",
+              "publishedAt": "2026-12-23T01:34:17+08:00"
+            }
+          ]
+        },
+        {
+          "id": "hk-offshore-rmb-liquidity-tender-2026",
+          "category": "銀行、金融科技及支付",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "香港離岸人民幣7天流動資金投標機制今日按安排啟動",
+          "summary": "金管局12月7日宣布的新離岸人民幣7天流動資金投標機制，按官方時間表自23日起每周舉行競爭性投標，總額100億元人民幣，合資格銀行可透過CMU三方回購服務取得流動資金。首輪投標時段為上午9時至中午12時，截稿未取得首輪分配結果。",
+          "background": "由香港金管局透過與人民銀行的既有安排取得人民幣資金，適用於符合資格及已具備回購服務操作能力的銀行。",
+          "analysis": "常規短期資金渠道有助銀行管理離岸人民幣流動性及跨境業務，但不是對零售客戶直接發放的貸款，亦不代表人民幣清算成本必然下跌。實際成效取決於銀行投標需求、分配及市場息差。",
+          "development": "由早前制度公告進入首輪預定投標日；未聲稱已知結果。",
+          "watch": "首輪投標分配、利率、參與銀行及CNH流動性。",
+          "sources": [
+            {
+              "name": "香港金管局（7日正式公告）",
+              "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261207-3"
+            },
+            {
+              "name": "香港金管局｜操作條款",
+              "url": "https://www.hkma.gov.hk/media/eng/doc/key-functions/monetary-stability/rmb-business-in-hong-kong/TC_Offshore_RMB_7day_Liquidity_Tender_Facility.pdf"
+            },
+            {
+              "name": "The Standard（7日）",
+              "url": "https://www.thestandard.com.hk/finance/article/350654/HKMA-introduces-offshore-yuan-7-day-liquidity-tender-facility"
+            }
+          ]
+        },
+        {
+          "id": "au10tix-coinbase-identity-data-breach-2026",
+          "category": "AI、科技及網絡安全",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "Coinbase終止與身份驗證商AU10TIX合作，第三方事故涉及身份資料",
+          "summary": "Coinbase向受影響客戶發出的通知顯示，AU10TIX於11月25日發現未授權取用身份驗證紀錄，涉及姓名、證件資料及部分影像連結。Coinbase已停止向該供應商提供資料及終止合作；其稱沒有證據顯示受影響紀錄含銀行戶口、信用卡或登入憑證。整體影響規模仍未確認。",
+          "background": "AU10TIX於12月5日公布事故及整改，Coinbase於18日通知客戶；21至22日專業媒體再報道。",
+          "analysis": "KYC外判不會轉移金融機構的資料保護責任。即使支付憑證未受影響，身份資料亦可能提高冒認及合成身份欺詐風險。機構應評估供應商隔離、資料保留及通知程序；不能推斷其他金融機構亦遭影響。",
+          "development": "補錄Coinbase正式通知和後續媒體報道，並非今日新發生的入侵。",
+          "watch": "受影響範圍、監管調查、客戶通知及供應商整改。",
+          "sources": [
+            {
+              "name": "Coinbase客戶通知｜加州總檢察長網站",
+              "url": "https://oag.ca.gov/system/files/Cover%20Letter%20Attachment%20and%20U.S.%20Individual%20Notice%20Letter%20%28combined%29_0.pdf"
+            },
+            {
+              "name": "AU10TIX（5日）",
+              "url": "https://www.au10tix.com/blog/security-incident-update/"
+            },
+            {
+              "name": "The Verge",
+              "url": "https://www.theverge.com/tech/1060239/coinbase-data-breach-au10tix",
+              "publishedAt": "2026-12-22T01:22:00+08:00"
+            }
+          ]
+        },
+        {
+          "id": "australia-a2a-payments-roadmap-2026",
+          "category": "銀行、金融科技及支付",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "澳洲A2A支付路線圖聚焦PayTo、直接扣帳及跨系統韌性",
+          "summary": "AusPayNet及Australian Payments Plus公布發展方向：提升即時支付網絡NPP覆蓋、推廣PayTo作為直接扣帳的現代化選擇，改善NPP、BECS及HVCS之間的應急安排，兼顧反欺詐、數據標準及服務商接入。目標2027年復活節前後公布路線圖草案作諮詢。",
+          "background": "澳洲央行及財政部共同參與A2A支付圓桌。舊有BECS仍將支援既有支付需求。",
+          "analysis": "市場正從單純即時轉帳演進至授權式付款、跨系統備援及標準化。PayTo可改善授權透明度，但遷移須兼顧客戶、商戶、銀行營運及傳統扣帳的持續服務。草案並非已實施的強制遷移時間表。",
+          "development": "補錄16日官方方向及22日專業媒體報道，此前未納入近期新聞。",
+          "watch": "路線圖諮詢、PayTo覆蓋率、既有扣帳過渡及RBA監管。",
+          "sources": [
+            {
+              "name": "Australian Payments Plus及AusPayNet（16日）",
+              "url": "https://www.auspayplus.com.au/apn-and-ap-provide-update-on-the-future-of-a2a-payments"
+            },
+            {
+              "name": "The Paypers（22日）",
+              "url": "https://thepaypers.com/payments/news/auspaynet-and-ap-outline-priorities-for-australias-a2a-roadmap"
+            },
+            {
+              "name": "澳洲央行｜A2A監管評估",
+              "url": "https://www.rba.gov.au/payments-and-infrastructure/regulatory-reviews/review-of-payments-system-regulation-2026/issues-prioritisation/future-of-account-to-account-payments.html"
+            }
+          ]
+        },
+        {
+          "id": "wmo-el-nino-2026-2027",
+          "category": "科學、醫療及健康",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "WMO料極強El Niño於2027年1月見頂，影響持續至明年",
+          "summary": "世界氣象組織（WMO）22日發布季節預測：2026年11月Niño 3.4區域海表溫度較1991至2020年基準高3.2°C，1月峰值預計約高3.7°C，2至3月逐步減弱，但1至3月仍會非常強。",
+          "background": "此前已報道厄瓜多爾相關洪災；本次是全球最新氣候展望。",
+          "analysis": "強烈El Niño可改變各區降雨、乾旱、洪水、農業與水資源風險，影響食品、保險及供應鏈。區域影響不同，模型預測並不等同確定的個別地方天氣結果。",
+          "development": "補錄22日WMO最新預測及AFP報道，具體化見頂時間及季節展望。",
+          "watch": "各地季節預報、糧食價格、水資源與1月14日WMO年度溫度統計。",
+          "sources": [
+            {
+              "name": "WMO（22日）",
+              "url": "https://public.wmo.int/media/news/exceptional-el-nino-nears-its-peak-impacts-will-persist-2027"
+            },
+            {
+              "name": "AFP（22日）",
+              "url": "https://www.afp.com/en/el-nino-peak-january-then-stay-strong-un"
+            }
+          ]
+        },
+        {
+          "id": "merck-moderna-intismeran-melanoma-2026",
+          "category": "科學、醫療及健康",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "Merck與Moderna的個人化mRNA癌症療法獲FDA優先審查",
+          "summary": "Merck與Moderna宣布，FDA受理並給予intismeran autogene聯合Keytruda用於完全切除的IIB至IV期黑色素瘤患者輔助治療申請優先審查，目標決定日為2027年6月28日。公司公布的三期試驗在中位24.6個月跟進後，復發或死亡相對風險降低42%（與Keytruda單用比較）。",
+          "background": "療法旨在針對患者個別腫瘤特徵誘導免疫反應，目前仍屬研究性療法。",
+          "analysis": "優先審查是監管進展而非正式批准。數據是特定試驗群體相對風險，不代表所有癌症或個別患者可獲同樣成效。製造速度、成本、安全性、長期療效及監管審查仍重要。",
+          "development": "補錄22日兩家公司聯合公告及媒體報道。",
+          "watch": "FDA決定、獨立試驗評估及個人化製造能力。",
+          "sources": [
+            {
+              "name": "Merck及Moderna聯合公告",
+              "url": "https://www.merck.com/news/merck-and-moderna-receive-u-s-fda-priority-review-for-intismeran-autogene-plus-keytruda-pembrolizumab-as-adjuvant-therapy-for-completely-resected-stage-iib-iv-melanoma/",
+              "publishedAt": "2026-12-22T19:45:00+08:00"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/legal/litigation/us-fda-grants-priority-review-merck-modernas-personalized-cancer-vaccine-2026-12-22/"
+            }
+          ]
+        },
+        {
+          "id": "asia-market-chip-risk-2026-12-22",
+          "category": "全球經濟及金融市場",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "亞洲早市回穩，恒指一度升1.8%，油價稍回落",
+          "summary": "Reuters 10:10 HKT報道，亞洲（日本以外）股指升0.36%，韓國KOSPI升逾1%，恒指早段升1.8%，日經跌約0.4%；布蘭特期油較昨晚結算回落至93.42美元（09:50 HKT）。美元指數仍在106附近。",
+          "background": "昨晚美股下跌；特朗普未承諾簽署出口限制法案，緩和部分亞洲股市壓力。",
+          "analysis": "早段回穩不代表政策風險消失，部分市場反應各異。油價受中東局勢與市場流動性影響，今晚美國PCE數據可能重新調整利率及匯價預期。",
+          "development": "更新23日上午盤中數據，非收市或半日正式結算。",
+          "watch": "港股正式收市、油價、今夜PCE及GDP。",
+          "sources": [
+            {
+              "name": "Reuters｜亞洲市場",
+              "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-23/",
+              "publishedAt": "2026-12-23T10:10:50+08:00"
+            },
+            {
+              "name": "Wall Street Journal",
+              "url": "https://www.wsj.com/finance/stocks/asian-stocks-mixed-as-trump-expresses-skepticism-on-chip-restrictions-2bdadd9d",
+              "publishedAt": "2026-12-23T09:57:00+08:00"
+            },
+            {
+              "name": "Reuters｜油價",
+              "url": "https://www.reuters.com/business/energy/oil-prices-fall-slightly-after-trump-says-no-iran-attack-plan-2026-12-23/",
+              "publishedAt": "2026-12-23T09:57:59+08:00"
+            }
+          ]
+        },
+        {
+          "id": "us-china-latin-america-visa-2026",
+          "category": "國際政治及地緣政治",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "美國撤銷9名拉美及加勒比人士簽證，中方反對",
+          "summary": "美國國務院宣布撤銷9名來自伯利茲、牙買加、巴拿馬及特立尼達和多巴哥人士的簽證，稱涉及其國家安全關切。中國外交部22日反駁美方指控，表示中國與當地合作不針對第三方。沒有獨立證據核實被指人士的具體行為。",
+          "background": "美中在拉美經貿、基建及外交影響力競爭持續。",
+          "analysis": "簽證措施顯示競爭延伸至人員往來與第三國業務；須區分行政措施與對個別人士的未經司法證實指控。暫無證據顯示相關國家已改變對華合作政策。",
+          "development": "補錄21日美方公告及22日中方正式回應。",
+          "watch": "各國回應、商務往來及美中外交。",
+          "sources": [
+            {
+              "name": "AP",
+              "url": "https://apnews.com/article/d07918131159a310632bc87cfeb375f2",
+              "publishedAt": "2026-12-22T03:17:47+08:00"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/china/china-warns-us-stop-disrupting-its-ties-latin-america-after-visa-2026-12-22/",
+              "publishedAt": "2026-12-22T16:21:18+08:00"
+            },
+            {
+              "name": "中國外交部（22日）",
+              "url": "https://mn.china-embassy.gov.cn/eng/fyrth/202612/t20261222_12084362.htm"
+            }
+          ]
+        },
+        {
+          "id": "india-sebi-foreign-fund-disclosure-2026",
+          "category": "全球經濟及金融市場",
+          "importance": 3,
+          "status": "一般",
+          "confidence": "官方確認",
+          "title": "印度SEBI撤銷部分外資額外披露要求，調整中小企上市規則",
+          "summary": "印度證券交易委員會（SEBI）董事會22日批准撤銷外資基金逾半股票資產集中於單一企業集團時的額外披露要求，並調整中小企IPO框架以降低上市成本及便利參與。基本合規及執法要求仍然存在。",
+          "background": "額外披露要求源自2023年監管調查背景。",
+          "analysis": "有望降低外資合規負擔及擴闊企業融資渠道，但透明度與投資者保障須配合針對性執法。董事會批准不等同所有實施細則即時生效。",
+          "development": "補錄22日董事會決議及正式文件。",
+          "watch": "正式修訂文本、施行日期、外資流向及執法。",
+          "sources": [
+            {
+              "name": "SEBI｜22日董事會決議",
+              "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1797943932566.pdf"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/legal/government/india-scraps-foreign-fund-disclosure-rules-ease-listing-smaller-firms-2026-12-22/"
+            }
+          ]
+        },
+        {
+          "id": "checkout-twin-agentic-commerce-2026",
+          "category": "銀行、金融科技及支付",
+          "importance": 3,
+          "status": "一般",
+          "confidence": "官方確認",
+          "title": "Checkout.com為歐洲AI購物助理Twin提供單次使用支付憑證",
+          "summary": "Checkout.com公布與法國創辦的AI助理Twin合作。商戶購物由用戶確認，Checkout.com為每項已授權購買提供可失效的單次支付憑證，代理毋須取得真正卡資料；Twin目前仍採邀請制。",
+          "background": "AI代理購物開始由推薦、比較價格延伸至受控的付款執行。",
+          "analysis": "此模式展示用戶授權與支付憑證分離的市場方案。支付責任、撤銷及退款流程、認證、交易規模與風控效果仍待驗證。公司稱已投入服務不代表已廣泛普及。",
+          "development": "補錄Checkout.com藉Finextra發布的公司公告；未取得精確發布時刻。",
+          "watch": "實際交易、擴展資格、付款認證及爭議處理。",
+          "sources": [
+            {
+              "name": "Checkout.com公司公告（經Finextra）",
+              "url": "https://www.finextra.com/pressarticle/112011/checkoutcom-and-twin-partner-to-power-agentic-commerce-in-europe"
+            },
+            {
+              "name": "AI Brief（22日）",
+              "url": "https://dailyaibrief.com/news/checkout-com-twin-ai-assistant-agentic-payments-LDyoV840"
+            }
+          ]
+        },
+        {
+          "id": "hk-svf-statistics-2026-q3",
+          "category": "銀行、金融科技及支付",
+          "importance": 3,
+          "status": "一般",
+          "confidence": "官方確認",
+          "title": "補錄香港第三季儲值支付工具交易數量按年增6.4%",
+          "summary": "金管局12月18日發布2026年第三季SVF數據：可用帳戶9,216萬個，交易約23億宗，總值2,768億港元，宗數及金額分別按年增6.4%及3.0%。實體商戶消費501億、網上消費358億、P2P轉帳171億港元。",
+          "background": "總交易額亦包括充值及提款，不應與純零售銷售額或支付卡交易額直接比較。帳戶不等於獨立用戶。",
+          "analysis": "交易宗數增幅高於金額，反映整體平均單次金額可能下降；仍須區分消費、P2P、充值與提款構成。對銀行與錢包生態的比較應使用同口徑數據。",
+          "development": "補錄18日與支付卡統計同期但此前未收載的官方SVF報告。",
+          "watch": "下一季統計、支付場景組合及跨境支付採用。",
+          "sources": [
+            {
+              "name": "香港金管局（18日）",
+              "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261218-5/"
+            }
+          ]
+        },
+        {
+          "id": "thai-finnomena-listing-2026",
+          "category": "銀行、金融科技及支付",
+          "importance": 3,
+          "status": "一般",
+          "confidence": "單一來源",
+          "title": "泰國WealthTech Finnomena掛牌，集資13.2億泰銖",
+          "summary": "Reuters報道，泰國數碼財富管理平台Finnomena今日在泰國證交所挂牌，IPO集資13.2億泰銖，發行價22泰銖，早段較發行價下跌逾5%。",
+          "background": "公司營運基金交易及投資諮詢服務，擬利用資金發展科技及申請完整證券經紀牌照。",
+          "analysis": "泰國本年IPO活動較弱，平台上市提供金融科技融資及資產管理需求的觀察點；首日早段股價不代表長期價值。",
+          "development": "新增23日上午上市及最初交易情況。",
+          "watch": "正式收市、牌照申請、平台管理資產及經營表現。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/markets/asia/thai-fintech-startup-finnomena-drops-more-than-5-market-debut-2026-12-23/",
+              "publishedAt": "2026-12-23T11:31:51+08:00"
+            }
+          ]
+        },
+        {
+          "id": "sap-pigment-acquisition-2026",
+          "category": "商業及企業動態",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "SAP與AI企業規劃平台Pigment進入獨家收購磋商",
+          "summary": "SAP及Pigment於22日宣布進入獨家收購磋商，擬將財務、供應鏈、人力資源、開支及銷售規劃與SAP的AI平台整合。公司未公布最終交易價格。",
+          "background": "Pigment是AI企業規劃平台，SAP正拓展企業自主規劃及執行服務。",
+          "analysis": "整合可能強化企業跨部門資料及決策能力，也帶來資料治理、系統整合與競爭疑慮。獨家磋商不是正式完成交易，市場傳出的估值未獲公司確認。",
+          "development": "補錄22日雙方正式聯合公告。",
+          "watch": "最終協議、價格、監管程序及整合安排。",
+          "sources": [
+            {
+              "name": "SAP（22日）",
+              "url": "https://news.sap.com/2026/12/sap-to-acquire-pigment-deliver-autonomous-enterprise-planning/"
+            },
+            {
+              "name": "Pigment（22日）",
+              "url": "https://www.pigment.com/newsroom/sap-to-acquire-pigment-to-deliver-autonomous-enterprise-planning"
+            },
+            {
+              "name": "Financial Times",
+              "url": "https://www.ft.com/content/5c462534-0ad9-49cf-95c3-39d7362f2186",
+              "publishedAt": "2026-12-22T19:26:30+08:00"
+            }
+          ]
+        },
+        {
+          "id": "maradona-death-court-verdict-2026",
+          "category": "體育",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "馬勒當拿逝世案重審裁決：6名醫護人員被判刑",
+          "summary": "阿根廷法院22日就足球名宿Diego Maradona於2020年逝世的案件裁定6名醫療團隊成員有罪，判刑3至10年，另1人獲判無罪。相關被告可上訴，並非立即執行所有刑期。",
+          "background": "原審因司法程序爭議於2025年作廢，其後重新審理。",
+          "analysis": "裁決具有公共司法及體育史意義，並涉及醫療責任與司法程序。應待上訴及最終判決，不將媒體對法律罪名的不同翻譯視作已確定一致。",
+          "development": "補錄22日法庭判決；此前未列入近期新聞。",
+          "watch": "上訴及判決最終生效。",
+          "sources": [
+            {
+              "name": "AP（22日報道）",
+              "url": "https://apnews.com/article/36aa61797e8e021e82eb826890570b71"
+            },
+            {
+              "name": "Reuters（更新後報道）",
+              "url": "https://www.reuters.com/sports/soccer/argentine-court-deliver-verdict-maradona-homicide-trial-2026-12-22/"
+            },
+            {
+              "name": "Financial Times",
+              "url": "https://www.ft.com/content/e443f5ba-ea74-4c92-9c3e-eb5efdc6cc8d",
+              "publishedAt": "2026-12-23T03:11:55+08:00"
+            }
+          ]
+        }
+      ],
+      "note": "12:00 Midday Update；實際截稿及提交時間 12:04:50 HKT。研究窗口自今日08:10:26 HKT起，補錄近期遺漏的重要消息；香港離岸人民幣投標的首輪分配結果截至截稿未能確認，來源精確發布時間不詳時不作推測。",
+      "publishedAt": "2026-12-23T12:04:50+08:00"
     }
   ]
 }
