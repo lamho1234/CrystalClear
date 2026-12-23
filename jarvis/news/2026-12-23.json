@@ -1557,6 +1557,569 @@
       ],
       "publishedAt": "2026-12-23T18:12:16+08:00",
       "note": "18:00 Evening Brief；實際截稿及提交時間 18:12:16 HKT。研究窗口自12:04:50 HKT起，補錄近期遺漏重要消息。港股全日收市及7天離岸人民幣流動資金首輪分配結果截至截稿未能確認，未作推測。"
+    },
+    {
+      "slot": "23:00",
+      "publishedAt": "2026-12-23T23:10:25+08:00",
+      "summary": "美國11月PCE通脹降至3.8%，核心升至3.4%，第三季GDP增長維持4.3%。俄方重申節日停火承諾，芬蘭處理疑似無人飛行器；加沙、巴阿及黎巴嫩局勢仍緊張。西班牙右派取得兩院議事機構多數；香港AI治理專責小組首次開會。Fidelity披露通訊平台資料事故，英國CMA接受Brink’s收購ATM服務商補救方案；補錄JCB與Google Cloud代理支付合作。法國傳媒及澳洲機構網絡事故有更新，Imperial Brands獲第五輪最終收購建議；肯尼亞宣布當地伊波拉疫情結束。港股全日升1.63%，美股早段回穩。",
+      "importance": 4,
+      "highlights": [
+        "美國整體PCE通脹回落，核心升至3.4%；第三季GDP維持4.3%，利率前景仍不確定。",
+        "俄方重申節日停火承諾；芬蘭疑似無人飛行器事件來源未明，加沙及其他地區衝突未解。",
+        "香港AI治理專責小組首次開會；西班牙右派取得兩院議事機構多數。",
+        "Fidelity披露資料事故、CMA接受ATM業務收購補救；JCB與Google Cloud研究代理支付意圖驗證。",
+        "法國及澳洲網絡安全事件有新進展；肯尼亞宣布當地伊波拉疫情結束。"
+      ],
+      "stories": [
+        {
+          "id": "ukraine-holiday-ceasefire-2026",
+          "category": "國際政治及地緣政治",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "克里姆林宮重申遵守首段48小時節日停火，仍待實際驗證",
+          "summary": "俄方23日表示，只要烏方遵守，俄方將遵守已宣布的節日停火，並稱若遭違反將作回應。首段48小時預定香港時間24日05:00開始，截稿時尚未生效。",
+          "background": "俄烏先前均表示支持節日停火，但停火前戰事持續，政治談判仍未有完整框架。",
+          "analysis": "公開承諾有助短期降溫，但雙方對違規定義、監測及領土安全問題未達全面協議，不能視為長期停戰。",
+          "development": "18:00版報道停火前戰事；本期新增俄方明確重申履約條件。",
+          "watch": "24日生效後雙方聲明、第三方監測、民間基建服務及外交接觸。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/europe/kremlin-says-russia-will-stick-holiday-ceasefire-2026-12-23/",
+              "publishedAt": "2026-12-23T19:40:05+08:00"
+            },
+            {
+              "name": "Anadolu（23日）",
+              "url": "https://m.aa.com.tr/en/politics/kremlin-vows-immediate-response-to-christmas-ceasefire-violations-in-ukraine/4168691"
+            }
+          ]
+        },
+        {
+          "id": "finland-airspace-drone-dec-2026",
+          "category": "國際政治及地緣政治",
+          "importance": 4,
+          "status": "突發",
+          "confidence": "多方來源確認",
+          "title": "芬蘭軍方稱擊落疑似無人飛行器，來源尚未確定",
+          "summary": "芬蘭國防方面23日確認處理侵入領空的疑似無人飛行器。暫無足夠公開證據確認其來源、操作者或目的。",
+          "background": "芬蘭為NATO成員，歐洲正加強應對跨境無人飛行器及其他領空風險。",
+          "analysis": "事件可能推動北歐空域監測及反無人機投資，惟單一事件並不證明國家級蓄意攻擊，過早歸因可能加劇外交緊張。",
+          "development": "晚間新增芬蘭方面聲明及兩家獨立媒體報道。",
+          "watch": "殘骸鑑定、官方調查、NATO及鄰國回應。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/business/aerospace-defense/finlands-air-force-intercepts-suspected-unmanned-aircraft-2026-12-23/",
+              "publishedAt": "2026-12-23T19:28:38+08:00"
+            },
+            {
+              "name": "AP",
+              "url": "https://apnews.com/article/603278f644684531da03dd1a8e61dfe6",
+              "publishedAt": "2026-12-23T19:52:10+08:00"
+            }
+          ]
+        },
+        {
+          "id": "gaza-aid-access-eisenkot-2026",
+          "category": "國際政治及地緣政治",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "加沙再傳致命空襲，哈馬斯與以色列解除武裝立場未合",
+          "summary": "加沙衛生部報告新一輪攻擊造成死亡。哈馬斯批評和平安排過度聚焦武器問題，表示若以方履行尚未完成的承諾，可考慮將武器交由委員會保管；以方要求解除武裝。",
+          "background": "以色列政府與美方重新協調區域政策，加沙治理、人道援助與武裝處置仍有分歧。",
+          "analysis": "武器保管與永久解除武裝並非相同安排，雙方對履約先後及監督機制的分歧仍可阻礙援助和重建。各方聲明不代表已達新協議。",
+          "development": "晨報聚焦以美會談，本期更新加沙實際局勢與政治條件。",
+          "watch": "援助實際通行、第三方監督安排和雙方正式承諾。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/middle-east/israeli-strikes-kill-five-people-gaza-health-ministry-says-2026-12-23/",
+              "publishedAt": "2026-12-23T20:09:24+08:00"
+            },
+            {
+              "name": "AP",
+              "url": "https://apnews.com/article/bec382f82f7c4c127cb72b0f628f8e50",
+              "publishedAt": "2026-12-23T16:31:11+08:00"
+            }
+          ]
+        },
+        {
+          "id": "pakistan-afghanistan-border-conflict-2026",
+          "category": "國際政治及地緣政治",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "巴基斯坦與阿富汗跨境衝突再升溫，聯合國敦促保護平民",
+          "summary": "巴基斯坦確認採取軍事行動，稱針對武裝組織；阿富汗塔利班政府指平民受害。聯合國駐阿富汗援助團確認有平民受害並呼籲持久停火。",
+          "background": "兩國長期就跨境武裝活動、邊境安全及主權問題互相指責。",
+          "analysis": "雙方敘事在目標及責任上不一致。持續衝突將增加平民、物流及地區貿易風險，但尚無證據可確定所有指控。",
+          "development": "補錄23日重要地區安全事件。",
+          "watch": "聯合國獨立核實、調停安排、邊境通行及人道情況。",
+          "sources": [
+            {
+              "name": "Reuters（23日）",
+              "url": "https://www.reuters.com/world/asia-pacific/pakistani-airstrike-afghanistan-kills-12-taliban-government-says-2026-12-23/"
+            },
+            {
+              "name": "AP（23日）",
+              "url": "https://apnews.com/article/dd9fcdd4d49f620ac556dcf2e74ca467"
+            }
+          ]
+        },
+        {
+          "id": "lebanon-hezbollah-disarmament-protests-2026",
+          "category": "國際政治及地緣政治",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "黎巴嫩真主黨支持者抗議升級，解除武裝爭議持續",
+          "summary": "黎巴嫩出現與真主黨解除武裝政策相關的抗議及道路阻塞；政府力推國家專屬武裝權，真主黨方面反對。",
+          "background": "黎巴嫩解除武裝與國內政治平衡、以黎安全局勢及重建互相關聯。",
+          "analysis": "街頭抗議增加政策落實與公共服務壓力；目前不能把報道中的個別破壞事件一概歸責於特定組織。",
+          "development": "補錄23日抗議升溫，與貝魯特港爆炸司法調查屬不同事件。",
+          "watch": "軍方及政府部署的政策層面進展、各派對話與安全協議。",
+          "sources": [
+            {
+              "name": "AP（23日）",
+              "url": "https://apnews.com/article/4a02681869b3bb1634b5344bb817d4d2"
+            },
+            {
+              "name": "Reuters／Arab News（23日）",
+              "url": "https://www.arabnews.com/middle-east/hezbollah-steps-up-anti-government-protests-in-lebanon-3017490"
+            }
+          ]
+        },
+        {
+          "id": "hk-ai-governance-minors-social-media-2026",
+          "category": "香港及中國",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "香港召開AI治理相關專責小組首會，研究未成年人社交媒體保護",
+          "summary": "港府23日公布專責小組首次會議，已初步檢視逾600條法例，研究針對人工智能及未成年人使用社交媒體等方面的立法及行政措施。",
+          "background": "AI互動、私隱及兒童網絡安全正成為各地監管重點。",
+          "analysis": "初步審視不等於已通過法例或宣布禁令。未來政策須平衡創新、年齡核實、資料最少化與兒童安全，企業應留意實際諮詢文本。",
+          "development": "補錄23日下午官方公布。",
+          "watch": "公開諮詢、具體年齡核實及AI服務責任要求。",
+          "sources": [
+            {
+              "name": "香港政府新聞網（23日）",
+              "url": "https://www.news.gov.hk/eng/2026/12/20261223/20261223_152655_539.html"
+            },
+            {
+              "name": "香港商報（23日）",
+              "url": "https://www.hkcd.com/hkcdweb/content/2026/12/23/content_8792161.html"
+            }
+          ]
+        },
+        {
+          "id": "spain-parliament-pp-vox-2026",
+          "category": "美國及歐洲",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "西班牙PP、Vox掌控新國會兩院議事機構，組閣形式未定",
+          "summary": "西班牙新國會兩院組成議事機構，PP與Vox合力取得右派多數，PP擔任主要領導職位。Vox尚未確定入閣抑或提供外部支持。",
+          "background": "大選後右派需要協調政治承諾及議會支持，方可完成首相任命程序。",
+          "analysis": "議會安排有利PP推動組閣，但並非等於已確定聯合政府。預算、移民及歐盟合作可能成為談判議題。",
+          "development": "新增兩院議事機構選舉結果；目標明年1月完成首相任命。",
+          "watch": "PP與Vox協議、信任投票、1月歐洲理事會前的進度。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/spains-right-takes-charge-both-houses-new-parliament-2026-12-23/",
+              "publishedAt": "2026-12-23T22:27:34+08:00"
+            },
+            {
+              "name": "AP",
+              "url": "https://apnews.com/article/f56c09d89fc06fd61109cf52d8cc911d",
+              "publishedAt": "2026-12-23T19:54:14+08:00"
+            }
+          ]
+        },
+        {
+          "id": "us-pce-gdp-dec-2026",
+          "category": "全球經濟及金融市場",
+          "importance": 4,
+          "status": "突發",
+          "confidence": "官方確認",
+          "title": "美國11月PCE通脹降至3.8%，核心升至3.4%；第三季GDP維持4.3%",
+          "summary": "美國BEA公布11月PCE物價按月升0.1%、按年升3.8%；核心按月升0.2%、按年升3.4%，高於10月3.3%。個人收入按月增0.3%，名義消費增0.4%，實質消費增0.3%。第三季實質GDP第三次估算年率增4.3%，與前次相同。",
+          "background": "第二季GDP年率增2.2%；聯儲局以PCE為通脹重要衡量指標，長期目標2%。",
+          "analysis": "整體通脹緩和但核心黏性及實質需求仍強，支持決策者維持審慎；GDP總量不變掩蓋消費及私人國內最終銷售修訂。不能據單月數據斷定下一次加息，需觀察服務物價、就業及能源價格。",
+          "development": "香港時間21:30兩項官方數據公布，取代傍晚版待公布狀態。",
+          "watch": "下一輪就業、核心服務物價與聯儲局官員表態；關注美債收益率及美元。",
+          "sources": [
+            {
+              "name": "BEA：11月個人收入與支出",
+              "url": "https://www.bea.gov/sites/default/files/2026-12/pi1126.pdf",
+              "publishedAt": "2026-12-23T21:30:00+08:00"
+            },
+            {
+              "name": "BEA：第三季GDP第三次估算",
+              "url": "https://www.bea.gov/sites/default/files/2026-12/gdp3q26-3rd.pdf",
+              "publishedAt": "2026-12-23T21:30:00+08:00"
+            },
+            {
+              "name": "Reuters：PCE",
+              "url": "https://www.reuters.com/business/monthly-us-inflation-slows-expected-november-2026-12-23/",
+              "publishedAt": "2026-12-23T21:43:19+08:00"
+            },
+            {
+              "name": "Reuters：GDP",
+              "url": "https://www.reuters.com/world/us/us-third-quarter-gdp-growth-unrevised-43-2026-12-23/",
+              "publishedAt": "2026-12-23T22:23:50+08:00"
+            }
+          ]
+        },
+        {
+          "id": "fidelity-international-uk-data-breach-2026",
+          "category": "銀行、金融科技及支付",
+          "importance": 4,
+          "status": "突發",
+          "confidence": "官方確認",
+          "title": "Fidelity International披露英國客戶通訊平台資料事故",
+          "summary": "Fidelity International稱其獨立客戶電郵通訊平台出現未經授權存取，可能涉及姓名、電郵地址、出生日期及郵區等資料，已撤除相關存取；公司指投資帳戶及資產未受影響。",
+          "background": "攻擊涉及通訊平台而非投資帳戶系統；公司客戶總數不等於受影響客戶數。",
+          "analysis": "即使沒有直接資產損失，身份及聯絡資料仍可被用於有針對性的冒認、釣魚及退休金詐騙。需區分公司目前確認範圍與仍在調查的外洩範圍。",
+          "development": "晚間媒體報道及公司客戶通知交叉核對；受影響人數尚未確認。",
+          "watch": "個別通知、監管機構調查、資料種類及後續客戶保護。",
+          "sources": [
+            {
+              "name": "Fidelity International：客戶通訊",
+              "url": "https://www.fidelity.co.uk/customer-communication/"
+            },
+            {
+              "name": "The Times",
+              "url": "https://www.thetimes.com/business/companies-markets/article/fidelity-international-hit-by-breach-exposing-customer-details-lmw3mkg3w",
+              "publishedAt": "2026-12-23T18:32:11+08:00"
+            },
+            {
+              "name": "The Guardian（23日）",
+              "url": "https://www.theguardian.com/technology/2026/dec/23/pension-provider-fidelity-customer-data-stolen-cyber-attack"
+            }
+          ]
+        },
+        {
+          "id": "brinks-ncr-atleos-merger-2026",
+          "category": "銀行、金融科技及支付",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "英國CMA接受Brink’s收購NCR Atleos補救方案",
+          "summary": "英國競爭及市場管理局CMA接受約66億美元收購的補救方案，避免進入第二階段審查；Brink’s承諾將英國NoteMachine及TestLink出售予Hyosung。企業預期交易2027年1月初完成，並非已交割。",
+          "background": "NCR Atleos與Brink’s均提供ATM及現金管理相關服務。",
+          "analysis": "出售方案旨在減低英國市場集中度，保留獨立服務供應。銀行及零售商須留意ATM維運、現金補給、服務水平及合約轉移。",
+          "development": "23日CMA確認接受補救。",
+          "watch": "出售交割、監管條件與客戶服務連續性。",
+          "sources": [
+            {
+              "name": "CMA（23日更新）",
+              "url": "https://www.gov.uk/cma-cases/the-brinks-company-slash-ncr-atleos-corporation-merger-inquiry"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/legal/litigation/uk-watchdog-accepts-brinks-remedies-clears-66-billion-ncr-atleos-acquisition-2026-12-23/",
+              "publishedAt": "2026-12-23T22:20:19+08:00"
+            },
+            {
+              "name": "Brink’s（18日）",
+              "url": "https://investors.brinks.com/news-releases/news-release-details/brinks-agrees-sell-notemachinetestlink-uk-hyosung"
+            }
+          ]
+        },
+        {
+          "id": "jcb-google-cloud-agentic-commerce-2026",
+          "category": "銀行、金融科技及支付",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "JCB與Google Cloud簽署合作備忘錄，探索AI代理支付授權",
+          "summary": "JCB與Google Cloud宣布合作備忘錄，重點涵蓋AI個人化客戶接觸、代理購物中安全驗證及記錄客戶支付意圖的概念驗證，以及Google Wallet普及。",
+          "background": "JCB曾參與Google Agent Payments Protocol（AP2）相關工作。",
+          "analysis": "若支付意圖能標準化記錄，可改善代理商戶、發卡行及客戶之間的授權證據，但備忘錄並非商用上線；爭議處理、撤銷、限額及責任分配仍待落實。",
+          "development": "補錄22日09:00 HKT企業公告，與Checkout.com單次支付憑證屬不同方案。",
+          "watch": "PoC範圍、發卡行及收單行參與、正式推出及責任規則。",
+          "sources": [
+            {
+              "name": "JCB／PR Times",
+              "url": "https://prtimes.com/main/html/rd/p/000001527.000011361.html",
+              "publishedAt": "2026-12-22T09:00:00+08:00"
+            },
+            {
+              "name": "K-tai Watch（22日）",
+              "url": "https://k-tai.watch.impress.co.jp/docs/news/2166805.html"
+            }
+          ]
+        },
+        {
+          "id": "france-media-cyber-incidents-dec-2026",
+          "category": "AI、科技及網絡安全",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "法國多家傳媒及記者證機構披露網絡事故",
+          "summary": "多家法國傳媒遭遇網絡事故，部分事件涉共同訂閱服務供應商；法國記者證委員會另確認資料洩漏，相關機構採取暫停服務及調查等措施。",
+          "background": "媒體常依賴共用訂閱、客戶管理及身份服務。不同事故未必有相同肇因。",
+          "analysis": "集中供應商可能擴大資料事故波及面；針對記者身份的資料外洩亦可能產生人身及職業風險。未有充分證據認定全部事故同一來源或攻擊者。",
+          "development": "補錄傍晚法國媒體綜合更新。",
+          "watch": "調查機關、服務恢復、受影響資料及各事件是否有關聯。",
+          "sources": [
+            {
+              "name": "Le Monde（英文版）",
+              "url": "https://www.lemonde.fr/en/pixels/article/2026/12/23/cyberattacks-hit-numerous-french-media-outlets_6810916_13.html",
+              "publishedAt": "2026-12-23T18:11:14+08:00"
+            },
+            {
+              "name": "Le Monde（22日）",
+              "url": "https://www.lemonde.fr/pixels/article/2026/12/22/victime-d-une-cyberattaque-la-commission-de-la-carte-de-presse-reconnait-une-fuite-de-donnees-et-appelle-les-journalistes-a-la-vigilance_6824562_4408996.html"
+            },
+            {
+              "name": "Mediapart（23日）",
+              "url": "https://www.mediapart.fr/journal/une/231226"
+            }
+          ]
+        },
+        {
+          "id": "australia-cyber-incidents-dec-2026",
+          "category": "AI、科技及網絡安全",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "澳洲稅務局將暫停部分網上服務，昆士蘭新增資料事故披露",
+          "summary": "澳洲稅務局ATO宣布部分網上服務將於24日至1月4日暫停，稱未發現本身系統被入侵；昆士蘭另披露更多網絡事故，涉及職員培訓系統及另一起病人資料事件。",
+          "background": "下午已報道ASIC節日服務暫停；不同機構停機措施不代表已遭入侵。",
+          "analysis": "節日期間人手減少與共用供應商風險，可能促使機構主動停服務。昆士蘭受影響數字仍需按各事故區分，不應把總人數直接相加。",
+          "development": "新增ATO安排及昆士蘭披露，非重複ASIC消息。",
+          "watch": "各機構正式恢復日期、事故範圍、政府應急和通知。",
+          "sources": [
+            {
+              "name": "ABC（23日）",
+              "url": "https://www.abc.net.au/news/2026-12-23/asx-markets-business-live-news/107530044"
+            },
+            {
+              "name": "The Guardian（23日）",
+              "url": "https://www.theguardian.com/australia-news/2026/dec/23/several-government-bodies-shut-down-online-services-over-christmas-break-amid-australias-cyber-attack-crisis"
+            },
+            {
+              "name": "Brisbane Times（23日）",
+              "url": "https://www.brisbanetimes.com.au/national/queensland/tens-of-thousands-of-staff-a-dozen-patients-caught-in-new-data-leaks-20261223-p61okm.html"
+            }
+          ]
+        },
+        {
+          "id": "imperial-brands-altria-jt-takeover-2026",
+          "category": "商業及企業動態",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "Altria與Japan Tobacco提出第五輪最終收購Imperial Brands方案",
+          "summary": "兩家企業提出每股40英鎊現金的最終建議，現金估值約301.5億英鎊；連可能獲准股息，每股最高41.70英鎊，總值可達313.2億英鎊。此前四輪被拒。",
+          "background": "英國收購程序下，買方原則上須於24日提出正式要約或退出，除非期限獲正式延長。",
+          "analysis": "提高出價反映整合規模與成本協同的追求，但目標董事會、競爭監管、融資及股東批准仍是重大障礙；建議價不等於已成交。",
+          "development": "新增第五輪及最終建議價。",
+          "watch": "24日期限、目標董事會回應、正式公告和監管審查。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/business/altria-japan-tobacco-launch-final-bid-imperial-brands-takeover-deadline-looms-2026-12-23/",
+              "publishedAt": "2026-12-23T21:30:37+08:00"
+            },
+            {
+              "name": "WSJ",
+              "url": "https://www.wsj.com/business/altria-japan-tobacco-make-final-38-6-billion-proposal-to-buy-imperial-brands-8f892942",
+              "publishedAt": "2026-12-23T22:30:00+08:00"
+            }
+          ]
+        },
+        {
+          "id": "kenya-ebola-outbreak-2026",
+          "category": "科學、醫療及健康",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "肯尼亞宣布當地伊波拉疫情結束，WHO確認完成42天監測",
+          "summary": "WHO確認肯尼亞自最後一名病人出院後42天未錄新病例，當地疫情宣布結束；疫情共確認9例、2人死亡，135名接觸者完成監測。",
+          "background": "42天相當於兩個最長潛伏期，是疫情結束的重要監測標準。",
+          "analysis": "結束當地疫情反映追蹤及防控成效，但不代表區內傳播風險完全消失；剛果民主共和國疫情須獨立評估。",
+          "development": "補錄23日WHO及肯尼亞官方疫情結束確認。",
+          "watch": "跨境監測、病例通報及其他受影響國家的疫情。",
+          "sources": [
+            {
+              "name": "WHO非洲區域辦事處（23日）",
+              "url": "https://afro.who.int/countries/kenya/news/kenya-completes-42-days-no-new-ebola-cases"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/kenya-declares-end-ebola-outbreak-after-42-day-countdown-2026-12-23/",
+              "publishedAt": "2026-12-23T13:57:41+08:00"
+            }
+          ]
+        },
+        {
+          "id": "asia-market-chip-risk-2026-12-22",
+          "category": "全球經濟及金融市場",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "恒指收22,593點升1.63%，美股早段回穩",
+          "summary": "恒指全日升362點至22,593點，科技指數升1.32%至3,592點，大市成交約1,826億港元。美股23日晚早段主要指數轉升，仍未收市。",
+          "background": "此前市場受晶片出口政策及通脹風險影響，午後香港升幅較半日收窄。",
+          "analysis": "反彈可由低位回補及節日前交易帶動，不能證明貿易或貨幣政策風險解除；美股早段讀數不等於收市。",
+          "development": "補充18:00版未納入的完整香港收市數據及美股早段。",
+          "watch": "美股收市、成交量、晶片政策及翌日假期交易安排。",
+          "sources": [
+            {
+              "name": "香港電台（23日）",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882603-20261223.htm?archive_date=2026-12-23"
+            },
+            {
+              "name": "華盛通（23日）",
+              "url": "https://www.hstong.com/news/hk/detail/26122316110739332"
+            },
+            {
+              "name": "MarketWatch",
+              "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-latest-round-inflation-data-pce-price-index/card/s-p-500-nasdaq-turn-higher-XLLuRTFQrJaE8NvMTVY2",
+              "publishedAt": "2026-12-23T22:45:25+08:00"
+            }
+          ]
+        },
+        {
+          "id": "thailand-policy-rate-dec-2026",
+          "category": "全球經濟及金融市場",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "泰國央行維持政策利率1%，上調經濟增長預測",
+          "summary": "泰國央行連續第五次會議維持利率1%，將2026及2027年GDP增長預測調高至2.5%及2.4%，此前為2.4%及2.1%。",
+          "background": "泰國增長與出口、旅遊、內需及政策空間相關。",
+          "analysis": "上調預測減輕立即寬鬆壓力，但增長仍面臨外部不確定性，央行未承諾明年利率方向。",
+          "development": "補錄23日下午政策決定。",
+          "watch": "泰銖、通脹和下一次央行會議。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/markets/asia/thai-central-bank-keeps-key-interest-rate-unchanged-2026-12-23/",
+              "publishedAt": "2026-12-23T15:09:05+08:00"
+            },
+            {
+              "name": "The Nation（23日）",
+              "url": "https://www.nationthailand.com/business/banking-finance/40074979"
+            }
+          ]
+        },
+        {
+          "id": "east-africa-wallet-interoperability-2026",
+          "category": "銀行、金融科技及支付",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "東非跨境電子錢包互通擴展，M-PESA支援鄰國商戶付款",
+          "summary": "Safaricom的M-PESA透過TerraPay擴展烏干達、盧旺達及坦桑尼亞商戶支付；TerraPay亦公布與Airtel Money等合作擴展六個市場間錢包轉帳。",
+          "background": "商戶付款與個人跨境轉帳是不同產品，不能視為同一清算或受理網絡。",
+          "analysis": "跨境錢包互通可降低旅客換匯及商戶受理摩擦，但覆蓋、FX透明度、交易限額與AML監控仍影響使用率。",
+          "development": "補錄18日宣布及22日專業媒體更新。",
+          "watch": "實際商戶覆蓋、費率、退款、清算及雙向交易支援。",
+          "sources": [
+            {
+              "name": "The Paypers（22日）",
+              "url": "https://thepaypers.com/payments/news/safaricom-extends-m-pesa-merchant-payments-to-uganda-rwanda-tanzania"
+            },
+            {
+              "name": "CapitalFM（18日）",
+              "url": "https://capitalfm.africa/safaricom-unveils-lipa-kama-kawaida-for-m-pesa-payments-across-east-africa/"
+            },
+            {
+              "name": "TerraPay（16日）",
+              "url": "https://www.terrapay.com/media/airtelmoney-terrapay-xend-cross-border-payments-africa/"
+            }
+          ]
+        },
+        {
+          "id": "plasma-moonpay-onramps-2026",
+          "category": "銀行、金融科技及支付",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "MoonPay與Plasma合作，在應用內以銀行卡或Apple Pay充值穩定幣",
+          "summary": "MoonPay公布Plasma整合其嵌入式入金服務，讓合資格用戶在應用內以銀行卡或Apple Pay購買穩定幣。",
+          "background": "此為法幣至穩定幣入金服務，與先前Visa卡發行屬不同方向。",
+          "analysis": "可減少用戶跳轉與充值摩擦，但卡交易風險、KYC、費用、地區限制及退款規則仍重要；穩定幣不等同受存款保障的銀行存款。",
+          "development": "補錄22日企業公告。",
+          "watch": "支援地區、費率、付款拒絕率及合規責任。",
+          "sources": [
+            {
+              "name": "MoonPay（22日）",
+              "url": "https://www.moonpay.com/en-gb/newsroom/moonpay-plasma-headless-onramps"
+            }
+          ]
+        },
+        {
+          "id": "cathay-fuel-surcharge-jan-2027",
+          "category": "商業及企業動態",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "國泰宣布1月1日起再下調燃油附加費",
+          "summary": "國泰公布2027年1月1日起調整燃油附加費，指定香港往返歐美等長途航段由每程1,191港元減至975港元，減約18%。",
+          "background": "這是同月內第二次下調；適用航段及票務日期以官方表列為準。",
+          "analysis": "附加費下調有助部分旅客成本，但總票價仍取決於基本票價、稅項及需求；不代表所有航線均減同一幅度。",
+          "development": "晚間Reuters報道，補充航空公司官方更新。",
+          "watch": "生效日、適用航線、航空燃油成本及基本票價變化。",
+          "sources": [
+            {
+              "name": "國泰（23日）",
+              "url": "https://www.cathaypacific.com/cx/en_GB/latest-news/other-news/fuel-surcharge-updates.html"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/markets/commodities/cathay-pacific-cuts-fuel-surcharges-second-time-this-month-jet-fuel-prices-ease-2026-12-23/",
+              "publishedAt": "2026-12-23T18:17:10+08:00"
+            }
+          ]
+        },
+        {
+          "id": "sam-kerr-chelsea-return-2026",
+          "category": "體育",
+          "importance": 3,
+          "status": "一般",
+          "confidence": "官方確認",
+          "title": "Sam Kerr確認重返Chelsea女足，1月轉會窗生效",
+          "summary": "Chelsea及Gotham FC確認澳洲前鋒Sam Kerr永久轉會重返Chelsea，待1月轉會窗辦理；未公布轉會費。",
+          "background": "Kerr曾效力Chelsea並取得多項球會成就，之後轉往美國。",
+          "analysis": "回歸可補充Chelsea進攻與經驗，但實際影響取決於狀態、戰術及賽程，未披露的交易條款不宜推測。",
+          "development": "補錄22日兩家球會公告。",
+          "watch": "註冊、生效後上陣安排及球隊戰術。",
+          "sources": [
+            {
+              "name": "Chelsea FC（22日）",
+              "url": "https://www.chelseafc.com/en/news/article/sam-kerr-returns-to-chelsea"
+            },
+            {
+              "name": "Gotham FC（22日）",
+              "url": "https://www.gothamfc.com/news/gotham-fc-transfers-forward-sam-kerr-to-chelsea-fc"
+            }
+          ]
+        }
+      ],
+      "note": "23:00 Night Digest；延後截稿及提交時間 23:10:25 HKT。研究窗口自18:12:16 HKT至截稿，另補錄此前遺漏的重要消息。美股仍交易，香港7天離岸人民幣流動資金首輪分配結果未核實。",
+      "dailyRecap": [
+        "地緣政治：以美領袖會後稱暫無對伊朗新軍事行動即時計劃；俄烏停火前戰事持續，俄方晚間重申承諾，IMF另批准烏克蘭16億美元融資。",
+        "中美科技及供應鏈：特朗普尚未承諾簽署AI晶片出口法案；中國已公布鎵出口處罰，擴大稀土管制仍屬未獲官方確認報道。",
+        "香港：大灣區11城跨境數據驗證平台對接，7天離岸人民幣流動資金投標機制按安排啟動；首輪結果未核實，人行600億元央票為另一項操作。恒指收22,593點。",
+        "宏觀：美國消費信心跌至92.2，PCE核心通脹升至3.4%；GDP第三季年率4.3%。美股早段回穩，未收市。",
+        "網安及支付：新加坡全國警戒、澳洲機構主動停機、香港與海外企業披露資料事故；A2A支付路線圖及代理支付授權證據成為重點。",
+        "科技與健康：SpaceX首次完成軌道級兩級回收，METR及OpenAI的代理安全工作顯示控制仍待改進；WMO更新El Niño預測，肯尼亞結束當地伊波拉疫情。"
+      ],
+      "tomorrowWatch": [
+        "24日05:00 HKT俄烏首段48小時節日停火預定生效，須核實實際履行情況。",
+        "24日香港證券市場半日交易，留意假期流動性及美股最終收市；不要將早段變化當成全日收市。",
+        "Imperial Brands收購正式期限、PP與Vox組閣磋商及菲律賓副總統就職進度。",
+        "香港離岸人民幣7天投標首輪結果及美國AI晶片出口法案；辨別官方政策與匿名消息。",
+        "澳洲ATO等節日期間服務停用、馬來西亞網絡警戒與金融機構事故後續通知。"
+      ]
     }
   ]
 }
