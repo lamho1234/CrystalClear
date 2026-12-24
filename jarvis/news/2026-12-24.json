@@ -1637,6 +1637,488 @@
         }
       ],
       "note": "18:00 Evening Brief；延後截稿，實際截稿及提交時間 18:14:38 HKT。研究窗口自12:07:20至截稿，另補錄此前未涵蓋的重要進展。香港離岸人民幣7天流動資金投標首輪分配結果仍未核實。"
+    },
+    {
+      "slot": "23:00",
+      "publishedAt": "2026-12-24T23:04:41+08:00",
+      "summary": "俄烏互指違反節日停火，海灣商船安全事故再現；馬來西亞巫統堅持退出政府但投資貿易部長留任。WHO表示新疆MERS三例未見流行病學關聯，感染源仍待查。新加坡NHG披露110萬人資料遭未授權存取，印度CSB Bank通報未授權交易；人行與中證監及香港金管局分別交流穩市與互聯互通。補錄日本央行DLT結算研究、美國金融業PQC轉型和Megaspeed預定司法程序。歐股收高，美股早段上升。全日重點包括中美經貿安排延期、俄烏節日停火、香港47人案上訴許可及金融業網安風險。",
+      "importance": 4,
+      "highlights": [
+        "俄烏互指違反停火，長程攻擊暫見減少；阿曼附近商船事故再現，UKMTO更正其中一宗為拖船受損。",
+        "新加坡NHG Health披露約110萬人個人資料遭未授權存取；印度CSB Bank另確認部分客戶戶口有未授權交易。",
+        "人行與中證監及香港金管局交流穩市與互聯互通；日本央行繼續探索DLT及CBDC結算。",
+        "WHO稱新疆三宗MERS未見相互流行病學關聯，感染來源仍在調查。"
+      ],
+      "stories": [
+        {
+          "id": "ukraine-holiday-ceasefire-2026",
+          "category": "國際政治及地緣政治",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "俄烏互指違反節日停火，長程攻擊暫見減少",
+          "summary": "俄烏雙方均指責對方違反首階段停火；烏克蘭總統稱俄方沒有繼續長程攻擊，但前線仍有交戰通報。雙方指控並未獲全面獨立核實。",
+          "background": "美方斡旋三段節日停火，烏方及多個歐洲國家倡議延長為連續停火。",
+          "analysis": "局部交火指控與較廣泛的暫時降溫可以並存；停火機制仍需核查，不能把任何一方的指控當成已證實責任，亦不代表永久和平。",
+          "development": "晚間獨立媒體確認雙方公開互指違約，較傍晚的監督機制通報有實質新增。",
+          "watch": "美方監督報告、俄烏回應及是否同意連續停火。",
+          "sources": [
+            {
+              "name": "Associated Press（24日）",
+              "url": "https://apnews.com/article/russia-ukraine-war-ceasefire-trump-e3b92129ffc2db9cc4e56f2ef914c482"
+            },
+            {
+              "name": "Reuters（24日更新）",
+              "url": "https://www.reuters.com/world/europe/us-monitor-christmas-ceasefire-ukraine-kyiv-says-2026-12-24/"
+            },
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia",
+              "publishedAt": "2026-12-24T21:52:43+08:00"
+            }
+          ]
+        },
+        {
+          "id": "iran-hormuz-diplomacy",
+          "category": "國際政治及地緣政治",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "阿曼附近再有兩宗商船安全事故，英方更正其中一宗通報",
+          "summary": "英國海事貿易行動辦公室確認阿曼附近一艘油輪遇襲有人員傷亡，另一宗事故經核實為拖船受損而非油輪本身。責任方未獲確認。",
+          "background": "此前海灣商船安全風險升高；特朗普近期稱暫無對伊朗的新軍事行動即時計劃。",
+          "analysis": "新事故顯示航運風險尚未解除。即使外交表態緩和油價，保費、航線安排及供應中斷風險仍須依實際運輸情況評估。",
+          "development": "新增英方事故通報及更正；布蘭特期油截至22:39 HKT報90.02美元，跌約0.7%，非結算價。",
+          "watch": "海事調查、實際運輸量、保險費及能源出口情況。",
+          "sources": [
+            {
+              "name": "UKMTO（24日，通報268-26）",
+              "url": "https://www.ukmto.org/-/media/ukmto/products/20261224-ukmto_warning_268-26.pdf?rev=114e111d28004b86b2c7418dc00a7b02"
+            },
+            {
+              "name": "UKMTO（24日，更正通報267-26）",
+              "url": "https://www.ukmto.org/-/media/ukmto/products/20261224-ukmto_warning_267-26-update_001.pdf?rev=6c3b07f47f6a4a8fac7c40c42db711a5"
+            },
+            {
+              "name": "Reuters（24日更新）",
+              "url": "https://www.reuters.com/business/energy/oil-prices-drop-supply-fears-recede-after-trump-rules-out-immediate-iran-action-2026-12-24/"
+            },
+            {
+              "name": "Associated Press（24日）",
+              "url": "https://apnews.com/article/780e3e25049a96d957d37eeb27333e64"
+            }
+          ]
+        },
+        {
+          "id": "malaysia-bn-unity-government-2026",
+          "category": "國際政治及地緣政治",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "巫統堅持退出政府，投資貿易部長表明遵王命留任",
+          "summary": "巫統秘書長稱12名部長及副部長已正式遞交辭呈，重申該黨轉為在野，將於2027年1月9日召開特別代表大會。不過，巫統副主席兼投資、貿易及工業部長Johari Ghani表明將遵從最高元首要求繼續任職。",
+          "background": "中午報道最高元首要求部長留任，但政黨決定及個別部長的選擇並不一致。",
+          "analysis": "此發展增加內閣人事及立法合作的不確定性，惟退出聯盟不等於政府立即失去國會多數。投資者需留意政策實施與預算支持。",
+          "development": "補錄下午未涵蓋的巫統回應、個別部長留任及特別大會安排。",
+          "watch": "其他部長決定、國會支持及1月9日黨內決議。",
+          "sources": [
+            {
+              "name": "The Star",
+              "url": "https://www.thestar.com.my/news/nation/2026/12/24/umno-says-12-leaders-submitted-resignation-letters-insists-party-now-in-opposition",
+              "publishedAt": "2026-12-24T15:23:00+08:00"
+            },
+            {
+              "name": "Bernama（24日）",
+              "url": "https://www.bernama.com/en/general/news.php?id=2651568"
+            },
+            {
+              "name": "Free Malaysia Today",
+              "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/24/johari-to-heed-king-s-order-and-remain-as-minister",
+              "publishedAt": "2026-12-24T13:59:00+08:00"
+            }
+          ]
+        },
+        {
+          "id": "china-xinjiang-mers-2026",
+          "category": "科學、醫療及健康",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "單一來源",
+          "title": "WHO稱新疆三宗MERS個案未見流行病學關聯，感染源未明",
+          "summary": "Reuters引述WHO指，中國方面報告三宗已確認MERS病例之間未發現流行病學關聯；感染來源仍在調查。WHO召開病毒演化技術諮詢小組評估最新證據。",
+          "background": "此前通報已識別367名接觸者，當時完成跟進者未發現二代病例。",
+          "analysis": "不明感染來源值得持續監測，但未見相互關聯不等於已證實存在廣泛社區傳播，也不足以證明出現具新傳播能力的變異株。",
+          "development": "新增WHO 24日晚間評估消息；本期未取得該份技術小組聲明全文。",
+          "watch": "感染來源、病毒序列分析及接觸者追蹤。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/who-says-chinese-authorities-reported-no-epidemiological-links-between-mers-2026-12-24/",
+              "publishedAt": "2026-12-24T21:01:07+08:00"
+            },
+            {
+              "name": "WHO（20日背景）",
+              "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON638"
+            }
+          ]
+        },
+        {
+          "id": "singapore-nhg-health-crm-breach-2026",
+          "category": "AI、科技及網絡安全",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "新加坡NHG Health披露約110萬人資料遭未授權存取",
+          "summary": "NHG Health與Synapxe公布，約110萬人的個人資訊遭未授權存取，涉及身份及聯絡資料和部分行政健康代碼；正式病歷、信用卡及銀行資料分開存放，未受該次存取影響。",
+          "background": "12月22日發現事故，初步調查指涉外部供應商支援的客戶關係管理系統。",
+          "analysis": "醫療行政系統不屬核心病歷平台仍可承載高度敏感資料；事件突顯第三方及持續監控的重要性。當局表示暫未見資料遭下載或外傳的證據；是否使用AI進行攻擊、完整根因及損失仍待核實。",
+          "development": "補錄此前未涵蓋的24日下午正式公告。",
+          "watch": "監管調查、客戶通知、資料是否外傳及整改。",
+          "sources": [
+            {
+              "name": "NHG Health及Synapxe聯合公告（24日）",
+              "url": "https://www.nhghealth.com.sg/news/CybersecurityIncidentInvolvingCustomerRelationshipManagementSystem"
+            },
+            {
+              "name": "The Straits Times",
+              "url": "https://www.straitstimes.com/singapore/personal-info-of-1-1m-people-accessed-in-cyberbreach-of-nhg-healths-customer-management-system",
+              "publishedAt": "2026-12-24T15:41:00+08:00"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/legal/litigation/singapore-healthcare-group-targeted-suspected-ai-hack-over-1-million-residents-2026-12-24/",
+              "publishedAt": "2026-12-24T16:49:30+08:00"
+            }
+          ]
+        },
+        {
+          "id": "china-pboc-csrc-market-stabilisation-2026",
+          "category": "香港及中國",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "人行與中證監商討完善穩市機制，另與香港金管局交流",
+          "summary": "潘功勝與吳清會談，討論資本市場支持工具、中央匯金穩市功能、流動性及債市互聯互通；另會見余偉文，就香港離岸人民幣市場及內地與香港金融市場互聯互通交換意見。",
+          "background": "中國已設資本市場支持工具，香港亦正擴充離岸人民幣流動性安排。",
+          "analysis": "高層協調可能改善流動性管理及市場信心，但會談本身不等同新增資金規模或已執行買入資產，亦無公布新跨境支付規則。",
+          "development": "本期新增會談內容。",
+          "watch": "正式政策細則、實際資金投放及跨境市場合作。離岸人民幣7天投標首輪分配結果仍未核實。",
+          "sources": [
+            {
+              "name": "中國證監會（人行公告，24日）",
+              "url": "https://www.csrc.gov.cn/csrc/c100028/c7679746/content.shtml"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882743-20261224.htm",
+              "publishedAt": "2026-12-24T18:20:00+08:00"
+            },
+            {
+              "name": "澎湃新聞（24日，人行會見余偉文）",
+              "url": "https://www.thepaper.cn/newsDetail_forward_34778531"
+            }
+          ]
+        },
+        {
+          "id": "india-bank-cyber-incidents-dec-2026",
+          "category": "銀行、金融科技及支付",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "印度CSB Bank披露疑似網安事件及未授權交易",
+          "summary": "CSB Bank向交易所披露偵測到部分客戶帳戶的未授權交易，曾暫停若干數碼銀行服務，現已恢復；銀行稱事件不會對其營運或財務狀況造成重大影響。",
+          "background": "近期印度其他銀行亦披露獨立的網安事件，未見證據顯示事件同屬一個攻擊活動。",
+          "analysis": "服務復原及整體財務影響有限，不等於個別客戶沒有損失；仍須區分未授權交易、資金追回、責任及客戶補償。",
+          "development": "本期新增另一家銀行有未授權交易，而非重報Punjab & Sind Bank的通告。",
+          "watch": "實際損失、客戶賠付、調查及監管後續。",
+          "sources": [
+            {
+              "name": "Financial Express",
+              "url": "https://www.financialexpress.com/business/banking-finance/csb-bank-flags-unauthorised-transactions-after-suspected-cyber-incident-digital-services-restored/4418818/",
+              "publishedAt": "2026-12-24T21:58:00+08:00"
+            },
+            {
+              "name": "Mint",
+              "url": "https://www.livemint.com/companies/news/csb-bank-flags-cyberattack-after-suspicious-transactions-in-customer-accounts-are-your-deposits-safe-what-to-know-11798118669818.html",
+              "publishedAt": "2026-12-24T21:37:00+08:00"
+            }
+          ]
+        },
+        {
+          "id": "singapore-megaspeed-export-control-investigation-2026",
+          "category": "AI、科技及網絡安全",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "新加坡Megaspeed將面對兩項與犯罪得益有關的控罪",
+          "summary": "Reuters及The Business Times各自引述法庭紀錄，新加坡雲端運算公司Megaspeed預計12月28日被控兩項與犯罪得益處理有關的罪名。具體涉案交易尚不清楚。",
+          "background": "當局此前擴大對伺服器購入申報及先進AI晶片出口相關事件的調查。 公司此前否認違反美國出口管制。",
+          "analysis": "案件由調查進入預定司法程序，凸顯晶片供應鏈及出口合規的重要性。控罪並不代表定罪，亦不能據此確定美方其他指控成立。",
+          "development": "新增預定控罪日期與罪名性質；現階段未見判決。",
+          "watch": "正式控罪文件、公司回應及司法程序。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/asia-pacific/megaspeed-international-be-charged-singapore-court-monday-2026-12-24/",
+              "publishedAt": "2026-12-24T13:09:59+08:00"
+            },
+            {
+              "name": "The Business Times",
+              "url": "https://www.businesstimes.com.sg/companies-markets/singapore-charge-megaspeed-under-corruption-drug-trafficking-and-other-serious-crimes-act",
+              "publishedAt": "2026-12-24T12:47:00+08:00"
+            },
+            {
+              "name": "新加坡內政部（21日公布的訪問背景）",
+              "url": "https://www.mha.gov.sg/media-room/newsroom/transcript-of-interview-by-mr-k-shanmugam-senior-minister-coordinating-minister-for-national-security-and-minister-for-home-affairs-with-cna-regarding-chips-related-issues-on-17-december-2026/"
+            }
+          ]
+        },
+        {
+          "id": "peru-puno-el-nino-landslide-2026",
+          "category": "科學、醫療及健康",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "秘魯山泥傾瀉死亡人數升至54，仍有60人失蹤",
+          "summary": "秘魯普諾省San Gabán山泥傾瀉，地方應急中心確認54人死亡、60人失蹤，救援與醫療轉送仍在進行。",
+          "background": "強烈El Niño下，南美部分地區暴雨及洪災加劇。",
+          "analysis": "道路中斷、救援和醫療資源壓力可能持續，惟不能僅依單一災害推斷整個地區未來損失；降雨走勢及基礎設施承受力值得注意。",
+          "development": "補錄23日地方最新災情報告及24日晚間媒體更新。",
+          "watch": "搜救、降雨及受影響地區交通復原。",
+          "sources": [
+            {
+              "name": "秘魯官方報章El Peruano",
+              "url": "https://www.elperuano.pe/noticia/311761-tragedia-en-san-gaban-fallecidos-por-huaico-suman-54-y-hay-60-desaparecidos-reporta-coer",
+              "publishedAt": "2026-12-24T03:50:00+08:00"
+            },
+            {
+              "name": "Reuters（23日更新）",
+              "url": "https://www.reuters.com/business/environment/death-toll-landslide-southern-peru-climbs-34-2026-12-23/"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882741-20261224.htm",
+              "publishedAt": "2026-12-24T18:44:00+08:00"
+            }
+          ]
+        },
+        {
+          "id": "boj-digital-money-dlt-settlement-2026",
+          "category": "銀行、金融科技及支付",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "單一來源",
+          "title": "日本央行研究央行貨幣與DLT結算互通，推進零售CBDC試點",
+          "summary": "日本央行執行理事神山一成表示，將公布研究央行存款與分布式帳本平台結算的結果，並推進零售CBDC之實際支付測試。研究方向包括跨境支付、境內銀行間結算及代幣化資產交易。",
+          "background": "日本央行12月24日召開第12次CBDC聯絡協議會。",
+          "analysis": "直接代幣化央行貨幣與連接現有結算系統各有利弊，可能影響最終結算時間、流動性管理及市場參與方式。現階段未宣布正式發行數碼日圓。",
+          "development": "補錄24日上午央行官員言論。",
+          "watch": "研究報告、試點範圍、互通及合規標準。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/technology/japan-moving-new-phase-digital-finance-boj-executive-says-2026-12-24/",
+              "publishedAt": "2026-12-24T10:52:09+08:00"
+            },
+            {
+              "name": "日本央行（22日會議通知）",
+              "url": "https://www.boj.or.jp/paym/digital/dig261222a.pdf"
+            }
+          ]
+        },
+        {
+          "id": "us-finance-post-quantum-transition-2026",
+          "category": "銀行、金融科技及支付",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "美國國會跨黨派促金融業加快後量子密碼轉型，Nacha小組發指引",
+          "summary": "美國眾議院金融服務及情報委員會跨黨派領導人致函金融業界，敦促加快推進PQC遷移。Nacha Payments Innovation Alliance亦發布支付業後量子準備指南。",
+          "background": "量子運算及AI相關密碼學發展令長期安全策略需重新評估。",
+          "analysis": "金融業支付鏈牽涉銀行、清算系統、卡組織及外部服務商，單一機構無法獨立完成遷移。指引與國會函件並非已生效的強制合規期限，亦不表示現時所有加密已失效。",
+          "development": "補錄22日兩份重要官方文件，與此前個別服務商推出PQC業務及香港專家小組成立有所不同。",
+          "watch": "正式監管要求、標準、供應商相容性及過渡安排。",
+          "sources": [
+            {
+              "name": "美國眾議院金融服務委員會（22日）",
+              "url": "https://financialservices.house.gov/news/documentsingle.aspx?DocumentID=411285"
+            },
+            {
+              "name": "Nacha（22日）",
+              "url": "https://www.nacha.org/news/nachas-payments-innovation-alliance-releases-new-resource-urging-payments-industry-accelerate"
+            },
+            {
+              "name": "CyberScoop（23日）",
+              "url": "https://cyberscoop.com/house-leaders-press-financial-industry-on-quantum-era-encryption/"
+            }
+          ]
+        },
+        {
+          "id": "us-ai-regulatory-framework-2026",
+          "category": "AI、科技及網絡安全",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "Sam Altman倡美國設聯邦AI監管機構",
+          "summary": "OpenAI行政總裁Sam Altman公開倡議成立聯邦機構，監督最先進模型的安全及維持技術可及性，包括要求企業提交安全論證。",
+          "background": "美國聯邦AI政策近期仍在討論現行法律及新規管方式，相關倡議不同於政府政策決定。",
+          "analysis": "統一監管可能提高可預測性，但能力限制和安全論證標準如何界定、如何避免偏袒大型企業及如何獨立執法仍具爭議。",
+          "development": "補錄23日倡議與24日晚間相關報道；屬企業領袖主張而非已通過法案。",
+          "watch": "國會、白宮及其他AI企業的正式回應。",
+          "sources": [
+            {
+              "name": "Euronews",
+              "url": "https://www.euronews.com/2026/12/24/open-ai-boss-altman-asks-washington-for-a-regulator-europe-already-has-one",
+              "publishedAt": "2026-12-24T19:56:00+08:00"
+            },
+            {
+              "name": "TechCrunch（23日）",
+              "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
+            }
+          ]
+        },
+        {
+          "id": "china-pboc-mlf-dec-2026",
+          "category": "全球經濟及金融市場",
+          "importance": 3,
+          "status": "一般",
+          "confidence": "多方來源確認",
+          "title": "人行預告25日進行2000億元一年期MLF操作",
+          "summary": "人行公布25日將進行2000億元人民幣一年期中期借貸便利，較4000億元到期量少2000億元。",
+          "background": "本月買斷式逆回購合計淨投放2000億元，與MLF縮量相抵。",
+          "analysis": "不能單憑MLF縮量判定整體政策收緊；須連同逆回購和其他工具評估跨年資金面。",
+          "development": "補錄晚間報道的操作計劃，並非已執行。",
+          "watch": "實際操作結果、利率及年末資金價格。",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882744-20261224.htm",
+              "publishedAt": "2026-12-24T18:23:00+08:00"
+            },
+            {
+              "name": "澎湃新聞",
+              "url": "https://www.thepaper.cn/newsDetail_forward_34778202",
+              "publishedAt": "2026-12-24T17:52:00+08:00"
+            }
+          ]
+        },
+        {
+          "id": "us-market-rebound-2026-12-18",
+          "category": "全球經濟及金融市場",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "歐股節前收高，美股平安夜早段上升",
+          "summary": "英國FTSE 100半日收報約10,946點、升0.36%；STOXX 600上升約0.2%。美股開市初段上升，道指開市升約0.26%。",
+          "background": "中美經貿安排延期、油價回落與節日交投偏薄均影響市場。",
+          "analysis": "市場改善未消除通脹、高息及晶片政策風險，節日前流動性偏低亦可能放大價格變動。",
+          "development": "新增歐股收市及美股開市資訊，並非美股全日收市。",
+          "watch": "美股於香港時間翌日02:00提早收市，留意節後成交量及下周聯儲局會議紀錄。",
+          "sources": [
+            {
+              "name": "The Guardian（24日，21:30 HKT及其後更新）",
+              "url": "https://www.theguardian.com/business/live/2026/dec/24/santa-rally-stock-markets-us-china-trade-truce-imperial-brands-takeover-latest-news-updates"
+            },
+            {
+              "name": "Reuters（24日更新）",
+              "url": "https://www.reuters.com/world/china/us-stock-futures-edge-higher-us-china-trade-truce-lifts-sentiment-2026-12-24/"
+            },
+            {
+              "name": "Nasdaq（交易日曆）",
+              "url": "https://www.nasdaq.com/market-activity/stock-market-holiday-schedule"
+            }
+          ]
+        },
+        {
+          "id": "hk-holiday-cyber-alert-2026",
+          "category": "AI、科技及網絡安全",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "單一來源",
+          "title": "香港金管局推新一輪節日防騙宣傳",
+          "summary": "金管局推出節日防騙資訊及宣傳，提醒市民防範以外洩個人資料提高可信度的欺詐。",
+          "background": "此前私隱公署及HKCERT已警告精準詐騙風險。",
+          "analysis": "新宣傳具公共防騙價值，但不代表新增管制。客戶應透過官方渠道核實身分，不應向陌生來電透露一次性密碼或按其指示轉帳。",
+          "development": "新增金管局19:33媒體披露的宣傳措施。",
+          "watch": "銀行客戶通知及 fraud reporting 情況。",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882750-20261224.htm",
+              "publishedAt": "2026-12-24T19:33:00+08:00"
+            }
+          ]
+        },
+        {
+          "id": "anglo-american-los-bronces-pollution-2026",
+          "category": "商業及企業動態",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "Anglo American智利Los Bronces銅礦延長停產15個工作日",
+          "summary": "Anglo American公布，Los Bronces銅礦自24日起再暫停運作15個工作日，以處理與水體污染有關的問題。",
+          "background": "此前已按智利環境監管安排停產，當地政府亦展開法律程序。",
+          "analysis": "停產延長可能增加資本及復修成本並影響產量，但全球銅供應影響仍需按實際復產及其他礦場供應評估。",
+          "development": "新增公司停產期限，並非原先10日停運的重報。",
+          "watch": "監管、環境整改及復產條件。",
+          "sources": [
+            {
+              "name": "Anglo American（24日）",
+              "url": "https://www.angloamerican.com/media/press-releases/2026/24-12-2026"
+            },
+            {
+              "name": "智利政府（23日）",
+              "url": "https://www.gob.cl/en/news/los-bronces-update-authorities-pursue-legal-action-against-anglo/"
+            },
+            {
+              "name": "WSJ",
+              "url": "https://www.wsj.com/business/anglo-american-extends-chile-copper-mine-suspension-as-work-on-spills-continues-456e419d",
+              "publishedAt": "2026-12-24T16:15:00+08:00"
+            }
+          ]
+        },
+        {
+          "id": "eu-pharmaceutical-reform-2026",
+          "category": "美國及歐洲",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "歐盟新藥品法規正式生效，多數條文2028年起適用",
+          "summary": "歐盟新藥品法規於12月23日生效，主要條文2028年12月起適用，部分涉及藥品短缺、監管沙盒等措施提早適用。",
+          "background": "改革是逾20年來歐盟藥品監管架構的重要更新。",
+          "analysis": "新制度旨在改善創新、用藥可及性及供應安全，惟具體成效仍取決於施行細則、企業研發決策及會員國執行。",
+          "development": "補錄23日正式生效，不能視為所有措施立即實施。",
+          "watch": "歐盟委員會及EMA實施指引。",
+          "sources": [
+            {
+              "name": "歐盟委員會（新藥品法規資料）",
+              "url": "https://health.ec.europa.eu/medicinal-products/new-eu-pharmaceutical-legislation-2026_pt"
+            },
+            {
+              "name": "歐洲藥品管理局（法規刊憲背景）",
+              "url": "https://www.ema.europa.eu/en/news/ema-welcomes-publication-new-eu-pharmaceutical-legislation"
+            }
+          ]
+        }
+      ],
+      "note": "23:00 Night Digest；實際截稿及提交時間 23:04:41 HKT。研究窗口自18:14:38至截稿，另補錄此前未涵蓋的重要進展。WHO最新MERS技術聲明全文未能取得，引用Reuters報道並標示單一來源；香港離岸人民幣7天流動資金投標首輪分配結果仍未核實。",
+      "dailyRecap": [
+        "中美經貿：雙方正式確認釜山經貿安排延至2027年7月10日，晶片出口及其他貿易爭議仍未解決。",
+        "俄烏及中東：首階段節日停火生效並有監督安排，但晚間雙方互指違規；海灣商船安全風險仍存，油價回落不代表供應風險消失。",
+        "中國及香港：終審法院就47人案四項法律議題批出上訴許可；台灣以東海事執法活動、人行與中證監及金管局的會談值得追蹤。",
+        "金融市場：恒指平安夜半日升0.46%至22,697點，全周升約3.1%；歐股收高，美股早段上升，ECB管委預期暫停加息但並非正式決定。",
+        "銀行及支付：印度擬提高國營銀行外資持股上限至49%；Hazel代幣化存款跨行網絡、Stripe加入Swish、阿聯酋Jisr跨境CBDC、Visa+手機別名及日本央行研究值得關注。",
+        "網安及AI：法國Cegid、香港IKEA、新加坡NHG及印度CSB等事故反映不同的第三方及營運風險；孟加拉央行要求按機構責任退款；OpenAI更新內部代理事故調查。",
+        "商業及公共健康：Imperial Brands董事會傾向推薦每股40英鎊可能收購；SK海力士擬投資100億美元AI及半導體基金。WHO正評估新疆MERS，秘魯山泥傾瀉救援持續。"
+      ],
+      "tomorrowWatch": [
+        "俄烏停火首段是否持續及延長倡議有否正式回應；海灣商船事故及航運安全。",
+        "中國人行25日MLF操作結果與跨年流動性；香港離岸人民幣7天投標首輪分配結果仍待核實。",
+        "美股於25日香港時間凌晨提早收市，主要美歐及香港市場聖誕日休市；留意市場收市數據及交易安排。",
+        "日本東京通脹數據及央行利率展望；留意中美經貿安排的執行細則。",
+        "新加坡NHG、印度CSB、法國Cegid及香港IKEA等事故的官方通告、受影響範圍及客戶補救。",
+        "WHO及中國相關部門對MERS感染源、接觸追蹤及病毒分析的更新。"
+      ]
     }
   ]
 }
