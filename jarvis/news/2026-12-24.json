@@ -635,6 +635,532 @@
         }
       ],
       "note": "08:00 Morning Brief；實際截稿及提交時間 08:11:33 HKT。研究窗口自12月23日23:10:25至截稿，另補錄此前遺漏的重要消息。香港7天離岸人民幣流動資金首輪分配結果未核實；美中延期的中方確切期限正式文本仍待取得。"
+    },
+    {
+      "slot": "12:00",
+      "publishedAt": "2026-12-24T12:07:20+08:00",
+      "summary": "馬來西亞最高元首要求巫統辭職部長及副部長留任；香港終院就47人案四項法律議題批出上訴許可，中國商務部發布美國WTO義務年度評估並重申貿易關切，台灣以東再有中方海事執法活動。補錄聯大正式任命暫任秘書長、緬甸單方面節日停火、韓國學生反對司法彈劾、美國農業法案成法與新屋銷售下跌。SK海力士擬投資100億美元AI及半導體基金；阿聯酋與阿塞拜疆完成批發CBDC交易、哈薩克央行加入Jisr，香港私隱公署披露173宗精準詐騙投訴，印度銀行通報網安事件，Cloudflare應變求助急增。人民幣中間價升至6.7040。",
+      "importance": 4,
+      "highlights": [
+        "馬來西亞皇宮促已提出辭職的部長及副部長留任，內閣危機未完全解除。",
+        "香港47人案終院批出四項法律議題上訴許可；中方年度WTO履約評估重申貿易爭議。",
+        "SK海力士擬投資100億美元AI及半導體基金；Cloudflare應變求助增幅為公司自身數據。",
+        "Jisr取得真實批發CBDC交易及哈薩克央行加入；香港精準詐騙、印度銀行網安事故值得留意。",
+        "美國新屋銷售疲弱；人民幣中間價6.7040，亞洲股市分化。"
+      ],
+      "stories": [
+        {
+          "id": "malaysia-bn-unity-government-2026",
+          "category": "國際政治及地緣政治",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "馬來西亞最高元首要求已提出辭職的巫統部長及副部長留任",
+          "summary": "國家皇宮聲明表示，最高元首蘇丹易卜拉欣已從首相安華取得有辭職意向的部長及副部長名單，要求他們續任，讓政府維持運作並完成任期。",
+          "background": "23日晚巫統稱7名部長及5名副部長提交辭呈，安華早前稱仍有國會支持。",
+          "analysis": "新指示有助降低即時行政真空的風險，但留任指示與黨團支持、國會多數及個別部長的正式人事程序是不同問題。財政、產業及其他政策能否如期執行仍需觀察。",
+          "development": "24日上午皇宮公開新指示，並非單純重述早前辭職消息。",
+          "watch": "各部長回應、內閣安排、國會支持與政府實際運作。",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882693-20261224.htm?spTabChangeable=0",
+              "publishedAt": "2026-12-24T11:24:00+08:00"
+            },
+            {
+              "name": "Reuters（24日）",
+              "url": "https://www.reuters.com/world/asia-pacific/malaysias-king-orders-cabinet-ministers-who-quit-remain-government-2026-12-24/"
+            }
+          ]
+        },
+        {
+          "id": "hk-national-security-47-final-appeal-2026",
+          "category": "香港及中國",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "單一來源",
+          "title": "香港47人案：終審法院就四項法律議題批出上訴許可",
+          "summary": "香港電台報道，終審法院就11名被告申請，在5項法律議題中批准4項上訴許可，排期2027年4月7日聆訊。不干預原則議題、8人另提出的嚴重不公平理由及兩名被告的刑期上訴許可未獲批准。",
+          "background": "案件源於2020年民主派初選，相關定罪上訴此前被上訴庭駁回，後獲發法律議題證明書。",
+          "analysis": "准予上訴代表終院將審理可合理爭辯且具廣泛重要性的法律問題，包括第22條非法手段和特定顛覆意圖的詮釋，並非撤銷定罪或重審全部證據。控辯各方對法例適用仍有分歧。",
+          "development": "由12月10日傾向批准並押後裁決，進展至24日公布正式許可結果；本期尚未取得裁決全文，最新結果以港台報道為據。",
+          "watch": "終院裁決原文、書面陳詞、2027年4月正式聆訊。",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882692-20261224.htm?spTabChangeable=0",
+              "publishedAt": "2026-12-24T11:21:00+08:00"
+            },
+            {
+              "name": "法庭線（22日，程序背景）",
+              "url": "https://thewitnesshk.com/47%E4%BA%BA%E6%A1%88-11%E8%A2%AB%E5%91%8A%E7%94%B3%E7%B5%82%E6%A5%B5%E4%B8%8A%E8%A8%B4%E8%A8%B1%E5%8F%AF-%E7%B5%82%E9%99%A21224%E9%A0%92%E6%B1%BA%E5%AE%9A/",
+              "publishedAt": "2026-12-22T11:55:00+08:00"
+            }
+          ]
+        },
+        {
+          "id": "us-china-busan-trade-truce-2026",
+          "category": "國際政治及地緣政治",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "中國商務部發布美國履行WTO義務年度報告，貿易休戰不等於爭議解決",
+          "summary": "中國商務部發布2026年美國履行世貿組織規則義務報告，批評美國的單邊關稅及出口管制政策，敦促美方遵守多邊規則。報告屬中方政府評估，並非WTO裁決。",
+          "background": "今早美方宣布延長釜山貿易休戰至2027年7月10日。",
+          "analysis": "短期協議延長與結構性貿易爭議可同時存在。中方年度報告凸顯對關稅與出口限制的關切；美方則強調產業及國安。不能將此報告視為拒絕延期或已宣布新反制。",
+          "development": "24日上午正式發布年度報告，新增中方公開政策立場；尚未取得中方對休戰確切新期限的正式文本。",
+          "watch": "中方對新期限的確認、美國晶片管制法案去向、WTO程序與具體出口許可。",
+          "sources": [
+            {
+              "name": "新華網轉載商務部原文",
+              "url": "https://www.xinhuanet.com/world/20261224/0256cb8867f243f38410dd7a3eb81655/c.html",
+              "publishedAt": "2026-12-24T09:02:33+08:00"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/china/china-says-us-violated-wto-obligations-annual-compliance-report-2026-12-24/",
+              "publishedAt": "2026-12-24T10:17:16+08:00"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882684-20261224.htm?spTabChangeable=0",
+              "publishedAt": "2026-12-24T10:02:00+08:00"
+            }
+          ]
+        },
+        {
+          "id": "china-taiwan-east-maritime-enforcement-2026",
+          "category": "國際政治及地緣政治",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "中國交通運輸部再於台灣以東海域展開海上交通執法及救援演練",
+          "summary": "中國交通運輸部稱再次進行海上交通專項執法與救援演練，並將此次活動與日本及菲律賓啟動海域劃界談判聯繫。",
+          "background": "台灣外交部今年較早已對類似活動提出反對，亦就日菲談判表達相關海洋權益及既有漁業機制立場。",
+          "analysis": "北京以管轄權和航行安全為由，台灣此前則不承認北京有相關執法權。暫無證據顯示本次行動已造成航運全面中斷；海域管轄爭議仍可能增加海商、保險及外交風險。",
+          "development": "24日新增第二次專項行動報道；台灣本期具體回應尚待核實。",
+          "watch": "各方正式外交回應、航運安全通告及海域劃界談判。",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882686-20261224.htm?spTabChangeable=0",
+              "publishedAt": "2026-12-24T10:20:00+08:00"
+            },
+            {
+              "name": "Reuters轉述央視",
+              "url": "https://www.reuters.com/world/china/china-launches-maritime-enforcement-east-taiwan-2026-12-24/",
+              "publishedAt": "2026-12-24T10:13:53+08:00"
+            },
+            {
+              "name": "台灣外交部（較早官方立場）",
+              "url": "https://en.mofa.gov.tw/News_Content.aspx?n=1328&s=122469"
+            }
+          ]
+        },
+        {
+          "id": "un-secretary-general-caretaker-2027",
+          "category": "國際政治及地緣政治",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "聯合國大會正式任命Catherine Pollard為暫任秘書長",
+          "summary": "聯大批准安理會推薦，任命Catherine Pollard於2027年1月1日至2月28日擔任暫任秘書長。她將成為第一位擔任聯合國最高行政首長的女性；不會參與下一任正式秘書長遴選。",
+          "background": "Guterres任期年底屆滿，安理會未能就正式繼任人達成共識。",
+          "analysis": "臨時任命可維持聯合國日常行政及人道協調，但反映主要大國在正式人選方面仍未形成共識，兩個月期限也使新一輪遴選具迫切性。",
+          "development": "補錄23日紐約聯大正式任命，取代22日僅獲推薦的狀態。",
+          "watch": "正式繼任遴選、安理會磋商及臨時領導下的政策延續。",
+          "sources": [
+            {
+              "name": "聯大主席正式發言文件（23日）",
+              "url": "https://www.un.org/pga/wp-content/uploads/sites/111/2026/12/PGA81-Caretaker-Secretary-General-Appointment-As-Delivered-23-December-2026.pdf#page=1"
+            },
+            {
+              "name": "AP（23日）",
+              "url": "https://apnews.com/article/0f15911af66bf8e17f5c923582916725"
+            }
+          ]
+        },
+        {
+          "id": "myanmar-christmas-ceasefire-2026",
+          "category": "國際政治及地緣政治",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "緬甸軍方宣布36小時聖誕單方面停火",
+          "summary": "緬甸軍方領導人敏昂萊宣布12月24日至26日的36小時停火，稱希望讓基督徒及相關社群和平度過節日，並保留自衛權。反對武裝是否接受未有確認。",
+          "background": "2021年軍方接管後內戰延續，造成大規模人道及流離失所危機。",
+          "analysis": "單方面暫停有望為民眾帶來短暫喘息，但與雙方共同承諾的停火不同；更不能視為和平協議。人道機構能否安全提供援助值得觀察。",
+          "development": "補錄23日宣布、24日節日開始的安排。",
+          "watch": "反對武裝表態、獨立監察、人道准入及後續和談。",
+          "sources": [
+            {
+              "name": "AP（23日）",
+              "url": "https://apnews.com/article/c5b60b7011517c03617dc274fab1e07c"
+            },
+            {
+              "name": "Reuters（23日）",
+              "url": "https://www.reuters.com/world/myanmar-military-stop-offensive-two-days-christmas-army-backed-leader-says-2026-12-23/"
+            },
+            {
+              "name": "AFP（23日）",
+              "url": "https://www.bssnews.net/international/459824"
+            }
+          ]
+        },
+        {
+          "id": "korea-chief-justice-impeachment-2026",
+          "category": "國際政治及地緣政治",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "韓國數千名學生集會反對最高法院院長彈劾",
+          "summary": "韓國首爾23日學生集會，抗議國會彈劾最高法院院長曹喜大。參加者數據按不同時間及來源有差異，韓聯社引述約8,500人，AP引述主辦方逾5,000人。",
+          "background": "國會本月通過彈劾，理由包括曹喜大在前總統尹錫悅戒嚴事件中未充分保護司法權；曹否認不當行為，目前停職待憲法法院審理。",
+          "analysis": "示威反映司法獨立與國會問責制度之爭。反對者認為可能削弱司法獨立，執政黨認為彈劾屬憲政問責。最終是否免職須待憲法法院決定。",
+          "development": "24日08:47 HKT港台報道，補錄23日晚集會及不同人數估計。",
+          "watch": "憲法法院安排、執政黨與學生團體回應。",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882673-20261224.htm?spTabChangeable=0",
+              "publishedAt": "2026-12-24T08:47:00+08:00"
+            },
+            {
+              "name": "Yonhap（23日23:24 KST）",
+              "url": "https://en.yna.co.kr/view/AEN20261223009153320",
+              "publishedAt": "2026-12-23T22:24:00+08:00"
+            },
+            {
+              "name": "AP",
+              "url": "https://apnews.com/article/966c9a4afaa5dc53b0c4e234d7953c83",
+              "publishedAt": "2026-12-23T20:01:31+08:00"
+            }
+          ]
+        },
+        {
+          "id": "sk-hynix-ai-semiconductor-fund-2027",
+          "category": "AI、科技及網絡安全",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "SK海力士擬於2027年向AI及半導體基金投入100億美元",
+          "summary": "公司監管披露顯示，2027年擬透過由外部資產管理人管理的基金，分季度投入現金共100億美元，投資AI和半導體領域；股東回報政策維持不變，具體投資對象及地區未公布。",
+          "background": "高頻寬記憶體需求推動記憶體業者收入與盈利增長。",
+          "analysis": "措施讓公司從核心記憶體業務向AI產業的其他投資機會擴展，並非全數直接用於新晶圓廠或算力設施。回報仍取決於基金配置、估值、應用需求及執行。",
+          "development": "24日上午新監管披露獲多家新聞機構報道。",
+          "watch": "實際管理人、基金規模和配置、資金到位及對資本回報的影響。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/technology/sk-hynix-says-it-will-invest-10-billion-ai-semiconductors-2026-12-23/",
+              "publishedAt": "2026-12-24T06:48:59+08:00"
+            },
+            {
+              "name": "The Wall Street Journal",
+              "url": "https://www.wsj.com/tech/ai/sk-hynix-to-begin-next-year-with-10-billion-ai-bet-41ec24cd",
+              "publishedAt": "2026-12-24T09:26:00+08:00"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882683-20261224.htm?spTabChangeable=0",
+              "publishedAt": "2026-12-24T10:12:00+08:00"
+            }
+          ]
+        },
+        {
+          "id": "us-farm-bill-2026",
+          "category": "美國及歐洲",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "特朗普簽署美國五年期農業法案，完成立法程序",
+          "summary": "白宮證實特朗普23日簽署2026年農業、食品及國家安全法。包括作物保險、農場融資、農業出口、乙醇燃料及食品援助安排。",
+          "background": "法案於本月較早獲國會兩院通過，上次完整五年期農業法案於2018年簽署。",
+          "analysis": "農戶獲較長期的政策規劃依據，玉米乙醇及農業貿易也可能受益。食品援助成本分攤與各州行政負擔仍存爭議，具體影響取決於執行規則。",
+          "development": "補錄23日簽署成為法律，相對19日待總統簽署有實質進展。",
+          "watch": "農業部實施細則、糧食援助安排及商品貿易影響。",
+          "sources": [
+            {
+              "name": "White House（23日）",
+              "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-signs-the-farm-bill-into-law/"
+            },
+            {
+              "name": "AP（23日）",
+              "url": "https://apnews.com/article/1334fb1bff422873274ccdbed3045bc5"
+            }
+          ]
+        },
+        {
+          "id": "us-new-home-sales-nov-2026",
+          "category": "全球經濟及金融市場",
+          "importance": 4,
+          "status": "一般",
+          "confidence": "官方確認",
+          "title": "美國11月新屋銷售年率降至56.2萬戶，四年低位",
+          "summary": "美國人口普查局及住屋部公布，11月新建獨立住宅銷售季調年率56.2萬戶，估算按月跌11.1%、按年跌25.8%；10月由70.1萬修訂為63.2萬。11月底待售47.1萬戶，按現有銷售速度相當於10.1個月供應。",
+          "background": "美國持續受高按揭利率及房屋可負擔能力制約。",
+          "analysis": "按年跌幅清楚顯示需求疲弱；按月跌幅的抽樣誤差達±11.5個百分點，不能把單月估算視為精準變化。存量與銷售速度提示發展商及房屋融資壓力。",
+          "development": "補錄23日23:00 HKT官方數據及其後修訂資訊。",
+          "watch": "按揭利率、樓市後續數據、房屋庫存及下次調查改版。",
+          "sources": [
+            {
+              "name": "US Census Bureau/HUD",
+              "url": "https://www.census.gov/construction/nrs/pdf/newressales_202611.pdf#page=1",
+              "publishedAt": "2026-12-23T23:00:00+08:00"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/us/us-new-home-sales-drop-more-than-four-year-low-november-2026-12-23/",
+              "publishedAt": "2026-12-23T23:51:39+08:00"
+            }
+          ]
+        },
+        {
+          "id": "uae-jisr-cross-border-cbdc-2026",
+          "category": "銀行、金融科技及支付",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "阿聯酋與阿塞拜疆完成首筆真實數碼迪拉姆支付，哈薩克央行加入Jisr",
+          "summary": "ADIB與Azer-Turk Bank宣布完成100萬迪拉姆的跨境批發CBDC交易，由後者購入數碼迪拉姆作庫務資金用途。阿聯酋央行22日另公布哈薩克央行加入Jisr為主要參與者。",
+          "background": "Jisr由阿聯酋央行營運，阿塞拜疆已於11月底簽署參與協議。",
+          "analysis": "銀行間真實交易與第三國加入，顯示批發CBDC由協議及測試逐步走向實際應用。它不是面向零售客戶的成熟匯款服務；交易量、外匯兌換、流動性及合規成本仍待驗證。",
+          "development": "補錄21日交易公告、22日新增央行協議及23日專業媒體後續報道。",
+          "watch": "新增參與銀行、交易規模、FX結算、合規及跨網絡互通。",
+          "sources": [
+            {
+              "name": "ADIB官方公告（21日）",
+              "url": "https://www.adib.ae/en/news/2026/dec/adib-and-azerbaijans-azerturk-bank-complete-first-digital-dirham-payment"
+            },
+            {
+              "name": "阿聯酋央行（22日）",
+              "url": "https://centralbank.ae/media/drznevh4/national-bank-of-kazakhstan-joins-jisr-platform_en.pdf#page=1"
+            },
+            {
+              "name": "The Paypers（23日）",
+              "url": "https://thepaypers.com/crypto-web3-and-cbdc/news/adib-and-azer-turk-bank-settle-digital-dirham-payment-via-jisr"
+            }
+          ]
+        },
+        {
+          "id": "hk-holiday-cyber-alert-2026",
+          "category": "銀行、金融科技及支付",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "香港私隱公署披露173宗精準詐騙投訴，HKCERT再籲防範假期欺詐",
+          "summary": "私隱公署於23日公布，10月1日至12月18日收到173宗精準詐騙投訴及141宗查詢，所報損失約2,000至逾150萬港元不等。HKCERT主管24日解釋外洩資料可被用於假冒客服、退款或配送欺詐。",
+          "background": "早報已提及HKCERT假期網安警告，本期補充未覆蓋的公署投訴統計。",
+          "analysis": "對銀行而言，真實個人及訂單資料不足以證明請款者身分；付款、退款、收款人或裝置變更應透過獨立官方渠道經核實。投訴數不等於刑事定罪或全港受騙人數，也沒有公布總損失。",
+          "development": "24日上午新增專家訪問，補錄23日監管統計，非第二次相同警告。",
+          "watch": "欺詐趨勢、受影響企業通報及銀行客戶保護措施。",
+          "sources": [
+            {
+              "name": "香港電台：私隱公署統計",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882586-20261223.htm?spTabChangeable=0",
+              "publishedAt": "2026-12-23T15:00:00+08:00"
+            },
+            {
+              "name": "香港電台：HKCERT訪問",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882685-20261224.htm?spTabChangeable=0",
+              "publishedAt": "2026-12-24T10:04:00+08:00"
+            },
+            {
+              "name": "香港商報（24日）",
+              "url": "https://hkcd.com.hk/hkcdweb/content/2026/12/24/content_8792239.html"
+            }
+          ]
+        },
+        {
+          "id": "india-bank-cyber-incidents-dec-2026",
+          "category": "銀行、金融科技及支付",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "印度Punjab & Sind Bank披露疑似網安事件，初步未發現資金損失",
+          "summary": "印度Punjab & Sind Bank向證券交易所披露偵測到未遂網絡安全事件，初步評估未發現該行或客戶資金損失，預期不會嚴重影響營運，詳細調查仍在進行。",
+          "background": "12月Bank of Maharashtra、Bank of India及Kotak Mahindra Bank亦各自通報不同網安事件。",
+          "analysis": "多宗事件凸顯銀行及第三方基建需要加強運作韌性、權限治理及交易監控。各事件性質及損失不同，未有證據證明屬同一攻擊或全國結算網絡失陷。",
+          "development": "補錄22日23:35 IST交易所公告及23日銀行業相關報道。",
+          "watch": "正式調查結果、監管措施及客戶服務影響。",
+          "sources": [
+            {
+              "name": "Punjab & Sind Bank交易所正式文件",
+              "url": "https://nsearchives.nseindia.com/corporate/PSB_22122026233547_bsense22122026.pdf#page=1",
+              "publishedAt": "2026-12-23T02:05:59+08:00"
+            },
+            {
+              "name": "Financial Express",
+              "url": "https://www.financialexpress.com/business/industry-4th-bank-cyber-alert-in-december-punjab-sind-bank-reports-attempt-no-loss-found-4417570/",
+              "publishedAt": "2026-12-23T15:26:15+08:00"
+            },
+            {
+              "name": "Business Standard（23日）",
+              "url": "https://www.business-standard.com/amp/industry/banking/spate-of-cyber-incidents-puts-spotlight-on-psu-banks-digital-readiness-126122301160_1.html"
+            }
+          ]
+        },
+        {
+          "id": "cloudflare-ai-incident-response-2026",
+          "category": "AI、科技及網絡安全",
+          "importance": 4,
+          "status": "分析",
+          "confidence": "官方確認",
+          "title": "Cloudflare稱12月以來其網安應變求助增加3,000%",
+          "summary": "Cloudflare於22日公布，其REACT事件應變團隊自12月1日起接獲的應變求助增加3,000%，並觀察到不同攻擊者利用AI加快網絡入侵活動。",
+          "background": "該數據是Cloudflare應變團隊的服務需求指標，並非全球攻擊總量或全部企業統計。",
+          "analysis": "AI可能加快攻擊及防禦工作，提高應變資源需求。銀行和企業宜檢視非生產環境、第三方權限與事故處理能力，而不能僅依賴傳統防禦指標。 該增幅只反映其自家服務求助情況，不能推論全球實際網攻也增加同一幅度。",
+          "development": "補錄22日Cloudflare原始報告及23日專業媒體跟進。",
+          "watch": "其他安全服務商或監管統計、企業修補與應變成效。",
+          "sources": [
+            {
+              "name": "Cloudflare官方技術報告（22日）",
+              "url": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/"
+            },
+            {
+              "name": "TechCrunch（23日）",
+              "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/"
+            }
+          ]
+        },
+        {
+          "id": "canada-boc-rate-deliberations-dec-2026",
+          "category": "全球經濟及金融市場",
+          "importance": 4,
+          "status": "分析",
+          "confidence": "官方確認",
+          "title": "加拿大央行議息紀錄：12月加息屬控制通脹風險的決策",
+          "summary": "加拿大央行公布12月9日決策會議紀錄，委員曾討論經濟增長好於預期、經濟閒置容量減少及企業成本轉嫁風險，最終形成加息至2.75%的共識。",
+          "background": "能源價格回落改善短期通脹，但預期中的成本轉嫁及經濟韌性仍使中期通脹存上行風險。",
+          "analysis": "這是解釋既有加息的紀錄，並非第二次加息。後續政策視經濟放緩、油價、通脹與勞動市場而定，銀行貸款和按揭利率仍受影響。",
+          "development": "補錄23日13:30 EST公開的官方紀錄。",
+          "watch": "2027年1月利率決策、CPI及經濟增長。",
+          "sources": [
+            {
+              "name": "Bank of Canada",
+              "url": "https://www.bankofcanada.ca/2026/12/summary-of-governing-council-deliberations-fixed-announcement-date-of-december-9-2026/",
+              "publishedAt": "2026-12-24T02:30:00+08:00"
+            },
+            {
+              "name": "Wall Street Journal",
+              "url": "https://www.wsj.com/economy/central-banking/bank-of-canada-officials-opted-for-rate-boost-over-hold-minutes-say-0cf73c18",
+              "publishedAt": "2026-12-24T02:52:00+08:00"
+            }
+          ]
+        },
+        {
+          "id": "asia-market-chip-risk-2026-12-22",
+          "category": "全球經濟及金融市場",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "亞洲股市分化，人民幣中間價升至6.7040兌1美元",
+          "summary": "香港時間24日上午，日經指數半日升0.53%至60,517；上證指數半日跌0.1%至3,574，深證成指升0.21%至10,458。人民幣官方中間價較前日強41點子至6.7040兌1美元。港股早段回落，聖誕前夕不設下午交易。",
+          "background": "美方宣布貿易休戰延長，市場仍關注AI晶片管制法案及稀土政策。",
+          "analysis": "市場的貿易樂觀與科技監管風險並存，內地及日本指數表現不一。人民幣中間價不等於實際即期或銀行兌換價；假期較薄的交投亦降低單日走向的指示性。",
+          "development": "新增24日上午亞洲市場及人民幣中間價。港股正式收市數據未納入。",
+          "watch": "港股收市、亞洲全日表現、離岸人民幣及貿易政策消息。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-24/",
+              "publishedAt": "2026-12-24T09:58:56+08:00"
+            },
+            {
+              "name": "香港電台：日股",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882688-20261224.htm?spTabChangeable=0",
+              "publishedAt": "2026-12-24T10:45:00+08:00"
+            },
+            {
+              "name": "香港電台：內地股市",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882697-20261224.htm?spTabChangeable=0",
+              "publishedAt": "2026-12-24T11:48:00+08:00"
+            },
+            {
+              "name": "香港電台：人民幣",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882676-20261224.htm?spTabChangeable=0",
+              "publishedAt": "2026-12-24T09:22:00+08:00"
+            },
+            {
+              "name": "FXStreet",
+              "url": "https://www.fxstreet.com//news/pboc-sets-usd-cny-reference-rate-at-67040-vs-67081-previous-202612240115",
+              "publishedAt": "2026-12-24T09:15:39+08:00"
+            },
+            {
+              "name": "HKEX交易安排",
+              "url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/SEHK/2026/ce_SEHK_CT_191_2026.pdf#page=1"
+            }
+          ]
+        },
+        {
+          "id": "china-outbound-direct-investment-2026",
+          "category": "香港及中國",
+          "importance": 3,
+          "status": "一般",
+          "confidence": "單一來源",
+          "title": "中國首11月非金融類對外直接投資按年跌7.5%",
+          "summary": "香港電台引述商務部公布，中國今年首11個月非金融類對外直接投資1,221.5億美元，按年跌7.5%；人民幣口徑8,342.6億元，跌11.7%。首10個月美元口徑跌9.2%。",
+          "background": "數字僅為非金融類對外直接投資，不等同整體對外資金流。",
+          "analysis": "累計跌幅收窄顯示11月新增投資相對改善，但跨境投資仍受到匯率、海外監管和企業資本開支計劃影響。兩種貨幣口徑不可直接互換為單一增長率。",
+          "development": "24日11:52 HKT報道最新官方統計，原始統計頁面尚未取得。",
+          "watch": "後續按地區及產業拆分、年底數據。",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882695-20261224.htm?spTabChangeable=0",
+              "publishedAt": "2026-12-24T11:52:00+08:00"
+            }
+          ]
+        },
+        {
+          "id": "redotpay-vara-ipa-2026",
+          "category": "銀行、金融科技及支付",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "RedotPay杜拜實體獲VARA原則性批准，尚非正式營運牌照",
+          "summary": "RedotPay旗下RedotX Oasis FZE獲杜拜虛擬資產監管機構VARA原則性批准，涉及虛擬資產經紀交易及借貸服務申請；官方名冊列明批准日期為12月15日。",
+          "background": "RedotPay於22日公開宣布，其牌照申請涵蓋上述業務。",
+          "analysis": "原則性批准是監管程序進展，不代表可即時向客戶提供受規管服務，亦不是銀行、發卡或全部支付業務牌照。VARA明確要求取得正式VASP牌照之前不得開始營運相關業務。",
+          "development": "補錄22日企業公告及核實官方名冊。",
+          "watch": "正式牌照、核准範圍、當地實際產品及合規條款。",
+          "sources": [
+            {
+              "name": "RedotPay（22日）",
+              "url": "https://www.redotpay.com/news/redotpay-uae-entity-has-received-vara-in-principle-approval-in-dubai-further-expanding-our-licensing-footprint"
+            },
+            {
+              "name": "VARA官方實體名冊（15日批准）",
+              "url": "https://www.vara.ae/en/licenses-and-register/public-register/redotx-oasis-fze/"
+            },
+            {
+              "name": "VARA公開名冊規則",
+              "url": "https://www.vara.ae/en/licenses-and-register/public-register/"
+            }
+          ]
+        },
+        {
+          "id": "hk-controlled-weight-loss-injections-2026",
+          "category": "科學、醫療及健康",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "單一來源",
+          "title": "香港海關披露五宗受管制減肥針劑案件",
+          "summary": "香港電台引述海關，本月打擊非法進口及網上銷售受管制減肥針劑，破獲五宗案件，拘捕7人，檢獲約1,000支針劑，估計市值約231萬港元。",
+          "background": "海關表示稍後舉行記者會，詳細情況未公布。",
+          "analysis": "非法供應鏈可能涉及來源、儲存條件及藥物安全風險；拘捕不等於入罪。公眾用藥應循合規醫療渠道，由醫療專業人士評估。",
+          "development": "24日09:43 HKT報道執法行動成果，尚待官方詳細說明。",
+          "watch": "海關記者會、涉案產品鑑定及司法程序。",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882681-20261224.htm?spTabChangeable=0",
+              "publishedAt": "2026-12-24T09:43:00+08:00"
+            }
+          ]
+        }
+      ],
+      "note": "12:00 Midday Update；實際截稿及提交時間 12:07:20 HKT。研究窗口自12月24日08:11:33至截稿，另補錄此前未涵蓋的重要進展。香港離岸人民幣7天流動資金首輪分配結果未核實；港股正式收市數據未納入。"
     }
   ]
 }
