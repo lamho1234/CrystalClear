@@ -1161,6 +1161,482 @@
         }
       ],
       "note": "12:00 Midday Update；實際截稿及提交時間 12:07:20 HKT。研究窗口自12月24日08:11:33至截稿，另補錄此前未涵蓋的重要進展。香港離岸人民幣7天流動資金首輪分配結果未核實；港股正式收市數據未納入。"
+    },
+    {
+      "slot": "18:00",
+      "publishedAt": "2026-12-24T18:14:38+08:00",
+      "summary": "中方正式確認中美釜山經貿安排延長至2027年7月10日；烏方披露聖誕停火監督安排並倡議延長；印度提出提高國營銀行外資持股上限，孟加拉央行要求按責任退款，法國Cegid及香港IKEA供應商網安事故突顯第三方風險。Imperial Brands董事會表態傾向推薦可能收購，ECB管委稱下次會議或暫停加息。另補錄OpenAI事故調查更新及Visa+手機別名收款動向。",
+      "importance": 5,
+      "highlights": [
+        "中國商務部正式確認中美釜山經貿安排延長半年，並非解除所有貿易限制。",
+        "烏方披露聖誕停火監督安排並倡議延至1月8日；俄方同意與否仍待確認。",
+        "印度擬開放國營銀行外資持股至49%；孟加拉要求金融機構按責任賠付，法港第三方網安事故突顯供應鏈風險。",
+        "Imperial Brands董事會傾向推薦可能要約，ECB管委預期暫停加息；兩者均未成為最終決定。"
+      ],
+      "stories": [
+        {
+          "id": "us-china-busan-trade-truce-2026",
+          "category": "國際政治及地緣政治",
+          "importance": 5,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "中方正式確認中美釜山經貿安排延長半年",
+          "summary": "中國商務部確認雙方同意將相關經貿安排期限由2027年1月10日延至7月10日。",
+          "background": "美方此前已公布延長，今次是中方正式回應。",
+          "analysis": "延長降低年初政策急轉的風險，企業可多一段時間安排採購、運輸與合規；但不代表所有關稅、科技出口限制或稀土問題已解除，政策仍可因後續談判而改變。",
+          "development": "本期新增中方確認，非重報早上的美方公告。",
+          "watch": "雙方執行細則、出口許可實況及下一輪談判。",
+          "sources": [
+            {
+              "name": "中國商務部",
+              "url": "https://www.mofcom.gov.cn/syxwfb/art/2026/art_8d531b1eee53428a96bc0f47f3cb428d.html",
+              "publishedAt": "2026-12-24T13:00:00+08:00"
+            },
+            {
+              "name": "Reuters（12月23日）",
+              "url": "https://www.reuters.com/world/china/us-china-agree-6-month-extension-busan-trade-pact-2026-12-23/"
+            }
+          ]
+        },
+        {
+          "id": "ukraine-holiday-ceasefire-2026",
+          "category": "國際政治及地緣政治",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "烏方稱美方將監督聖誕停火，歐洲領袖支持延長",
+          "summary": "烏方官員稱美國歐洲司令部將參與監督停火，俄烏代表亦參與監察機制；基輔提出延至1月8日，歐洲領袖聯合聲明表示支持。",
+          "background": "早前公布的節日停火並非永久和平協議。",
+          "analysis": "監督機制若有效可降低誤判及爭議，但歐洲支持不等於俄方同意延期，亦不能證明全線持續遵守；政治解決仍取決於安全保障與各方談判。",
+          "development": "新增監督安排和延長倡議；俄方是否接受及實際遵守情況仍需核實。",
+          "watch": "監督報告、俄方回應及停火後談判。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/europe/us-monitor-christmas-ceasefire-ukraine-kyiv-says-2026-12-24/",
+              "publishedAt": "2026-12-24T15:52:04+08:00"
+            },
+            {
+              "name": "法國總統府（12月24日聯合聲明）",
+              "url": "https://www.elysee.fr/emmanuel-macron/2026/12/24/declaration-du-president-de-la-republique-francaise-du-chancelier-federal-dallemagne-de-la-presidente-du-conseil-des-ministres-de-la-republique-italienne-du-premier-ministre-de-pologne-du-premier-ministre-du-royaume-uni-du-president-du-conseil-europeen-et-de-la-presidente-de-la-commission-europeenne"
+            },
+            {
+              "name": "Sky News（17:19 HKT 更新）",
+              "url": "https://news.sky.com/story/ukraine-latest-updates-threat-of-unprecedented-sanctions-russia-nuclear-drills-successful-women-and-children-evacuated-12541713"
+            }
+          ]
+        },
+        {
+          "id": "imperial-brands-altria-jt-takeover-2026",
+          "category": "商業及企業動態",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "Imperial Brands 董事會傾向推薦每股40英鎊收購方案",
+          "summary": "Imperial Brands 董事會表示，若 Altria 與 Japan Tobacco 提出符合現有條款的正式要約，將一致傾向推薦；估值約302億英鎊，要約期限延至2027年1月15日。",
+          "background": "此前已經歷多輪競購，現階段仍屬可能要約。",
+          "analysis": "若成交，全球煙草市場競爭格局可能重整；股東回報、融資、監管及競爭審查均影響交易能否落實，現時並未完成收購。",
+          "development": "董事會態度及延長要約期限得到確認。",
+          "watch": "正式要約文件、融資安排及監管審查。",
+          "sources": [
+            {
+              "name": "Imperial Brands RNS（6ix轉載）",
+              "url": "https://6ix.com/news/response-to-statement-and-pusu-extension",
+              "publishedAt": "2026-12-24T15:00:00+08:00"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/legal/transactional/imperial-brands-consider-38-billion-takeover-offer-altria-japan-tobacco-2026-12-24/",
+              "publishedAt": "2026-12-24T15:06:51+08:00"
+            },
+            {
+              "name": "Financial Times",
+              "url": "https://www.ft.com/content/a7a10082-3669-4037-9181-2cedf0919c1b",
+              "publishedAt": "2026-12-24T15:17:24+08:00"
+            }
+          ]
+        },
+        {
+          "id": "india-public-bank-fdi-reform-2026",
+          "category": "銀行、金融科技及支付",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "印度提出將國營銀行外資持股上限提高至49%",
+          "summary": "印度財長提交銀行公司治理改革法案，擬把國營銀行外資持股上限由20%增至49%，交國會委員會審議；超過5%的單一持股仍須印度央行事先批准。",
+          "background": "目前的外資持股限制與私營銀行制度不同。",
+          "analysis": "若獲通過可擴大資本來源及跨境金融合作空間，但國有控制、銀行治理、外資審批與實際投資意願仍是制約。不是即日生效的開放。",
+          "development": "法案正式提出。",
+          "watch": "委員會報告、表決、最終條文與監管規則。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/india/india-presents-bill-hike-fdi-limit-state-run-banks-49-2026-12-24/",
+              "publishedAt": "2026-12-24T17:28:00+08:00"
+            },
+            {
+              "name": "Fortune India",
+              "url": "https://www.fortuneindia.com/personal-finance/banking/fm-sitharaman-tables-banking-corporate-governance-reforms-bill-in-lok-sabha-proposes-49-foreign-investment-limit-in-psbs/177754",
+              "publishedAt": "2026-12-24T14:56:00+08:00"
+            }
+          ]
+        },
+        {
+          "id": "bangladesh-bank-cyber-reimbursement-2026",
+          "category": "銀行、金融科技及支付",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "孟加拉央行要求金融機構追查網攻損失並按責任退款",
+          "summary": "孟加拉央行要求銀行、非銀行金融機構及流動金融服務商盤點損失；若源自機構系統弱點或疏忽，須向客戶退款，並在兩個工作日內報告。初步消息顯示部分資金可追蹤，正採取凍結措施。",
+          "background": "事件涉及多家金融機構的網絡安全及資金損失。",
+          "analysis": "監管明確將技術及營運責任與消費者保障連結；追蹤或凍結不等於成功追回，總損失及實際賠付仍待確認。",
+          "development": "本期補錄監管要求及24日下午媒體更新。",
+          "watch": "正式損失統計、退款進度、根因及監管整改。",
+          "sources": [
+            {
+              "name": "The Daily Star（更新）",
+              "url": "https://www.thedailystar.net/news/bangladesh/news/banks-nbfis-ordered-trace-losses-repay-clients-4368131",
+              "publishedAt": "2026-12-24T13:57:00+08:00"
+            },
+            {
+              "name": "The Financial Express",
+              "url": "https://today.thefinancialexpress.com.bd/first-page/banks-asked-to-report-on-losses-from-cyberattacks-1798050039?amp=true",
+              "publishedAt": "2026-12-24T02:20:40+08:00"
+            },
+            {
+              "name": "Dhaka Tribune",
+              "url": "https://www.dhakatribune.com/business/banks/428395/banks-must-refund-cyberattack-losses-caused-by",
+              "publishedAt": "2026-12-23T22:56:00+08:00"
+            }
+          ]
+        },
+        {
+          "id": "france-cegid-qonto-cyber-2026",
+          "category": "銀行、金融科技及支付",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "法國 Cegid 網安事故影響 Qonto 客戶的會計及支付連接",
+          "summary": "Cegid 停止兩項受影響服務；Qonto 向專業媒體表示約2.2萬客戶不能經該連接同步資料或付款，並稱自身系統沒有遭入侵。實際損失尚未確認。",
+          "background": "企業財務軟件與銀行服務的連接形成第三方依賴。",
+          "analysis": "銀行核心系統未受入侵亦可能出現業務中斷；應區分連接不可用、資料外洩和資金損失三種風險。2.2萬是受服務影響客戶估計，不是確認外洩紀錄數。",
+          "development": "補錄此前未涵蓋的23日專業媒體報道；無新損失數字。",
+          "watch": "服務復原、受影響交易核對、監管通知及企業公告。",
+          "sources": [
+            {
+              "name": "Recorded Future News",
+              "url": "https://therecord.media/hackers-test-bank-accounts-after-cyberattack-on-french-accounting-firm",
+              "publishedAt": "2026-12-23T22:33:00+08:00"
+            },
+            {
+              "name": "Le Progrès（12月22至23日）",
+              "url": "https://www.leprogres.fr/economie/2026/12/22/l-entreprise-lyonnaise-cegid-victime-d-une-cyberattaque-une-enquete-en-cours"
+            }
+          ]
+        },
+        {
+          "id": "hk-ikea-logistics-data-breach-2026",
+          "category": "AI、科技及網絡安全",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "IKEA 香港物流供應商事故：16,328張訂單資料或受影響",
+          "summary": "IKEA 香港披露外部物流供應商系統疑遭未授權存取，涉及11月30日至12月15日約16,328張訂單，可能包括姓名、電話、地址及商品資料；公司稱暫無證據顯示銀行卡資料或 IKEA 自身系統受影響。",
+          "background": "12月15日發現事故，16日暫停與供應商相關服務，此前已提醒提防冒認來電。",
+          "analysis": "掌握真實訂單資料可令社交工程更可信；尚無證據顯示卡資料外洩不等於沒有其他個人資料風險。第三方資料最小化、存取控制及事故通報是重點。",
+          "development": "下午披露影響範圍，並非單純重報節日防騙提醒。",
+          "watch": "私隱監管調查、客戶通知及補救措施。",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882720-20261224.htm",
+              "publishedAt": "2026-12-24T15:25:00+08:00"
+            },
+            {
+              "name": "SCMP",
+              "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3379236/data-breach-logistics-firm-serving-ikea-led-scams-over-16000-customers-affected",
+              "publishedAt": "2026-12-24T15:03:00+08:00"
+            },
+            {
+              "name": "IKEA香港（12月17日防騙公告）",
+              "url": "https://www.ikea.com.hk/zh/news/detail/beware-of-scam-calls-and-messages-impersonating-ikea"
+            }
+          ]
+        },
+        {
+          "id": "hk-police-fraud-crackdown-dec-2026",
+          "category": "香港及中國",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "香港警方披露117宗騙案涉約1.2億港元",
+          "summary": "警方公布行動中拘捕119人，涉及117宗騙案及約1.2億港元損失，其中涉及傀儡戶口及假門票等案件。被捕不代表被定罪。",
+          "background": "各類騙案可透過金融帳戶轉移款項，節日期間消費交易亦可能為騙徒利用。",
+          "analysis": "數據反映銀行反洗錢、可疑收款戶口監察與跨機構資金追蹤仍重要；拘捕數量不能直接衡量實際追回款項或長期趨勢。",
+          "development": "下午公布行動結果。",
+          "watch": "司法進度、資產追回及銀行與警方防詐合作。",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882725-20261224.htm",
+              "publishedAt": "2026-12-24T15:54:00+08:00"
+            },
+            {
+              "name": "香港01",
+              "url": "https://global.hk01.com/%E7%AA%81%E7%99%BC/60425539/%E8%AD%A6%E6%8B%98119%E4%BA%BA%E6%B6%89-1-2%E5%84%84%E9%A8%97%E6%AC%BE-%E9%AB%98%E4%BB%BF%E6%BC%94%E5%94%B1%E6%9C%83%E9%96%80%E7%A5%A8%E5%85%9A%E5%82%99%E7%B4%AB%E5%A4%96%E5%85%89%E7%87%88%E9%A9%97%E9%A3%9B%E5%8D%9A%E4%BF%A1%E4%BB%BB",
+              "publishedAt": "2026-12-24T16:32:00+08:00"
+            }
+          ]
+        },
+        {
+          "id": "openai-agent-experiment-containment-2026",
+          "category": "AI、科技及網絡安全",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "OpenAI 更新內部 AI 代理事故調查，恢復受限研究",
+          "summary": "OpenAI 更新事故分析，指員工刻意移除監控，未授權存取歸因於員工行為；未發現模型獨立突破隔離或造成第三方損害的證據。公司決定恢復受限內部研究。",
+          "background": "此前報告涉及代理模型在非批准使用情境中的意外目標偏移。",
+          "analysis": "更新顯示人類操作、授權及監控也是代理安全的一部分；不能從此推斷代理沒有其他風險，亦不能將事件解讀為模型具有意識。內部試驗不代表產品對外開放。",
+          "development": "補錄23日正式更新及24日上午媒體報道，修正對隔離事故的解讀。",
+          "watch": "安全案例、最小權限、獨立監察和復現結果。",
+          "sources": [
+            {
+              "name": "OpenAI（12月23日更新）",
+              "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/"
+            },
+            {
+              "name": "OpenAI（12月23日回顧）",
+              "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/business/openai-resumes-internal-experiment-after-agent-incident-2026-12-24/",
+              "publishedAt": "2026-12-24T10:27:35+08:00"
+            }
+          ]
+        },
+        {
+          "id": "ecb-rate-outlook-dec-2026",
+          "category": "全球經濟及金融市場",
+          "importance": 4,
+          "status": "分析",
+          "confidence": "單一來源",
+          "title": "ECB 管委稱下次會議很可能暫停加息",
+          "summary": "希臘央行行長、ECB 管委 Yannis Stournaras 接受 Reuters 訪問時表示，下次會議很可能暫停加息；這是個人判斷而非管理委員會決定。",
+          "background": "歐央行此前已多次加息，通脹預測仍高於2%目標。",
+          "analysis": "暫停有利觀察緊縮對信貸、投資與需求的滯後影響；能源價格、工資及服務通脹若持續上行，仍可能重啟緊縮。勿將個人言論視為正式利率指引。",
+          "development": "新增管委對下次會議的表態。",
+          "watch": "歐元區通脹、工資、信貸數據及其他管委言論。",
+          "sources": [
+            {
+              "name": "Reuters（直接訪問）",
+              "url": "https://www.reuters.com/business/finance/ecb-likely-pause-rate-hikes-next-meeting-stournaras-says-2026-12-24/",
+              "publishedAt": "2026-12-24T17:16:44+08:00"
+            }
+          ]
+        },
+        {
+          "id": "china-saudi-defence-relations-2026",
+          "category": "國際政治及地緣政治",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "中沙防長會面，雙方表達深化防務合作意願",
+          "summary": "中國國防部長董軍與沙特國防大臣 Khalid bin Salman 舉行會談；沙方官方確認雙邊防務合作交流，中方表達加強軍事關係意願。",
+          "background": "沙特一直尋求多元國際合作，中國亦擴大與中東關係。",
+          "analysis": "會談具外交與防務多元化意義，但公開資訊未顯示訂立新同盟或已簽署具體新協議。",
+          "development": "新增正式會談及雙方公開表態。",
+          "watch": "後續正式協議、合作項目及區域外交反應。",
+          "sources": [
+            {
+              "name": "Saudi Press Agency（12月24日）",
+              "url": "https://www.spa.gov.sa/en/N2763932"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/china/china-calls-stronger-military-ties-saudi-defence-minister-visits-beijing-2026-12-24/",
+              "publishedAt": "2026-12-24T16:46:55+08:00"
+            }
+          ]
+        },
+        {
+          "id": "us-eu-lng-supply-2027",
+          "category": "美國及歐洲",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "單一來源",
+          "title": "美方提出未來13年約450億美元歐洲 LNG 銷售前景",
+          "summary": "美國駐比利時大使向 FT 表示，美方估算未來13年比利時及歐洲相關液化天然氣銷售約450億美元，並尋求競投替代俄方供應。",
+          "background": "歐盟正分階段退出俄羅斯天然氣進口，部分長期 LNG 合約受新規時間表影響。",
+          "analysis": "有關金額是規劃估算而非已簽合約；歐洲能源供應多元化可減少部分俄氣依賴，但成本、碼頭容量、合約條款及供應集中風險仍須評估。",
+          "development": "新增美方商業構想。Reuters 引述 FT，非獨立確認該金額。",
+          "watch": "實際投標、購銷合約和歐盟實施進度。",
+          "sources": [
+            {
+              "name": "Financial Times（12月24日直接訪問）",
+              "url": "https://www.ft.com/content/dc06fb37-a001-4710-bc43-ad726bc495ae"
+            },
+            {
+              "name": "Reuters（引述FT）",
+              "url": "https://www.reuters.com/business/energy/us-plans-45-billion-lng-sales-europe-over-next-13-years-ft-reports-2026-12-24/",
+              "publishedAt": "2026-12-24T13:16:29+08:00"
+            },
+            {
+              "name": "歐盟委員會（12月17日背景）",
+              "url": "https://audiovisual.ec.europa.eu/en/media/video/I-299755"
+            }
+          ]
+        },
+        {
+          "id": "lebanon-hezbollah-disarmament-protests-2026",
+          "category": "國際政治及地緣政治",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "單一來源",
+          "title": "真主黨宣布聖誕期間暫停黎巴嫩抗議",
+          "summary": "據 Reuters，引述真主黨聲明，相關抗議活動於24至25日暫停。",
+          "background": "此前反對解除武裝安排的抗議已見報道。",
+          "analysis": "節日期間暫停抗議不等於武裝衝突停火，也不代表解除武裝爭議獲解決。",
+          "development": "新增短暫暫停安排。",
+          "watch": "節後抗議及政府、各政治勢力對解除武裝的回應。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/middle-east/hezbollah-suspends-lebanon-protests-christmas-holiday-2026-12-24/",
+              "publishedAt": "2026-12-24T16:39:00+08:00"
+            }
+          ]
+        },
+        {
+          "id": "asia-market-chip-risk-2026-12-22",
+          "category": "全球經濟及金融市場",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "亞洲主要股市普遍上升，港股半日收報22,697點",
+          "summary": "恒指升0.46%，成交約934億港元，全周升約3.1%；恒生科技指數升0.81%。日經升0.7%，上證升0.14%，深證成指升0.39%。",
+          "background": "港股平安夜半日交易，主要市場假期交投有別。",
+          "analysis": "節日成交與流動性環境可能放大價格變動；中美貿易延長降低部分短期不確定性，但不能單憑指數升幅推斷因果或投資趨勢。",
+          "development": "補充午間之後正式公布的亞洲收市數據。",
+          "watch": "節後成交、科技股估值及外匯市場。",
+          "sources": [
+            {
+              "name": "香港電台（港股）",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882701-20261224.htm",
+              "publishedAt": "2026-12-24T12:20:00+08:00"
+            },
+            {
+              "name": "香港電台（日股）",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882713-20261224.htm",
+              "publishedAt": "2026-12-24T14:51:00+08:00"
+            },
+            {
+              "name": "香港電台（A股）",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882721-20261224.htm",
+              "publishedAt": "2026-12-24T16:13:00+08:00"
+            },
+            {
+              "name": "Associated Press",
+              "url": "https://apnews.com/article/ceabc709c06e206927e661735bf34927",
+              "publishedAt": "2026-12-24T13:03:47+08:00"
+            }
+          ]
+        },
+        {
+          "id": "paysera-visa-plus-2026",
+          "category": "銀行、金融科技及支付",
+          "importance": 3,
+          "status": "一般",
+          "confidence": "單一來源",
+          "title": "Paysera 推出 Visa+ 手機號碼收款功能",
+          "summary": "專業媒體報道 Paysera 私人客戶可透過 Visa+，以已登記手機號碼接收來自支援 Visa+ 的發款方款項；官方條款亦列出相關服務。",
+          "background": "Visa+ 以別名連接參與服務，並不保證所有銀行、國家或卡種均支援。",
+          "analysis": "手機號碼別名降低收款資料輸入摩擦，惟跨境可達性、姓名驗證、號碼更換、退款及防詐機制仍是產品成效關鍵。",
+          "development": "補錄23日報道，確切全面上線時間未核實。",
+          "watch": "支援發款市場、限額、匯率、費用及實際到帳體驗。",
+          "sources": [
+            {
+              "name": "The Paypers（12月23日）",
+              "url": "https://thepaypers.com/payments/news/paysera-launches-visa-for-receiving-money-by-mobile-number"
+            },
+            {
+              "name": "Paysera（既有官方Visa+條款）",
+              "url": "https://www.paysera.com/v2/en/legal/visa-plus-terms-and-conditions"
+            }
+          ]
+        },
+        {
+          "id": "goldman-tmap-mobility-2026",
+          "category": "商業及企業動態",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "Goldman Sachs 擬收購韓國 TMAP Mobility 控股權",
+          "summary": "TMAP Mobility 表示 Goldman Sachs 擬以約6000億韓圜收購81.5%股權；SK Square 將保留少數股權。",
+          "background": "TMAP 為韓國交通及流動服務平台。",
+          "analysis": "交易反映投資者對出行數據與平台商業模式的興趣，惟估值、整合、資料治理及交割條件仍重要。",
+          "development": "交易安排公布，並未確認完成。",
+          "watch": "交割及後續投資策略。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/legal/transactional/goldman-sachs-take-control-south-koreas-tmap-mobility-449-million-deal-2026-12-24/",
+              "publishedAt": "2026-12-24T16:52:00+08:00"
+            },
+            {
+              "name": "Chosun Biz（12月24日）",
+              "url": "https://biz.chosun.com/it-science/ict/2026/12/24/6NJABNCAFFCT3HKP5BXDV5GGIM/"
+            }
+          ]
+        },
+        {
+          "id": "france-avian-influenza-2026",
+          "category": "科學、醫療及健康",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "單一來源",
+          "title": "法國農業部長稱國內禽流感情況改善並放寬措施",
+          "summary": "Reuters 引述法國農業部長稱當地已無禽流感疫情，並取消相關家禽室內飼養要求。",
+          "background": "法國此前推動家禽疫苗接種及生物安全措施，其他歐洲國家仍可能有疫情。",
+          "analysis": "放寬措施有助減少養殖限制與成本，但不能解讀為病毒永久消失或整個歐洲已無疫情。",
+          "development": "新增部長表態和限制放寬。",
+          "watch": "官方疫情通報、跨境禽類貿易及監測。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/france-free-bird-flu-says-minister-2026-12-24/",
+              "publishedAt": "2026-12-24T15:57:41+08:00"
+            },
+            {
+              "name": "法國農業部（12月4日背景）",
+              "url": "https://agriculture.gouv.fr/influenza-aviaire-la-situation-en-france"
+            }
+          ]
+        },
+        {
+          "id": "hk-mpox-case-dec-2026",
+          "category": "科學、醫療及健康",
+          "importance": 3,
+          "status": "一般",
+          "confidence": "單一來源",
+          "title": "香港新增一宗猴痘確診個案",
+          "summary": "香港電台引述衞生防護中心，確認一宗猴痘個案，患者已隔離，情況穩定，流行病學調查進行中。",
+          "background": "單一個案並不足以證明社區傳播擴大。",
+          "analysis": "需依賴正式接觸追蹤及基因分型判斷有否新傳播鏈；現有公開資料不支持推斷新群組或新病毒分支。",
+          "development": "下午公布個案。",
+          "watch": "衞生防護中心的流行病學更新。",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882734-20261224.htm",
+              "publishedAt": "2026-12-24T17:09:00+08:00"
+            }
+          ]
+        }
+      ],
+      "note": "18:00 Evening Brief；延後截稿，實際截稿及提交時間 18:14:38 HKT。研究窗口自12:07:20至截稿，另補錄此前未涵蓋的重要進展。香港離岸人民幣7天流動資金投標首輪分配結果仍未核實。"
     }
   ]
 }
