@@ -1215,6 +1215,554 @@
         }
       ],
       "note": "18:00 Evening Brief；延期，實際截稿及提交時間 18:06:59 HKT。研究窗口自12月25日12:03:51 HKT至本次截稿；另補錄此前未涵蓋的實質進展。保留08:00及12:00版本。"
+    },
+    {
+      "slot": "23:00",
+      "publishedAt": "2026-12-25T23:10:02+08:00",
+      "summary": "中國商務部晚間重申反制美國晶片出口管制法案，尚未核實正式成法；人行公布第四季度會議立場。芬蘭更新領空事件判斷，北約表態支持，美軍歐洲司令部評估俄烏停火整體維持。也門商船遇襲報道尚待獨立核實。補錄希臘DIAS資料外洩、剛果Ebola局部統計差異及Kinshasa洪災。香港截至21時逾114.5萬人次出入境，並補充RBI支付指引及Bizum、烏茲別克銀行業發展。",
+      "importance": 4,
+      "highlights": [
+        "中國商務部晚間反對美國晶片出口管制法案，尚未核實正式成法或反制措施；人行重申保持流動性充裕。",
+        "芬蘭更新領空事件調查，北約表態支持；美方評估俄烏停火整體維持，局部違規指控仍未全部核實。",
+        "希臘DIAS披露個資外洩但稱支付正常；剛果Ebola局部統計差距待核對，首都嚴重洪災造成重大傷亡。",
+        "香港截至21時逾114.5萬人次出入境；印度支付框架補錄、Bizum監察身份及烏茲別克銀行改革值得留意。"
+      ],
+      "stories": [
+        {
+          "id": "us-ai-chip-export-tracking-2026",
+          "category": "國際政治及地緣政治",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "中國商務部再表明將反制美國晶片出口管制法案，尚未核實法案成法",
+          "summary": "中國商務部25日晚回應特朗普擬簽署《2026年出口管制現代化法案》，重申反對並警告會採取反制，認為實施將衝擊全球供應鏈。",
+          "background": "中美已延長經貿休戰安排，但並不意味雙方取消科技出口管制爭議。",
+          "analysis": "目前的實質新增資訊是中方主管部門公開回應，並非反制措施已出台。若出口限制正式成法並落實，晶片設計、設備、算力投資及第三國合規成本可能上升，但影響須視具體條文及執行細則。",
+          "development": "商務部晚間再作回應；截稿前尚未查得正式簽署證據或反制清單。",
+          "watch": "白宮正式簽署紀錄、法案生效及執行安排、中方反制細則。",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882859-20261225.htm",
+              "publishedAt": "2026-12-25T20:47:00+08:00"
+            },
+            {
+              "name": "中國商務部（12月22日立場）",
+              "url": "https://www.mofcom.gov.cn/syxwfb/art/2026/art_1a7ced8e0f584776bf1a671403cd6df6.html",
+              "publishedAt": "2026-12-22"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/trump-sign-chip-export-controls-into-law-soon-nbc-news-reports-2026-12-24/",
+              "publishedAt": "2026-12-24"
+            }
+          ]
+        },
+        {
+          "id": "finland-airspace-drone-dec-2026",
+          "category": "國際政治及地緣政治",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "芬蘭總統更新領空事件調查，北約表態支持芬蘭",
+          "summary": "芬蘭總統Stubb稱23日領空事件中被擊落的飛行物極可能是俄羅斯巡航導彈，但目前沒有理由認定事件蓄意針對芬蘭，調查仍在進行。北約秘書長Rutte表示支持芬蘭並將加強東翼防務。",
+          "background": "23日最初通報未能確認飛行物性質。芬蘭於2023年加入北約。",
+          "analysis": "事件反映俄烏戰事外溢及誤判風險；芬方同時避免提前定性為蓄意攻擊，為調查及外交溝通留有空間。暫無證據支持北約與俄羅斯進入直接戰爭的判斷。",
+          "development": "官方更新初步識別及北約回應；最終來源與意圖尚待確認。",
+          "watch": "芬蘭最終調查、俄方回應及北約政策安排。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/business/aerospace-defense/finlands-president-says-object-shot-down-finland-was-russian-cruise-missile-2026-12-25/",
+              "publishedAt": "2026-12-25"
+            },
+            {
+              "name": "Associated Press",
+              "url": "https://apnews.com/article/bb36b7a2ce3ce3b6762454b486165257",
+              "publishedAt": "2026-12-25T10:57:59Z"
+            }
+          ]
+        },
+        {
+          "id": "ukraine-holiday-ceasefire-2026",
+          "category": "國際政治及地緣政治",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "美軍歐洲司令部評估聖誕停火整體維持，俄烏仍互指違規",
+          "summary": "美軍歐洲司令部表示，過去24小時停火大致維持，未見雙方有重大遠程攻擊通報；俄烏仍各自提出局部違規及平民受傷報告。俄方表示尚未收到具體延長方案。",
+          "background": "首段節日停火即將到期，另兩段短期停火原訂於跨年及東正教聖誕期間進行。",
+          "analysis": "第三方監督的整體判斷與個別事件指控並不矛盾。降低大規模攻擊頻率有助人道救援，但局部傷害及延長分歧仍然存在，未有持久和平協議。",
+          "development": "新增美方監督評估及俄方對延長安排的說法；各方違規指控的準確性尚待獨立確認。",
+          "watch": "首段停火期滿後情況、監督報告及延長談判。",
+          "sources": [
+            {
+              "name": "The Guardian（引述美軍歐洲司令部）",
+              "url": "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations",
+              "publishedAt": "2026-12-25"
+            },
+            {
+              "name": "Reuters（經MarketScreener刊載）",
+              "url": "https://www.marketscreener.com/news/christmas-ceasefire-is-holding-us-european-command-says-ce7959dbda8ef222",
+              "publishedAt": "2026-12-25T09:13:00-05:00"
+            },
+            {
+              "name": "Associated Press",
+              "url": "https://apnews.com/article/b2d225c16d8643a3b0d788f915843cb0",
+              "publishedAt": "2026-12-25T10:10:13Z"
+            }
+          ]
+        },
+        {
+          "id": "saudi-houthi-energy-risk-2026",
+          "category": "國際政治及地緣政治",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "單一來源",
+          "title": "也門燃料進口港據報再有商船遇襲，歸責仍未核實",
+          "summary": "Reuters引述兩名也門軍方消息人士報道，25日一艘燃料運輸船據報遭襲。胡塞方面指責沙特，沙特方面未即時回覆，船舶損毀程度及歸責尚不明確。",
+          "background": "紅海及也門相關能源運輸風險近期持續，港口亦關係民生燃料供應。",
+          "analysis": "若事件及損害規模獲確認，可能影響商船保險、燃料進口和人道物資供應。不能僅憑交戰方說法確認攻擊者或推斷航線全面中斷。",
+          "development": "晚間新增Reuters報道的事件，尚缺獨立確認。",
+          "watch": "海事安全通告、船方及沙特正式回應、能源和人道供應情況。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/middle-east/vessel-struck-yemens-ras-isa-port-military-sources-say-2026-12-25/",
+              "publishedAt": "2026-12-25T12:30:18Z"
+            },
+            {
+              "name": "JMIC／UKMTO（背景風險通告）",
+              "url": "https://www.ukmto.org/-/media/ukmto/products/jmic_advisory_update_124_final_20-dec-2026.pdf#page=2",
+              "publishedAt": "2026-12-20"
+            }
+          ]
+        },
+        {
+          "id": "china-pboc-csrc-market-stabilisation-2026",
+          "category": "全球經濟及金融市場",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "中國央行第四季度例會重申流動性充裕及金融市場穩定",
+          "summary": "人民銀行貨幣政策委員會25日公布12月19日會議信息，提出維持金融市場穩定、保持流動性充裕，關注債券市場運行情況及主要投資者非理性交易行為。",
+          "background": "接續人行與中證監近日有關流動性保障與穩市機制的交流。",
+          "analysis": "適度寬鬆方向與金融市場風險管理相互配合，但政策訊號不等於即時降息、降準或直接買入股票。債市監測可影響機構風險管理，具體市場作用取決於後續操作。",
+          "development": "晚間公布貨幣政策委員會新一季會議立場。",
+          "watch": "降準降息決定、流動性操作、市場穩定工具及債市監管細則。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/chinas-central-bank-vows-maintain-financial-market-stability-2026-12-25/",
+              "publishedAt": "2026-12-25T11:06:15Z"
+            },
+            {
+              "name": "財聯社（引述人行會議資料）",
+              "url": "https://www.cls.cn/subject/1350"
+            }
+          ]
+        },
+        {
+          "id": "greece-dias-payment-cyber-2026",
+          "category": "銀行、金融科技及支付",
+          "importance": 4,
+          "status": "一般",
+          "confidence": "官方確認",
+          "title": "希臘跨行支付營運商DIAS披露資料外洩，稱支付服務正常",
+          "summary": "DIAS於24日公布21日偵測到涉及AI工具的網絡事故，公司稱調查發現有限範圍個資外洩，包括姓名、手機號碼、稅務識別號及IBAN；未披露受影響人數。",
+          "background": "DIAS為希臘跨行支付處理營運商，IRIS即時支付為其服務之一。",
+          "analysis": "事故顯示支付基建可同時面對資料機密性與服務可用性兩種風險。公司稱未發現資金被盜或帳戶餘額變動，IRIS等支付服務正常；仍須留意外洩身份資料被用於後續欺詐。AI參與方式亦待完整鑑證。",
+          "development": "補錄24日公司披露的實質事件，非此次研報時段才發生。",
+          "watch": "受影響範圍、資料監管通報、鑑證及後續欺詐監測。",
+          "sources": [
+            {
+              "name": "ERT News（引述DIAS公告）",
+              "url": "https://www.ertnews.gr/eidiseis/ellada/kyvernoepithesi-me-chrisi-texnitis-noimosynis-dextike-to-systima-diatrapezikon-synallagon-dias-den-epireastikan-ypiresies-pliromon/",
+              "publishedAt": "2026-12-24T16:38:00+02:00"
+            },
+            {
+              "name": "To Vima",
+              "url": "https://www.tovima.com/society/dias-hit-by-ai-assisted-cyberattack-personal-data-leaked",
+              "publishedAt": "2026-12-24T14:46:00+02:00"
+            },
+            {
+              "name": "Kathimerini",
+              "url": "https://www.kathimerini.gr/society/564676792/kyvernoepithesi-sti-dias-me-chrisi-ai-dierreysan-afm-iban-kai-arithmoi-kiniton/",
+              "publishedAt": "2026-12-24"
+            }
+          ]
+        },
+        {
+          "id": "drc-ebola-2026",
+          "category": "科學、醫療及健康",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "單一來源",
+          "title": "剛果Ebola疫區統計存在差異：WHO正協調核對",
+          "summary": "Reuters查閱文件發現，剛果東部部分反政府武裝控制區的地方紀錄載有44宗病例，而全國統計對應地區僅載11宗。WHO向Reuters表示知悉差異並與政府協調。",
+          "background": "剛果Ebola疫情受衝突、援助通行及衛生監察能力制約。",
+          "analysis": "局部統計差距不應外推為全國感染數字增加四倍。若資料整合滯後，可能影響人員、醫療物資及接觸者追蹤資源配置。現階段未獲獨立渠道確認具體地方數字。",
+          "development": "補錄24日Reuters文件調查及WHO回應；不是官方全國病例數更新。",
+          "watch": "WHO及政府統計對帳、獨立監測、疫區人道通行及疫苗試驗。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/ebola-cases-rebel-held-congo-exceed-official-figures-documents-show-2026-12-24/",
+              "publishedAt": "2026-12-24T16:06:44Z"
+            },
+            {
+              "name": "Africa CDC（背景：聯合應對）",
+              "url": "https://africacdc.org/news-item/africa-cdc-and-who-high-level-joint-mission-supports-the-drc-government-in-strengthening-ebola-response-coordination-and-scaling-up-the-village-centered-response/",
+              "publishedAt": "2026-12-21"
+            }
+          ]
+        },
+        {
+          "id": "drc-kinshasa-floods-dec-2026",
+          "category": "科學、醫療及健康",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "剛果首都Kinshasa嚴重洪災，衛生部報告稱115人死亡",
+          "summary": "據Reuters查閱的衛生部報告及AP報道，Kinshasa連日暴雨洪災造成至少115人死亡，醫療設施、道路和公共衛生基建受損。",
+          "background": "當地急速城市化、排水及基建不足令極端降雨帶來更大風險。",
+          "analysis": "洪災除帶來即時人命及財產損失，也可能增加水源污染與霍亂風險，衛生部因此提出緊急供水、衛生及醫療支援需求。不能將風險預警誤當作新霍亂疫情已確認。",
+          "development": "補錄香港時間今早報道的重大災難及公共衛生影響。",
+          "watch": "官方損失評估、失蹤者搜救、供水和公共衛生監測。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/africa/floods-kill-115-congos-capital-this-week-health-ministry-report-shows-2026-12-24/",
+              "publishedAt": "2026-12-24T17:29:13Z"
+            },
+            {
+              "name": "Associated Press",
+              "url": "https://apnews.com/article/91d8e043e8760a68902b659ddaf03b6e",
+              "publishedAt": "2026-12-24T18:26:01Z"
+            }
+          ]
+        },
+        {
+          "id": "bangladesh-hasina-return-unrest-2026",
+          "category": "國際政治及地緣政治",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "孟加拉人民聯盟稱Hasina計劃12月28日回國，仍未成行",
+          "summary": "人民聯盟25日晚公布前總理Hasina擬於28日返回孟加拉；其發言人此前否認26日安排。孟加拉政府要求印度按引渡程序處理，印度仍在審視要求。",
+          "background": "Hasina於2024年離國，回國涉及司法及外交爭議。",
+          "analysis": "目前可確認的是政黨宣布的新日期而非實際返國。司法處理、支持者反應及印孟關係仍有不確定性。",
+          "development": "黨方正式表述的日期由此前不明朗轉為28日計劃，仍可能變更。",
+          "watch": "本人最終聲明、孟加拉政府及印度外交回應。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/asia-pacific/ousted-bangladeshi-pm-hasina-return-december-28-party-says-2026-12-25/",
+              "publishedAt": "2026-12-25T13:10:40Z"
+            },
+            {
+              "name": "Indian Express",
+              "url": "https://indianexpress.com/article/india/sheikh-hasina-awami-league-petrapole-benapole-border-return-bangladesh-unrest-11021099/",
+              "publishedAt": "2026-12-25"
+            }
+          ]
+        },
+        {
+          "id": "nigeria-calabar-crowd-crush-2026",
+          "category": "國際政治及地緣政治",
+          "importance": 3,
+          "status": "突發",
+          "confidence": "官方確認",
+          "title": "尼日利亞Calabar發生人群擠壓事故",
+          "summary": "尼日利亞警方稱25日Calabar有關免費分發聖誕食品的錯誤消息引來聚集，發生致命人群擠壓事故，據報至少19人死亡。",
+          "background": "節日期間食品價格及生活成本壓力仍然存在，聚集活動需要清晰資訊與安全管理。",
+          "analysis": "事故的具體責任仍待調查，不能假定虛假消息出於蓄意。可靠資訊、群眾管理及適當救援是預防同類事故的重要環節。",
+          "development": "25日晚警方通報事故。",
+          "watch": "警方調查、醫療支援及傷亡數字修訂。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/africa/crowd-crush-kills-19-nigeria-after-false-report-christmas-food-handout-2026-12-25/",
+              "publishedAt": "2026-12-25T13:48:00Z"
+            },
+            {
+              "name": "Times of India",
+              "url": "https://timesofindia.indiatimes.com/world/rest-of-world/19-killed-12-injured-in-nigeria-crowd-crush-over-false-christmas-rice-distribution-information/articleshow/137042606.cms",
+              "publishedAt": "2026-12-25"
+            }
+          ]
+        },
+        {
+          "id": "hk-christmas-new-year-border-traffic-2026",
+          "category": "香港及中國",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "單一來源",
+          "title": "香港聖誕日截至晚上9時逾114.5萬人次出入境",
+          "summary": "香港電台公布截至21:00錄得逾114.5萬出入境人次，其中出境約74.6萬、入境逾39.9萬；香港居民出境約62.68萬人次、訪客入境逾15.3萬人次。",
+          "background": "中午版本已報道平安夜出入境規模。",
+          "analysis": "跨境客流可支持旅遊、交通及跨境支付需求，但出入境人次並非獨立旅客數字，也不能據此直接推算零售收入或資金流向。",
+          "development": "新增聖誕日晚上9時階段性統計。",
+          "watch": "全日入境處統計、假期客流與本地消費情況。",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882864-20261225.htm",
+              "publishedAt": "2026-12-25T22:30:00+08:00"
+            }
+          ]
+        },
+        {
+          "id": "china-inbound-fdi-2026",
+          "category": "香港及中國",
+          "importance": 3,
+          "status": "一般",
+          "confidence": "官方確認",
+          "title": "中國首11月實際使用外資6616.3億元，按年降4.6%",
+          "summary": "商務部數據顯示2026年1至11月實際使用外資6616.3億元人民幣，按年下跌4.6%；新設外商投資企業59,851家，減少2.2%。",
+          "background": "此為外商直接投資相關統計，與對外投資或證券市場外資流向不同。",
+          "analysis": "總量按年減少反映外商投資信心及項目落地仍承壓，但需結合基數、行業及投資來源結構，不能單憑總量判定所有外資均撤離中國。",
+          "development": "25日公布首11月最新數字。",
+          "watch": "12月及全年數據、行業分布與2027年外資政策。",
+          "sources": [
+            {
+              "name": "證券時報（引述商務部）",
+              "url": "https://egs.stcn.com/news/detail/2377576.html",
+              "publishedAt": "2026-12-25"
+            },
+            {
+              "name": "東方財富（商務部數據）",
+              "url": "https://finance.eastmoney.com/a/202612253964377562.html",
+              "publishedAt": "2026-12-25"
+            }
+          ]
+        },
+        {
+          "id": "rbi-payment-master-directions-dec-2026",
+          "category": "銀行、金融科技及支付",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "印度RBI支付指引補充：禁止跨境匯款獨家安排，擴大FASTag支付選項",
+          "summary": "印度央行24日發布支付系統雜項指引，禁止境外入境匯款服務商與印度受監管代理之間的獨家安排，並容許合資格非銀行預付工具、信用卡、借記卡及UPI連結FASTag。",
+          "background": "早上已報道整合支付治理、客戶保障及跨境入帳框架；本期補充市場准入及支付工具互通條款。",
+          "analysis": "禁止獨家有助維持匯款服務供應商競爭；FASTag擴大付款選擇可降低封閉錢包依賴。實際變化須區分此次整合保留既有規則與新安排，並視各參與方的技術接入。",
+          "development": "補錄先前未涵蓋的兩項條文，不另行宣稱是今日新政策。",
+          "watch": "銀行及支付機構實施安排、匯款費率及FASTag接入進度。",
+          "sources": [
+            {
+              "name": "Reserve Bank of India（Master Directions）",
+              "url": "https://rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13808",
+              "publishedAt": "2026-12-24"
+            },
+            {
+              "name": "Moneycontrol",
+              "url": "https://www.moneycontrol.com/news/business/banks/rbi-bars-exclusivity-in-cross-border-remittances-allows-upi-cards-to-be-linked-to-fastags-14111072.html",
+              "publishedAt": "2026-12-24"
+            }
+          ]
+        },
+        {
+          "id": "spain-bizum-pisa-2026",
+          "category": "銀行、金融科技及支付",
+          "importance": 3,
+          "status": "一般",
+          "confidence": "單一來源",
+          "title": "Bizum據報取得歐元體系PISA下支付計劃身份",
+          "summary": "The Paypers於24日報道，西班牙Bizum獲列為由西班牙央行監察的支付計劃（scheme），Bizum Pay錢包則列為支付安排（arrangement）。",
+          "background": "PISA涵蓋電子支付工具、計劃及安排；Bizum已發展帳戶對帳戶及NFC商戶支付。",
+          "analysis": "將核心規則及錢包分別納入監察，反映非卡支付走向更成熟的治理與安全框架。今次分類的具體監管文件暫未取得，不能解讀為新銀行牌照。",
+          "development": "補錄24日專業媒體報道。",
+          "watch": "西班牙央行或Bizum正式分類公告及跨境互通部署。",
+          "sources": [
+            {
+              "name": "The Paypers",
+              "url": "https://thepaypers.com/payments/news/bizum-becomes-a-payment-scheme-under-the-eurosystems-pisa-framework",
+              "publishedAt": "2026-12-24"
+            },
+            {
+              "name": "Banco de España（PISA框架背景）",
+              "url": "https://www.bde.es/wbe/es/areas-actuacion/sistemas-pago/vigilancia-infraestructuras-mercado/"
+            },
+            {
+              "name": "Bizum（NFC支付部署背景）",
+              "url": "https://bizum.com/es/actualidad/la-banca-espanola-comienza-el-despliegue-progresivo-del-pago-presencial-con-bizum/"
+            }
+          ]
+        },
+        {
+          "id": "uzbekistan-bank-privatisation-2027",
+          "category": "銀行、金融科技及支付",
+          "importance": 3,
+          "status": "一般",
+          "confidence": "官方確認",
+          "title": "烏茲別克總統宣布2027年銀行私有化及IPO計劃",
+          "summary": "總統Mirziyoyev在國會演說提出SQB、Agrobank及National Bank of Uzbekistan明年進行IPO，另有Asakabank、Turonbank及Aloqabank私有化安排。",
+          "background": "Reuters引述央行資料稱國營銀行佔本國銀行資產約61%。",
+          "analysis": "改革若落實，可增加銀行業競爭、資本市場深度及外部投資機會；實際上市地點、股份比例、估值和監管保障仍未公布。",
+          "development": "25日總統公布具體銀行名單及目標年份。",
+          "watch": "正式出售與IPO文件、時間表、外資持股及風險管理安排。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/asia-pacific/uzbek-president-promises-banking-privatisations-ipos-2027-2026-12-25/",
+              "publishedAt": "2026-12-25T11:08:38Z"
+            },
+            {
+              "name": "TAFS",
+              "url": "https://tafs.uz/en/2026/12/25/shavkat-mirziyoyev-announced-privatization-of-three-banks-and-ipo-plans-for-three-more",
+              "publishedAt": "2026-12-25"
+            }
+          ]
+        },
+        {
+          "id": "japan-datacenter-siting-2026",
+          "category": "AI、科技及網絡安全",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "單一來源",
+          "title": "東京昭島居民起訴GLP要求暫停資料中心項目",
+          "summary": "Reuters報道八名昭島市居民向東京地方法院提出禁制令訴訟，反對GLP的資料中心及物流綜合項目。原告關注耗電、噪音、熱量、交通及環境風險；GLP未就訴訟置評。",
+          "background": "日本政府近期提出資料中心選址及社區共存方案，預定2027年中公布指引。",
+          "analysis": "AI基建擴張不僅涉及晶片及資本，土地、電力及居民接受程度同樣影響投資時間表。訴訟尚未判決，不能視為工程已被叫停或原告全部指控成立。",
+          "development": "25日據報正式提起訴訟，接續18日相關政策報道。",
+          "watch": "法院決定、開發商回應、許可審批與社區共存指引。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/legal/government/japan-residents-sue-glp-halt-data-centre-project-first-suit-against-developer-2026-12-25/",
+              "publishedAt": "2026-12-25T09:58:34Z"
+            },
+            {
+              "name": "Alterna（此前訴訟計劃背景）",
+              "url": "https://www.alterna.co.jp/178651/"
+            }
+          ]
+        },
+        {
+          "id": "bayer-roundup-settlement-appeal-2026",
+          "category": "商業及企業動態",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "Bayer的72.5億美元Roundup和解案面臨上訴",
+          "summary": "部分原告對美國法院批准Bayer就Roundup除草劑相關索償的72.5億美元集體和解提出上訴，另有原告挑戰律師費安排。Bayer表示將維護法院批准決定。",
+          "background": "Bayer收購Monsanto後長期面對涉及Roundup的訴訟。",
+          "analysis": "上訴可能延後和解落實或增加法律、現金流及估值不確定性。訴訟及和解並不等同法院已就具體醫學因果關係作統一裁決。",
+          "development": "補錄24日Reuters及Bloomberg Law報道的上訴進展。",
+          "watch": "上訴法院程序、公司撥備、監管機構科學評估。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/legal/government/bayers-725-billion-roundup-settlement-faces-appeals-us-cancer-patients-2026-12-24/",
+              "publishedAt": "2026-12-24"
+            },
+            {
+              "name": "Bloomberg Law",
+              "url": "https://news.bloomberglaw.com/health-law-and-business/bayers-judge-approved-roundup-settlement-to-face-appeal",
+              "publishedAt": "2026-12-24"
+            }
+          ]
+        },
+        {
+          "id": "hk-influenza-winter-2026",
+          "category": "科學、醫療及健康",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "香港再錄兒童甲型流感重症，確認已進入冬季流感季節",
+          "summary": "衞生防護中心25日公布一名已接種本年度流感疫苗的11歲男童確診甲型H1流感併發腦病變，情況嚴重。自6月下旬共錄得33宗兒童嚴重流感個案；10月起13宗重症中12宗未接種本年度疫苗。",
+          "background": "本港流感活躍程度過去數周持續回升。",
+          "analysis": "單一已接種者發生重症不代表疫苗無效；中心指出高風險群組及未接種人士應留意預防措施。個案仍在調查。",
+          "development": "補錄25日下午官方重症通報及季節性流感趨勢。",
+          "watch": "衞生防護中心每周監測、住院情況及病毒分布。",
+          "sources": [
+            {
+              "name": "香港衞生防護中心",
+              "url": "https://www.info.gov.hk/gia/general/202612/25/P2026122500385.htm",
+              "publishedAt": "2026-12-25"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882832-20261225.htm",
+              "publishedAt": "2026-12-25T15:36:00+08:00"
+            }
+          ]
+        },
+        {
+          "id": "iss-cooling-loop-repair-2026",
+          "category": "科學、醫療及健康",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "國際太空站冷卻系統首輪維修未完成，NASA擬27日再出艙",
+          "summary": "NASA公布兩名太空人完成首輪維修出艙，但故障泵組件仍未完成更換，計劃最早27日再次出艙。另一冷卻迴路正常，NASA確認人員安全及太空站運行狀態穩定。",
+          "background": "太空站其中一條外部冷卻迴路21日意外停止。",
+          "analysis": "雙迴路設計提供運行冗餘，但回復完整冗餘仍重要。此次維修顯示長期在軌設施維護及延壽挑戰，不能因此推斷即將棄站。",
+          "development": "補錄NASA 24日維修結果及更新的日期安排。",
+          "watch": "27日出艙安排、泵組件更換及兩條冷卻迴路恢復。",
+          "sources": [
+            {
+              "name": "NASA（維修結果）",
+              "url": "https://www.nasa.gov/blogs/spacestation/2026/12/24/astronauts-complete-first-spacewalk-for-thermal-repairs/",
+              "publishedAt": "2026-12-24T13:52:00-05:00"
+            },
+            {
+              "name": "NASA（後續安排）",
+              "url": "https://www.nasa.gov/blogs/spacestation/2026/12/24/nasa-updates-spacewalk-dates-to-replace-space-station-pump-module/",
+              "publishedAt": "2026-12-24T18:53:00-05:00"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/science/astronauts-conduct-6-hour-spacewalk-bid-repair-critical-space-station-cooling-2026-12-25/",
+              "publishedAt": "2026-12-25T01:02:24Z"
+            }
+          ]
+        },
+        {
+          "id": "australia-nsw-christmas-storm-2026",
+          "category": "科學、醫療及健康",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "澳洲新南威爾士州聖誕風暴，逾2萬戶及企業停電",
+          "summary": "澳洲ABC報道新南威爾士州多地受強風暴雨影響，下午仍有逾2萬電力客戶停電，救援部門出動處理大量求助。氣象部門維持部分地區惡劣天氣警告。",
+          "background": "東岸低壓系統為悉尼等地帶來異常寒冷、強風及降雨。",
+          "analysis": "節日停電及交通受阻可能影響家庭、商戶及應急服務；天氣風險隨地區和時間變化，應依最新氣象部門通知。",
+          "development": "補錄25日傍晚澳洲媒體的停電及救援更新。",
+          "watch": "氣象警告、電力恢復和洪水情況。",
+          "sources": [
+            {
+              "name": "ABC News",
+              "url": "https://www.abc.net.au/news/2026-12-25/nsw-wild-christmas-day-weather-power-outages-flood-rescues/107536796",
+              "publishedAt": "2026-12-25T18:24:00+11:00"
+            },
+            {
+              "name": "Reuters（經Internazionale刊載）",
+              "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/25/australia-s-east-coast-battered-by-rare-christmas-day-storms",
+              "publishedAt": "2026-12-25"
+            }
+          ]
+        }
+      ],
+      "note": "23:00 Night Digest；延後截稿及提交 23:10:02 HKT。研究窗口自12月25日18:06:59 HKT至本次截稿，另補錄此前未涵蓋的實質發展；保留08:00、12:00及18:00版本。",
+      "dailyRecap": [
+        "中美經貿休戰雖延長至2027年7月10日，晶片出口管制法案仍存在新的政策摩擦，今日晚間中國商務部再表態；未核實美國總統正式簽署。",
+        "俄烏首段聖誕停火大致維持，局部違規指控及延長分歧未解；芬蘭領空事件更新與紅海航運消息凸顯區域安全外溢風險。",
+        "中國財政部部署2027年擴張財政政策，人行重申流動性及穩市；具體財政預算、降息降準仍待確認。日本內閣通過151.7萬億日圓預算案，防衛相關約13.39萬億日圓；東京核心CPI為3.1%。",
+        "美歐及港股聖誕休市，A股上證指數跌0.72%、創業板指跌2.18%；假期成交及定價環境有別於正常交易日。",
+        "亞洲銀行及支付基建網安風險延續：柬埔寨跨行KHQR限額、CIMB Malaysia部分限額收緊、印度銀行疑似網安事件；希臘DIAS公布資料外洩。韓國海關初估約86萬人受影響。",
+        "香港FPS銀聯QR首周錄得16個市場交易、RBI整合支付指引；跨境支付互通、客戶保障與運營韌性仍是金融業焦點。",
+        "公共衛生方面，WHO跟進新疆MERS個案，剛果Ebola統計核對仍待完成；香港冬季流感活躍程度回升。"
+      ],
+      "tomorrowWatch": [
+        "12月26日亞洲時段首段俄烏聖誕停火期滿後情況及美方監督評估，留意後續節日停火是否維持。",
+        "美國晶片法案正式成法紀錄及中國反制措施；區分聲明與實際執行。",
+        "芬蘭領空事件的正式調查和北約及俄方回應；也門海事安全情況。",
+        "聖誕假期後銀行防詐、支付限制及服務恢復消息：柬埔寨、馬來西亞、印度和希臘DIAS。",
+        "香港出入境全日統計、消費情況及冬季流感監測；剛果Ebola資料核對及洪災救援。",
+        "留意周末流動性及消息風險，正常交易日再觀察市場對中國財政貨幣政策及晶片出口爭議的反應。"
+      ]
     }
   ]
 }
