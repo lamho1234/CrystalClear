@@ -355,6 +355,388 @@
         }
       ],
       "note": "08:00 Morning Brief；實際截稿及提交 08:02:17 HKT。研究窗口自12月24日23:04:41 HKT起至截稿，另補錄此前未涵蓋的重要進展；昨日版本全部保留。個別來源未提供可靠發布時間時僅標明日期。"
+    },
+    {
+      "slot": "12:00",
+      "publishedAt": "2026-12-25T12:03:51+08:00",
+      "summary": "日本內閣通過151.7萬億日圓預算案；柬埔寨銀行網安事件觸發跨行及KHQR限額；特朗普表示仍評估對古巴政策；荷蘭法院下令Meta停售智能眼鏡，Meta擬上訴；印度部分UPI商戶MDR框架延期；WHO公布新疆MERS技術評估。人民幣中間價再升，東京CPI上月基數經官方核實更正。",
+      "importance": 4,
+      "highlights": [
+        "日本內閣正式通過151.7萬億日圓創紀錄財年預算案，財政與債市風險升溫。",
+        "柬埔寨銀行網安事件觸發跨行及KHQR臨時限額，今日起實施。",
+        "特朗普稱仍評估古巴政策，未確認採取軍事行動。",
+        "荷蘭法院下令Meta停售智能眼鏡；上訴及私隱合規受關注。",
+        "印度部分UPI商戶MDR框架延期；WHO公布新疆MERS技術評估。"
+      ],
+      "stories": [
+        {
+          "id": "us-cuba-pressure-2026",
+          "category": "國際政治及地緣政治",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "特朗普稱美國仍評估對古巴政策，未來數周或決定是否採取軍事行動",
+          "summary": "特朗普於美國時間24日公開表示國務卿Marco Rubio與古巴方面有接觸；另在NBC訪問中稱將在未來數周評估是否有需要採取軍事行動。沒有證據顯示美方已作出行動決定。",
+          "background": "美古關係長期受制裁、安全及政治分歧影響；美國今年加大對古巴政府的壓力。",
+          "analysis": "公開措辭提升加勒比地區政治不確定性，可能影響外交、旅遊與商業活動；接觸仍存在，不能排除談判，也不能把媒體引匿名消息的軍事選項當成確定政策。",
+          "development": "25日早上跨越研究窗口前後的公開談話及報道，補錄此前未涵蓋的重要進展。",
+          "watch": "白宮或國務院正式政策公告、古巴政府公開回應、區域外交斡旋。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/americas/trump-says-rubio-speaking-cuba-describes-country-a-very-weakened-state-2026-12-25/",
+              "publishedAt": "2026-12-25T00:04:09Z"
+            },
+            {
+              "name": "Anadolu（12月24日，轉述NBC訪問）",
+              "url": "https://www.aa.com.tr/en/americas/trump-says-us-to-decide-in-coming-weeks-on-possible-military-action-against-cuba/4170425"
+            },
+            {
+              "name": "ABS-CBN／AFP（12月25日）",
+              "url": "https://www.abs-cbn.com/news/world/2026/12/25/trump-says-weighing-whether-cuba-military-action-necessary-nbc-0741"
+            }
+          ]
+        },
+        {
+          "id": "japan-fy2027-budget-growth-2026",
+          "category": "全球經濟及金融市場",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "日本內閣通過創紀錄151.7萬億日圓財年預算案",
+          "summary": "日本內閣今日批准2027財年預算案，總額151.6587萬億日圓，較2026財年初始預算高約24%。預計稅收99.761萬億、新債發行39.512萬億，債務利息及償還等國債費34.6657萬億日圓，仍待國會審議。",
+          "background": "12月24日已有預算計劃報道；政府亦公布另項五年增長投資策略，預計公共出資38萬億日圓、帶動公私合計160萬億日圓投資，不能視為同一年度已撥款。",
+          "analysis": "擴張支出可能支持產業、內需及戰略投資；但在通脹和利率回升時，大額發債與國債費上升會提高財政壓力。預算中的稅收與增長預測未必實現，需留意國會修訂及債市吸收能力。",
+          "development": "從擬議預算轉為內閣正式通過；財務省完整數字已公開，並非國會最終批准。",
+          "watch": "國會預算審議、日本國債收益率、稅收假設及政府長期投資落實。",
+          "sources": [
+            {
+              "name": "日本財務省（12月25日）",
+              "url": "https://www.mof.go.jp/policy/budget/budger_workflow/budget/fy2027/seifuan2027/03.pdf#page=1"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/japans-cabinet-approves-record-budget-raising-sustainability-questions-2026-12-25/",
+              "publishedAt": "2026-12-25T00:19:47Z"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/markets/asia/japan-plans-235-billion-five-year-spending-blitz-power-growth-2026-12-24/",
+              "publishedAt": "2026-12-24T09:12:55Z"
+            }
+          ]
+        },
+        {
+          "id": "cambodia-khqr-cyber-transfer-limits-2026",
+          "category": "銀行、金融科技及支付",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "柬埔寨多家銀行遭網絡入侵，跨行KHQR交易臨時限額今生效",
+          "summary": "柬埔寨國家銀行（NBC）行長披露多家銀行系統遭入侵，出現未經客戶授權的資金轉移。由12月25日起兩周，跨行資金轉移及跨機構KHQR支付限額為每筆200萬瑞爾（約500美元）；有需要的機構可暫停相關服務，較大額交易可經櫃位辦理。",
+          "background": "Bakong及KHQR是柬埔寨重要數碼支付基礎設施；銀行業此前已提醒可能臨時限制服務以加強安全。",
+          "analysis": "即時支付的便利須與帳戶安全、欺詐攔截及事後追索平衡。限額可降低部分單筆風險，但亦可能影響商戶及跨行支付體驗；不代表所有卡交易或跨境通道均受同一限制。總損失、受影響銀行數目及事件是否同一來源尚未確認。 央行強調措施屬預防性，不應解讀為每間機構目前均被入侵。",
+          "development": "限額正式生效；此前披露的未授權轉移並非僅理論風險。",
+          "watch": "1月8日前後是否解除或續期、銀行恢復進度、受影響客戶退款及監管調查。",
+          "sources": [
+            {
+              "name": "柬埔寨國家通訊社 AKP（12月24日）",
+              "url": "https://akp.gov.kh/post/detail/390445"
+            },
+            {
+              "name": "Kampucheathmey Daily（12月24日）",
+              "url": "https://en.kampucheathmey.com/national/1154126/"
+            },
+            {
+              "name": "Kiripost（12月24日）",
+              "url": "https://kiripost.com/stories/cybercriminals-infiltrated-several-cambodian-banks-it-systems-made-illegal-fund-transfers"
+            }
+          ]
+        },
+        {
+          "id": "india-upi-mdr-deferred-2026",
+          "category": "銀行、金融科技及支付",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "印度延後部分UPI商戶收費框架，仍無新實施日期",
+          "summary": "印度財政部在國會書面答覆確認部分UPI交易的Merchant Discount Rate（MDR）框架延後實施，未公布新時間。12月21日眾議院答覆指未來如實行，僅適用於逾2,000盧比的指定P2M交易；P2PM類小商戶每月入帳不超過10萬盧比繼續豁免。",
+          "background": "UPI低成本支付推動普及，支付服務商及銀行則需要可持續成本回收模式。",
+          "analysis": "延後可減輕商戶短期費用壓力，卻令收單、銀行及支付服務商的定價與補貼規劃面臨不確定性。交易額門檻不是消費者一律被收費的規定，實際費率、分潤及推出日期仍須以正式生效安排為準。",
+          "development": "補錄12月22日國會答覆及24日報道，與晨報RBI支付指引屬不同政策議題。",
+          "watch": "NPCI正式通告、實際費率、豁免範圍及補貼安排。",
+          "sources": [
+            {
+              "name": "印度國會：財政部書面答覆（12月21日）",
+              "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU96_tqluvp.pdf?source=lsapps#page=1"
+            },
+            {
+              "name": "DD India",
+              "url": "https://ddindia.co.in/2026/12/centre-defers-implementation-of-proposed-upi-merchant-discount-rate-framework/",
+              "publishedAt": "2026-12-24T01:05:00+05:30"
+            },
+            {
+              "name": "Business Standard",
+              "url": "https://www.business-standard.com/finance/news/upi-payments-above-2-000-govt-gives-no-date-for-merchant-fee-rollout-126122400162_1.html",
+              "publishedAt": "2026-12-24T09:44:00+05:30"
+            }
+          ]
+        },
+        {
+          "id": "meta-smart-glasses-netherlands-privacy-ban-2026",
+          "category": "AI、科技及網絡安全",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "荷蘭法院下令Meta停售智能眼鏡，限制使用居民錄音影像訓練AI",
+          "summary": "荷蘭法院24日下達臨時裁決，要求Meta在荷蘭停止銷售涉案智能眼鏡，並限制處理荷蘭居民的錄音影像及用於AI訓練。自2027年1月18日起不合規每日可罰10萬歐元，上限1,000萬歐元。Meta表明不同意裁決並計劃上訴。",
+          "background": "民間私隱團體指智能眼鏡可讓旁人難以察覺被拍攝；法院駁回針對眼鏡合作夥伴EssilorLuxottica的有關請求。",
+          "analysis": "可穿戴攝錄設備的私隱風險涉及未使用產品的旁觀者，單靠使用者同意未必充分。Meta主張產品已有保護設計；裁決未等同全歐盟禁售，也未確立所有類似產品違法。",
+          "development": "補錄24日法院裁決、具體罰款期限及上訴立場。",
+          "watch": "上訴進度、合規設計及其他歐洲監管機構是否採取相似措施。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
+              "publishedAt": "2026-12-24T11:15:00Z"
+            },
+            {
+              "name": "Associated Press",
+              "url": "https://apnews.com/article/18dbbeb3bfd5f4401945d70ae9c43b5f",
+              "publishedAt": "2026-12-24T11:55:05Z"
+            },
+            {
+              "name": "裁決文本 ECLI:NL:RBAMS:2026:12601（12月24日，第三方轉載）",
+              "url": "https://www.zoekrechtspraak.nl/uitspraak/ECLI%3ANL%3ARBAMS%3A2026%3A12601"
+            }
+          ]
+        },
+        {
+          "id": "china-xinjiang-mers-2026",
+          "category": "科學、醫療及健康",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "WHO公布新疆MERS專家評估，區域動物監測與接觸者血清調查成焦點",
+          "summary": "WHO病毒演化技術諮詢小組24日公布評估：新疆三宗確診個案未見已知流行病學關聯、發病前14日未見離開烏魯木齊，亦未確認直接接觸駱駝或相關產品。中國疾控分享檢驗結果；其中一宗接近完整病毒基因序列與哈薩克駱駝病毒序列相似度99.87%，但不證明傳播鏈。",
+          "background": "哈薩克於2025年12月曾在駱駝中檢出MERS-CoV B5譜系；此前WHO已公布新疆病例調查，感染源未明。",
+          "analysis": "基因相似度支持擴大區域追蹤，但不能用來判定感染來自某國、某批動物或確認人傳人。WHO支持接觸者及醫護血清調查、回溯未發現病例、跨人類與動物的One Health監測。",
+          "development": "補錄24日完整專家聲明，新增區域駱駝監測、基因及研究建議；感染源仍未確定。",
+          "watch": "新疆動物檢驗、接觸者監察、跨國基因數據及WHO風險評估變化。",
+          "sources": [
+            {
+              "name": "WHO TAG-VE（12月24日）",
+              "url": "https://www.who.int/hongkongchina/news/detail-global/24-12-2026-statement-of-the-who-technical-advisory-group-on-virus-evolution-%28tag-ve%29-on-mers-coronavirus"
+            },
+            {
+              "name": "WHO Disease Outbreak News（12月20日及後續更新）",
+              "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON638"
+            }
+          ]
+        },
+        {
+          "id": "china-pboc-mlf-dec-2026",
+          "category": "香港及中國",
+          "importance": 3,
+          "status": "一般",
+          "confidence": "多方來源確認",
+          "title": "人行12月MLF續作2,000億元，中期總量維持平衡",
+          "summary": "人民銀行今日操作2,000億元人民幣中期借貸便利（MLF），本月到期4,000億元；此前買斷式逆回購中期流動性淨投放2,000億元，合計對沖。今日另操作180億元隔夜逆回購，利率1.25%，到期585億元，單日短期淨回籠405億元。",
+          "background": "MLF與買斷式逆回購屬不同工具，央行可調整流動性組合。",
+          "analysis": "MLF單項縮量不等於整體中期流動性收緊；短期淨回籠亦不等同政策加息。應同時追蹤資金利率和跨年需求。",
+          "development": "今日操作落地，按中期工具合併計算為平衡。",
+          "watch": "跨年銀行間資金利率、公開市場操作、後續政策利率。",
+          "sources": [
+            {
+              "name": "新華財經（12月25日）",
+              "url": "https://www.cnfin.com/kx/detail/20261225/4513768_1.html"
+            },
+            {
+              "name": "中國新聞網（12月25日）",
+              "url": "https://www.chinanews.com/cj/2026/12-25/10754548.shtml",
+              "publishedAt": "2026-12-25T09:39:32+08:00"
+            },
+            {
+              "name": "澎湃新聞",
+              "url": "https://www.thepaper.cn/newsDetail_forward_34778202",
+              "publishedAt": "2026-12-24T17:52:00+08:00"
+            }
+          ]
+        },
+        {
+          "id": "hk-christmas-new-year-border-traffic-2026",
+          "category": "香港及中國",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "單一來源",
+          "title": "香港平安夜居民出境逾56萬人次，訪港旅客近17萬人次",
+          "summary": "南華早報引述入境處截至24日21:00資料：香港居民出境562,892人次；旅客入境169,986人次，其中內地旅客124,200人次。數字屬截點統計，不是全日總數。",
+          "background": "政府早前估計聖誕及元旦兩段假期合計1,038萬人次出入境，25日陸路口岸交通預期繁忙。",
+          "analysis": "雙向人流提升交通、餐飲及旅遊需求，但本地居民出境消費亦可能抵銷部分訪港消費增長，不能單用人次推斷零售收益。",
+          "development": "補錄平安夜實際截點人流；政府假期估算維持背景。",
+          "watch": "入境處全日最終統計、25日及27日口岸高峰、實際旅客消費。",
+          "sources": [
+            {
+              "name": "South China Morning Post（24日23:25更新）",
+              "url": "https://www.scmp.com/news/hong-kong/society/article/3379230/christmas-best-time-hong-kong-visitors-revel-citys-festive-vibes"
+            },
+            {
+              "name": "香港政府新聞公報（12月23日）",
+              "url": "https://www.info.gov.hk/gia/general/202612/23/P2026122300193.htm"
+            }
+          ]
+        },
+        {
+          "id": "china-childcare-subsidy-2026",
+          "category": "香港及中國",
+          "importance": 3,
+          "status": "一般",
+          "confidence": "多方來源確認",
+          "title": "中國衛健委稱今年育兒補貼已惠及逾2,900萬人",
+          "summary": "據國家衛健委24日發布資料，全國今年已有逾2,900萬人獲發育兒補貼；相關計劃為三歲以下兒童提供每年3,600元免稅補貼。受惠人次口徑不能直接當作獨立家庭數量或出生數字。",
+          "background": "生育支持政策旨在減輕育兒開支，並應對人口結構變化。",
+          "analysis": "補貼增加家庭可支配資源，但生育決定同時受房屋、教育成本、照護服務與就業環境制約；受惠人數並非出生率回升證據。",
+          "development": "補錄24日官方政策執行進度。",
+          "watch": "實際補貼發放覆蓋、地方執行差異及下一年出生人口統計。",
+          "sources": [
+            {
+              "name": "香港電台（12月24日）",
+              "url": "https://news.rthk.hk/rthk/en/component/k2/1882698-20261224.htm",
+              "publishedAt": "2026-12-24T12:35:00+08:00"
+            },
+            {
+              "name": "China Daily（12月24日）",
+              "url": "https://www.chinadailyasia.com/hk/article/644775",
+              "publishedAt": "2026-12-24T13:20:00+08:00"
+            }
+          ]
+        },
+        {
+          "id": "boj-rate-normalisation",
+          "category": "全球經濟及金融市場",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "東京核心CPI官方確認3.1%，校正上月比較基數",
+          "summary": "東京都區部12月剔除生鮮食品的CPI按年升3.1%，11月為2.8%；剔除生鮮及能源的指數升幅為2.6%，前月2.5%。",
+          "background": "今晨報道已涵蓋3.1%核心數字；官方統計表核實上月比較基數，較早報道引用的2.9%需更正。",
+          "analysis": "核心CPI及剔除能源的指標均加速，支持日本央行維持正常化方向；仍須區分能源成本、薪資與服務價格的影響，不能由單月數據確定加息時間。",
+          "development": "新增官方細項並更正11月比較數字；不覆寫早版。",
+          "watch": "日本全國CPI、薪資、央行指引及下一次議息。",
+          "sources": [
+            {
+              "name": "日本政府統計 e-Stat（12月25日）",
+              "url": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=2&statInfId=000040541437#page=1"
+            },
+            {
+              "name": "Reuters（12月25日更新）",
+              "url": "https://www.reuters.com/markets/asia/core-inflation-japans-capital-accelerates-cements-case-more-boj-hikes-2026-12-24/"
+            }
+          ]
+        },
+        {
+          "id": "asia-market-chip-risk-2026-12-22",
+          "category": "全球經濟及金融市場",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "人民幣中間價升至6.7004，聖誕亞洲市場分化",
+          "summary": "25日人民幣兌美元中間價報6.7004，較上日6.7040升36點，為約四年半高位。香港、韓國主要市場因聖誕休市，日本及內地仍交易；截至上午，日股與內地市場表現分化。",
+          "background": "市場延續對美中晶片出口規則、日圓及年底流動性的關注。",
+          "analysis": "中間價是官方參考匯率，不等於即時成交；假期較淡交投可能放大價格變動，也不宜從單日中間價推斷長期匯率。",
+          "development": "人民幣中間價較24日再升；市場數據僅指早段，非全日收市。",
+          "watch": "下一個主要市場交易日、在岸與離岸人民幣差價、日本國債及科技板塊。",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882801-20261225.htm?archive_date=2026-12-25",
+              "publishedAt": "2026-12-25T09:36:00+08:00"
+            },
+            {
+              "name": "新華網（12月25日）",
+              "url": "https://www.xinhuanet.com/20261225/5584ad7fccc4493b9f6260e01c5e9125/c.html"
+            },
+            {
+              "name": "AFP（Yahoo轉載）",
+              "url": "https://malaysia.news.yahoo.com/asian-markets-mixed-us-china-030233648.html",
+              "publishedAt": "2026-12-25T03:02:00Z"
+            }
+          ]
+        },
+        {
+          "id": "india-bank-cyber-incidents-dec-2026",
+          "category": "銀行、金融科技及支付",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "印度SBI Life披露疑似網安事件，暫稱業務未受影響",
+          "summary": "SBI Life 24日向交易所披露一項面向互聯網的應用程式出現異常流量，已採取隔離措施並委託事件響應團隊調查；公司稱客戶服務及業務運作正常。",
+          "background": "近期印度多間銀行披露網安事件；今日晨報已報道Bank of India暫停部分數碼轉帳服務。",
+          "analysis": "新增保險公司披露，反映金融業須維持跨渠道網安與業務持續監測。不應由同時期多宗事件推論相同攻擊者、系統性漏洞或資料已遭外洩。",
+          "development": "新增SBI Life披露，尚未確認客戶資料或資金受損。",
+          "watch": "交易所後續披露、調查影響範圍，以及其他銀行服務恢復情況。",
+          "sources": [
+            {
+              "name": "SBI Life交易所披露（12月24日，BazaarWatch轉載）",
+              "url": "https://bazaarwatch.com/announcement/404638/sbi-life-insurance-company-limited-general-updates"
+            },
+            {
+              "name": "Financial Express",
+              "url": "https://www.financialexpress.com/business/banking-finance/boi-halts-online-fund-transfers-after-cyber-scare-sbi-life-detects-suspicious-activity/4419047/",
+              "publishedAt": "2026-12-25T06:48:52+05:30"
+            }
+          ]
+        },
+        {
+          "id": "tencent-hunyuan-hy41-flash-2026",
+          "category": "AI、科技及網絡安全",
+          "importance": 3,
+          "status": "一般",
+          "confidence": "官方確認",
+          "title": "騰訊混元推出Hy4.1-Flash開放權重，聚焦電腦操作代理",
+          "summary": "騰訊混元發布Hy4.1-Flash模型權重及模型卡，開發方公布OSWorld 2.1測試分數74.9，並稱改善執行速度及減少token消耗。",
+          "background": "電腦操作型AI代理可在圖形介面中完成多步驟任務，與純文字問答不同。",
+          "analysis": "較低運行成本有助部署，但開發方測試不等於真實企業環境的獨立驗證。實際可靠性、權限隔離、審計及資料安全仍是部署關鍵。",
+          "development": "補錄24日模型發布；已取得公開模型卡。",
+          "watch": "獨立評測、授權條款及實際任務成功率。",
+          "sources": [
+            {
+              "name": "騰訊混元官方模型卡（Hugging Face）",
+              "url": "https://huggingface.co/tencent/Hy4.1-flash"
+            },
+            {
+              "name": "智通財經（12月24日）",
+              "url": "https://gmteight.com/flash/detail/1675733"
+            }
+          ]
+        },
+        {
+          "id": "china-dreame-jd-capital-injection-2026",
+          "category": "商業及企業動態",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "單一來源",
+          "title": "JD.com確認向追覓投入資金，媒體調查指地方投資承諾龐大",
+          "summary": "Reuters報道JD.com於23日確認向掃地機械人企業追覓科技注資，未披露金額；24日追蹤調查稱地方政府曾向其投資平台承諾約142億元人民幣的資金，實際到位金額未明。",
+          "background": "追覓由家用清潔機械人擴張至更多硬件、智能制造等業務。",
+          "analysis": "新資金可能緩解流動性壓力，亦凸顯高速擴張、地方產業資本與可持續盈利之間的風險。匿名消息人士稱上市安排受阻，未獲公司正式確認，不作既定結論。",
+          "development": "補錄23日注資確認與24日調查；兩篇均為Reuters，不能當成獨立信源。",
+          "watch": "公司財務、融資條款、地方投資實際支付及上市披露。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/business/retail-consumer/chinas-jdcom-inject-capital-into-struggling-robot-vacuum-maker-dreame-2026-12-23/",
+              "publishedAt": "2026-12-23T02:39:35Z"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/business/retail-consumer/how-chinas-dreame-went-2-billion-state-pledges-bailout-2026-12-24/",
+              "publishedAt": "2026-12-24T04:23:30Z"
+            }
+          ]
+        }
+      ],
+      "note": "12:00 Midday Update；實際截稿及提交 12:03:51 HKT。研究窗口自12月25日08:02:17 HKT至本次截稿；另補錄此前未涵蓋的重要進展。保留08:00早版；東京CPI上月數字以午版官方統計核實資料為準。"
     }
   ]
 }
