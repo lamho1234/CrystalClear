@@ -737,6 +737,484 @@
         }
       ],
       "note": "12:00 Midday Update；實際截稿及提交 12:03:51 HKT。研究窗口自12月25日08:02:17 HKT至本次截稿；另補錄此前未涵蓋的重要進展。保留08:00早版；東京CPI上月數字以午版官方統計核實資料為準。"
+    },
+    {
+      "slot": "18:00",
+      "publishedAt": "2026-12-25T18:06:59+08:00",
+      "summary": "中國部署2027年更積極財政政策；日本防衛預算案約13.39萬億日圓，俄烏聖誕停火仍有局部違規指控，蘇丹提出未獲獨立核實的跨境指控。CIMB在馬來西亞收緊多項支付限額；韓國海關披露約86萬人可能受資料外洩影響。A股收低，並補錄香港跨境FPS QR等支付基建及市場制度的實質進展。",
+      "importance": 4,
+      "highlights": [
+        "中國財政部部署2027年更積極的財政政策，具體預算仍待正式公布。",
+        "俄烏聖誕停火大致維持但有局部違規指控；日本防衛預算案按年大幅增加；蘇丹跨境指控未獲獨立核實。",
+        "馬來西亞CIMB今日收緊部分轉帳及借記卡限額；韓國海關公布約86萬人可能受資料外洩影響。",
+        "A股收低，創業板指跌2.18%；補錄香港FPS銀聯QR首周使用、AfriGO國際借記卡及Krak虛擬帳戶的新資料。"
+      ],
+      "stories": [
+        {
+          "id": "ukraine-holiday-ceasefire-2026",
+          "category": "國際政治及地緣政治",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "俄烏聖誕停火仍有違規指控，延續前景未明",
+          "summary": "多家媒體報道聖誕停火大致維持，但局部仍有違規指控；烏克蘭地方當局稱有平民受傷。不同方面對責任的描述尚待獨立核實。",
+          "background": "此為暫時性節日停火，不代表實質和平協議。",
+          "analysis": "短暫降溫可創造外交及人道空間，但缺乏持久監測與政治安排，局部事件可能削弱互信。應分開評估整體停火是否維持及個別指控是否屬實。",
+          "development": "午後地方當局通報新事件；尚未確認雙方同意延長停火。",
+          "watch": "停火到期後情況、獨立監測及外交談判安排。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/europe/several-people-injured-strikes-ukraines-zaporizhzhia-authorities-say-2026-12-25/",
+              "publishedAt": "2026-12-25T08:50:36Z"
+            },
+            {
+              "name": "AFP",
+              "url": "https://www.afp.com/en/ukraine-and-russia-say-christmas-truce-holds-despite-violations-0",
+              "publishedAt": "2026-12-25"
+            },
+            {
+              "name": "AP",
+              "url": "https://apnews.com/article/e3b92129ffc2db9cc4e56f2ef914c482",
+              "publishedAt": "2026-12-25"
+            }
+          ]
+        },
+        {
+          "id": "japan-defense-strategy-2026",
+          "category": "國際政治及地緣政治",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "日本2027財年防衛預算案按年增加約48%",
+          "summary": "日本財務省公布防衛相關預算案約13.3891萬億日圓（包括駐日美軍重整相關開支），按同口徑增約4.3537萬億日圓。",
+          "background": "接續12月18日新版防衛戰略及今日中午總預算報道；防衛核心計劃支出約12.6987萬億日圓。",
+          "analysis": "日本政府將預算擴張視為回應地區安全風險；其他區域國家可能對軍費擴張有不同解讀。支出增加亦帶來財源、國債及其他公共支出取捨。預算案尚須國會審議。",
+          "development": "午後公開報道補充防衛預算口徑、規模及按年變化。",
+          "watch": "日本國會審議、財源安排與區域外交反應。",
+          "sources": [
+            {
+              "name": "日本財務省",
+              "url": "https://www.mof.go.jp/policy/budget/budger_workflow/budget/fy2027/seifuan2027/19.pdf#page=3",
+              "publishedAt": "2026-12-25"
+            },
+            {
+              "name": "AP",
+              "url": "https://apnews.com/article/5587205315623281aa50101d5514ec9c",
+              "publishedAt": "2026-12-25T08:04:39Z"
+            }
+          ]
+        },
+        {
+          "id": "sudan-ethiopia-border-conflict-2026",
+          "category": "國際政治及地緣政治",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "單一來源",
+          "title": "蘇丹軍方提出涉及埃塞俄比亞的跨境指控，區域外溢風險升高",
+          "summary": "蘇丹軍方25日聲稱快速支援部隊（RSF）涉及由埃塞俄比亞而來的跨境活動；指控未獲獨立核實，相關方面未即時回應。",
+          "background": "埃塞俄比亞總理前一天表示反對從該國發動針對蘇丹的攻擊；各方此前亦存在相互指控。",
+          "analysis": "若跨境指控獲證實，可能加重東非外交緊張及人道危機；若未證實，亦不應將交戰方聲明視為事實。",
+          "development": "蘇丹軍方再提出新跨境指控，與埃塞俄比亞公開立場存在張力。",
+          "watch": "相關政府或RSF回應、第三方調查、區域斡旋及人道援助通道。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/africa/sudans-military-says-rsf-crossed-border-ethiopia-fighting-continues-2026-12-25/",
+              "publishedAt": "2026-12-25T07:30:48Z"
+            },
+            {
+              "name": "Sudan Tribune",
+              "url": "https://sudantribune.com/article/322700",
+              "publishedAt": "2026-12-24"
+            },
+            {
+              "name": "Anadolu",
+              "url": "https://m.aa.com.tr/en/africa/sudanese-army-reports-clashes-with-rsf-fighters-allegedly-crossing-border-from-ethiopia/4170545",
+              "publishedAt": "2026-12-25"
+            }
+          ]
+        },
+        {
+          "id": "china-2027-fiscal-debt-policy-2026",
+          "category": "香港及中國",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "中國部署2027年財政政策：擴大支出、提振消費及化解地方債務",
+          "summary": "全國財政工作會議於12月24日至25日召開，提出明年實施更積極的財政政策，擴大支出規模，改善資金使用效益，促進消費及民間投資。",
+          "background": "中央與地方財政收入、內需及地方債務壓力，是明年政策部署的主要背景。",
+          "analysis": "擴張支出有望支撐需求及公共服務，但實際乘數取決於資金流向、居民收入預期及地方執行能力。化債可改善地方流動性，但並不等於新增需求；目前尚無正式赤字率或預算金額。",
+          "development": "會議新增明年支出、轉移支付、地方債額度安排及民生保障等政策方向。",
+          "watch": "全國人大預算審議、赤字率、特別國債與地方專項債規模、消費政策細則。",
+          "sources": [
+            {
+              "name": "中國財政部",
+              "url": "https://www.mof.gov.cn/zhengwuxinxi/caizhengxinwen/202612/t20261225_4007323.htm",
+              "publishedAt": "2026-12-25"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/markets/asia/china-plans-boost-spending-next-year-prop-up-economy-2026-12-25/",
+              "publishedAt": "2026-12-25T04:32:52Z"
+            }
+          ]
+        },
+        {
+          "id": "malaysia-paynet-payment-cyber-limits-2026",
+          "category": "銀行、金融科技及支付",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "馬來西亞支付安全措施擴展：CIMB調整轉帳及借記卡限額",
+          "summary": "CIMB公布25日起臨時收緊預設網銀轉帳、跨境匯款及部分ATM交易限額，借記卡購物每日總限額為RM10,000；部分已自行設定的轉帳限額不變。",
+          "background": "PayNet此前已把部分DuitNow及共享ATM網絡交易的單筆限額暫設RM10,000；這不等同銀行的每日限額。",
+          "analysis": "銀行層面限制與支付網絡層面限制須分開理解。較低預設值可降低未授權交易風險，但可能增加合法大額支付的摩擦；銀行應清楚提示適用交易、可調整限額及替代途徑。沒有證據證實CIMB本身遭入侵。",
+          "development": "預設網銀轉帳（包括QR）每日RM5,000降至RM1,000；預設外幣電匯及SpeedSend每日RM50,000降至RM25,000；跨行ATM轉帳每日RM30,000降至RM10,000。25日至1月4日，CIMB Clicks網站服務時段有所限制，手機應用程式仍提供夜間服務，提高限額設12小時冷靜期。",
+          "watch": "各銀行不同措施、解除日期、實際欺詐損失及支付中斷情況。",
+          "sources": [
+            {
+              "name": "CIMB",
+              "url": "https://www.cimb.com.my/content/dam/cimb/personal/documents/important-notices/personal-banking-notice-and-faq.pdf#page=1",
+              "publishedAt": "2026-12-24"
+            },
+            {
+              "name": "PayNet",
+              "url": "https://paynet.my/about-us/media-centre/press-release/faq-temporary-precautionary-measures-safeguarding-digital-payments.html"
+            },
+            {
+              "name": "Bank Negara Malaysia",
+              "url": "https://www.bnm.gov.my/news/ensuring-safe-and-reliable-access-to-financial-services/",
+              "publishedAt": "2026-12-20"
+            },
+            {
+              "name": "The Straits Times",
+              "url": "https://www.straitstimes.com/asia/se-asia/cyberthreats-prompt-banks-in-malaysia-to-beef-up-security",
+              "publishedAt": "2026-12-25T09:30:00+08:00"
+            }
+          ]
+        },
+        {
+          "id": "korea-customs-declaration-cyber-2026",
+          "category": "AI、科技及網絡安全",
+          "importance": 4,
+          "status": "突發",
+          "confidence": "官方確認",
+          "title": "韓國海關申報資料疑遭入侵，初估約86萬人受影響",
+          "summary": "韓國關稅廳25日披露旅客海關申報系統資料外洩事故，初步估算約86萬人可能受影響，並懷疑涉及AI輔助的入侵行為。",
+          "background": "涉及姓名、出生日期、部分護照號碼及申報相關資料；機關22日發現異常並採取封堵措施。",
+          "analysis": "即使沒有完整護照號碼或支付憑證，身份與旅遊資料的組合仍可能增加針對性釣魚風險。AI是否實際參與、受影響紀錄及外洩範圍尚待鑑證，不能推論已外洩銀行資料。",
+          "development": "官方首次披露初步影響規模及調查情況。",
+          "watch": "最終受影響人數、資料種類、通知與監管調查、修復結果。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/south-korea-customs-agency-says-suspected-ai-hack-exposed-data-about-860000-2026-12-25/",
+              "publishedAt": "2026-12-25T06:03:18Z"
+            },
+            {
+              "name": "Yonhap",
+              "url": "https://www.yna.co.kr/view/AKR20261225038051002",
+              "publishedAt": "2026-12-25T14:54:00+09:00"
+            },
+            {
+              "name": "The Korea Herald",
+              "url": "https://www.koreaherald.com/article/10980360",
+              "publishedAt": "2026-12-25"
+            }
+          ]
+        },
+        {
+          "id": "bangladesh-hasina-return-unrest-2026",
+          "category": "國際政治及地緣政治",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "孟加拉前總理Hasina擬回國，確切日期仍有爭議",
+          "summary": "不同媒體報道其回國計劃及政治爭議；助手所述12月26日日期遭發言人否認，尚未確認她實際回國。",
+          "background": "前總理離國後的政治及司法爭議仍牽動孟加拉與印度關係。",
+          "analysis": "若其回國計劃落實，可能觸發政治動員及外交壓力；目前不能把報道中的日期當作已確定行程。",
+          "development": "25日Reuters補充背景，多方對回國日期仍有不同說法。",
+          "watch": "正式行程聲明、孟加拉政府及司法機關回應。",
+          "sources": [
+            {
+              "name": "AP",
+              "url": "https://apnews.com/article/782193e60273326953ca2cadad1e4a23",
+              "publishedAt": "2026-12-24"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/asia-pacific/why-is-sheikh-hasinas-planned-return-bangladesh-contentious-2026-12-25/",
+              "publishedAt": "2026-12-25T08:32:32Z"
+            },
+            {
+              "name": "ABP Live",
+              "url": "https://news.abplive.com/news/world/will-sheikh-hasina-return-to-bangladesh-on-saturday-dec-26-spokesperson-rejects-aide-s-claim-1881606",
+              "publishedAt": "2026-12-25"
+            }
+          ]
+        },
+        {
+          "id": "us-cuba-pressure-2026",
+          "category": "國際政治及地緣政治",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "古巴回應美方壓力，表示將維持戒備",
+          "summary": "古巴總統Díaz-Canel表示面對美方威脅須維持準備；美方尚未宣布實際新決定。",
+          "background": "早前美方未排除進一步採取行動，本期重點為古巴方面公開回應。",
+          "analysis": "雙方措辭升溫可能增加外交及經濟不確定性，惟言論本身不等於新的制裁或軍事行動已發生。",
+          "development": "古巴方面於25日再次公開表態。",
+          "watch": "正式政策文件、外交接觸、制裁或其他實際措施。",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882821-20261225.htm?archive_date=2026-12-25",
+              "publishedAt": "2026-12-25T12:54:00+08:00"
+            },
+            {
+              "name": "Deutsche Welle",
+              "url": "https://amp.dw.com/en/trump-doesnt-rule-out-us-military-action-against-cuba/a-80293716",
+              "publishedAt": "2026-12-24"
+            }
+          ]
+        },
+        {
+          "id": "hkex-gem-main-board-integration-2026",
+          "category": "香港及中國",
+          "importance": 3,
+          "status": "分析",
+          "confidence": "官方確認",
+          "title": "港交所GEM改革諮詢：市場開始評估主板整合影響",
+          "summary": "德勤25日就港交所GEM整合及停牌股份安排提出看法；原方案12月11日已發表，目前仍處諮詢。",
+          "background": "港交所建議將GEM公司重新分類至主板第18D章，相關公司不因此自動獲港股通資格；另擬有限制的停牌股份買賣機制。",
+          "analysis": "整合可簡化市場架構，停牌股份機制可能提供部分退出渠道；投資者保障、流動性及資訊披露如何安排仍需研究。專業投資者與一般投資者的交易權限並不相同。",
+          "development": "25日新增業界意見，並非新規已獲批准。",
+          "watch": "2027年2月12日諮詢截止、最終規則及過渡安排。",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882822-20261225.htm?archive_date=2026-12-25",
+              "publishedAt": "2026-12-25T13:16:00+08:00"
+            },
+            {
+              "name": "HKEX",
+              "url": "https://www.hkex.com.hk/News/Regulatory-Announcements/2026/261211news?sc_lang=en",
+              "publishedAt": "2026-12-11"
+            }
+          ]
+        },
+        {
+          "id": "china-reits-market-reform-2026",
+          "category": "香港及中國",
+          "importance": 3,
+          "status": "一般",
+          "confidence": "官方確認",
+          "title": "內地REITs制度完善：加強定價、配售與市場流通",
+          "summary": "上交所公布修訂REITs業務規則，24日起施行，完善資產估值、發售定價、配售及交易安排。",
+          "background": "基礎設施REITs市場仍需改善流動性及形成長期投資者基礎。",
+          "analysis": "規則調整可有助改善價格發現及資金配置，但實際流動性取決於產品質素、投資者結構及市場需求。探索納入互聯互通不等於已正式開通。",
+          "development": "補錄24日生效的規則及25日專業媒體解讀。",
+          "watch": "新產品發行及配售結果、二級市場流動性、互聯互通後續公告。",
+          "sources": [
+            {
+              "name": "上海證券交易所",
+              "url": "https://www.sse.com.cn/lawandrules/guide2025/reits/c/c_20261224_10842157.shtml",
+              "publishedAt": "2026-12-24"
+            },
+            {
+              "name": "證券時報",
+              "url": "https://www.stcn.com/article/detail/4395232.html",
+              "publishedAt": "2026-12-25"
+            }
+          ]
+        },
+        {
+          "id": "france-iran-cyber-diplomacy-2026",
+          "category": "美國及歐洲",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "法伊通話涉及網絡安全指控，伊朗否認",
+          "summary": "法國總統Macron與伊朗總統通話，要求停止法方所稱的敵對活動；伊朗否認相關指控。",
+          "background": "法方將部分網絡安全疑慮納入對伊朗外交交涉，但公開證據不足以獨立確定攻擊歸因。",
+          "analysis": "網絡事件的國家歸因須區分技術證據、政府立場及外交策略。交涉可能增加雙邊摩擦，也保留對話渠道。",
+          "development": "補錄24日法方表態及25日伊方報道。",
+          "watch": "雙方公開證據、進一步外交措施及技術調查。",
+          "sources": [
+            {
+              "name": "AFP／TV5MONDE",
+              "url": "https://information.tv5monde.com/france/macron-demande-au-president-iranien-de-cesser-les-actions-hostiles-contre-la-france-teheran-dement-2850288",
+              "publishedAt": "2026-12-24T13:38:00+01:00"
+            },
+            {
+              "name": "Tasnim",
+              "url": "https://tasnimnews.ir/en/news/2026/12/25/3780386/threats-sanctions-undermine-diplomacy-iranian-president",
+              "publishedAt": "2026-12-25"
+            }
+          ]
+        },
+        {
+          "id": "asia-market-chip-risk-2026-12-22",
+          "category": "全球經濟及金融市場",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "A股聖誕日收低，科技及成長股承壓",
+          "summary": "上證綜指收3,557.74點跌0.72%，深證成指10,310.05點跌1.60%，創業板指2,189.33點跌2.18%。",
+          "background": "全球部分市場聖誕假期休市，內地市場仍交易；科技股及貿易政策不確定性延續。",
+          "analysis": "創業板跌幅較大反映成長股風險偏好轉弱；稀土板塊相對強勢，但不能由股價推論新出口禁令已生效。單日走勢亦非財政政策成效的可靠指標。",
+          "development": "更新25日完整A股收市數據。",
+          "watch": "新一輪科技及貿易政策的正式文本、下周成交量及板塊表現。",
+          "sources": [
+            {
+              "name": "新華財經",
+              "url": "https://www.cnfin.com/gs-lb/detail/20261225/4513901_1.html",
+              "publishedAt": "2026-12-25"
+            },
+            {
+              "name": "中央社",
+              "url": "https://www.cna.com.tw/news/afe/202612250132.aspx",
+              "publishedAt": "2026-12-25"
+            }
+          ]
+        },
+        {
+          "id": "hk-fps-unionpay-qr-2026",
+          "category": "銀行、金融科技及支付",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "香港FPS跨境銀聯QR首周錄得16個市場交易",
+          "summary": "銀聯公布服務推出首周已有16個市場錄得交易，以內地為主，其次香港及澳門等；未公布交易量或金額。",
+          "background": "FPS接入銀聯QR受理網絡，初期有9家香港銀行提供相關服務；每日上限HK$10,000、單筆須低於HK$8,000。",
+          "analysis": "實際跨境使用地域是比標稱受理覆蓋更有價值的初期指標，但單靠市場數量無法評估滲透率、交易規模或商戶活躍度。帳戶付款並非傳統借記卡交易。",
+          "development": "補錄23日首周使用情況，而非重複服務推出公告。",
+          "watch": "後續銀行加入、交易筆數與平均金額、退款及商戶受理情況。",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882561-20261223.htm",
+              "publishedAt": "2026-12-23T12:09:00+08:00"
+            },
+            {
+              "name": "HKMA",
+              "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261211-3",
+              "publishedAt": "2026-12-11"
+            },
+            {
+              "name": "UnionPay International",
+              "url": "https://www.unionpayintl.com/cn/mediaCenter/newsCenter/companyNews/3016612.shtml",
+              "publishedAt": "2026-12-14"
+            }
+          ]
+        },
+        {
+          "id": "nigeria-afrigo-unionpay-debit-2026",
+          "category": "銀行、金融科技及支付",
+          "importance": 3,
+          "status": "一般",
+          "confidence": "官方確認",
+          "title": "尼日利亞AfriGO與銀聯推出跨境聯名借記卡",
+          "summary": "AfriGO與銀聯合作推出國際聯名借記卡，相關Gold產品可連接美元帳戶，合作方稱支援183個國家和地區的受理網絡。",
+          "background": "尼日利亞本地卡組織AfriGO發展國際受理能力，同時保留本地奈拉交易結算及資料安排。",
+          "analysis": "本地卡組織借助國際網絡可擴大海外POS與ATM使用場景，並維持本地支付基建；實際覆蓋、外匯成本、發卡行及客戶准入仍須核查。",
+          "development": "補錄22至24日公布的產品及合作安排。",
+          "watch": "參與發卡行、可申請日期、費率及海外交易量。",
+          "sources": [
+            {
+              "name": "AfriGO",
+              "url": "https://afrigopay.com.ng/unionpay/"
+            },
+            {
+              "name": "UnionPay／AfriGO新聞稿（Zawya）",
+              "url": "https://www.zawya.com/en/press-release/asia-press-releases/unionpay-international-and-nibss-subsidiary-afrigopay-launch-afrigo-international-card-for-seamless-global-payments-3199082",
+              "publishedAt": "2026-12-24"
+            },
+            {
+              "name": "TheCable",
+              "url": "https://www.thecable.ng/afrigo-unionpay-launch-international-card-for-cross-border-transactions-across-183-countries/",
+              "publishedAt": "2026-12-23"
+            }
+          ]
+        },
+        {
+          "id": "payward-citi-krak-virtual-account-2026",
+          "category": "銀行、金融科技及支付",
+          "importance": 3,
+          "status": "一般",
+          "confidence": "官方確認",
+          "title": "Payward與Citi合作，Krak加入美國美元虛擬帳戶",
+          "summary": "Payward公布與Citi合作向合資格美國Krak用戶提供專屬美元帳戶及routing number，可接收薪酬及進行ACH銀行轉帳。",
+          "background": "虛擬帳戶支援款項識別及分配；資金集中於Citibank相關帳戶，但用戶並非持有個別Citi銀行帳戶，產品並非FDIC受保存款。",
+          "analysis": "金融科技可透過銀行基建連接傳統支付及數字資產服務，降低入金摩擦；銀行合作不自動使產品具備銀行存款保障或即時支付能力。",
+          "development": "補錄23日公司公告與24日行業報道。",
+          "watch": "客戶資金法律保障、轉帳時效、費用及其他地區推出安排。",
+          "sources": [
+            {
+              "name": "Payward",
+              "url": "https://www.payward.com/press-release/payward-citi-krak-money-movement",
+              "publishedAt": "2026-12-23"
+            },
+            {
+              "name": "Finance Magnates",
+              "url": "https://www.financemagnates.com/cryptocurrency/exchange/kraken-owner-and-citi-will-let-us-users-get-paid-into-the-krak-app/",
+              "publishedAt": "2026-12-24"
+            }
+          ]
+        },
+        {
+          "id": "argentina-neuquen-hantavirus-2026",
+          "category": "科學、醫療及健康",
+          "importance": 3,
+          "status": "一般",
+          "confidence": "官方確認",
+          "title": "阿根廷Neuquén省確認一宗漢坦病毒病例",
+          "summary": "省政府24日確認San Martín de los Andes一宗病例，啟動追蹤程序及安排接觸者隔離。",
+          "background": "當地衛生部門按既有公共衛生程序處理個案。現無證據顯示此個案與早前郵輪事件相關。",
+          "analysis": "單宗確診需要針對性監測，並不代表已出現廣泛社區傳播；應根據衛生部門後續流行病學調查判斷。",
+          "development": "24日官方確認，25日香港媒體跟進。",
+          "watch": "接觸者檢測、感染來源及官方風險評估。",
+          "sources": [
+            {
+              "name": "Neuquén省政府",
+              "url": "https://www.neuqueninforma.gob.ar/noticias/2026/12/24/269612-confirman-un-caso-de-hantavirus-en-san-martin-de-los-andes-y-activan-el-protocolo-de-seguimiento",
+              "publishedAt": "2026-12-24"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882827-20261225.htm?archive_date=2026-12-25",
+              "publishedAt": "2026-12-25T14:21:00+08:00"
+            }
+          ]
+        },
+        {
+          "id": "mlb-lockout-salary-cap-2026",
+          "category": "體育",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "MLB勞資爭議：聯盟以財務壓力為薪金上限辯護",
+          "summary": "MLB在回覆國會查詢時稱行業已連續七季錄得虧損，藉此支持薪金上限等改革；球員方看法不同。",
+          "background": "勞資談判涉及球隊收入分配、薪酬制度及聯盟競爭平衡。",
+          "analysis": "聯盟所述為其自身財務立場，並非獨立審計結論，也不代表每支球隊均虧損。若勞資談判長期停滯，可能影響2027年賽事與商業收入。",
+          "development": "補錄23日聯盟正式回應及AP報道。",
+          "watch": "球員工會回應、談判安排及2027賽季能否如期進行。",
+          "sources": [
+            {
+              "name": "MLB",
+              "url": "https://www.mlb.com/news/mlb-response-to-congressional-inquiry-regarding-lockout",
+              "publishedAt": "2026-12-23"
+            },
+            {
+              "name": "AP",
+              "url": "https://apnews.com/article/8be4ccb9c1f3d5640628f6dce1890853",
+              "publishedAt": "2026-12-23T17:13:23Z"
+            }
+          ]
+        }
+      ],
+      "note": "18:00 Evening Brief；延期，實際截稿及提交時間 18:06:59 HKT。研究窗口自12月25日12:03:51 HKT至本次截稿；另補錄此前未涵蓋的實質進展。保留08:00及12:00版本。"
     }
   ]
 }
