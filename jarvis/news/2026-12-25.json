@@ -1,0 +1,360 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-25",
+  "editions": [
+    {
+      "slot": "08:00",
+      "publishedAt": "2026-12-25T08:02:17+08:00",
+      "summary": "特朗普表明將簽署AI晶片出口管制法案，未核實正式簽署；俄烏聖誕停火局部降溫，延長仍無共識。印度央行整合支付治理、客戶保障及跨境入帳指引，Bank of India披露疑似憑證受損並暫停部分轉帳。東京12月核心CPI升至3.1%，美股平安夜收高，三大指數連續兩周升。補錄香港金管局假期銀行人手提醒、瑞典BankID境外認證受阻、塞爾維亞爆炸跨境司法調查、沙特安全局勢、美國就黎智英人道釋放呼籲、倫敦跨年地鐵罷工暫停及WHO疫苗抗原建議。",
+      "importance": 4,
+      "highlights": [
+        "特朗普由觀望轉為表明將簽署AI晶片出口管制，未核實正式簽署。",
+        "俄烏首段聖誕停火暫見降溫，延長仍未達共識。",
+        "印度央行整合支付客戶保障、欺詐通報及跨境入帳指引；Bank of India暫停部分數碼轉帳功能。",
+        "東京核心CPI升至3.1%，美股節前收高；香港銀行及瑞典BankID假期網安風險值得留意。"
+      ],
+      "stories": [
+        {
+          "id": "us-ai-chip-export-tracking-2026",
+          "category": "AI、科技及網絡安全",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "單一來源",
+          "title": "特朗普稱將簽署AI晶片出口管制法案，中美休戰面臨新考驗",
+          "summary": "特朗普24日接受NBC News電話訪問時表示，會在國會送交法案後簽署，不會行使否決權。國會兩院已一致通過相關立法；截至截稿未核實正式簽署。",
+          "background": "美中剛確認釜山經貿安排延長半年至2027年7月10日。中方反對晶片出口立法，據報正研究擴大稀土管制，但尚未公布落實措施。",
+          "analysis": "與先前未承諾簽署相比，總統取態更明確。支持者着眼於先進算力流向及執法，業界則憂慮海外收入、供應鏈及報復風險。關稅休戰與科技出口限制屬不同政策渠道；不能由簽署意向推定所有新措施已生效或中方必然反制。",
+          "development": "24日美國媒體轉述同一次NBC訪問，總統取態由觀望轉為明確表示擬簽署；尚未取得訪問原頁或已簽署文本。",
+          "watch": "白宮正式簽署紀錄、法案生效及執行細則、中方商務部實際措施。",
+          "sources": [
+            {
+              "name": "CBS News（轉述NBC訪問）",
+              "url": "https://www.cbsnews.com/news/trump-says-he-will-sign-export-controls-bill-into-law/",
+              "publishedAt": "2026-12-24T13:32:00-05:00"
+            },
+            {
+              "name": "POLITICO（同一NBC訪問及中方回應）",
+              "url": "https://www.politico.com/news/2026/12/24/trump-tells-nbc-he-will-sign-chip-export-control-legislation-01227849",
+              "publishedAt": "2026-12-24T16:13:40-05:00"
+            },
+            {
+              "name": "Associated Press（24日更新）",
+              "url": "https://apnews.com/article/35c0c1d24eaae230333cc930de3d7061"
+            }
+          ]
+        },
+        {
+          "id": "ukraine-holiday-ceasefire-2026",
+          "category": "國際政治及地緣政治",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "俄烏聖誕停火暫時降溫，普京未接受延長安排",
+          "summary": "普京稱雙方大致遵守停火，並表示俄方未收到三段48小時停火以外的新提案；烏方仍指俄方局部違約。Reuters晚間訪問的烏軍人員形容停火令部分日常壓力減輕，但對長遠效益存疑。",
+          "background": "澤連斯基提出至少把三段節日停火連接為連續兩周，多國歐洲領袖支持。",
+          "analysis": "雙方對局部違約及延長提案的表述不一致，仍無獨立完整核查。短暫降低攻擊強度有助人道救援與修復民生設施，但不能視為持久和平或連續停火已協定。",
+          "development": "較昨晚新增普京本人對延長提案的表態及Reuters實地訪問。",
+          "watch": "美方監督報告、俄烏是否就延長建立書面共識、民生基建修復。",
+          "sources": [
+            {
+              "name": "Reuters（24日更新）",
+              "url": "https://www.reuters.com/world/europe/us-monitor-christmas-ceasefire-ukraine-kyiv-says-2026-12-24/"
+            },
+            {
+              "name": "Reuters（現場訪問）",
+              "url": "https://www.reuters.com/world/europe/ukrainian-front-line-soldiers-welcome-holiday-ceasefire-call-it-brief-respite-2026-12-24/",
+              "publishedAt": "2026-12-24T23:36:09Z"
+            },
+            {
+              "name": "Associated Press（24日）",
+              "url": "https://apnews.com/article/e3b92129ffc2db9cc4e56f2ef914c482"
+            }
+          ]
+        },
+        {
+          "id": "rbi-payment-master-directions-dec-2026",
+          "category": "銀行、金融科技及支付",
+          "importance": 4,
+          "status": "一般",
+          "confidence": "官方確認",
+          "title": "印度央行整合三套支付指引，涵蓋自動退款、欺詐通報及跨境入帳",
+          "summary": "RBI於24日發布營運治理、數碼支付客戶保障及支付系統雜項三套Master Directions。後兩份即日生效，整合既有規則：印度境內指定失敗交易須於限期內沖正並於逾期時主動補償；支付欺詐及未遂個案須於7個曆日內通報；跨境入帳須及時通知，銀行往來戶口對帳通常不超過一小時，外匯交易時段收到款項應盡力當日入帳。",
+          "background": "整合文件撤銷被納入的舊通告，既有授權及已採取措施原則上仍有效。不同交易類型的退款限期有別。",
+          "analysis": "例如ATM扣帳未出鈔的沖正上限為T+5日；UPI轉帳扣帳但收款人未入帳，若未能入帳，最遲T+1日沖正，相關逾期補償每日100盧比。跨境同日入帳仍受外匯法規與合規程序約束。整合有助統一營運、對帳及申訴流程，但並非所有條款新設，亦不表示即時跨境結算已普及。",
+          "development": "補錄24日已發出的正式整合指引，非單純諮詢或擬議法例。",
+          "watch": "銀行及非銀行支付商的流程對照、監管更新、失敗交易退款和跨境服務實際時效。",
+          "sources": [
+            {
+              "name": "RBI（24日；客戶保障）",
+              "url": "https://rbi.org.in/scripts/BS_ViewMasDirections.aspx?id=13807"
+            },
+            {
+              "name": "RBI（24日；支付系統雜項）",
+              "url": "https://rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13808"
+            },
+            {
+              "name": "RBI（24日；三套指引官方索引）",
+              "url": "https://rbi.org.in/scripts/BS_ViewMasterDirections.aspx?did=344"
+            }
+          ]
+        },
+        {
+          "id": "india-bank-cyber-incidents-dec-2026",
+          "category": "銀行、金融科技及支付",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "Bank of India披露疑似客戶憑證受損，暫停部分數碼轉帳",
+          "summary": "Bank of India向交易所提交披露，指其Universal Application交易流程偵測到疑似網攻企圖，少數客戶憑證可能受損。銀行暫停零售網銀、手機銀行及企業網銀的轉帳與新增受款人功能；調查未完成，銀行稱暫未見對國內整體營運及財務構成重大影響。",
+          "background": "印度多家銀行近日披露各自網安事故，包括昨晚已報道的CSB Bank。事件是否相關仍未知。",
+          "analysis": "暫停高風險功能與全行停業並不相同。銀行的重大性評估也不能證明沒有個別損失。應關注受影響賬戶通知、復原、未授權交易處理及客戶補償，而非推定所有事故出自同一攻擊者或AI。",
+          "development": "新增獨立的Bank of India披露，交易所文件於當地24日19:47登記。",
+          "watch": "恢復服務時間、調查結論、實際損失及客戶保障措施。",
+          "sources": [
+            {
+              "name": "Bank of India交易所公告（BazaarWatch轉載原文件）",
+              "url": "https://bazaarwatch.com/announcement/404262/bank-of-india-disclosure-under-regulation-30",
+              "publishedAt": "2026-12-24T19:47:00+05:30"
+            },
+            {
+              "name": "Moneycontrol（刊載銀行聲明）",
+              "url": "https://www.moneycontrol.com/news/business/banks/bank-of-india-temporarily-suspends-digital-banking-services-amid-suspected-cyber-breach-14111142.html/amp",
+              "publishedAt": "2026-12-24T21:52:00+05:30"
+            }
+          ]
+        },
+        {
+          "id": "boj-rate-normalisation",
+          "category": "全球經濟及金融市場",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "單一來源",
+          "title": "東京12月核心通脹升至3.1%，日本央行加息壓力延續",
+          "summary": "Reuters報道25日公布的東京區部12月CPI：扣除新鮮食品的核心指數按年升3.1%，較11月2.9%高，略低於市場預測3.2%；再扣除能源的指數升2.6%，上月2.5%。",
+          "background": "東京CPI是日本全國通脹的領先參考，日本央行下一次議息定於1月21至22日。",
+          "analysis": "核心及更窄口徑同時上升，顯示物價壓力不只來自能源。不過實際加息時點取決於工資、需求、匯率及全國數據；市場不應把一次地區數據等同央行承諾。",
+          "development": "香港時間07:30公布後，Reuters於07:40報道；官方日程核實，但截稿未取得官方數值原表。",
+          "watch": "日本全國CPI、日圓及國債息、央行新預測與1月決策。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/markets/asia/core-inflation-japans-capital-accelerates-cements-case-more-boj-hikes-2026-12-24/",
+              "publishedAt": "2026-12-24T23:40:10Z"
+            },
+            {
+              "name": "日本統計局（官方發布日程，非數值交叉核實）",
+              "url": "https://www.stat.go.jp/english/data/cpi/1582.html"
+            }
+          ]
+        },
+        {
+          "id": "hk-holiday-cyber-alert-2026",
+          "category": "AI、科技及網絡安全",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "香港金管局據報要求銀行假期維持足夠網安及客服人手",
+          "summary": "SCMP與Bloomberg分別報道金管局致銀行函件，提醒高層在假期保持警戒、預備直接及第三方事故應變，確保IT、資訊保安及客戶服務等關鍵崗位有足夠人手。",
+          "background": "近日香港及海外金融機構有多宗網安及第三方資料事故；昨晚報告涵蓋面向公眾的防騙宣傳。",
+          "analysis": "人手要求屬營運韌性及事故管理重點，不等同確認本地銀行遭新一輪入侵，也不代表有新增法定資本要求。目前未取得函件原文，應以公開監管文件及銀行通報為準。",
+          "development": "補錄24日兩家媒體所報的銀行內部營運提醒，與公眾防騙宣傳有別。",
+          "watch": "金管局是否公開函件、銀行備援安排、外判供應商及假期事故通報。",
+          "sources": [
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/business/banking-finance/article/3379255/hkma-warns-lenders-stay-alert-over-holidays-amid-wave-cyber-incidents?pgtype=live",
+              "publishedAt": "2026-12-24T16:41:00+08:00"
+            },
+            {
+              "name": "Bloomberg",
+              "url": "https://news.bloomberglaw.com/ip-law/hong-kong-tells-banks-to-staff-up-for-holiday-cyber-threat",
+              "publishedAt": "2026-12-24T01:36:00Z"
+            }
+          ]
+        },
+        {
+          "id": "serbia-factory-blasts-investigation-2026",
+          "category": "國際政治及地緣政治",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "塞爾維亞工廠爆炸調查獲歐盟協助，俄方否認涉及破壞",
+          "summary": "AP引述兩名匿名知情者稱，西方情報機關懷疑俄方涉及早前致命工廠爆炸，但評估仍屬初步。塞爾維亞檢察機關正調查，Eurojust專家已與塞方會面，俄方否認有關指控。",
+          "background": "塞爾維亞早前宣布尋求國際協查，俄方歸責未經司法確認。",
+          "analysis": "司法合作與初步情報評估不同。若證據支持蓄意破壞，或加劇歐洲工業保安與塞俄關係壓力；現階段不應將匿名消息視為已確認責任。",
+          "development": "補錄23日AP採訪的初步情報說法及歐盟司法專家實際參與。",
+          "watch": "塞爾維亞檢方公開法證結論、司法合作範圍及各方正式回應。",
+          "sources": [
+            {
+              "name": "Associated Press",
+              "url": "https://apnews.com/article/f122a833fc614e47035dba7563c57685",
+              "publishedAt": "2026-12-23T22:32:54Z"
+            },
+            {
+              "name": "Reuters（21日，Investing.com轉載）",
+              "url": "https://www.investing.com/news/economy-news/eu-investigators-to-arrive-in-serbia-to-probe-deadly-munitions-factory-blast-5097723"
+            },
+            {
+              "name": "RFE/RL（俄方回應）",
+              "url": "https://www.rferl.org/a/kremlin-serbia-explosives-plant-blast-denial/33925757.html"
+            }
+          ]
+        },
+        {
+          "id": "saudi-houthi-energy-risk-2026",
+          "category": "國際政治及地緣政治",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "沙特主導聯盟通報再度攔截安全威脅，胡塞武裝稱仍有攻擊",
+          "summary": "沙特主導聯盟24日稱已攔截胡塞武裝發出的安全威脅；胡塞武裝聲稱對沙特能源設施發動多宗攻擊，但實際影響未經獨立確認。",
+          "background": "跨境敵對行動本月增加，早前沙特港口及能源基建受到安全事件影響。",
+          "analysis": "持續緊張可能推升保險、物流及能源風險溢價，但不能把未核實的攻擊聲稱等同生產損失。供應中斷程度取決於官方營運數據與局勢是否擴大。",
+          "development": "補錄24日聯盟通報及胡塞方面聲稱，並非重新報道早前港口事件。",
+          "watch": "能源主管機關及營運商通報、海運安全警示及外交降溫。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/middle-east/saudi-led-coalition-intercepts-houthi-missile-group-claims-attacks-kingdom-2026-12-24/",
+              "publishedAt": "2026-12-24T02:43:29Z"
+            },
+            {
+              "name": "Associated Press（24日）",
+              "url": "https://apnews.com/article/780e3e25049a96d957d37eeb27333e64"
+            }
+          ]
+        },
+        {
+          "id": "sweden-bankid-ddos-dec-2026",
+          "category": "AI、科技及網絡安全",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "瑞典BankID確認節日網絡攻擊，境外用戶驗證受阻",
+          "summary": "瑞典公共廣播SVT報道，BankID向其確認遭服務阻斷攻擊，實施地域性封鎖後，境外部分用戶無法正常使用驗證服務。公司發言人表示未有資料外洩；SVT後續文字新聞稱問題已處理。Swish表示未收到自身服務中斷資訊。",
+          "background": "BankID為瑞典數碼身份及銀行認證重要組件。節日外遊使用者更依賴遠程身份驗證。",
+          "analysis": "身份驗證和支付清算是不同組件；認證不可用可阻礙銀行登入及付款授權，但不能據此斷言Swish全網故障或付款資料外洩。公司說法仍需以後續事故調查驗證。",
+          "development": "補錄24日BankID直接向媒體確認的服務中斷；暫未有完整損失數字。",
+          "watch": "官方事故詳情、境外服務穩定程度、支付商備援與客戶支援。",
+          "sources": [
+            {
+              "name": "SVT（BankID發言人確認）",
+              "url": "https://www.svt.se/nyheter/inrikes/storningar-hos-bank-id",
+              "publishedAt": "2026-12-24T08:57:00+01:00"
+            },
+            {
+              "name": "SVT文字新聞更新（Text TV存檔，24日）",
+              "url": "https://texttv.nu/110/problem-hos-bank-id-losta-37554627"
+            }
+          ]
+        },
+        {
+          "id": "hk-jimmy-lai-detention-health-2026",
+          "category": "香港及中國",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "美國國務院呼籲基於人道理由釋放黎智英",
+          "summary": "Reuters及The Independent報道，美國國務院23日呼籲香港當局基於人道理由釋放黎智英，背景是媒體報道其住院。",
+          "background": "此前英國政界亦提出相關要求；香港及中方此前強調依法處理案件。",
+          "analysis": "美方公開要求增加外交關注，但不改變案件程序本身；黎的病況及實際醫療安排仍未獲完整獨立核實。",
+          "development": "補錄美國國務院具體人道釋放呼籲，與先前英國議員要求分開。",
+          "watch": "官方醫療資訊、法律程序及各方外交回應。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/china/us-urges-humanitarian-release-jailed-hong-kong-activist-jimmy-lai-2026-12-24/",
+              "publishedAt": "2026-12-24T01:34:11Z"
+            },
+            {
+              "name": "The Independent",
+              "url": "https://www.independent.co.uk/news/world/americas/us-politics/hong-kong-jimmy-lai-us-state-department-latest-update-b3107931.html",
+              "publishedAt": "2026-12-24T05:20:00Z"
+            }
+          ]
+        },
+        {
+          "id": "uk-london-piccadilly-new-year-strike-2026",
+          "category": "美國及歐洲",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "倫敦Piccadilly Line跨年夜罷工暫停",
+          "summary": "TfL於平安夜確認原定跨年夜的TSSA Piccadilly Line工業行動已暫停。工會表示資方同意檢視相關調查程序及討論員工關注事項。",
+          "background": "罷工源於一名員工被解僱及工會對處理程序的爭議。其他鐵路節日工程另有安排。",
+          "analysis": "暫停罷工降低跨年夜交通及商業活動受阻風險，但並非勞資爭議永久解決，也不保證所有路段無工程或其他限制。",
+          "development": "24日下午及晚間多家英媒確認取消原定工業行動。",
+          "watch": "TfL節日服務時間表、工會與資方後續磋商。",
+          "sources": [
+            {
+              "name": "ITV News",
+              "url": "https://www.itv.com/news/london/2026-12-24/planned-strike-by-tube-workers-on-new-years-eve-called-off",
+              "publishedAt": "2026-12-24T16:53:00Z"
+            },
+            {
+              "name": "The Times",
+              "url": "https://www.thetimes.com/uk/transport/article/new-years-eve-tube-strike-off-chwhhddr9",
+              "publishedAt": "2026-12-24T18:15:16Z"
+            },
+            {
+              "name": "TfL（節日工程及服務安排）",
+              "url": "https://tfl.gov.uk/status-updates/major-works-and-events/christmas-and-new-year-travel/christmas-tube-and-rail-changes"
+            }
+          ]
+        },
+        {
+          "id": "us-market-rebound-2026-12-18",
+          "category": "全球經濟及金融市場",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "美股平安夜收高，三大指數連續第二周錄得升幅",
+          "summary": "美股24日半日市收高：道指50,539.15點，升0.86%；標普500約7,430.9點，升0.71%；納指25,187.15點，升0.63%。本周標普約升1.8%、納指1.2%、道指約2%；Reuters報道美國10年債息約5.03%。",
+          "background": "中美延長貿易休戰支持氣氛，但科技出口限制及偏高通脹仍是壓力。美股25日休市。",
+          "analysis": "節前成交較低，不能把反彈視為風險完全消退；晶片股表現分化，債息偏高仍影響折現率與企業融資。",
+          "development": "昨晚只有美股開市資訊，本期補全收市數據及周度表現。",
+          "watch": "節後成交量、收益率及晶片立法落實。",
+          "sources": [
+            {
+              "name": "Reuters（24日收市更新）",
+              "url": "https://www.reuters.com/world/china/us-stock-futures-edge-higher-us-china-trade-truce-lifts-sentiment-2026-12-24/"
+            },
+            {
+              "name": "AP（收市）",
+              "url": "https://apnews.com/article/dcbd87ad2f33878336d558458af1d023",
+              "publishedAt": "2026-12-24T18:26:48Z"
+            },
+            {
+              "name": "Reuters（24日市場及債息更新）",
+              "url": "https://www.reuters.com/world/china/global-markets-update-1-2026-12-24/"
+            }
+          ]
+        },
+        {
+          "id": "who-covid-vaccine-antigen-dec-2026",
+          "category": "科學、醫療及健康",
+          "importance": 3,
+          "status": "一般",
+          "confidence": "官方確認",
+          "title": "WHO維持COVID-19疫苗LP.8.1單價抗原建議",
+          "summary": "WHO疫苗組成技術諮詢組在12月評估病毒演變、免疫反應及疫苗效力後，維持LP.8.1單價抗原建議；若其他抗原可證明對目前流行變種具廣泛且充分的免疫反應或效力，亦可採用。",
+          "background": "WHO於21日發正式聲明，23日再發通俗更新。疫苗抗原建議與各地接種政策及上市批准不同。",
+          "analysis": "維持組成可減少不必要切換成本，但不是宣稱所有感染風險消失或所有候選疫苗效果相同；仍需監測變種、真實世界效力和各地批准。",
+          "development": "補錄WHO正式聲明及23日更新，未把既有決定誤稱25日新公布。",
+          "watch": "新變種流行比例、效力數據、各國疫苗政策更新。",
+          "sources": [
+            {
+              "name": "WHO（21日正式聲明）",
+              "url": "https://www.who.int/news/item/21-12-2026-statement-on-the-antigen-composition-of-covid-19-vaccines"
+            },
+            {
+              "name": "WHO（23日更新）",
+              "url": "https://www.who.int/republicofkorea/news/detail-global/23-12-2026-update-to-covid-19-vaccine-composition"
+            }
+          ]
+        }
+      ],
+      "note": "08:00 Morning Brief；實際截稿及提交 08:02:17 HKT。研究窗口自12月24日23:04:41 HKT起至截稿，另補錄此前未涵蓋的重要進展；昨日版本全部保留。個別來源未提供可靠發布時間時僅標明日期。"
+    }
+  ]
+}
