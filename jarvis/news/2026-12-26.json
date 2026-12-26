@@ -1,0 +1,377 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-26",
+  "editions": [
+    {
+      "slot": "08:00",
+      "publishedAt": "2026-12-26T08:10:19+08:00",
+      "summary": "俄烏首段聖誕停火屆滿，基輔再傳攻擊；芬蘭再通報疑似領空侵犯，科威特要求伊拉克防止跨境敵對行動，千里達及多巴哥降低對古巴外交關係。意大利Nexi確認卡資料外洩，涉及約4.2萬宗交易；法國內政部公務手機系統暫停，馬來西亞砂拉越暫停部分政府電子收款。美國冬季風暴延續；補錄中緬泰電詐執法、塞爾維亞選舉前調查立場、巴基斯坦媒體牌照、Navient資料聲稱調查及韓國漏油事故。香港周末寒冷。",
+      "importance": 4,
+      "highlights": [
+        "俄烏首段聖誕停火屆滿，基輔再傳攻擊，Reuters與AFP交叉確認當地情況。",
+        "芬蘭再有疑似俄方領空侵犯通報；科威特要求伊拉克防止跨境敵對行動。千里達及多巴哥安排撤回駐古巴外交人員。",
+        "Nexi確認卡資料外洩，最新披露約4.2萬宗交易受影響；並非4.2萬張獨立卡或欺詐交易。",
+        "法國內政部暫停部分公務手機管理系統；砂拉越政府電子收款暫停措施補錄。",
+        "美國冬季風暴延續，香港周末低溫持續。"
+      ],
+      "stories": [
+        {
+          "id": "ukraine-holiday-ceasefire-2026",
+          "category": "國際政治及地緣政治",
+          "importance": 4,
+          "status": "突發",
+          "confidence": "多方來源確認",
+          "title": "俄烏首段聖誕停火結束，基輔再傳空襲",
+          "summary": "基輔市長Klitschko表示首段48小時停火屆滿後，首都再遭攻擊；AFP記者獨立報道當地傳出爆炸。新一輪攻擊的損害及傷亡尚待核實。",
+          "background": "美方斡旋安排三段節日停火。首段期間重大長程攻擊明顯減少，但雙方互指局部違規；烏方及多個歐洲國家要求持續停火，俄方未接受。",
+          "analysis": "暫停戰事確曾降低部分平民風險，但期滿後迅速重現敵對行動，說明短期停火與持久停戰仍有明顯距離。俄方稱未收到具體延長方案；烏方主張持續停火。下一階段需有監督及違規處理機制；現階段不應將外交進展視為和平協議。",
+          "development": "由昨晚『整體維持』轉為首階段期滿及新一輪敵對行動通報。",
+          "watch": "核對基輔官方損害評估、美軍歐洲司令部通報及原訂跨年停火是否維持。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/europe/mayor-says-missiles-struck-kyiv-after-christmas-ceasefire-2026-12-25/",
+              "publishedAt": "2026-12-25T23:42:00Z"
+            },
+            {
+              "name": "AFP",
+              "url": "https://www.afp.com/en/russian-missiles-target-kyiv-after-christmas-truce-ends",
+              "publishedAt": "2026-12-25"
+            }
+          ]
+        },
+        {
+          "id": "iraq-kuwait-regional-security-dec-2026",
+          "category": "國際政治及地緣政治",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "科威特指跨境安全事件源自伊拉克，巴格達受外交壓力",
+          "summary": "科威特外交部表示有來自伊拉克境內武裝組織的敵對行動，要求伊拉克政府採取防止再發的措施。Reuters及AP報道有伊拉克武裝組織聲稱負責；其說法、實際損害及相關責任仍未獲全面獨立核實。",
+          "background": "伊拉克政府近期致力將境內武裝派系納入國家管控；海灣地區持續面對美伊緊張外溢。",
+          "analysis": "科威特的安全關切與伊拉克維持主權、管控武裝派系的能力直接相關。若局勢升溫，海灣航運、商業保險及能源設施風險溢價可能上升，但尚無證據顯示能源供應中斷。",
+          "development": "科威特正式提出外交要求，並出現武裝組織對事件的公開聲稱。",
+          "watch": "伊拉克政府回應、科威特及美方正式調查，以及能源與航運服務是否受影響。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/middle-east/drone-attacks-kuwait-were-launched-iraqi-territory-kuwait-foreign-ministry-says-2026-12-25/",
+              "publishedAt": "2026-12-25T17:15:35Z"
+            },
+            {
+              "name": "AP",
+              "url": "https://apnews.com/article/3fca42eebe76f34017d905e028e1c84a",
+              "publishedAt": "2026-12-25"
+            }
+          ]
+        },
+        {
+          "id": "finland-airspace-drone-dec-2026",
+          "category": "國際政治及地緣政治",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "芬蘭再通報疑似領空侵犯，已展開調查",
+          "summary": "芬蘭國防部長Antti Häkkänen表示再偵測到一宗疑似俄羅斯軍機侵犯領空事件，並已啟動調查。芬蘭外長亦就較早事件召見俄方大使。新事件的性質及意圖尚待查證。",
+          "background": "此前被擊落飛行物被芬方評估極可能屬俄羅斯巡航導彈；總統Stubb稱目前無理由判定是蓄意針對芬蘭。北約表示支持芬蘭。",
+          "analysis": "短期內接連出現領空安全通報增加外交與誤判風險。芬蘭的調查及盟友協調有助控制升級，但尚不能據此推定俄方發動蓄意攻擊或北約啟動集體防衛。",
+          "development": "昨晚報告聚焦較早飛行物判斷；本期新增另一次疑似領空侵犯及外交交涉。",
+          "watch": "芬蘭邊防調查、俄方回應以及北約是否宣布新增措施。",
+          "sources": [
+            {
+              "name": "AFP",
+              "url": "https://www.afp.com/en/finland-reports-new-suspected-russian-plane-violation-after-protest-over-downed-missile",
+              "publishedAt": "2026-12-25"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/business/aerospace-defense/finlands-president-says-object-shot-down-finland-was-russian-cruise-missile-2026-12-25/",
+              "publishedAt": "2026-12-25T10:58:48Z"
+            }
+          ]
+        },
+        {
+          "id": "us-cuba-pressure-2026",
+          "category": "國際政治及地緣政治",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "千里達及多巴哥降低對古巴外交關係，安排撤回外交人員",
+          "summary": "千里達及多巴哥外交部宣布降低與古巴外交關係級別並安排撤回駐哈瓦那外交人員，領事關係不等於中斷。美方歡迎決定；古巴政府表達反對。",
+          "background": "美國此前表示仍評估古巴政策，是否進一步採取軍事行動尚無確定宣布。",
+          "analysis": "加勒比國家採取實際外交措施，說明美古緊張已影響區域關係及跨境人員保障。不過千里達及多巴哥未公開具體撤員原因，不能把此舉視為美方將採取軍事行動的直接證據。",
+          "development": "補錄24日晚間外交部決定及25日國際媒體報道的相關反應。",
+          "watch": "古巴、CARICOM其他成員及美國後續政策；領事服務和人員安全安排。",
+          "sources": [
+            {
+              "name": "TTT News",
+              "url": "https://www.ttt.live/government-moves-to-downgrade-diplomatic-ties-with-cuba-withdraw-personnel-from-havana/",
+              "publishedAt": "2026-12-24"
+            },
+            {
+              "name": "Trinidad Guardian",
+              "url": "https://www.guardian.co.tt/news/government-moves-to-withdraw-of-diplomats-from-havana-6.2.2737592.c5c5543a4c",
+              "publishedAt": "2026-12-24"
+            },
+            {
+              "name": "AP（Politico刊載）",
+              "url": "https://www.politico.com/news/2026/12/25/trinidad-and-tobago-pulls-diplomats-from-cuba-amid-fears-of-us-military-intervention-01228077",
+              "publishedAt": "2026-12-25"
+            }
+          ]
+        },
+        {
+          "id": "us-winter-storm-christmas-2026",
+          "category": "美國及歐洲",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "美國冬季風暴延續至聖誕長週末，逾15萬電力客戶停電",
+          "summary": "AP引述PowerOutage.us報道聖誕日最少15萬戶住宅及企業停電，主要在緬因州。AFP引述FlightAware，25日美東上午11:15已有約1,500班延誤、347班取消；統計時間不同，數字仍會變動。",
+          "background": "新澤西州此前宣布緊急狀態，多州受到強風暴雨、降雪及水浸影響。",
+          "analysis": "高峰假期令航班重編、酒店安排和公路救援需求同時上升。停電及物流延誤可能短期影響消費與營運，但現時不足以推算全國經濟損失。",
+          "development": "風暴由平安夜延續至長週末，新增聖誕日停電及航空運作數據。",
+          "watch": "美國國家氣象局預警、電力恢復和取消航班趨勢。",
+          "sources": [
+            {
+              "name": "AP",
+              "url": "https://apnews.com/article/holiday-travel-christmas-storms-0eebcec812ed50b7eaac1e8b51618dbe",
+              "publishedAt": "2026-12-25"
+            },
+            {
+              "name": "AFP",
+              "url": "https://www.afp.com/en/us-weather-grinch-disrupts-christmas-travel-many",
+              "publishedAt": "2026-12-25"
+            }
+          ]
+        },
+        {
+          "id": "nexi-payment-card-breach-dec-2026",
+          "category": "銀行、金融科技及支付",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "意大利Nexi確認支付卡資料外洩，最新稱涉及約4.2萬宗交易",
+          "summary": "Nexi稱12月10日發現未授權存取，部分付款交易及卡資料遭取走，少數亦涉及CVV和聯絡資料。公司25日補充涉及約4.2萬宗交易的卡資料，並非4.2萬張獨立卡或已發生欺詐。Nexi稱已通知受影響客戶、卡組織及主管機關。",
+          "background": "Nexi為歐洲大型支付服務商，21日首次發布事故資訊；25日路透及ANSA再報道公司聲明及最新範圍。",
+          "analysis": "已外洩卡資料未必足以完成要求強客戶認證（SCA）的交易，但不能排除不需相同認證流程的交易及社交工程風險。事件突顯收單、卡網絡與發卡行需共享風險訊號及協調監測、通知與換卡。公司自報交易數未等於最終損失。",
+          "development": "25日下午澄清量化受影響交易約4.2萬宗；較早披露未有此範圍數字。",
+          "watch": "受影響獨立卡數、未授權交易、監管調查、換卡和退款安排。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/legal/government/hackers-stole-payment-data-cyber-incident-italys-nexi-company-blog-says-2026-12-25/",
+              "publishedAt": "2026-12-25T16:34:24Z"
+            },
+            {
+              "name": "ANSA",
+              "url": "https://videoembed.ansa.it/sito/notizie/cronaca/2026/12/25/nexi-lincidente-informatico-ha-coinvolto-solo-42-mila-transazioni_d3cafb77-85cc-4c9d-8218-a037a0c11bfd.html",
+              "publishedAt": "2026-12-25T18:19:00+01:00"
+            }
+          ]
+        },
+        {
+          "id": "malaysia-paynet-payment-cyber-limits-2026",
+          "category": "銀行、金融科技及支付",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "馬來西亞網安措施擴及政府收款，砂拉越暫停多種電子支付",
+          "summary": "砂拉越政府確認24日起暫停部分政府服務的信用卡、借記卡、FPX網銀及S Pay Global電子收款，部分服務櫃位可用現金或支票。S Pay Global用戶向其商戶支付仍可運作，惟DuitNow QR相關限制仍適用。",
+          "background": "馬來西亞全國網安威脅級別上調；PayNet已設部分即時支付單筆上限，個別銀行亦調整限額。",
+          "analysis": "政府收款也受影響，顯示預防性措施已影響公共服務使用。停用電子渠道可減少風險暴露，但必須兼顧繳費期限、替代渠道與需要協助的客戶。暫停服務不等於系統已遭入侵。",
+          "development": "補錄砂拉越23日公布、24日生效的具體措施，以及25日當局提醒預防性調整可導致服務短暫中斷。",
+          "watch": "各銀行及政府收款系統恢復時間、跨境用戶服務可用性、PayNet限額解除條件。",
+          "sources": [
+            {
+              "name": "砂拉越政府公共通訊單位 UKAS",
+              "url": "https://ukas.sarawak.gov.my/web/subpage/news_view/56032",
+              "publishedAt": "2026-12-23"
+            },
+            {
+              "name": "The Star",
+              "url": "https://www.thestar.com.my/news/nation/2026/12/25/services-may-be-disrupted-by-extra-security-measures",
+              "publishedAt": "2026-12-25"
+            },
+            {
+              "name": "Bank Negara Malaysia",
+              "url": "https://www.bnm.gov.my/news/ensuring-safe-and-reliable-access-to-financial-services/",
+              "publishedAt": "2026-12-20"
+            }
+          ]
+        },
+        {
+          "id": "france-interior-ministry-cyber-dec-2026",
+          "category": "AI、科技及網絡安全",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "法國內政部公務手機管理系統遭網安事件，司法調查啟動",
+          "summary": "法國內政部確認ANSSI發現有關公務手機管理及電郵存取系統存在可疑惡意連接，已暫停系統、更新相關帳戶安全證書並通報巴黎檢方及私隱監管局CNIL。內政部稱警察和憲兵的行動系統未受影響；媒體引述初步評估不足20個帳戶受到影響。",
+          "background": "官方24日公告，香港電台26日凌晨報道；法國近期亦有其他公共及企業網安事件。",
+          "analysis": "行政電郵系統與警務行動系統的風險必須分開評估，惟公務通訊仍可能含敏感資料和跨部門聯絡資訊。法國政府正在查究來源、範圍及可能被存取的資料，不能將司法調查方向當作確定的國家歸責。",
+          "development": "補錄本次官方公告，以及司法機關啟動調查及暫停系統的實質措施。",
+          "watch": "實際資料外洩規模、帳戶復原及檢方後續歸因。",
+          "sources": [
+            {
+              "name": "法國內政部",
+              "url": "https://www.interieur.gouv.fr/actualites/communiques-de-presse/decouverte-de-connexions-suspectes-malveillantes-a-destination-du-systeme-dinformation-de-gestion",
+              "publishedAt": "2026-12-24"
+            },
+            {
+              "name": "Le Monde",
+              "url": "https://www.lemonde.fr/pixels/article/2026/12/24/le-ministere-de-l-interieur-vise-par-deux-piratages-dont-un-effectue-dans-le-but-de-servir-les-interets-d-une-puissance-etrangere_6825123_4408996.html",
+              "publishedAt": "2026-12-24T19:58:00+01:00"
+            }
+          ]
+        },
+        {
+          "id": "serbia-factory-blasts-investigation-2026",
+          "category": "國際政治及地緣政治",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "塞爾維亞總統候選人呼籲勿過早判定工廠爆炸責任",
+          "summary": "總統選舉熱門候選人Radomir Saicic在Reuters專訪中表示爆炸原因未明，應待正式調查才歸責。AP亦報道12月27日總統選舉受到事故影響；俄方此前否認相關指控。",
+          "background": "塞爾維亞在歐盟入盟目標與過往對俄關係之間保持平衡，事故增加外交與政治壓力。",
+          "analysis": "候選人表態顯示新政治力量希望以調查結果為基礎決策。若最終證實外國介入，雙邊關係可能受損，但目前不應預判結果。",
+          "development": "25日獨家專訪新增候選人對調查的公開立場。",
+          "watch": "27日選舉結果、檢察機關進展、歐盟及塞爾維亞外交反應。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/europe/serbias-presidential-frontrunner-says-blast-cause-unknown-too-soon-blame-russia-2026-12-25/",
+              "publishedAt": "2026-12-25T19:10:00Z"
+            },
+            {
+              "name": "AP",
+              "url": "https://apnews.com/article/serbia-election-president-blasts-students-0b8d2a609ce2ecf14080966702cf14ec",
+              "publishedAt": "2026-12-25"
+            }
+          ]
+        },
+        {
+          "id": "pakistan-al-jazeera-bureau-closure-2026",
+          "category": "國際政治及地緣政治",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "巴基斯坦撤回Al Jazeera辦事處營運許可",
+          "summary": "巴基斯坦政府稱Al Jazeera未完成所需續期程序，因此不能繼續營運伊斯蘭堡辦事處。Al Jazeera則批評決定損害新聞自由，要求撤銷。",
+          "background": "巴方此前對該媒體的安全事件報道措辭提出異議；投資委員會24日發信指舊許可已失效。",
+          "analysis": "政府強調牌照與監管合規，媒體則關注採訪及報道獨立性。事件可能影響外國媒體運作和公眾獲取多元消息；不能在未審視程序證據下確定唯一動機。",
+          "development": "25日政府確認許可處理決定，媒體公開反對。",
+          "watch": "相關牌照申請、司法或行政覆核與其他媒體的營運安排。",
+          "sources": [
+            {
+              "name": "AP",
+              "url": "https://apnews.com/article/pakistan-al-jazeera-permit-attack-coverage-islamabad-a431eee64d0350a861c3c2539b44e818",
+              "publishedAt": "2026-12-25"
+            },
+            {
+              "name": "Dawn",
+              "url": "https://www.dawn.com/news/2053739/govt-withdraws-al-jazeeras-operating-permission-over-regulatory-non-compliance",
+              "publishedAt": "2026-12-25"
+            }
+          ]
+        },
+        {
+          "id": "myanmar-myawaddy-cross-border-fraud-2026",
+          "category": "香港及中國",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "中緬泰聯合打擊妙瓦底電詐，中國公安部稱拘捕478名疑犯",
+          "summary": "中國公安部25日通報三國警方合作拘捕478名涉電詐疑犯，並解救多名失聯人士；香港電台26日凌晨報道。部分相關移交工作早於本月進行。",
+          "background": "妙瓦底電詐活動在此前多輪清剿後再有抬頭；跨國網絡可利用不同司法管轄區。",
+          "analysis": "大規模拘捕有助切斷部分犯罪組織運作，但不能單靠拘捕量判斷詐騙損失是否下降。跨境金融情報共享、受害者支援、資產追回及持續司法合作更能反映實際成效。",
+          "development": "本期新增公安部公布的拘捕總數及救援資訊；並非478人均在昨晚被捕。",
+          "watch": "三國調查、受害者安置、資產追回及對其他園區的執法。",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882867-20261226.htm?archive_date=2026-12-26",
+              "publishedAt": "2026-12-26T00:37:00+08:00"
+            },
+            {
+              "name": "中國新聞網引述公安部",
+              "url": "https://www.chinanews.com/gn/2026/12-25/10755024.shtml",
+              "publishedAt": "2026-12-25T20:49:00+08:00"
+            }
+          ]
+        },
+        {
+          "id": "hk-cold-surge-dec-2026",
+          "category": "香港及中國",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "香港強烈冬季季候風持續，周日市區最低料約9度",
+          "summary": "香港天文台預測26日市區最低約11度、最高約14度，新界部分地方嚴寒，高地有結冰可能；27日早上市區最低約9度，星期一早上仍然寒冷。",
+          "background": "25日已發出寒冷天氣警告，強烈冬季季候風令高地風寒效應較明顯。",
+          "analysis": "低溫對長者及戶外活動人士的影響較大；假期人流多，高地結冰風險增加，需留意更新預報和公共設施安排。",
+          "development": "補錄25日晚及26日凌晨公布的低溫預報。",
+          "watch": "氣溫實測、天文台警告及臨時避寒中心安排。",
+          "sources": [
+            {
+              "name": "香港天文台／政府新聞公報",
+              "url": "https://www.info.gov.hk/gia/wr/202612/26/P2026122600028p.htm",
+              "publishedAt": "2026-12-26T00:45:00+08:00"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882862-20261225.htm?spTabChangeable=0",
+              "publishedAt": "2026-12-25T21:53:00+08:00"
+            }
+          ]
+        },
+        {
+          "id": "navient-data-claim-investigation-dec-2026",
+          "category": "銀行、金融科技及支付",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "單一來源",
+          "title": "美國學生貸款服務商Navient調查資料安全聲稱",
+          "summary": "Navient發言人向Reuters確認，正調查有關資料存取的聲稱，並已通知執法機關。公司初步檢查認為相關資訊可公開取得，未發現消費者個人身份資料或企業機密遭外洩的證據；Reuters未核實所謂被盜資料的真實性。",
+          "background": "金融業近期面對多宗網安及勒索聲稱，調查期間須區分真實外洩與無法驗證的聲稱。",
+          "analysis": "貸款資料若真遭外洩可能帶來身份冒用及精準詐騙；但本案暫無證據支持確定外洩。本期只記錄公司確認的調查及初步結論，不將未核實規模或網絡聲稱當作事實。",
+          "development": "補錄Reuters於24日報道的企業回應。",
+          "watch": "後續取證、監管或客戶通知、是否有獨立驗證。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/legal/government/us-student-loan-firm-navient-investigates-alleged-theft-11-million-records-2026-12-24/",
+              "publishedAt": "2026-12-24"
+            }
+          ]
+        },
+        {
+          "id": "south-korea-jindo-oil-spill-dec-2026",
+          "category": "商業及企業動態",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "韓國西南部油輪碰撞漏油，海況妨礙清理",
+          "summary": "韓國海警通報兩艘油輪碰撞後有燃油流入海中。Reuters報道強風和大浪阻礙堵漏及清理工作，實際漏油量尚未掌握。",
+          "background": "韓國沿海航運與漁業需面對海上事故及污染風險。",
+          "analysis": "如果污染持續擴散，可能影響沿岸漁業、環境修復成本及航運安排。現階段不應假定事故已造成大範圍供應中斷或固定的保險損失。",
+          "development": "補錄25日海警及Reuters的事故與應變資訊。",
+          "watch": "海警公布污染範圍、實際漏油量、清理進度與事故原因。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/business/environment/south-korea-battles-oil-spill-rough-seas-after-tankers-collide-2026-12-25/",
+              "publishedAt": "2026-12-25"
+            },
+            {
+              "name": "Yonhap",
+              "url": "https://en.yna.co.kr/view/AEN20261225001200315",
+              "publishedAt": "2026-12-25"
+            }
+          ]
+        }
+      ],
+      "note": "08:00 Morning Brief；延期，實際截稿及提交 08:10:19 HKT。研究窗口自12月25日23:10:02 HKT至本次截稿，另補錄此前未涵蓋的實質發展。"
+    }
+  ]
+}
