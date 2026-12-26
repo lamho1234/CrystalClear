@@ -908,6 +908,345 @@
         }
       ],
       "note": "18:00 Evening Brief；實際截稿及提交 18:07:31 HKT（延期）。研究窗口自12月26日12:06:31 HKT至本次截稿，另補錄此前未涵蓋的實質發展。"
+    },
+    {
+      "slot": "23:00",
+      "publishedAt": "2026-12-26T23:06:07+08:00",
+      "summary": "晚間重點：伊拉克安全戒備升級、加沙再傳致命襲擊、韓國核動力潛艇籌備及乍得嚴重安全事件；香港Livi Bank因App異常暫停個人轉數快，印度電子銀行欺詐補償新規距生效不足一周。另跟進香港出入境及寒冷天氣、日本大雪與majica積分案件、英國無牌博彩贊助禁令。全日重點總結與明日觀察一併收錄。",
+      "importance": 4,
+      "highlights": [
+        "伊拉克全國提高安全戒備，加沙局勢仍不明朗。",
+        "香港Livi Bank預防性暫停個人App FPS，暫無未授權交易的發現。",
+        "印度RBI新規即將生效；特別小額欺詐補償有資格、時限及上限。",
+        "韓國核動力潛艇項目仍待燃料協議；乍得安全事件考驗地區合作。"
+      ],
+      "stories": [
+        {
+          "id": "iraq-kuwait-regional-security-dec-2026",
+          "category": "國際政治及地緣政治",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "伊拉克全國安全部隊進入最高戒備，政府面對武裝組織威脅",
+          "summary": "Reuters及Anadolu報道，伊拉克政府因國內武裝組織Kataib Hezbollah發出威脅而下令提高安全戒備，涉及美國外交及商業利益的安全風險。尚無證據表明新一輪威脅已轉化為實際事件。",
+          "background": "早報已追蹤科威特就跨境安全事件向伊拉克提出交涉；此次是伊拉克境內安全形勢的進一步發展。",
+          "analysis": "政府須同時維持與美國及鄰國的關係、保護外交和商業活動，以及確立對國內安全的管控。若局勢惡化，可能增加企業保安成本、影響投資及外交運作，但目前不宜推論為全面地區衝突。",
+          "development": "全國戒備升級，較早報的外交交涉有實質新增。",
+          "watch": "政府後續通報、武裝組織動向的可靠確認，以及鄰國和美方外交回應。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/middle-east/iraq-puts-security-forces-highest-alert-nationwide-after-kataib-hezbollah-2026-12-26/",
+              "publishedAt": "2026-12-26T14:05:23Z"
+            },
+            {
+              "name": "Anadolu Agency",
+              "url": "https://m.aa.com.tr/en/middle-east/iraq-orders-security-deployment-across-baghdad-amid-kataib-hezbollah-threats/4171794",
+              "publishedAt": "2026-12-26"
+            }
+          ]
+        },
+        {
+          "id": "gaza-aid-access-eisenkot-2026",
+          "category": "國際政治及地緣政治",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "加沙再傳致命襲擊，停火與人道援助前景仍不明朗",
+          "summary": "Reuters引述巴勒斯坦官員報告加沙再有人員死亡，包括兒童；以色列方面指其軍事行動針對武裝組織。AP亦報道相關暴力持續。死傷者身份及個別事件情況未獲全面獨立核實。",
+          "background": "近期加沙解除武裝、未來治理及援助通行仍是各方談判的關鍵分歧。",
+          "analysis": "以方稱須應對安全威脅，巴勒斯坦方面及援助團體則關注平民保護與救援可及性。持續暴力可能削弱停火信任及救援能力；尚無證據表明已有可持續的政治安排。",
+          "development": "晚間出現新一輪傷亡通報及各方說法。",
+          "watch": "停火斡旋、獨立核實以及人道物資通行的實際情況。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/middle-east/israeli-strikes-gaza-kill-eight-people-palestinian-officials-say-2026-12-26/",
+              "publishedAt": "2026-12-26T14:25:00Z"
+            },
+            {
+              "name": "Associated Press",
+              "url": "https://apnews.com/article/d7a6af6987eec5bfa5d93818ef3c0b5a",
+              "publishedAt": "2026-12-26T11:03:00Z"
+            }
+          ]
+        },
+        {
+          "id": "south-korea-nuclear-submarine-project-2026",
+          "category": "國際政治及地緣政治",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "韓國核動力潛艇計劃進入籌備，美方核燃料安排未定",
+          "summary": "韓國總統李在明表示政府正推進核動力潛艇項目，包括相關預算及詳盡設計籌備，並尋求與美國協調核燃料供應。AP、Reuters及韓聯社分別報道；尚未有建成或投入使用的潛艇。",
+          "background": "韓國希望提升海上安全能力，項目涉及美韓核能合作及核不擴散安排。",
+          "analysis": "韓方可能視之為長期戰略能力，美國則須兼顧核材料保障及同盟安排。項目對區域安全、造船產業及預算具有潛在影響，但燃料、監管及建造進度均未確定。核動力不等於核武裝。",
+          "development": "補錄下午披露的籌備進度及晚間AP報道。",
+          "watch": "美韓正式燃料協議、預算及核材料保障安排。",
+          "sources": [
+            {
+              "name": "Associated Press",
+              "url": "https://apnews.com/article/south-korea-us-nuclear-submarine-fuel-8c655e7685e10b8299443a1d6c42287e",
+              "publishedAt": "2026-12-26T10:15:00Z"
+            },
+            {
+              "name": "Yonhap",
+              "url": "https://en.yna.co.kr/view/AEN20261226001400315",
+              "publishedAt": "2026-12-26T14:42:00+09:00"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/business/aerospace-defense/south-korea-begin-work-nuclear-powered-submarine-seeks-us-fuel-2026-12-26/",
+              "publishedAt": "2026-12-26"
+            }
+          ]
+        },
+        {
+          "id": "chad-boko-haram-regional-security-2026",
+          "category": "國際政治及地緣政治",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "乍得軍方通報遭Boko Haram襲擊，地區反恐合作受考驗",
+          "summary": "乍得軍方通報Boko Haram襲擊造成嚴重人員傷亡，Reuters、AP及AFP報道當局說法。總統另指事件涉及跨境因素，相關歸責尚未獲獨立核實。",
+          "background": "乍得湖盆地長期面對武裝組織活動，區域安全協作曾因鄰國政策變動受到影響。",
+          "analysis": "軍方遭受重大損失可能增加區域維安及人道壓力；鄰國相互指責亦可能妨礙跨境合作。當前應區分官方傷亡通報與尚待驗證的跨境責任歸屬。",
+          "development": "補錄日間未涵蓋的重大事件及總統後續表態。",
+          "watch": "獨立調查、乍得與尼日爾外交回應及區域合作。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/africa/boko-haram-attack-kills-56-chadian-soldiers-army-statement-says-2026-12-26/",
+              "publishedAt": "2026-12-26"
+            },
+            {
+              "name": "Associated Press",
+              "url": "https://apnews.com/article/7d6c29d23b1cfffc204b7e7ec250dc31",
+              "publishedAt": "2026-12-26T08:16:15Z"
+            },
+            {
+              "name": "AFP",
+              "url": "https://citizen.digital/article/boko-haram-attack-on-military-patrol-in-chad-kills-56-soldiers-army-n396158",
+              "publishedAt": "2026-12-26T09:39:00+03:00"
+            }
+          ]
+        },
+        {
+          "id": "hk-livi-bank-fps-suspension-dec-2026",
+          "category": "銀行、金融科技及支付",
+          "importance": 4,
+          "status": "突發",
+          "confidence": "官方確認",
+          "title": "香港Livi Bank發現異常活動，暫停個人客戶App轉數快",
+          "summary": "Livi Bank官方公告指，25日發現App有限度異常活動，因網絡安全考慮暫停個人銀行客戶App的轉數快功能以加強防護。銀行稱其他服務不受影響，暫未發現未經授權交易；未公布恢復時間。",
+          "background": "轉數快（FPS）支援香港本地即時轉帳及支付；銀行本身的渠道暫停不代表全港FPS網絡故障。",
+          "analysis": "這是銀行層面的預防性限制，可能造成客戶即時轉帳不便、客服及替代渠道需求上升。異常活動的原因、範圍及是否涉及資料外洩尚不明確，不能與海外銀行網安事故直接連結。",
+          "development": "香港電台21:55報道，銀行官網已刊正式通知。",
+          "watch": "官方恢復公告、受影響功能範圍、有否新增未授權交易或監管通報。",
+          "sources": [
+            {
+              "name": "Livi Bank官方公告",
+              "url": "https://www.livibank.com/"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882941-20261226.htm?spTabChangeable=0",
+              "publishedAt": "2026-12-26T21:55:00+08:00"
+            }
+          ]
+        },
+        {
+          "id": "rbi-fraud-liability-compensation-2027",
+          "category": "銀行、金融科技及支付",
+          "importance": 4,
+          "status": "分析",
+          "confidence": "官方確認",
+          "title": "印度2027年元旦落實電子銀行欺詐責任新規，小額補償設上限",
+          "summary": "Economic Times於26日整理即將生效的規則；RBI原文確認6月24日發出修訂指令，適用於2027年1月1日起的電子銀行交易。符合條件的小額欺詐投訴，總損失不超過₹50,000，補償為扣除追回款項後淨損失的85%或₹25,000，以較低者為準。",
+          "background": "這份商業銀行修訂指令涵蓋電子銀行及實體、非實體卡交易，與今日較早報道的投訴類型研究不同；部分其他類型銀行另有規範。",
+          "analysis": "補償只適用於規定範圍內的真實損失、每人一生一次，且須於五個曆日內同時向銀行及國家網絡罪案渠道報告。此特別機制涵蓋生效後首年發生的合資格欺詐，並非永久無條件賠付。跨境欺詐的銀行分擔較本地集中於客戶銀行，會增加調查、追索及對賬要求。",
+          "development": "補錄距生效不足一周的監管實施提醒；不是今日新發布指令。",
+          "watch": "銀行客戶通知、免費交易短訊規則落地、投訴處理時間、跨境爭議及補償成效。",
+          "sources": [
+            {
+              "name": "Reserve Bank of India（正式指令）",
+              "url": "https://rbi.org.in/Scripts/NotificationUser.aspx?Id=13543&Mode=0",
+              "publishedAt": "2026-06-24"
+            },
+            {
+              "name": "Economic Times",
+              "url": "https://m.economictimes.com/wealth/invest/financial-changes-from-january-2027-new-banking-rules-sms-alerts-compensation-for-digital-fraud-credit-card-charges-tax-changes-and-more/articleshow/137054098.cms",
+              "publishedAt": "2026-12-26T16:32:24+05:30"
+            }
+          ]
+        },
+        {
+          "id": "china-21st-party-congress-preparations-2027",
+          "category": "香港及中國",
+          "importance": 3,
+          "status": "一般",
+          "confidence": "官方確認",
+          "title": "中共中央政治局民主生活會提出為2027年二十一大做好準備",
+          "summary": "新華社報道中共中央政治局於24至25日舉行民主生活會，習近平強調政治紀律、政策落實與為明年二十一大做好準備。香港電台26日晚跟進報道。",
+          "background": "二十一大屬中國共產黨下一次全國代表大會，是未來政治方向的重要節點。",
+          "analysis": "此次會議重點是黨內治理和執行紀律，並非已公布具體人事安排或新的經濟刺激措施。政策落實力度值得觀察，但不應以會議表述直接推斷領導層變動。",
+          "development": "補錄25日官方消息及26日晚間報道。",
+          "watch": "正式會議日期、政策文件與後續中央工作部署。",
+          "sources": [
+            {
+              "name": "新華社／人民網",
+              "url": "https://cpc.people.com.cn/BIG5/n1/2026/1225/c64094-40858142.html",
+              "publishedAt": "2026-12-25T19:05:00+08:00"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882920-20261226.htm?archive_date=2026-12-26",
+              "publishedAt": "2026-12-26T19:17:00+08:00"
+            }
+          ]
+        },
+        {
+          "id": "hk-christmas-new-year-border-traffic-2026",
+          "category": "香港及中國",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "單一來源",
+          "title": "香港長周末第二日截至下午4時逾70萬出入境人次",
+          "summary": "香港電台引述入境數字，26日下午4時前有逾70萬出入境人次，其中逾30萬入境、近40萬出境。這是截段統計，不能直接與25日全日131.3萬比較。",
+          "background": "聖誕長周末旅遊及回港人流集中，運輸署預計27日下午至傍晚為返港高峰。",
+          "analysis": "今日數字反映跨境流動仍然活躍，但不等於全日旅遊人數增減；人次亦可包含同一人士多次出入境。",
+          "development": "18:08發布今日截段數字，較上一期截稿稍後。",
+          "watch": "26日全日統計、27日口岸排隊及公共交通安排。",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882926-20261226.htm?spTabChangeable=0",
+              "publishedAt": "2026-12-26T18:08:00+08:00"
+            }
+          ]
+        },
+        {
+          "id": "hk-cold-surge-dec-2026",
+          "category": "香港及中國",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "香港寒冷天氣持續，民政事務總署開放18間臨時避寒中心",
+          "summary": "港府公告及香港電台晚間報道確認，民政事務總署開放18間臨時避寒中心，提供基本禦寒支援；天文台預測27日市區最低約9度。",
+          "background": "早報及晚報已追蹤強烈冬季季候風和霜凍警告。",
+          "analysis": "寒冷及霜凍風險對長者、露宿者及戶外工作人士較不利；避寒中心屬公共支援措施，並非嚴寒已造成重大傷亡的證據。",
+          "development": "晚間補充避寒中心開放資訊。",
+          "watch": "最新寒冷天氣及霜凍警告、避寒中心服務時間。",
+          "sources": [
+            {
+              "name": "香港政府新聞公報",
+              "url": "https://www.info.gov.hk/gia/general/202612/26/P2026122600440.htm",
+              "publishedAt": "2026-12-26T17:30:00+08:00"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882938-20261226.htm?spTabChangeable=0",
+              "publishedAt": "2026-12-26T21:18:00+08:00"
+            }
+          ]
+        },
+        {
+          "id": "japan-majica-points-fraud-2026",
+          "category": "銀行、金融科技及支付",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "日本唐吉訶德majica積分疑遭非法取得，9人被捕",
+          "summary": "日本警方拘捕9名疑犯，當局懷疑涉及約4,500萬日圓價值的非法積分，其中約1,800萬日圓價值被使用。香港電台、TBS及共同社報道，案件仍在調查。",
+          "background": "majica是唐吉訶德體系的電子貨幣及積分服務。此前另有majica客戶查詢紀錄外洩事件，現無可靠證據指兩案有關。",
+          "analysis": "積分及儲值產品雖不一定等同銀行存款，仍可能承受身份驗證、異常交易、負債管理及兌換損失風險。警方拘捕不代表法院定罪，涉案金額亦有待最終查證。",
+          "development": "晚間本地媒體跟進日本警方公布的調查進展。",
+          "watch": "司法程序、企業確認的損失、積分控制及補救措施。",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882935-20261226.htm?spTabChangeable=0",
+              "publishedAt": "2026-12-26T20:21:00+08:00"
+            },
+            {
+              "name": "TBS NEWS DIG",
+              "url": "https://newsdig.tbs.co.jp/articles/-/3186583?display=1",
+              "publishedAt": "2026-12-26T17:02:00+09:00"
+            },
+            {
+              "name": "共同社／熊本日日新聞",
+              "url": "https://www.kumanichi.com/articles/2073322",
+              "publishedAt": "2026-12-26T16:04:00+09:00"
+            }
+          ]
+        },
+        {
+          "id": "japan-year-end-heavy-snow-2026",
+          "category": "科學、醫療及健康",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "北海道大雪交通受阻，新千歲機場曾暫停接收抵達航班",
+          "summary": "香港電台及日本讀賣新聞報道，北海道大雪造成列車及航空交通受阻，新千歲機場曾短暫停止接收抵達航班，原定限制至當地晚上8時。報道指全日本航空取消及北海道鐵路停運均造成旅客受影響，截稿尚未確認全面復常。",
+          "background": "早前機場已解除大雪警報，但交通網絡恢復與警報解除並非同步。",
+          "analysis": "即使機場解除個別限制，地面接駁、航機調配及旅客積壓仍可能延遲復原。旅客應查核營運商即時資訊，而非假定原定恢復時間即代表航班正常。",
+          "development": "18:40及19:05 HKT報道顯示機場採取進一步限制。",
+          "watch": "JR北海道及機場航班實際恢復、27日氣象預警。",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882928-20261226.htm",
+              "publishedAt": "2026-12-26T18:40:00+08:00"
+            },
+            {
+              "name": "讀賣新聞（livedoor刊載）",
+              "url": "https://news.livedoor.com/article/detail/33162475/",
+              "publishedAt": "2026-12-26T20:05:00+09:00"
+            }
+          ]
+        },
+        {
+          "id": "uk-unlicensed-gambling-sponsorship-ban-2027",
+          "category": "體育",
+          "importance": 3,
+          "status": "一般",
+          "confidence": "官方確認",
+          "title": "英國政府確認2027年8月禁止無牌博彩商贊助及實體廣告",
+          "summary": "英國政府26日公布諮詢結果，決定推進立法，自2027年8月起在大不列顛所有行業禁止未獲Gambling Commission牌照的博彩企業贊助及實體廣告，現有合約不獲豁免。英超球會須尋找合規替代贊助。",
+          "background": "目前部分無牌海外博彩商雖不能面向當地消費者提供服務，仍可透過體育贊助曝光。",
+          "analysis": "政府認為限制可減少消費者誤信無牌平台及洗錢風險；部分球會則擔憂贊助收入及過渡成本。新規仍待立法，線上廣告措施將另外處理。",
+          "development": "26日政府正式更新政策，補錄日間未涵蓋的實質監管決定。",
+          "watch": "立法文本、適用範圍細節、球會替換合約及合規成本。",
+          "sources": [
+            {
+              "name": "英國文化、媒體及體育部",
+              "url": "https://www.gov.uk/government/consultations/consultation-on-banning-unlicensed-gambling-sponsorship/outcome/government-response-to-the-consultation-on-banning-unlicensed-gambling-sponsorship",
+              "publishedAt": "2026-12-26"
+            },
+            {
+              "name": "The Independent",
+              "url": "https://www.the-independent.com/sport/football/premier-league-gambling-sponsors-bookies-andy-burnham-lisa-nandy-b3108538.html",
+              "publishedAt": "2026-12-26T03:08:00-05:00"
+            }
+          ]
+        }
+      ],
+      "dailyRecap": [
+        "全日最高重要度事件：剛果民主共和國衞生部公布Ebola疫情累計13,946宗確診、7,021人死亡；實際規模可能低估。",
+        "地緣政治方面，俄烏首段節日停火結束，基輔部分電力供水受阻；伊拉克、加沙及蘇丹與埃塞俄比亞邊境均有新發展。韓國核動力潛艇計劃的燃料安排仍未落實。",
+        "支付及網安方面，Nexi稱外洩卡資料涉及約4.2萬宗交易（並非4.2萬張獨立卡）；馬來西亞PayNet相關限制、Maybank及Bank of India服務狀態仍需確認，香港Livi Bank晚間公布暫停個人FPS。",
+        "印度RBI投訴研究及即將生效的欺詐責任規則，顯示支付爭議、消費者保障及營運韌性三者密切相關。香港私隱修例48小時通報建議亦受關注。",
+        "香港聖誕日出入境約131.3萬人次，回港高峰與寒冷天氣受關注；日本、厄瓜多爾及克什米爾出現自然災害或交通擾動。"
+      ],
+      "tomorrowWatch": [
+        "12月27至29日桂林瀾湄合作峰會及緬甸領導人訪華行程、有關香港會面的官方確認。",
+        "12月27日塞爾維亞總統選舉及工廠爆炸調查進展，區分證據與各方指控。",
+        "俄烏後續停火安排、伊拉克安全局勢及加沙援助和斡旋。",
+        "剛果民主共和國Ebola官方新數據及援助能力。",
+        "Livi Bank FPS恢復、PayNet／Maybank、Bank of India服務更新及Nexi後續通知。",
+        "香港回港高峰及寒冷天氣、日本暴雪下航班與鐵路實際復常。"
+      ],
+      "note": "23:00 Night Digest；實際截稿及提交 23:06:07 HKT（延期）。研究窗口自12月26日18:07:31 HKT至本次截稿，另補錄此前未涵蓋的實質發展。"
     }
   ]
 }
