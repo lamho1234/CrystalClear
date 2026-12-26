@@ -642,6 +642,272 @@
         }
       ],
       "note": "12:00 Midday Update；實際截稿及提交 12:06:31 HKT（延期）。研究窗口自12月26日08:10:19 HKT至本次截稿，另補錄此前未涵蓋的實質發展。"
+    },
+    {
+      "slot": "18:00",
+      "publishedAt": "2026-12-26T18:07:31+08:00",
+      "summary": "剛果Ebola死亡突破7,000；基輔遇襲後民生設施受阻；埃塞俄比亞回應蘇丹邊境指控；RBI公報研究揭示支付及卡交易申訴中的退款及沖正問題。香港聖誕出入境131.3萬人次，周日回港高峰及霜凍警告；另追蹤Meta新聞授權訴訟、日本與克什米爾暴雪及巴西院舍火警。",
+      "importance": 5,
+      "highlights": [
+        "剛果民主共和國Ebola官方死亡數突破7,000，確診接近1.4萬。",
+        "基輔遇襲後傷亡及供電供水影響進一步確認。",
+        "埃塞俄比亞就蘇丹邊境衝突正式否認跨境指控。",
+        "印度央行公報研究顯示數碼支付及卡交易問題為獲支持申訴最大類別。",
+        "香港聖誕全日錄131.3萬出入境人次，周日料迎來回港高峰。"
+      ],
+      "stories": [
+        {
+          "id": "drc-ebola-2026",
+          "category": "科學、醫療及健康",
+          "importance": 5,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "剛果Ebola疫情死亡突破7,000，確診接近1.4萬",
+          "summary": "剛果民主共和國衞生部最新數據顯示，今輪Ebola疫情累計7,021人死亡，13,946宗確診，涉及八個省份。Reuters與AP分別報道同一政府數據，實際疫症規模仍可能有低估。",
+          "background": "今輪疫情5月15日宣布，涉及Bundibugyo病毒種，尚無獲批准針對該病毒種的疫苗或療法；候選疫苗試驗正在進行。12月18日WHO數據仍為6,800人死亡。",
+          "analysis": "官方累計死亡佔確診病例約50%，但不能視為所有感染者的個人死亡概率，漏報及病例結果未定均可能影響比率。Reuters引述非洲疾控中心較早數據指全國逾六成死亡發生於治療中心以外，反映及早診斷、轉介與安全通行存在缺口。",
+          "development": "最新報告死亡數突破7,000，較18日WHO公布數字多221；前一期追蹤的地方與全國紀錄差異仍待釐清。",
+          "watch": "WHO及非洲疾控中心核對病例數、疫苗試驗進度、治療中心覆蓋率與衝突地區人道通道。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/congo-ebola-death-toll-surpasses-7000-government-data-shows-2026-12-26/",
+              "publishedAt": "2026-12-26T08:49:00Z"
+            },
+            {
+              "name": "AP",
+              "url": "https://apnews.com/article/d5c75fa14b524ec7af9db9d58806757c",
+              "publishedAt": "2026-12-26T09:40:12Z"
+            }
+          ]
+        },
+        {
+          "id": "ukraine-holiday-ceasefire-2026",
+          "category": "國際政治及地緣政治",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "基輔遇襲後供電供水受阻，傷亡資料更新",
+          "summary": "Reuters、AP及Kyiv Independent報道首段節日停火期滿後基輔遇襲，當局通報至少1人死亡、13人受傷，部分居民電力或供水受影響。",
+          "background": "本日早報只有遇襲的初步消息，完整損害評估未公布；俄烏此前安排分段節日停火。",
+          "analysis": "冬季基礎設施中斷增加居民保暖及基本服務壓力，也削弱短暫停火對民生的持續效益。雙方下一段停火安排與較長時間休戰仍是兩個不同問題，不能由短期安排推論持久協議。",
+          "development": "地方當局及不同媒體更新傷亡與民生設施受損情況；數據仍可能修訂。",
+          "watch": "電力與供水修復、人道支援及下一段停火是否如期履行。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/europe/mayor-says-missiles-struck-kyiv-after-christmas-ceasefire-2026-12-25/",
+              "publishedAt": "2026-12-25T23:42:39Z"
+            },
+            {
+              "name": "Kyiv Independent",
+              "url": "https://kyivindependent.com/russia-launches-ballistic-missile-at-kyiv-shortly-after-christmas-ceasefire-ends/",
+              "publishedAt": "2026-12-26T00:21:00+02:00"
+            },
+            {
+              "name": "AP",
+              "url": "https://apnews.com/article/russia-ukraine-war-christmas-ceasefire-truce-missiles-08ca5e9d0296462084e720b09efafcf0",
+              "publishedAt": "2026-12-26T08:32:47Z"
+            }
+          ]
+        },
+        {
+          "id": "sudan-ethiopia-border-conflict-2026",
+          "category": "國際政治及地緣政治",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "埃塞俄比亞否認蘇丹跨境指控，呼籲停火",
+          "summary": "埃塞俄比亞外交部26日透過聲明對蘇丹邊境衝突升級表示關注，否認有關襲擊源於其境內的指控，並呼籲停止交火及以談判解決。蘇丹軍方政府此前提出相關指控；其真確性仍未獲獨立核實。",
+          "background": "蘇丹武裝部隊與快速支援部隊（RSF）的內戰持續，邊境緊張引起周邊國家及區域組織關注。",
+          "analysis": "相互指責可能使既有內戰演變為更廣泛的外交與邊境安全問題，影響居民往來、援助與貿易。埃方重申避免其領土被衝突各方使用，但聲明並不等於邊境風險已解除。",
+          "development": "昨日報告指埃方未即時回應；今日已出現正式否認及停火呼籲。",
+          "watch": "非洲聯盟、IGAD斡旋、雙方是否建立核查機制及人道通道。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/africa/ethiopia-calls-sudan-border-conflict-alarming-denies-attacks-came-its-territory-2026-12-26/",
+              "publishedAt": "2026-12-26T07:59:05Z"
+            },
+            {
+              "name": "蘇丹通訊社（蘇方官方聲明）",
+              "url": "https://www.suna.sd/posts/sudan-condemns-attacks-along-its-eastern-border-seeks-au-igad-and-arab-league-action",
+              "publishedAt": "2026-12-25"
+            }
+          ]
+        },
+        {
+          "id": "rbi-ombudsman-complaint-typologies-2026",
+          "category": "銀行、金融科技及支付",
+          "importance": 4,
+          "status": "分析",
+          "confidence": "官方確認",
+          "title": "印度央行公報研究：支付及卡交易問題居獲支持申訴之首",
+          "summary": "RBI 12月公報分析約10.8萬宗2025至26年度獲申訴處理機制支持的個案，數碼支付、卡交易及交易失敗佔21.6%，其次為信用報告13.7%、貸款服務13.2%及信用卡服務11.2%；合計59.7%。",
+          "background": "研究採用AI輔助分類，樣本僅涵蓋獲支持申訴，並非全部交易或全部投訴。公報指出文章觀點屬作者，不代表央行正式政策立場。",
+          "analysis": "當事人通常需要及時退款或清晰的交易結果，銀行則需整合發卡、收單、商戶與支付平台的記錄。數字凸顯交易後處理及跨系統協調的問題；這是營運風險參考，不能直接套用為其他市場的投訴率，亦非新監管規定。",
+          "development": "補錄24日發布研究及26日印度媒體詳述：在支付類個案內，商戶退款或拒付佔40.5%，交易失敗後退款或沖正佔22.9%。",
+          "watch": "金融機構有否改進自動沖正、對賬、退款追蹤、客戶通知與服務水平。",
+          "sources": [
+            {
+              "name": "Reserve Bank of India（12月公報）",
+              "url": "https://rbi.org.in/SCRIPTS/BS_PressReleaseDisplay.aspx?prid=64254",
+              "publishedAt": "2026-12-24"
+            },
+            {
+              "name": "Times of India",
+              "url": "https://timesofindia.indiatimes.com/business/india-business/siloed-systems-hurt-banks-plaint-handling-study/articleshow/137051682.cms",
+              "publishedAt": "2026-12-26T07:55:35+05:30"
+            },
+            {
+              "name": "BFSI Network",
+              "url": "https://bfsi.eletsonline.com/rbi-ombudsman-digital-payments-complaints/",
+              "publishedAt": "2026-12-25"
+            }
+          ]
+        },
+        {
+          "id": "hk-christmas-new-year-border-traffic-2026",
+          "category": "香港及中國",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "香港聖誕全日錄131.3萬出入境人次，周日料回港高峰",
+          "summary": "東網引述入境處全日數據，25日共約131.3萬出入境人次，按年增7.8%；當中約80.1萬出境及51.1萬入境。運輸署預計27日下午至傍晚回港人流集中，公共運輸將加強服務。",
+          "background": "25日晚報僅涵蓋截至21:00的114.5萬出入境人次；此為完整全日數字。",
+          "analysis": "人流按年升幅顯示口岸與接駁運輸需求增加。入境增幅高於出境增幅，但不能單靠過境人次推斷旅客留港日數、消費總額或支付交易量。",
+          "development": "26日全日統計及具體加班安排公布，包括東鐵、高鐵及跨境巴士。",
+          "watch": "27日實際入境數字、口岸輪候和跨境交通安排。",
+          "sources": [
+            {
+              "name": "東網（引述入境處）",
+              "url": "https://hk.on.cc/hk/bkn/cnt/news/20261226/bkn-20261226123920292-1226_00822_001.html",
+              "publishedAt": "2026-12-26T12:39:00+08:00"
+            },
+            {
+              "name": "香港電台（引述運輸署）",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882911-20261226.htm?archive_date=2026-12-26",
+              "publishedAt": "2026-12-26T16:09:00+08:00"
+            }
+          ]
+        },
+        {
+          "id": "hk-cold-surge-dec-2026",
+          "category": "香港及中國",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "香港天文台發出霜凍警告",
+          "summary": "香港電台26日下午報道天文台已發出霜凍警告，新界內陸及高地可能出現霜凍，早報預測周日市區最低約9度。",
+          "background": "強烈冬季季候風持續影響香港，地方溫差可能明顯。",
+          "analysis": "低溫對長者、戶外工作及農業有額外影響，局部霜凍不等於全港氣溫低於冰點。",
+          "development": "由早前預測轉為正式霜凍警告。",
+          "watch": "天文台實際最低溫及警告是否持續，低溫相關支援服務。",
+          "sources": [
+            {
+              "name": "香港電台（引述天文台）",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882913-20261226.htm?archive_date=2026-12-26",
+              "publishedAt": "2026-12-26T16:32:00+08:00"
+            }
+          ]
+        },
+        {
+          "id": "meta-ai-news-licensing-litigation-2026",
+          "category": "AI、科技及網絡安全",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "單一來源",
+          "title": "媒體引述訴訟文件：Meta新聞AI授權年支出逾1億美元",
+          "summary": "Business Insider引述12月23日Entrepreneur Media對Meta版權訴訟提交的文件，稱Meta授權主管的證詞提到新聞內容授權的年度支出水平超過1億美元。Meta否認侵權，主張相關使用屬合理使用。",
+          "background": "AI公司與媒體出版商正就即時內容及模型訓練資料的授權模式與價格進行談判，不少條款未公開。",
+          "analysis": "如披露的數額準確，顯示優質新鮮內容已形成有規模的授權市場；但訴訟文件引述的年化水平不一定等於實際年度已支付金額，合理使用爭議亦未由法院判定。",
+          "development": "補錄25日媒體披露，尚未獨立取得原訴訟文件。",
+          "watch": "法院後續裁決、可核實的合約與相關企業披露。",
+          "sources": [
+            {
+              "name": "Business Insider（引述法院文件）",
+              "url": "https://www.businessinsider.com/meta-paying-100-million-year-license-news-ai-court-filing-2026-12",
+              "publishedAt": "2026-12-25T11:23:20Z"
+            }
+          ]
+        },
+        {
+          "id": "japan-year-end-heavy-snow-2026",
+          "category": "科學、醫療及健康",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "北海道新千歲機場降雪警報解除，航班與列車仍受阻",
+          "summary": "新千歲機場確認26日早上解除機場大雪警報，但部分航班取消及接駁交通仍受影響。香港電台引述日本氣象廳指暴雪仍可能持續，關西等地未來24小時降雪預測達80厘米。",
+          "background": "午報已報道日本多地暴雪預警。年末旅遊高峰令延誤影響更廣。",
+          "analysis": "警報解除只表示機場相關警報狀態改變，並不代表航班及陸路交通全面恢復；積雪清理、航機調配和旅客改期均可能延長恢復時間。",
+          "development": "已有實際航班取消及鐵路延誤或取消，不再僅為預警。",
+          "watch": "航空公司及JR營運通知、降雪實況、旅遊交通恢復進度。",
+          "sources": [
+            {
+              "name": "新千歲機場（官方營運通知）",
+              "url": "https://www.hokkaido-airports.com/ja/new-chitose/info/2026/",
+              "publishedAt": "2026-12-26"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882906-20261226.htm?archive_date=2026-12-26",
+              "publishedAt": "2026-12-26T15:23:00+08:00"
+            }
+          ]
+        },
+        {
+          "id": "india-kashmir-heavy-snow-disruption-2026",
+          "category": "科學、醫療及健康",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "印控克什米爾大雪引發雪崩及塌石，交通中斷",
+          "summary": "Reuters報道兩宗自然災害至少造成7人死亡，當地機場稱26日航班服務暫停；The Tribune亦引述地方官員確認雪崩與落石事故及公路交通中斷，傷亡資料仍在更新。",
+          "background": "印度氣象部門預報區內大雪可能持續至28日，年末原為當地旅遊旺季。",
+          "analysis": "公路與航空同步受阻，可能延誤救援、旅客離開及物資供應。兩家媒體的初步數字存在更新差異，需以當地救援部門最終公布作準。",
+          "development": "26日已出現致命自然災害及實際交通中斷。",
+          "watch": "救援與失蹤者搜尋、道路清雪、機場重開及新氣象警報。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/india/avalanche-falling-boulder-kill-seven-indian-kashmir-after-heavy-snowfall-2026-12-26/",
+              "publishedAt": "2026-12-26T07:48:12Z"
+            },
+            {
+              "name": "The Tribune",
+              "url": "https://www.tribuneindia.com/news/j-k/3-dead-one-missing-as-avalanche-hits-j-ks-bandipora/",
+              "publishedAt": "2026-12-26T08:31:00+05:30"
+            }
+          ]
+        },
+        {
+          "id": "brazil-porto-belo-care-home-fire-2026",
+          "category": "科學、醫療及健康",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "巴西安老院火警，檢察機關引述消防確認14人死亡",
+          "summary": "巴西聖卡塔琳娜州Porto Belo一所安老院發生火警。州檢察機關引述消防資料確認14人死亡，並表示會持續跟進。較早香港電台報道至少13人死亡。",
+          "background": "火警原因及相關責任尚未正式確定。",
+          "analysis": "安老院住客可能需要他人協助疏散，事件凸顯院舍消防安全、應急計劃、人手訓練及監管的重要性；不能在調查前推斷事故責任。",
+          "development": "州檢察機關已公布較新死亡數字並確認跟進事故。",
+          "watch": "消防調查、傷者情況及院舍安全監管後續。",
+          "sources": [
+            {
+              "name": "Santa Catarina州檢察機關（MPSC）",
+              "url": "https://www.mpsc.mp.br/w/mpsc-acompanha-caso-de-incendio-em-casa-de-repouso-em-porto-belo-e-manifesta-solidariedade-as-familias-das-vitimas",
+              "publishedAt": "2026-12-26"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882900-20261226.htm?archive_date=2026-12-26",
+              "publishedAt": "2026-12-26T13:10:00+08:00"
+            }
+          ]
+        }
+      ],
+      "note": "18:00 Evening Brief；實際截稿及提交 18:07:31 HKT（延期）。研究窗口自12月26日12:06:31 HKT至本次截稿，另補錄此前未涵蓋的實質發展。"
     }
   ]
 }
