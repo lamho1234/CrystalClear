@@ -372,6 +372,276 @@
         }
       ],
       "note": "08:00 Morning Brief；延期，實際截稿及提交 08:10:19 HKT。研究窗口自12月25日23:10:02 HKT至本次截稿，另補錄此前未涵蓋的實質發展。"
+    },
+    {
+      "slot": "12:00",
+      "publishedAt": "2026-12-26T12:06:31+08:00",
+      "summary": "俄羅斯公布2027年徵兵28.6萬人計劃；緬甸敏昂萊將赴桂林峰會，緬方稱將會晤香港特首及商界。香港議員討論私隱修例48小時通報與罰款酌情安排；印度銀行網安審查持續，並公開諮詢AI監管框架。厄瓜多爾北部山泥傾瀉至少17人死亡；另追蹤馬來西亞Maybank網銀安排、中國培育鑽石產業與日本暴雪預警。",
+      "importance": 4,
+      "highlights": [
+        "俄羅斯公布2027年28.6萬人徵兵目標；緬甸領導人赴華峰會行程包含擬與香港特首及商界會晤。",
+        "香港議員就私隱修例的48小時通報及酌情罰款提出具體意見；印度銀行網安審查持續。",
+        "印度正式諮詢AI監管框架，研究高能力模型安全評估，尚未成法。",
+        "厄瓜多爾北部暴雨引發山泥傾瀉，部長稱至少17人死亡。"
+      ],
+      "stories": [
+        {
+          "id": "russia-2027-conscription-decree",
+          "category": "國際政治及地緣政治",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "普京簽署2027年徵兵令，計劃徵召28.6萬人",
+          "summary": "俄羅斯總統普京25日簽署總統令，2027年全年徵召28.6萬名18至30歲、未列入預備役的合資格人士服義務兵役，並安排服役期滿人員退役。Interfax與香港電台均引述已公布的總統令。",
+          "background": "2026年徵召目標為26.1萬人；俄羅斯已採全年徵兵制度。",
+          "analysis": "新一年度名額較上年高約9.6%，反映人力補充需求及長期維持部隊的政策取向；但義務兵徵召不等於宣布全面動員，亦不能直接推論新增兵員將赴烏克蘭前線。停火談判與人力政策可同時推進，實際影響取決於部署、招募與退役情況。",
+          "development": "補錄25日簽署、26日清晨在港報道的2027年正式徵兵計劃。",
+          "watch": "2027年執行安排、實際徵召與退役數字、俄烏後續停火安排。",
+          "sources": [
+            {
+              "name": "Interfax",
+              "url": "https://www.interfax.ru/russia/1138921",
+              "publishedAt": "2026-12-25T14:10:00+03:00"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882877-20261226.htm?archive_date=2026-12-26",
+              "publishedAt": "2026-12-26T06:20:00+08:00"
+            },
+            {
+              "name": "GARANT法律資訊",
+              "url": "https://www.garant.ru/news/2357766/",
+              "publishedAt": "2026-12-25"
+            }
+          ]
+        },
+        {
+          "id": "myanmar-china-lancang-mekong-visit-2026",
+          "category": "國際政治及地緣政治",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "敏昂萊將赴桂林出席瀾湄合作峰會，緬方稱擬與香港特首及商界會面",
+          "summary": "緬甸外交部25日宣布敏昂萊將訪華出席第五次瀾滄江—湄公河合作領導人會議，另安排與香港特區行政長官及商界人士會面。中國外交部確認峰會12月27至29日在桂林舉行。Reuters 26日上午報道相關行程；香港方面的具體會面細節尚未確認。",
+          "background": "緬甸2021年軍方接管政權後內戰延續，軍方主導政府擬於2027年2月召開和平會議。中國與泰國共同主持本次區域峰會。",
+          "analysis": "緬方可借區域外交爭取經貿合作及和平進程支持；中方則有跨境穩定、貿易及區域合作利益。會晤安排並不意味反對武裝接受和平方案，亦不能視為香港已承諾具體商業協議。",
+          "development": "新確認緬方公布的香港會面安排及訪華時間；會議結果尚未產生。",
+          "watch": "峰會聯合聲明、香港方面正式通報、參與和平會議的各方及停火成效。",
+          "sources": [
+            {
+              "name": "緬甸外交部",
+              "url": "https://www.mofa.gov.mm/en/president-of-the-republic-of-the-union-of-myanmar-h-e-u-min-aung-hlaing-to-pay-a-working-visit-to-the-peoples-republic-of-china-to-attend-the-5th-mekong-lancang-cooperation-leaders/",
+              "publishedAt": "2026-12-25"
+            },
+            {
+              "name": "中國外交部",
+              "url": "https://www.fmprc.gov.cn/eng/xw/wsrc/202612/t20261223_12084942.html",
+              "publishedAt": "2026-12-23T15:03:00+08:00"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/china/myanmars-military-backed-leader-visit-china-ahead-peace-conference-2026-12-26/",
+              "publishedAt": "2026-12-26T02:04:52Z"
+            }
+          ]
+        },
+        {
+          "id": "hk-pdpo-reform-2026",
+          "category": "香港及中國",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "單一來源",
+          "title": "香港私隱修例：議員就48小時通報及罰款酌情機制提出意見",
+          "summary": "香港電台《星期六問責》26日報道，科技創新界議員邱達根支持擬議48小時資料外洩通報期限，認為罰則應具阻嚇效果，並按資料敏感度、保安措施及通報表現酌情處理；批發及零售界議員邵家輝支持強制通報，但指出中小企和外判服務商可能需要更多時間核實受影響客戶。",
+          "background": "香港政府21日已公布六項私隱條例修訂方向，包括強制外洩通報、直接規管資料處理者及行政罰款。建議尚非生效法律。",
+          "analysis": "討論重點從是否立法轉向事故通報的可執行性、第三方責任及罰款比例。較快通報可讓市民及早防騙；若外判商未能及時交代範圍，企業亦需要可行的初步通知、補充披露及證據保存程序。酌情機制若欠清晰可能造成不一致執法。",
+          "development": "新增26日上午議員就企業規模、責任、酌情罰款及外判服務所提出的具體觀點；未有新法案通過。",
+          "watch": "政府正式草案、通報起算點與初步通知要求、處理者責任、罰款準則及中小企支援。",
+          "sources": [
+            {
+              "name": "香港電台（09:37）",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882886-20261226.htm?archive_date=2026-12-26",
+              "publishedAt": "2026-12-26T09:37:00+08:00"
+            },
+            {
+              "name": "香港電台（09:51）",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882889-20261226.htm?archive_date=2026-12-26",
+              "publishedAt": "2026-12-26T09:51:00+08:00"
+            },
+            {
+              "name": "香港政府新聞公報（修例背景）",
+              "url": "https://www.info.gov.hk/gia/general/202612/21/P2026122100489.htm",
+              "publishedAt": "2026-12-21T16:00:00+08:00"
+            }
+          ]
+        },
+        {
+          "id": "india-bank-cyber-incidents-dec-2026",
+          "category": "銀行、金融科技及支付",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "單一來源",
+          "title": "印度銀行網安審查持續，Bank of India部分轉帳功能仍待恢復確認",
+          "summary": "The Times of India 26日引述銀行及知情人士指，多家印度銀行正審查網安措施，客戶未來數日可能仍遇數碼服務中斷。Bank of India的轉帳及新增受款人功能截至該報截稿仍暫停；銀行24日交易所披露確認先前暫停措施。尚未核實最新全面復常時間。",
+          "background": "CSB Bank此前已披露部分服務在採取補救措施後恢復；數家印度銀行本月分別公布疑似網安事件。",
+          "analysis": "個別銀行審查、隔離與恢復可能有不同進度。限制新增受款人與轉帳可減少未授權資金轉移風險，但企業付款與客戶流動性可能受影響。不能據此將所有事件認定為同一攻擊或共同成因；全行業審查的規模屬媒體引述，未獲統一官方通報確認。",
+          "development": "補錄26日清晨報道：Bank of India相關服務仍待復常，同時其他銀行已採取審查及復原措施。",
+          "watch": "Bank of India正式復常公告、各銀行監管披露、客戶損失／賠償及事故共同成因是否獲證實。",
+          "sources": [
+            {
+              "name": "The Times of India",
+              "url": "https://timesofindia.indiatimes.com/city/pune/online-services-likely-to-be-patchy-for-days-as-banks-run-cyber-audits/articleshow/137047729.cms",
+              "publishedAt": "2026-12-26T01:38:00+05:30"
+            },
+            {
+              "name": "Bank of India（NSE披露）",
+              "url": "https://nsearchives.nseindia.com/corporate/BANKINDIA2_24122026194751_SKM_36726122414200.pdf#page=1",
+              "publishedAt": "2026-12-24"
+            }
+          ]
+        },
+        {
+          "id": "india-ai-regulatory-consultation-2026",
+          "category": "AI、科技及網絡安全",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "印度啟動AI監管諮詢，研究高能力模型上市前安全評估",
+          "summary": "印度電子及資訊科技部24日啟動AI監管框架公共諮詢，截止日期為2027年1月31日。議題包括高能力模型的安全及保安評估、高風險用途責任及是否需要專門AI立法。部長Ashwini Vaishnaw在26日刊出的訪問中強調監管應以原則及安全為本。",
+          "background": "AI大規模應用引發對資安、個人權益及重要服務的影響，印度正研究在現有法律、行業規管及新立法之間取得平衡。",
+          "analysis": "若模型推出前的安全檢測成為正式義務，國內外供應商可能面對額外評估及合規成本，銀行等高風險使用場景亦可能要加強風險評估、人工監督和問責。創新效率與保護公眾之間的取捨尚待諮詢；未有任何要求已生效。",
+          "development": "補錄24日正式諮詢文件；新增26日上午部長訪問，確認其傾向靈活、原則為本的治理取向。",
+          "watch": "諮詢意見、模型評估適用門檻、本地測試安排、行業責任分配及最終立法方向。",
+          "sources": [
+            {
+              "name": "印度政府 MyGov／MeitY",
+              "url": "https://innovateindia.mygov.in/ai-consultation/",
+              "publishedAt": "2026-12-24"
+            },
+            {
+              "name": "MeitY諮詢文件",
+              "url": "https://www.meity.gov.in/static/uploads/2026/12/39be1989d4b9e7bbf5232c02ea4886ee.pdf",
+              "publishedAt": "2026-12-24"
+            },
+            {
+              "name": "The Times of India（部長訪問）",
+              "url": "https://timesofindia.indiatimes.com/india/its-time-to-regulate-ai-to-ensure-safety-it-minister-ashwini-vaishnaw/articleshow/137050974.cms",
+              "publishedAt": "2026-12-26T06:07:30+05:30"
+            }
+          ]
+        },
+        {
+          "id": "ecuador-el-nino-floods-2026",
+          "category": "科學、醫療及健康",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "厄瓜多爾北部暴雨引發山泥傾瀉，部長稱至少17人死亡",
+          "summary": "Reuters 26日上午引述厄瓜多爾基建部長Roberto Luque稱，北部Esmeraldas省兩個地區遭暴雨引發的山泥傾瀉，至少17人死亡，並出現房屋受損及道路中斷。當地媒體El Universo獨立報道同省洪水及山泥傾瀉，但未提供同一死亡數字。",
+          "background": "厄瓜多爾本月因El Niño相關災害宣布90日緊急狀態。此前OCHA已報告大範圍受災。",
+          "analysis": "道路及房屋受損增加救援、公共衛生和經濟活動的壓力；持續降雨會影響搜救和修復。最新17人數字為部長就此輪事件的通報，未能與全國累積死亡數字直接相加。",
+          "development": "26日Reuters報道新的Esmeraldas災情及部長公布死亡數字。",
+          "watch": "救援進展、雨勢變化、撤離安排及官方更新災情統計。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/business/environment/ecuador-landslides-triggered-by-heavy-rains-kill-17-2026-12-26/",
+              "publishedAt": "2026-12-26T01:53:07Z"
+            },
+            {
+              "name": "El Universo",
+              "url": "https://www.eluniverso.com/comunidad/ecuador/fuertes-lluvias-provocan-inundaciones-deslizamientos-y-varias-emergencias-en-esmeraldas-en-navidad-nota/?outputType=amp",
+              "publishedAt": "2026-12-25T10:35:00-05:00"
+            }
+          ]
+        },
+        {
+          "id": "malaysia-paynet-payment-cyber-limits-2026",
+          "category": "銀行、金融科技及支付",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "Maybank個人網銀原定今早復常，企業網銀仍有預防性維護時段",
+          "summary": "Maybank官方更新通知指，個人Maybank2u網頁暫停原定延至26日08:00；個人及獨資客戶可使用MAE App。Maybank2u Biz網頁及App每日凌晨00:00至06:00定期維護至1月4日。截稿時尚未找到確認個人網頁實際復常的新公告。",
+          "background": "馬來西亞因網絡風險提高，銀行及PayNet先後採取臨時限額、系統維護及渠道限制。",
+          "analysis": "不同網頁、手機App、企業銀行及即時支付網絡各自有服務及風控安排，實際影響不能混為一談。使用者須按收款渠道及交易期限安排替代付款；預防性維護本身不證明銀行已遭入侵。",
+          "development": "補錄Maybank較早更新的具體時間表，今日已到原定復常時間，但未把預定時間當作實際恢復。",
+          "watch": "個人網銀正式復常確認、企業維護日程及各銀行與PayNet解除臨時措施。",
+          "sources": [
+            {
+              "name": "Maybank官方公告（更新版）",
+              "url": "https://www.maybank2u.com.my/maybank2u/malaysia/en/personal/announcements/2026/december/daily-scheduled-maintenance.page",
+              "publishedAt": "2026-12-23"
+            },
+            {
+              "name": "Lowyat.NET（更新）",
+              "url": "https://www.lowyat.net/2026/412194/maybank2u-offline-10pm-until-4-january/",
+              "publishedAt": "2026-12-24T11:10:00+08:00"
+            },
+            {
+              "name": "PayNet",
+              "url": "https://paynet.my/about-us/media-centre/press-release/faq-temporary-precautionary-measures-safeguarding-digital-payments.html",
+              "publishedAt": "2026-12-21"
+            }
+          ]
+        },
+        {
+          "id": "china-lab-grown-diamond-industry-2026",
+          "category": "商業及企業動態",
+          "importance": 3,
+          "status": "分析",
+          "confidence": "多方來源確認",
+          "title": "中國培育鑽石產能與天然鑽石需求變化，令全球鑽石業承壓",
+          "summary": "Reuters 26日專題引述河南產業研究機構估算，中國約佔全球培育毛鑽產能63%；引述中國珠寶業協會資料指當地鑽石需求較2021年低約一半。Anglo American 10月產量報告顯示De Beers前三季度毛鑽實現均價按年下降37%至每克拉97美元。",
+          "background": "工業培育鑽石與天然鑽石具有相同基本物理化學特性，但生產成本、來源與市場定價機制不同。De Beers母公司正尋求出售鑽石業務。",
+          "analysis": "培育鑽石供應增加與消費偏好變化可能壓縮天然鑽石的部分溢價；培育鑽石企業本身亦面對價格競爭。Anglo American指出均價跌幅亦與產品銷售組合相關，不能將全部跌幅歸因於中國培育鑽石。稀有天然鑽石與大眾品類需求可能分化。",
+          "development": "新增26日Reuters產業調查，結合已公開企業數據作比較；不將歷史企業數據當作今日新財報。",
+          "watch": "De Beers出售進度、天然與培育鑽石價格、消費需求及工業用途。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/business/retail-consumer/chinas-lab-grown-diamond-boom-fading-demand-squeeze-global-industry-2026-12-26/",
+              "publishedAt": "2026-12-26T01:01:00Z"
+            },
+            {
+              "name": "Anglo American第三季產量報告",
+              "url": "https://www.angloamerican.com/media/press-releases/2026/20-10-2026",
+              "publishedAt": "2026-10-20"
+            }
+          ]
+        },
+        {
+          "id": "japan-year-end-heavy-snow-2026",
+          "category": "科學、醫療及健康",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "日本周末多地暴雪風險升高，當局提醒避免不必要外出",
+          "summary": "日本氣象廳預警26至27日強寒流可能令日本海沿岸多地出現大雪；RTHK 26日10:33引述當局指，部分地區可能有交通、停電及雪崩風險，勸籲受影響居民避免外出。",
+          "background": "氣象廳24日已發年末年初大雪展望，札幌氣象台25日更新北海道預測。假期出遊與返鄉增加交通風險。",
+          "analysis": "強降雪和冰凍可導致局部交通中斷，但預報不等於全部航班或列車取消；旅客須按個別營運商及最新氣象警告確認。",
+          "development": "26日上午傳媒報道札幌已有積雪、當局更新風險提示。",
+          "watch": "氣象廳警告、道路及鐵路狀況、航班及旅行社後續通知。",
+          "sources": [
+            {
+              "name": "日本氣象廳",
+              "url": "https://www.jma.go.jp/jma/press/2612/24a/20261224_1.pdf#page=12",
+              "publishedAt": "2026-12-24T14:00:00+09:00"
+            },
+            {
+              "name": "札幌管區氣象台",
+              "url": "https://www.jma-net.go.jp/sapporo/oshirase/2026/sp_press261225_nenmatu.pdf#page=1",
+              "publishedAt": "2026-12-25"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882892-20261226.htm?archive_date=2026-12-26",
+              "publishedAt": "2026-12-26T10:33:00+08:00"
+            }
+          ]
+        }
+      ],
+      "note": "12:00 Midday Update；實際截稿及提交 12:06:31 HKT（延期）。研究窗口自12月26日08:10:19 HKT至本次截稿，另補錄此前未涵蓋的實質發展。"
     }
   ]
 }
