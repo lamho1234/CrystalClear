@@ -371,6 +371,435 @@
         }
       ],
       "note": "08:00 Morning Brief；實際截稿及提交 08:07:53 HKT（延期）。研究窗口自12月26日23:06:07 HKT至本次截稿，另補錄此前未涵蓋的實質發展。"
+    },
+    {
+      "slot": "12:00",
+      "publishedAt": "2026-12-27T12:09:56+08:00",
+      "summary": "中國11月工業利潤增幅回落至4.9%，電子業續成主要支柱；波蘭再通報領空事故，OSCE四年主席方案取得共識但待最終程序，烏方警告跨年前風險。貝魯特機場因示威暫停航班。香港海關向匯款及貨幣兌換商發網安指引，Coinbase確認企業資金流失，日本數碼廳披露約30萬人資料可能外洩；SK hynix宣布HBM4E投產。另追蹤古巴、塞爾維亞選舉、澳洲氣旋、香港訪客與寒冷天氣、社區藥房、SpaceX兒童帳戶捐贈。",
+      "importance": 4,
+      "highlights": [
+        "中國11月工業利潤按年增4.9%，遠低於10月20.1%，電子與傳統產業盈利分化。",
+        "波蘭領空事故、OSCE領導權協議及烏方警告均突顯歐洲安全局勢的不確定性。",
+        "貝魯特機場因示威宣布27日上午暫停航班。",
+        "香港海關發布金錢服務經營者網安指引；Coinbase企業資金流失、日本政府電子服務資料風險值得關注。",
+        "SK hynix宣布開始量產8層HBM4E，商業交付節奏仍待觀察。"
+      ],
+      "stories": [
+        {
+          "id": "poland-airspace-incursion-dec-2026",
+          "category": "國際政治及地緣政治",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "波蘭確認疑似俄羅斯無人機侵犯領空，北約監察事態",
+          "summary": "波蘭軍方公布有疑似俄羅斯無人機進入其領空並墜毀，當局稱未造成人員傷亡或損毀。北約表示與波蘭保持聯絡。物件來源及是否有意侵犯領空仍待調查。",
+          "background": "芬蘭日前亦通報疑似俄羅斯物件侵犯領空，區域安全憂慮上升。",
+          "analysis": "跨境事故持續增加誤判風險，北約需在防衛成員國與避免軍事升級之間平衡。事件本身不足以確立俄方刻意針對波蘭，亦不代表集體防衛程序已啟動。",
+          "development": "補錄26日晚波蘭官方通報及27日上午報道。",
+          "watch": "來源鑑定、波蘭及北約正式回應、俄方是否表態。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/business/aerospace-defense/poland-says-russian-drone-crashed-its-territory-2026-12-26/",
+              "publishedAt": "2026-12-26T21:03:39Z"
+            },
+            {
+              "name": "Polskie Radio",
+              "url": "https://www.polskieradio.pl/395/7784/artykul/3767562%2Cupdate-no-injuries-reported-after-russian-drone-crashes-in-southeastern-poland",
+              "publishedAt": "2026-12-26T22:00:00+01:00"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882967-20261227.htm",
+              "publishedAt": "2026-12-27T09:32:00+08:00"
+            }
+          ]
+        },
+        {
+          "id": "osce-chairmanship-2027-2030",
+          "category": "國際政治及地緣政治",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "OSCE打破領導權僵局，四年輪任主席方案進入最終程序",
+          "summary": "瑞士外長Cassis確認歐洲安全與合作組織（OSCE）常設理事會同意2027至2030年由挪威、阿塞拜疆、奧地利、亞美尼亞依次擔任主席。仍需經五日無異議程序，尚未正式生效。",
+          "background": "OSCE由57個參與國組成，主要決策須達成共識；以往在烏克蘭執行衝突監察任務。",
+          "analysis": "主席權力延續有助維持預算、外地任務及可能的停火監察能力。但成員國仍須就具體監察授權及資源一致同意，不能將輪任安排視為停火協議。",
+          "development": "補錄26日達成的跨年度方案；Reuters與AP分別報道。",
+          "watch": "12月31日前有否成員提出異議、未來監察授權及預算。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/osce-agrees-four-year-plan-future-chairs-switzerland-says-2026-12-26/",
+              "publishedAt": "2026-12-26T21:35:08Z"
+            },
+            {
+              "name": "Associated Press",
+              "url": "https://apnews.com/article/osce-security-georgia-chairmanship-blockade-vacuum-75d385b707df81de4d461bf59956687d",
+              "publishedAt": "2026-12-26"
+            }
+          ]
+        },
+        {
+          "id": "ukraine-holiday-ceasefire-2026",
+          "category": "國際政治及地緣政治",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "澤連斯基警告跨年前可能進一步遇襲，呼籲美方加強斡旋",
+          "summary": "烏克蘭總統澤連斯基26日表示，烏方情報指俄方可能在新年前發動大規模攻擊，並呼籲民眾提高警覺、美方加強推動降溫。這是烏方警告，並非已發生或獲獨立核實的下一輪行動。",
+          "background": "首段聖誕停火已屆滿，基輔仍面對供暖及基礎設施修復；原擬第二段停火為12月31日至1月2日。",
+          "analysis": "在冬季民生壓力下，即使短暫停火亦未必足夠修復設施。俄烏互指對方破壞停火，持續監察與第三方協調比單方面承諾更關鍵。",
+          "development": "27日Guardian報道上述警告，補足早報對供暖受阻的跟進；未取得最新完整復修數字。",
+          "watch": "下一段停火是否維持、美方斡旋及民生設施復修進度。",
+          "sources": [
+            {
+              "name": "烏克蘭總統府",
+              "url": "https://www.president.gov.ua/en/news/rozvidniki-gur-zdobuli-chitku-informaciyu-pro-pidgotovku-ros-107985",
+              "publishedAt": "2026-12-26T16:35:00+02:00"
+            },
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/27/ukraine-war-briefing-zelenskyy-warns-russia-planning-massive-attacks",
+              "publishedAt": "2026-12-27T02:51:11Z"
+            }
+          ]
+        },
+        {
+          "id": "lebanon-beirut-airport-protests-2026",
+          "category": "國際政治及地緣政治",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "黎巴嫩貝魯特機場因示威暫停27日上午航班",
+          "summary": "黎巴嫩機場方面宣布27日早上暫停航班六小時，原因是示威令航空及機場員工無法上班。Middle East Airlines宣布取消逾30班原定27日進出航班。Reuters及AFP分別報道。",
+          "background": "真主黨支持者持續要求黎巴嫩政府撤回限制其軍事活動的決定。",
+          "analysis": "機場停航令政治爭端直接影響民航及跨境人流。若示威反覆導致營運受阻，航空、旅遊及貨運會面對額外成本；暫停航班並不代表機場永久關閉或衝突全面升級。",
+          "development": "補錄26日晚公布的27日上午停航安排。",
+          "watch": "航班重啟、改簽安排及政府與示威者的政治協商。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/middle-east/hezbollah-stages-longest-sit-in-yet-outside-beirut-airport-disrupting-travelers-2026-12-26/",
+              "publishedAt": "2026-12-26T16:51:01Z"
+            },
+            {
+              "name": "AFP／Arab News",
+              "url": "https://www.arabnews.com/middle-east/beirut-airport-suspends-sunday-morning-flights-due-to-hezbollah-protests-3017878",
+              "publishedAt": "2026-12-27"
+            }
+          ]
+        },
+        {
+          "id": "china-industrial-profits-2026",
+          "category": "全球經濟及金融市場",
+          "importance": 4,
+          "status": "一般",
+          "confidence": "官方確認",
+          "title": "中國11月工業利潤增幅降至4.9%，電子業仍是主要增長支柱",
+          "summary": "中國國家統計局27日公布11月規模以上工業企業利潤按年增4.9%，10月為20.1%；首11月累計利潤約7.45萬億元人民幣，增14.8%，較首10月16%放緩。電子業首11月利潤約翻倍，汽車製造業則跌28.5%。",
+          "background": "統計涵蓋主營業務年收入達2,000萬元人民幣的工業企業，並非全體企業。",
+          "analysis": "AI及算力需求支撐電子供應鏈，但增長集中於少數行業；電子業對累計利潤增幅貢獻約10個百分點。汽車及部分傳統產業的盈利壓力反映復甦不均。總量增長並不代表內需全面回暖，後續仍受出口、政策及成本影響。",
+          "development": "今日09:30新發布11月及首11月數據。",
+          "watch": "12月PMI、工業利潤、汽車價格與出口訂單，以及2027年內需政策。",
+          "sources": [
+            {
+              "name": "中國國家統計局",
+              "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261227_1966160.html",
+              "publishedAt": "2026-12-27T09:30:00+08:00"
+            },
+            {
+              "name": "中國國家統計局（解讀）",
+              "url": "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261227_1966159.html",
+              "publishedAt": "2026-12-27T09:30:00+08:00"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/markets/asia/chinas-industrial-profits-rise-148-january-november-2026-12-27/",
+              "publishedAt": "2026-12-27T01:39:58Z"
+            }
+          ]
+        },
+        {
+          "id": "hk-mso-cybersecurity-guidance-2026",
+          "category": "銀行、金融科技及支付",
+          "importance": 4,
+          "status": "一般",
+          "confidence": "官方確認",
+          "title": "香港海關向匯款及貨幣兌換商發網安和客戶資料保障指引",
+          "summary": "香港海關24日發出持牌金錢服務經營者（MSO）通函MSSB/MIS_04/2026，要求按業務規模及風險檢視保安治理、風險評估、多因素驗證、加密、第三方管理、事故處理、監察及審計。",
+          "background": "香港政府11月底公布加強網絡及資料保障措施。MSO處理大量客戶身分、匯款及交易紀錄。",
+          "analysis": "海關強調指引本身不具法律效力，但屬監管期望，嚴重缺失可影響持牌者是否適當人選的評估。尤其跨境匯款商依賴代理及外判系統，需兼顧供應商監督、交易紀錄完整性和事故應變。不可把此指引誤當為已生效的新法例。",
+          "development": "補錄早前未涵蓋的24日正式通函。",
+          "watch": "持牌機構的差距評估、外判控制、事故通報及海關後續監管。",
+          "sources": [
+            {
+              "name": "香港海關（通函）",
+              "url": "https://eservices.customs.gov.hk/MSOS/downloadFile?id=516770",
+              "publishedAt": "2026-12-24"
+            },
+            {
+              "name": "香港海關通函索引",
+              "url": "https://eservices.customs.gov.hk/MSOS/common/circulars"
+            }
+          ]
+        },
+        {
+          "id": "coinbase-deposit-processing-fraud-2026",
+          "category": "銀行、金融科技及支付",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "Coinbase確認入金處理漏洞造成企業資金流失，稱客戶資金未受影響",
+          "summary": "Coinbase保安主管表示有入金處理漏洞遭利用，造成企業自有資金流失；公司稱已修補漏洞，正追查及嘗試追回款項，客戶資金未受影響。公司未公布實際損失金額；鏈上分析估值尚未獲公司或獨立審計確認。",
+          "background": "此前另有Coinbase外判身份驗證商的資料事故，本次是獨立的交易處理事件。",
+          "analysis": "平台營運資金與客戶資金分隔有助限制客戶直接損失，但「客戶資金未受影響」並不等於損失不重要。應觀察內部對帳、異常交易監察、流動性及補救，而非將網上估計當作核實金額。",
+          "development": "補錄公司25日說明與Reuters 26日跟進報道。",
+          "watch": "正式損失披露、追回進度、獨立驗證及監管回應。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/legal/government/coinbase-says-hackers-exploited-bug-steal-corporate-cash-2026-12-26/",
+              "publishedAt": "2026-12-26"
+            },
+            {
+              "name": "CoinDesk",
+              "url": "https://www.coindesk.com/business/2026/12/25/coinbase-exploited-for-usd80-million",
+              "publishedAt": "2026-12-25T09:24:00-05:00"
+            }
+          ]
+        },
+        {
+          "id": "sk-hynix-hbm4e-production-2026",
+          "category": "AI、科技及網絡安全",
+          "importance": 4,
+          "status": "一般",
+          "confidence": "官方確認",
+          "title": "SK hynix宣布開始量產8層HBM4E，AI記憶體競爭加劇",
+          "summary": "SK hynix今日宣布完成8層32GB HBM4E開發並提前啟動生產；公司稱每引腳傳輸速率超過16Gbps，較HBM4的能源效率改善逾20%。首階段產品供多家客戶認證，未公布大規模交付日期。",
+          "background": "HBM是AI加速器的高頻寬記憶體，三星亦加快追趕。SK hynix於6月曾交付12層版本樣品。",
+          "analysis": "提前生產有利於爭取下一代AI平台訂單及改善每瓦運算效率，但公司所述規格未經獨立全面測試，且認證、良率、客戶量產時間及價格才決定營收。Reuters引述Omdia分析員亦認為現階段主要配合客戶認證。",
+          "development": "27日官方發布8層產品投產，而非只送樣品。",
+          "watch": "客戶認證、量產交付規模、三星產品進展、2027年AI資料中心需求。",
+          "sources": [
+            {
+              "name": "SK hynix Newsroom",
+              "url": "https://news.skhynix.com/en/mass-production-hbm4e/",
+              "publishedAt": "2026-12-27"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/asia-pacific/sk-hynix-starts-hbm4e-chip-production-samsung-rivalry-intensifies-2026-12-27/",
+              "publishedAt": "2026-12-27T00:12:25Z"
+            }
+          ]
+        },
+        {
+          "id": "japan-mynaportal-data-incident-2026",
+          "category": "AI、科技及網絡安全",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "日本政府電子申請系統疑外洩約30萬人資料，部分涉及銀行帳號",
+          "summary": "日本數碼廳25日確認Mynaportal相關地方政府電子申請及公司成立服務遭未授權取用，約30萬人的資料可能外洩，包括約9,000筆My Number及11,000筆申請表所填銀行帳號。這並非確定所有資料已外洩，也未確認二次損害。",
+          "background": "相關服務19日起暫停，數碼廳稱存款額、公共款項收取帳戶服務及My Number卡本身認證系統未受本事故影響。",
+          "analysis": "部分身分及銀行資料一旦結合，可能增加假冒官方或金融機構的社交工程風險。透過系統分隔可限制影響，但仍須核實實際外洩範圍及通知對象。銀行帳號資料並不等於網銀登入資料。",
+          "development": "補錄25日正式披露規模及FAQ，擬於2027年1月復修。",
+          "watch": "通知受影響者、二次損害、復修日期及調查結論。",
+          "sources": [
+            {
+              "name": "日本數碼廳",
+              "url": "https://www.digital.go.jp/en/press/20261225_01",
+              "publishedAt": "2026-12-25"
+            },
+            {
+              "name": "日本數碼廳FAQ",
+              "url": "https://www.digital.go.jp/en/press/20261225_01/FAQ"
+            },
+            {
+              "name": "The Japan Times",
+              "url": "https://www.japantimes.co.jp/news/2026/12/25/japan/society/mynumber-cyberattack-personal-info/",
+              "publishedAt": "2026-12-25"
+            }
+          ]
+        },
+        {
+          "id": "us-cuba-pressure-2026",
+          "category": "國際政治及地緣政治",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "古巴主席重申不會屈服於美方壓力",
+          "summary": "古巴國家主席Miguel Díaz-Canel在地方議會會議表示，古巴正為潛在威脅作準備，並將應對能源及經濟壓力。美方尚未確認對古巴採取軍事行動的決定。",
+          "background": "早報提及美國南佛州部分航班改道及古巴近海局勢；兩者與軍事決策的關聯未獲確認。",
+          "analysis": "古巴表態顯示雙邊緊張仍未緩和。制裁及能源供應首先影響民生及對外貿易；軍事行動仍屬不確定情境，不能從政治表態推斷必然發生。",
+          "development": "香港電台27日10:34報道古方最新公開立場；EFE亦有報道。",
+          "watch": "美古官方外交聲明、制裁及民航公告。",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882970-20261227.htm",
+              "publishedAt": "2026-12-27T10:34:00+08:00"
+            },
+            {
+              "name": "EFE／SWI swissinfo.ch",
+              "url": "https://www.swissinfo.ch/spa/d%C3%ADaz-canel-asegura-que-no-habr%C3%A1-%22rendici%C3%B3n%2C-ni-sorpresas%22-en-cuba-tras-amenazas-de-ee.uu./92599941",
+              "publishedAt": "2026-12-26"
+            }
+          ]
+        },
+        {
+          "id": "serbia-factory-blasts-investigation-2026",
+          "category": "國際政治及地緣政治",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "塞爾維亞今日舉行總統選舉，工廠爆炸調查仍是焦點",
+          "summary": "塞爾維亞27日按選舉安排選總統，候選人為Bogoljub Karic、Ivica Dacic及Radomir Saicic。Reuters指學生運動支持的Saicic被視為熱門；前執政黨SNS抵制投票。截稿時尚未有投票結果。",
+          "background": "10月議會選舉後新多數派尚未組成政府；本月工廠爆炸原因及歸責仍待調查。",
+          "analysis": "總統職務權限相對有限，政府組成才直接左右外交與經濟政策。投票率及選舉認受性有助判斷政治過渡的穩定程度；不宜把爆炸責任未證實的說法當成事實。",
+          "development": "進入正式選舉日，並非新增調查結果。",
+          "watch": "正式投票結果、投票率、政府組成及檢方調查。",
+          "sources": [
+            {
+              "name": "塞爾維亞共和國選舉委員會",
+              "url": "https://www.rik.parlament.gov.rs/vest/en/4760/96th-session-of-the-republic-electoral-commission-.php",
+              "publishedAt": "2026-12-11"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/serbia-choose-president-vote-overshadowed-by-deadly-munitions-plant-explosion-2026-12-26/",
+              "publishedAt": "2026-12-26T23:07:07Z"
+            }
+          ]
+        },
+        {
+          "id": "australia-queensland-tropical-cyclone-dec-2026",
+          "category": "國際政治及地緣政治",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "澳洲昆士蘭北部熱帶低氣壓料發展為氣旋",
+          "summary": "澳洲氣象局預測珊瑚海附近熱帶低氣壓於周日增強為熱帶氣旋，周一可能登陸北昆士蘭，並帶來大風、大雨及水浸風險。預報仍可變動，非確認已登陸。",
+          "background": "當地正值澳洲熱帶氣旋季。",
+          "analysis": "降雨、風暴及沿岸運輸中斷可能影響社區、農業與旅遊業。氣旋的強度、路徑及實際損失取決於後續發展。",
+          "development": "補錄澳洲氣象局早晨預報及Reuters報道。",
+          "watch": "氣象局最新警告、地方應急措施、登陸情況。",
+          "sources": [
+            {
+              "name": "澳洲氣象局",
+              "url": "https://www.bom.gov.au/qld/forecasts/peninsula-coast.shtml",
+              "publishedAt": "2026-12-27T05:16:00+10:00"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/business/environment/tropical-cyclone-brewing-off-australias-queensland-state-2026-12-26/",
+              "publishedAt": "2026-12-26T23:30:14Z"
+            }
+          ]
+        },
+        {
+          "id": "hk-christmas-new-year-border-traffic-2026",
+          "category": "香港及中國",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "單一來源",
+          "title": "香港首兩日聖誕假期訪客逾33萬人次，按年增18%",
+          "summary": "南華早報根據入境處數字報道，24及25日訪港旅客共331,637人次，按年增18%，其中內地訪客227,260人次，升22%；同期香港居民出境約125萬人次，較去年略少。",
+          "background": "早報已涵蓋26日晚截點總人流，這次補充24及25日全日訪客結構及按年比較。",
+          "analysis": "旅客增加有利部分旅遊及零售業務，但大量本地居民出境，抵銷部分本地消費；實際商戶收入仍取決於人均消費、客群、留港時間及商品服務組合。",
+          "development": "補錄26日晚更新的訪客結構，未將27日回港預測當作實績。",
+          "watch": "27日全日入境、旅客過夜比例及節後零售銷售。",
+          "sources": [
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/news/hong-kong/society/article/3379381/over-331000-visitors-hong-kong-first-2-days-christmas-holiday-18-increase",
+              "publishedAt": "2026-12-26T12:40:00+08:00"
+            }
+          ]
+        },
+        {
+          "id": "hk-cold-surge-dec-2026",
+          "category": "香港及中國",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "天文台最低8.8°C，大帽山一度降至零下0.8°C",
+          "summary": "香港電台27日上午報道，天文台最低8.8°C，刷新入冬紀錄；大帽山一度錄得-0.8°C。天文台指28日早上仍冷。9時官方報告寒冷及紅色火災危險警告生效。",
+          "background": "早報記錄截至6時半天文台9°C。",
+          "analysis": "高地及部分新界地區與市區氣溫有明顯差異，長者及戶外活動風險上升。冬季乾燥亦增加火災風險，應以即時警告為準。",
+          "development": "更新8.8°C最低紀錄及高地低溫；強烈季候風信號其後取消。",
+          "watch": "天文台最新警告、明晨低溫及元旦季候風。",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882971-20261227.htm",
+              "publishedAt": "2026-12-27T10:50:00+08:00"
+            },
+            {
+              "name": "香港天文台",
+              "url": "https://www.info.gov.hk/gia/wr/202612/27/P2026122700200.htm",
+              "publishedAt": "2026-12-27T09:02:00+08:00"
+            }
+          ]
+        },
+        {
+          "id": "spacex-trump-accounts-donation-2026",
+          "category": "商業及企業動態",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "Musk稱將向首批後認領的美國兒童投資帳戶再轉入SpaceX股份",
+          "summary": "Reuters今日報道Musk表示，將盡快向首次發放後完成認領的合資格兒童帳戶轉入每人兩股SpaceX股份。公司21日稱首批已覆蓋920萬個帳戶，並計劃隨後續認領繼續捐贈。",
+          "background": "美國Trump Accounts為符合條件兒童設立具稅務優惠的投資帳戶；SpaceX及Musk捐贈股份為額外安排。",
+          "analysis": "新增認領者可受惠於捐贈，亦可能提高帳戶普及率，但單一股票價值會波動，捐贈不代表未來回報有保證。此次是執行承諾，並非確認第二批已到帳。",
+          "development": "Musk 26日重申推進下一批轉入。",
+          "watch": "第二批實際到帳數、合資格範圍與操作安排。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/business/media-telecom/musk-says-spacex-will-transfer-two-shares-claimed-us-child-accounts-2026-12-27/",
+              "publishedAt": "2026-12-27T02:29:04Z"
+            },
+            {
+              "name": "SpaceX投資者關係",
+              "url": "https://ir.spacex.com/updates/releases-details/2026/SpaceX-Shares-Now-in-the-Hands-of-9.2-Million-American-Children-2026-uB7Rhg_vGQ/default.aspx",
+              "publishedAt": "2026-12-21"
+            },
+            {
+              "name": "美國財政部",
+              "url": "https://content.govdelivery.com/accounts/USTREAS/bulletins/4373b9c",
+              "publishedAt": "2026-12-21T16:00:00-05:00"
+            }
+          ]
+        },
+        {
+          "id": "hk-community-pharmacy-pilot-2026",
+          "category": "科學、醫療及健康",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "香港社區藥房計劃逾600人配對，最快明年首季覆配藥物",
+          "summary": "香港政府表示，截至12月中逾600名病人已完成配對；首階段在東區、油尖旺、沙田及元朗共20間指定社區藥房試行，料2027年第一季首批病人可到藥房覆配。",
+          "background": "計劃為獲邀醫管局家庭醫學診所病人及部分基層醫療共同治理網絡參加者提供配藥、用藥指導及管理。",
+          "analysis": "社區藥房可減少長期病人集中取藥及存放過多藥物的需要，亦可能分擔診所配藥工作；但成效需視乎服務覆蓋、處方資訊互通及藥物供應，不能從已配對人數推斷整體成效。",
+          "development": "27日官方介紹配對進展及首批覆配預期時間。",
+          "watch": "首季實際投入服務人數、服務質素與18區擴展安排。",
+          "sources": [
+            {
+              "name": "香港政府新聞網",
+              "url": "https://www.news.gov.hk/chi/2026/12/20261224/20261224_115913_458.html",
+              "publishedAt": "2026-12-27"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882973-20261227.htm",
+              "publishedAt": "2026-12-27T11:28:00+08:00"
+            }
+          ]
+        }
+      ],
+      "note": "12:00 Midday Update；實際截稿及提交 12:09:56 HKT（延期）。研究窗口自12月27日08:07:53 HKT至本次截稿，另補錄此前未涵蓋的實質發展。"
     }
   ]
 }
