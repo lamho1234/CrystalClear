@@ -800,6 +800,382 @@
         }
       ],
       "note": "12:00 Midday Update；實際截稿及提交 12:09:56 HKT（延期）。研究窗口自12月27日08:07:53 HKT至本次截稿，另補錄此前未涵蓋的實質發展。"
+    },
+    {
+      "slot": "18:00",
+      "publishedAt": "2026-12-27T18:03:17+08:00",
+      "summary": "以色列對黎巴嫩軍事行動升級，貝魯特機場抗議暫停、據報恢復運作；以色列國內反政府示威升級。剛果Ebola累計確診突破1.4萬宗。Orlando Health稱網攻初步受控並籌備系統恢復；香港政府公布AI項目落地數據；補錄印度CSB Bank數碼服務恢復披露。香港回港車流高峰、工業化方案及流感監測續受關注。",
+      "importance": 5,
+      "highlights": [
+        "以色列對黎巴嫩軍事行動升級；貝魯特機場據報恢復運作，但停火與交通仍具不確定性。",
+        "以色列國內反政府示威衝突升級；政府將召開緊急會議。",
+        "剛果Ebola累計14,001宗確診，7,066人死亡，新數字暫由Reuters引述政府資料。",
+        "Orlando Health稱網攻初步受控；核心系統、繳費及延遲入帳仍需監察。",
+        "香港政府首批30個AI項目近20個推出；印度CSB Bank早前披露未授權交易並稱服務恢復。"
+      ],
+      "stories": [
+        {
+          "id": "lebanon-beirut-airport-protests-2026",
+          "category": "國際政治及地緣政治",
+          "importance": 5,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "以色列對黎巴嫩軍事行動升級；真主黨暫停機場示威，貝魯特機場據報恢復運作",
+          "summary": "Reuters引述黎巴嫩消息人士及目擊者確認以色列27日再度在黎巴嫩東部發動軍事行動，以方此前確認針對真主黨高層。黎巴嫩總統Aoun譴責軍事行動侵犯主權。真主黨宣布暫停機場道路抗議；當地媒體L'Orient Today報道機場已恢復運作，但部分航班仍取消或延期。",
+          "background": "以色列與真主黨6月達成停火，此後軍事行動未完全停止。黎巴嫩政府推動解除真主黨武裝，遭其反對；機場周邊抗議早前導致逾30班航班取消。",
+          "analysis": "以方稱行動旨在應對安全威脅，黎方則認為停火及主權受到侵害。機場恢復不等同政治衝突解除；若抗議或軍事行動再升級，航空、物流及人員流動仍有中斷風險。對停火是否全面失效、軍事行動的長期範圍及各方責任，需後續查證。",
+          "development": "較午報，真主黨宣布暫停抗議，當地報道恢復機場運作，並有以色列軍事行動升級的新消息。",
+          "watch": "留意黎巴嫩軍方及民航公告、各航空公司航班安排、停火斡旋及真主黨後續聲明。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/middle-east/israeli-airstrikes-hit-lebanons-eastern-bekaa-valley-security-sources-say-2026-12-27/",
+              "publishedAt": "2026-12-27T09:04:34Z"
+            },
+            {
+              "name": "L’Orient Today",
+              "url": "https://today.lorientlejour.com/article/1558909/hezbollah-suspends-beirut-airport-blockade-to-allow-military-chiefs-funeral.html",
+              "publishedAt": "2026-12-27T09:55:00+02:00"
+            },
+            {
+              "name": "AFP（Times of Israel刊載）",
+              "url": "https://www.timesofisrael.com/liveblog_entry/hezbollah-says-it-will-suspend-beirut-airport-road-blockade-today/",
+              "publishedAt": "2026-12-27"
+            }
+          ]
+        },
+        {
+          "id": "israel-eisenkot-government-protests-2026",
+          "category": "國際政治及地緣政治",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "以色列反政府示威衝突升級，政府宣布將嚴厲處理暴力",
+          "summary": "特拉維夫連續第三個周末出現反政府示威，警方和示威者發生衝突。港台17:00報道警方稱約100人被捕。前總理Netanyahu批評現政府限制抗議自由並呼籲支持者持續抗議，同時表示反對暴力；現任總理Eisenkot承諾保障合法示威但嚴懲暴力。",
+          "background": "Eisenkot於12月上任，新政府的議會支持包含阿拉伯裔政黨，反對陣營對聯盟的合法性與政策提出質疑。",
+          "analysis": "政治對立涉及政府代表性、少數社群、公民抗議自由與社會秩序。政府須同時維護和平集會及執法比例；持續衝突可能影響聯合政府政策推進和社會穩定，但不能由示威本身推論政府必會倒台。",
+          "development": "下午報道更新拘捕數字，公共安全部長表示將與總理召開緊急會議。",
+          "watch": "追蹤拘捕後續、政府及反對黨回應，以及會議是否提出新措施。",
+          "sources": [
+            {
+              "name": "RTHK",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882992-20261227.htm?spTabChangeable=0",
+              "publishedAt": "2026-12-27T17:00:00+08:00"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/middle-east/pro-netanyahu-protesters-clash-with-israeli-police-set-fires-2026-12-26/",
+              "publishedAt": "2026-12-26T20:38:14Z"
+            },
+            {
+              "name": "AP",
+              "url": "https://apnews.com/article/800ad886efb36794abfc27de93e7c364",
+              "publishedAt": "2026-12-26T19:36:07Z"
+            }
+          ]
+        },
+        {
+          "id": "india-bank-cyber-incidents-dec-2026",
+          "category": "銀行、金融科技及支付",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "印度CSB Bank補錄：部分客戶未授權交易，暫停的數碼服務已恢復",
+          "summary": "CSB Bank於24日向印度交易所披露，部分客戶帳戶出現未授權交易，初步評估懷疑涉及網安事件。銀行曾暫停部分數碼銀行服務，披露時稱已恢復，並採取保障受影響客戶措施；銀行稱財務狀況不受重大影響。受影響帳戶數、金額及根因未披露。",
+          "background": "近日多家印度銀行披露網安事件或可疑交易；此前報告已跟進Bank of India等，今次補錄CSB的獨立披露。",
+          "analysis": "不同銀行的事故不必然出自同一攻擊或共同根因。應區分服務可用性、資金實際損失及客戶補償；服務恢復不代表調查及追償完成。",
+          "development": "補抓此前未單獨涵蓋的24日正式披露，並非27日新發事件。",
+          "watch": "留意客戶補償及最新披露、RBI後續要求、其他受影響銀行的恢復狀況。",
+          "sources": [
+            {
+              "name": "CSB Bank（NSE正式披露）",
+              "url": "https://nsearchives.nseindia.in/corporate/CSBBANK_24122026173012_BSENSEReg30Intimation24122026f.pdf",
+              "publishedAt": "2026-12-24"
+            },
+            {
+              "name": "Financial Express",
+              "url": "https://www.financialexpress.com/business/banking-finance/csb-bank-flags-unauthorised-transactions-after-suspected-cyber-incident-digital-services-restored/4418818/",
+              "publishedAt": "2026-12-24T19:28:35+05:30"
+            }
+          ]
+        },
+        {
+          "id": "orlando-health-cyberattack-dec-2026",
+          "category": "AI、科技及網絡安全",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "Orlando Health稱網攻初步受控，核心醫療及付款系統分階段復原",
+          "summary": "美國醫療機構Orlando Health在26日官方更新中表示，依目前調查相信事件已受控，正與顧問及Epic等供應商籌備恢復系統。佛州急症室仍開放；部分病人預約、帳單付款及續配藥物功能尚未恢復。院內餐飲刷卡終端重新連接銀行，部分較早交易可能延後入帳。",
+          "background": "機構早前為應對網攻主動停止部分IT系統，並確認面對AI輔助網攻工具；部分工作轉用紙本及替代流程。",
+          "analysis": "受控是機構目前評估，並非獨立保證所有系統安全或資料沒有外洩。恢復醫療紀錄需驗證完整性及供應商安全；付款重連後亦需留意延遲扣帳、重複交易與對帳，避免復原階段造成二次影響。",
+          "development": "補錄26日官方恢復進展；27日媒體再報道。",
+          "watch": "後續監察獨立安全確認、病人資料調查、電子病歷和繳費功能復常，以及交易對帳。",
+          "sources": [
+            {
+              "name": "Orlando Health 官方更新（26日）",
+              "url": "https://www.orlandohealth.com/updates",
+              "publishedAt": "2026-12-26"
+            },
+            {
+              "name": "WFTV",
+              "url": "https://www.wftv.com/news/local/orlando-health-says-cyberattack-is-contained-begins-planning-system-restoration/PQJJ54ZRPBGVLFUNTTWK7VEEXY/",
+              "publishedAt": "2026-12-26T13:26:00-05:00"
+            },
+            {
+              "name": "Times of India",
+              "url": "https://timesofindia.indiatimes.com/technology/tech-news/one-of-the-biggest-florida-healthcare-systems-hacked-by-same-ai-tool-that-targeted-51-us-government-websites-and-fbi-warned-about-read-orlando-healths-notice-and-updates/articleshow/137078863.cms",
+              "publishedAt": "2026-12-27T14:57:43+05:30"
+            }
+          ]
+        },
+        {
+          "id": "hk-government-ai-efficiency-2026",
+          "category": "AI、科技及網絡安全",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "香港政府首批30個AI效能項目近20個推出，續牌及登記流程見量化成果",
+          "summary": "數字政策辦公室指13個部門的首批30個AI項目已接近20個推出；以運輸署網上續領車輛牌照為例，續領通知書發出時間由最多10個工作天降至1個。公司註冊處將紙本表格轉化為登記資料的準確度由70%升至97%。數字辦稱已達2026年100個政務環節應用AI的目標。",
+          "background": "AI效能提升組於2025年10月成立，2026年8月已公布30個首批項目；本次新資訊為落地進度及具體績效，而非新增加30個項目。",
+          "analysis": "行政自動化有望縮短輪候及減少重複輸入，惟97%準確率不是零錯誤，涉及法定登記或審批仍需抽查、異常轉人工及可追溯紀錄。對公共服務而言，省時指標亦應與錯誤率、投訴及資料保護成效並列評估。",
+          "development": "27日政府公布近20個項目已推出、兩項成效指標及未來簽證檢查應用；官方公告於12:00發出，此次補錄。",
+          "watch": "觀察明年項目上線及200個政務環節目標、人工覆核方式、實際處理時間和錯誤率。",
+          "sources": [
+            {
+              "name": "香港特區政府新聞公報",
+              "url": "https://www.info.gov.hk/gia/general/202612/27/P2026122600249.htm",
+              "publishedAt": "2026-12-27T12:00:00+08:00"
+            },
+            {
+              "name": "RTHK（引述數字辦）",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882979-20261227.htm?archive_date=2026-12-27",
+              "publishedAt": "2026-12-27T12:31:00+08:00"
+            },
+            {
+              "name": "香港商報",
+              "url": "https://www.hkcd.com/hkcdweb/content/2026/12/27/content_8792657.html",
+              "publishedAt": "2026-12-27"
+            },
+            {
+              "name": "香港政府新聞網（8月基準）",
+              "url": "https://www.news.gov.hk/chi/2026/08/20260817/20260817_150017_056.html",
+              "publishedAt": "2026-08-17"
+            }
+          ]
+        },
+        {
+          "id": "drc-ebola-2026",
+          "category": "科學、醫療及健康",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "單一來源",
+          "title": "剛果Ebola確診突破1.4萬宗，疫情控制仍面臨安全障礙",
+          "summary": "Reuters於27日引述剛果民主共和國政府最新數據，八個省份累計14,001宗確診、7,066人死亡，較26日報道的13,946宗及7,021人分別增加55宗及45人。27日新數字暫由Reuters取得；WHO早前確認疫區衝突嚴重妨礙防疫。",
+          "background": "本輪疫情由Bundibugyo病毒引起，仍屬國際關注的突發公共衞生事件。WHO指出受衝突影響的四省仍有傳播，而部分較穩定地區已有進展。",
+          "analysis": "數字增加反映疫情尚未受控；新增死亡通報不等於同日死亡，累計死亡佔確診比例亦受病例發現、通報延誤及醫療可及性影響，不可直接視為個人感染死亡風險。衛生系統能否安全接觸患者和接觸者是核心問題。",
+          "development": "27日確診累計突破14,000；新數據仍待政府原始報表或其他獨立消息核對。",
+          "watch": "關注WHO及Africa CDC更新、接觸者追蹤、治療中心可及性及疫苗／療法試驗。",
+          "sources": [
+            {
+              "name": "Reuters（27日政府數據）",
+              "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/congo-ebola-cases-top-14000-government-data-show-2026-12-27/",
+              "publishedAt": "2026-12-27T08:36:35Z"
+            },
+            {
+              "name": "AP（26日基準）",
+              "url": "https://apnews.com/article/d5c75fa14b524ec7af9db9d58806757c",
+              "publishedAt": "2026-12-26T09:40:12Z"
+            },
+            {
+              "name": "WHO（18日疫情通報）",
+              "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON636",
+              "publishedAt": "2026-12-18"
+            }
+          ]
+        },
+        {
+          "id": "serbia-factory-blasts-investigation-2026",
+          "category": "國際政治及地緣政治",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "塞爾維亞總統選舉投票開始，尚未有結果",
+          "summary": "AP及港台確認塞爾維亞27日總統選舉已開始投票，逾644萬選民有資格投票。三名候選人角逐，若無人取得過半票數則進入次輪。",
+          "background": "10月議會選舉後學生運動支持的政治力量取得多數，但政府組成仍在過渡；此前工廠爆炸調查尚未定論。",
+          "analysis": "本次選舉可反映政治轉型的認受程度，但總統權力相對有限；選後組閣及制度改革仍仰賴議會與政府。",
+          "development": "午報的預告已進入實際投票階段；尚未核實初步結果或最新投票率。",
+          "watch": "關注正式計票、獨立監票資料及是否進入次輪。",
+          "sources": [
+            {
+              "name": "AP",
+              "url": "https://apnews.com/article/f1614757a0eecef97e35f4d5d737ae8d",
+              "publishedAt": "2026-12-27T06:01:48Z"
+            },
+            {
+              "name": "RTHK",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882984-20261227.htm?spTabChangeable=0",
+              "publishedAt": "2026-12-27T15:24:00+08:00"
+            }
+          ]
+        },
+        {
+          "id": "australia-queensland-tropical-cyclone-dec-2026",
+          "category": "國際政治及地緣政治",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "單一來源",
+          "title": "昆士蘭熱帶低壓發展成氣旋機率下調，暴雨洪水風險仍在",
+          "summary": "澳洲Courier Mail引述27日下午氣象局預報，熱帶低壓04U於夜間至28日早上發展成一級熱帶氣旋的機率降至約35%；遠北昆士蘭沿岸仍有強風、暴雨及洪水警示。",
+          "background": "午報所述氣旋形成仍是預測。即使低壓不達熱帶氣旋標準，降雨及洪水仍可造成嚴重影響。",
+          "analysis": "氣旋機率下調不表示所有危害同步解除，應分辨風力、降雨及洪水警報。對交通和當地社區的實際影響需視登陸路徑及雨量。",
+          "development": "下午更新預測形成機率由較高降至中等，未確認氣旋已形成。",
+          "watch": "關注澳洲氣象局實時警示、地方緊急管理及道路狀況。",
+          "sources": [
+            {
+              "name": "Courier Mail（氣象局預報）",
+              "url": "https://www.couriermail.com.au/news/cairns/tropical-low-could-form-into-cyclone-off-far-north-coast/news-story/4ba22f74bc443187ca07096ba0559451",
+              "publishedAt": "2026-12-27T05:51:00Z"
+            },
+            {
+              "name": "MetService（區域監測背景）",
+              "url": "https://alerts.metservice.com/warnings/tropical-cyclone-activity",
+              "publishedAt": "2026-12-26"
+            }
+          ]
+        },
+        {
+          "id": "hk-christmas-new-year-border-traffic-2026",
+          "category": "香港及中國",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "香港聖誕回港潮：港珠澳大橋回港車輛通關繁忙，全年訪客料逾5500萬",
+          "summary": "截至27日10:00，香港出入境逾18萬人次（約9.8萬出境、8.2萬入境）。運輸署下午確認港珠澳大橋珠海口岸回港車輛通關繁忙，高鐵亦安排加班服務。文體旅局局長羅淑佩表示有信心2026全年訪港人次逾5,500萬，屬預測並非最終統計。",
+          "background": "政府早前預計27日下午至傍晚為返港高峰，首兩日聖誕假期訪港人次按年上升。",
+          "analysis": "跨境客流可增加交通及零售需求，但人次不等同獨立訪客、交易筆數或消費額；須結合過夜比例、消費地點及客單價，才能評估旅遊經濟效應。",
+          "development": "下午運輸署確認大橋回港車流繁忙，全年旅客展望由主管官員提出。",
+          "watch": "留意入境處全日數字、口岸等候時間、旅發局全年統計及旅客消費數據。",
+          "sources": [
+            {
+              "name": "RTHK（上午出入境）",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882980-20261227.htm",
+              "publishedAt": "2026-12-27T12:38:00+08:00"
+            },
+            {
+              "name": "香港運輸署",
+              "url": "https://www.td.gov.hk/en/special_news/spnews.htm?id=58304",
+              "publishedAt": "2026-12-27"
+            },
+            {
+              "name": "RTHK（羅淑佩）",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882989-20261227.htm?spTabChangeable=0",
+              "publishedAt": "2026-12-27T16:06:00+08:00"
+            }
+          ]
+        },
+        {
+          "id": "hk-new-industrialisation-policy-2026",
+          "category": "香港及中國",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "單一來源",
+          "title": "香港新型工業化中長期方案即將公布，北都辦展望2027加速土地建設",
+          "summary": "創新科技及工業局局長孫東27日網誌重申即將公布新型工業化中長期方案，配合香港首個五年規劃，目標為2030年後製造及新型工業產業增加價值佔GDP達5.5%、本地創新活動開支佔GDP達3%。北都辦同日公布2027年將加快土地建設及對外聯繫。",
+          "background": "香港政府正推動科研成果產業化、北部都會區及大灣區協作。相關GDP比例是政策目標，不是已達成的經濟數字。",
+          "analysis": "政策能否改變產業結構，取決於企業實際資本投入、人才供應、跨境協作及土地與基建交付。現階段不應將政策意向當作新增投資承諾或確定就業增長。",
+          "development": "當局再次確認中長期方案即將公布，北都辦列出2027年推進方向；尚未有正式方案全文。",
+          "watch": "關注正式方案、政策工具和資源安排，以及北都土地／產業項目實際進度。",
+          "sources": [
+            {
+              "name": "RTHK（孫東網誌）",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882988-20261227.htm?spTabChangeable=0",
+              "publishedAt": "2026-12-27T15:55:00+08:00"
+            },
+            {
+              "name": "RTHK（北都辦）",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882985-20261227.htm?spTabChangeable=0",
+              "publishedAt": "2026-12-27T15:42:00+08:00"
+            }
+          ]
+        },
+        {
+          "id": "hk-cold-surge-dec-2026",
+          "category": "香港及中國",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "香港再發霜凍警告，28日早上新界部分內陸或現地面霜",
+          "summary": "天文台27日16:44前發出霜凍警告，提醒28日早上新界部分內陸地區可能形成地面霜。27日早上已錄入冬最低氣溫8.8°C。",
+          "background": "受冬季季候風影響，本港近日低溫，市區與內陸或高地溫度有差異。",
+          "analysis": "低溫對戶外工作、長者、農業及高地活動有影響；局部地面霜預警不代表全港結霜。",
+          "development": "下午重新發出霜凍警告。",
+          "watch": "留意天文台最新警告、28日實測氣溫及避寒安排。",
+          "sources": [
+            {
+              "name": "RTHK（天文台警告）",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882991-20261227.htm?spTabChangeable=0",
+              "publishedAt": "2026-12-27T16:44:00+08:00"
+            }
+          ]
+        },
+        {
+          "id": "rogers-customer-data-incident-2026",
+          "category": "AI、科技及網絡安全",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "加拿大Rogers披露部分固網及電視客戶資料可能遭未授權存取",
+          "summary": "Rogers向Reuters及Canadian Press確認部分互聯網及電視客戶資料可能遭第三方未經授權存取，範圍包括姓名、地址、電郵、電話和帳戶號碼。公司表示付款卡資料、出生日期及密碼不在涉及範圍內，已保護平台並展開調查。",
+          "background": "通訊服務商持有足以冒充客戶或製造針對性詐騙的身份聯絡資料。",
+          "analysis": "即使卡號或密碼沒有外洩，聯絡資料仍可能被利用於釣魚、冒充客服及身份核實繞過。公司披露不等同外部調查結論，亦未知受影響人數。",
+          "development": "補抓26日加拿大公布的事件；未見進一步確認受影響客戶規模。",
+          "watch": "追蹤Rogers通知、加拿大私隱監管機構及可能新增風險。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/legal/litigation/canadas-rogers-says-cyber-incident-hit-some-internet-tv-customers-data-accessed-2026-12-26/",
+              "publishedAt": "2026-12-26T18:09:43Z"
+            },
+            {
+              "name": "Canadian Press（CityNews）",
+              "url": "https://toronto.citynews.ca/2026/12/26/rogers-reports-cyber-security-incident-warns-customer-data-may-have-been-accessed/?rssa=",
+              "publishedAt": "2026-12-26T08:48:00-05:00"
+            }
+          ]
+        },
+        {
+          "id": "hk-influenza-winter-2026",
+          "category": "科學、醫療及健康",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "單一來源",
+          "title": "香港流感活動仍未見頂，專家料疫情或延續至農曆新年前後",
+          "summary": "呼吸系統科專家許樹昌27日表示，呼吸道樣本流感陽性比例近四周持續攀升，住院、門診、院舍及學校爆發等指標亦上升，判斷疫情尚未見頂，可能持續至農曆新年。",
+          "background": "衞生防護中心24日周報已確認香港進入冬季流感季節；25日新增兒童重症後，本季累計嚴重兒童流感個案33宗。",
+          "analysis": "專家推斷與現有監測方向一致，但見頂時間仍不確定。家庭、學校及醫療系統應參考衞生防護中心監測及防疫建議，而非把預測日期視為確定。",
+          "development": "27日新增專家對疫情持續時間與多項監測指標的評估，不是新增重症統計。",
+          "watch": "關注每週陽性率、住院及兒童重症數據、疫苗接種及醫療服務負荷。",
+          "sources": [
+            {
+              "name": "RTHK",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882978-20261227.htm?spTabChangeable=0",
+              "publishedAt": "2026-12-27T12:30:00+08:00"
+            },
+            {
+              "name": "RTHK English",
+              "url": "https://news.rthk.hk/rthk/en/component/k2/1882981-20261227.htm?archive_date=2026-12-27",
+              "publishedAt": "2026-12-27T13:15:00+08:00"
+            },
+            {
+              "name": "衞生防護中心（24日周報）",
+              "url": "https://www.chp.gov.hk/files/pdf/covid_flux_week51_24_12_2026_eng.pdf#page=10",
+              "publishedAt": "2026-12-24"
+            }
+          ]
+        }
+      ],
+      "note": "18:00 Evening Brief；實際截稿及提交 18:03:17 HKT（延期）。研究窗口自12月27日12:09:56 HKT至本次截稿，另補錄此前未涵蓋的實質發展。"
     }
   ]
 }
