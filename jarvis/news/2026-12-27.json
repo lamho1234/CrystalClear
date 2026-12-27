@@ -1176,6 +1176,457 @@
         }
       ],
       "note": "18:00 Evening Brief；實際截稿及提交 18:03:17 HKT（延期）。研究窗口自12月27日12:09:56 HKT至本次截稿，另補錄此前未涵蓋的實質發展。"
+    },
+    {
+      "slot": "23:00",
+      "publishedAt": "2026-12-27T23:11:21+08:00",
+      "summary": "中美貿易壁壘調查完成但結論未公布；伊朗提交新財政年度預算，以色列央行行長宣布提前離任；黎巴嫩局勢與俄烏停火風險持續。財新報道內地銀企直連疑遭AI輔助入侵（仍未獨立核實），印度Bank of Maharashtra案首次拘捕，Electrolux澳洲網店披露支付資料風險。香港回港潮、喀麥隆擠壓事故、太空站維修及Abbott召回亦有更新。",
+      "importance": 4,
+      "highlights": [
+        "中國完成兩項對美貿易壁壘調查，未公布結論或新措施。",
+        "伊朗預算草案防務相關撥款擬佔公共預算12.9%；以色列央行行長宣布提前卸任。",
+        "財新報道內地銀企直連入侵，未有獨立確認；印度銀行欺詐案首次拘捕，澳洲網店可能涉及支付卡資料外洩。",
+        "黎巴嫩、烏克蘭及鄰國、伊拉克和印孟局勢仍需追蹤。",
+        "香港截至21時逾109萬出入境人次；喀麥隆群眾擠壓事故初步傷亡更新。"
+      ],
+      "stories": [
+        {
+          "id": "lebanon-beirut-airport-protests-2026",
+          "category": "國際政治及地緣政治",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "真主黨確認高級指揮官身亡，黎巴嫩總統稱將尋求外交途徑",
+          "summary": "真主黨透過旗下媒體確認高級軍事指揮官Bilal Abu Issa在以色列軍事行動中身亡。黎巴嫩總統Joseph Aoun批評以方行動侵犯主權及違反既有協議，表示將透過外交及國際渠道協調。",
+          "background": "18:00已報道軍事行動升級及貝魯特機場部分復常；以方稱行動意在消除安全威脅。",
+          "analysis": "真主黨正式確認死亡補足此前以方說法。黎政府採取外交路線可降低誤判，但未代表交戰方已同意降溫；民航及民生仍受局勢影響。",
+          "development": "補錄真主黨確認及最新黎方外交表態。",
+          "watch": "各方是否落實既有停火框架、航班復常程度及外交斡旋。",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1883011-20261227.htm",
+              "publishedAt": "2026-12-27T22:40:00+08:00"
+            },
+            {
+              "name": "AP",
+              "url": "https://apnews.com/article/6258d868814cc80d84033723ce013083",
+              "publishedAt": "2026-12-26T19:53:54Z"
+            }
+          ]
+        },
+        {
+          "id": "ukraine-holiday-ceasefire-2026",
+          "category": "國際政治及地緣政治",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "俄烏戰事持續，摩爾多瓦確認未經許可的飛行活動",
+          "summary": "AP報道烏克蘭多地再遭攻擊並出現人員傷亡，修復工作仍在進行；摩爾多瓦國防部確認有未經許可的飛行活動，部分空域曾因安全原因臨時限制，其後重開。",
+          "background": "第一段節日停火已結束，下一段原定12月31日至1月2日。",
+          "analysis": "除冬季民生設施外，鄰國空域安全事件提高區域風險；摩方未在該公告確定責任方，不應將事件直接等同北約與俄方進入新衝突。",
+          "development": "補抓傍晚前未涵蓋的烏克蘭地方情況及摩方官方更新。",
+          "watch": "供暖與供電修復、下一階段停火有否實際執行、鄰國調查。",
+          "sources": [
+            {
+              "name": "AP",
+              "url": "https://apnews.com/article/9fd306598d2b106ded121d8a7ce0b11c",
+              "publishedAt": "2026-12-27T09:50:12Z"
+            },
+            {
+              "name": "摩爾多瓦國防部",
+              "url": "https://www.army.md/index.php/en/press-releases/inform-47",
+              "publishedAt": "2026-12-27"
+            }
+          ]
+        },
+        {
+          "id": "iran-hormuz-diplomacy",
+          "category": "國際政治及地緣政治",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "伊朗提出新財政年度預算，防務相關撥款擬佔公共預算12.9%",
+          "summary": "總統Masoud Pezeshkian向國會提交預算草案；Reuters引述其稱加強防務的撥款佔公共預算12.9%。總統亦承認石油出口受封鎖影響，並提出民生補貼、重建等安排。",
+          "background": "伊朗面對戰事、出口受阻及高通脹。草案不是國會最終通過的預算。",
+          "analysis": "防務、重建與家庭購買力需要競逐有限財政資源。若出口收入不及預期，政府可能面對融資及進口支付壓力；外匯與能源市場影響取決於封鎖及實際收入，而非預算數字本身。",
+          "development": "預算草案正式提交，提供新財政年度政策取向。",
+          "watch": "國會修訂、出口收入、匯率、通脹及海灣航運。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/middle-east/iran-prioritises-military-spending-war-squeezes-finances-2026-12-27/",
+              "publishedAt": "2026-12-27T11:49:35Z"
+            },
+            {
+              "name": "Tasnim",
+              "url": "https://www.tasnimnews.ir/en/news/2026/12/27/3782275/president-submits-iran-budget-bill-to-parliament",
+              "publishedAt": "2026-12-27T14:17:00+03:30"
+            }
+          ]
+        },
+        {
+          "id": "bangladesh-hasina-return-unrest-2026",
+          "category": "國際政治及地緣政治",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "印度西孟加拉邦承諾有條件保障Hasina安全，孟方仍要求引渡",
+          "summary": "西孟加拉邦首席部長Suvendu Adhikari表示，若孟加拉前總理Sheikh Hasina經該邦回國，邦政府會履行保障其安全的責任，但未知她是否及何時成行。孟加拉外交官員重申引渡才是可接受的回國方式。",
+          "background": "Hasina所屬政黨早前稱計劃28日回國；孟加拉政府反對自行回國安排。",
+          "analysis": "印方地方政府保障安全與孟方批准入境並非同一件事。引渡爭議、示威及通關限制仍可能影響雙邊關係及跨境商業。",
+          "development": "有印度高級地方官員公開作出有條件安全承諾，並非確認行程。",
+          "watch": "28日是否成行、官方通關公告、外交協商。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/asia-pacific/indian-state-promises-security-sheikh-hasinas-planned-bangladesh-return-2026-12-27/",
+              "publishedAt": "2026-12-27T13:06:00Z"
+            },
+            {
+              "name": "The Business Standard",
+              "url": "https://www.tbsnews.net/bangladesh/west-bengal-ensure-hasinas-security-bangladesh-border-if-she-arrives-suvendu-1644286",
+              "publishedAt": "2026-12-27T15:20:00+06:00"
+            }
+          ]
+        },
+        {
+          "id": "iraq-state-militia-tensions-2026",
+          "category": "國際政治及地緣政治",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "伊拉克調整軍方高層人事，政府與親伊朗武裝組織緊張持續",
+          "summary": "Reuters引述伊拉克官方通訊社，指當局27日任命兩名軍方新指揮官；伊拉克當地媒體Shafaq News亦引述安全消息人士報道人事變動。政府已提高全國安全警戒。",
+          "background": "總理Ali al-Zaidi政府試圖加強國家對武裝力量的控制，與Kataib Hezbollah存在爭議。",
+          "analysis": "人事調整反映國家安全治理壓力，但不等於衝突必然擴大。持續緊張可能增加能源、外商營運及外交風險。",
+          "development": "新一輪高層任命。",
+          "watch": "伊拉克政府與武裝組織的政治協商、安全狀況、石油出口及國際反應。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/middle-east/iraq-appoints-new-navy-air-defence-commanders-amid-heightened-security-alert-2026-12-27/",
+              "publishedAt": "2026-12-27T12:29:32Z"
+            },
+            {
+              "name": "Shafaq News",
+              "url": "https://www.shafaq.com/en/Security/New-naval-air-defense-commanders-appointed-in-Iraq",
+              "publishedAt": "2026-12-27T12:24:40Z"
+            }
+          ]
+        },
+        {
+          "id": "us-china-busan-trade-truce-2026",
+          "category": "香港及中國",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "中國完成兩項對美貿易壁壘調查，暫不公布結論",
+          "summary": "商務部發言人表示，兩項涉及美國影響全球產供鏈及綠色產品貿易的調查已依法完成，最終結論將適時公布。未宣布新關稅或反制措施。",
+          "background": "中國3月啟動對等調查，9月延長至27日；中美貿易休戰近期延至2027年7月10日。",
+          "analysis": "結論暫未公開，企業難以判斷後續合規成本。若談判維持，休戰可保留供應鏈調整空間；也不能排除新政策摩擦，尤其科技及綠色產品。",
+          "development": "調查期限屆滿並確認完成，而非已採取措施。",
+          "watch": "正式調查結論、美方回應及是否有具體措施。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/china/china-completes-us-trade-barrier-probes-holds-back-findings-2026-12-27/",
+              "publishedAt": "2026-12-27T10:15:30Z"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1883002-20261227.htm",
+              "publishedAt": "2026-12-27T19:52:00+08:00"
+            },
+            {
+              "name": "中國商務部（9月調查延期公告）",
+              "url": "https://cacs.mofcom.gov.cn/article/ajycs/jkdc/202609/189382.html",
+              "publishedAt": "2026-09-27T16:03:58+08:00"
+            }
+          ]
+        },
+        {
+          "id": "israel-central-bank-governor-resignation-2026",
+          "category": "全球經濟及金融市場",
+          "importance": 4,
+          "status": "突發",
+          "confidence": "官方確認",
+          "title": "以色列央行行長Amir Yaron宣布提前卸任，願留任至2027年3月交接",
+          "summary": "Reuters引述以色列央行公開的辭任信，Yaron已向總理表明離任意願，必要時會留至明年3月，以留出任命繼任人的時間。",
+          "background": "Yaron自2018年履職，2023年獲續任；近期曾警告增加防務開支對赤字及債務的壓力。",
+          "analysis": "央行領導交接增加政策不確定性，市場可能關注新行長能否延續央行獨立性及通脹管理。辭任不等於即時改變利率政策。",
+          "development": "確認提前離任安排，繼任人未公布。",
+          "watch": "新任人選、央行獨立性、2027財政方案及貨幣政策。",
+          "sources": [
+            {
+              "name": "Reuters（引述央行公開辭任信）",
+              "url": "https://www.reuters.com/world/middle-east/israels-bank-governor-amir-yaron-resigns-statement-2026-12-27/",
+              "publishedAt": "2026-12-27T13:05:56Z"
+            }
+          ]
+        },
+        {
+          "id": "china-corporate-payments-ai-cyber-dec-2026",
+          "category": "銀行、金融科技及支付",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "單一來源",
+          "title": "財新：內地逾50家第三方支付機構相關銀企直連結算帳戶據報遭入侵",
+          "summary": "財新引述多名支付業人士，指逾50家第三方支付機構相關銀企直連業務結算帳戶據報遭借助AI工具的入侵，個別企業損失數百萬元人民幣。Reuters 27日跟進但引述財新，並非獨立驗證。尚未核實監管機構或涉事企業公開事故公告。",
+          "background": "銀企直連使企業內部系統與銀行支付流程相連；事件規模與AI具體角色仍待查證。",
+          "analysis": "如果報道屬實，風險不只在銀行端，也包括企業付款指令、外判服務及授權治理。應區分受影響連接、已確認損失及客戶帳戶；不能由此推斷普通銀行卡或所有支付機構已遭攻擊。",
+          "development": "補錄26日晚財新原報道及27日Reuters跟進。",
+          "watch": "央行及支付機構公告、受影響實體數目、確認損失、補救和根因。",
+          "sources": [
+            {
+              "name": "財新",
+              "url": "https://finance.caixin.com/2026-12-26/102519369.html",
+              "publishedAt": "2026-12-26T18:56:42+08:00"
+            },
+            {
+              "name": "Reuters（引述財新）",
+              "url": "https://www.reuters.com/legal/government/ai-powered-hack-hits-over-50-chinese-payment-firms-caixin-reports-2026-12-27/",
+              "publishedAt": "2026-12-27T05:33:37Z"
+            }
+          ]
+        },
+        {
+          "id": "india-bank-cyber-incidents-dec-2026",
+          "category": "銀行、金融科技及支付",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "印度Bank of Maharashtra欺詐案首次拘捕疑犯，涉約9.25億盧比",
+          "summary": "Pune警方向The Indian Express確認首次拘捕兩人，調查涉及約92.5 crore盧比的未授權交易。Moneycontrol引述PTI及當地媒體報道相同案情；凍結或追回金額在不同報道為約17.5至21 crore盧比，口徑可能不同。",
+          "background": "案件涉及企業及機構付款帳戶；警方跨銀行追蹤資金，已聯絡中央機構。被調查帳戶並不等同有罪。",
+          "analysis": "跨銀行追回資金有時間敏感性；大額企業支付需要獨立授權與異常交易監控。拘捕並未確定全部責任或證明根因，與其他印度銀行事故亦未確認有因果關係。",
+          "development": "首次正式拘捕；The Indian Express稱銀行已補回受影響帳戶款項，實際追回金額仍待統一。",
+          "watch": "司法程序、追回比例、機構付款恢復、銀行及監管披露。",
+          "sources": [
+            {
+              "name": "The Indian Express",
+              "url": "https://indianexpress.com/article/cities/pune/bank-of-maharashtra-cyber-heist-rs-92-5-crore-pune-police-arrest-couple-11022528/",
+              "publishedAt": "2026-12-27T10:40:23+05:30"
+            },
+            {
+              "name": "Moneycontrol（引用PTI及當地報道）",
+              "url": "https://www.moneycontrol.com/news/business/rs-92-54-crore-65-000-bank-accounts-and-a-pune-couple-first-arrests-in-bank-of-maharashtra-cyber-fraud-14111834.html",
+              "publishedAt": "2026-12-27T11:36:00+05:30"
+            }
+          ]
+        },
+        {
+          "id": "electrolux-australia-payment-data-breach-2026",
+          "category": "AI、科技及網絡安全",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "Electrolux澳洲網店披露網安事故，約1.8萬客戶可能受影響",
+          "summary": "Electrolux稱五個澳洲網店曾遭未授權程式影響，可能收集客戶聯絡及支付卡資料；潛在受影響期為9月1日至12月25日。公司稱26日已處理問題，約18,000名客戶可能受影響。",
+          "background": "公司說涉及第三方供應商存取權限；Reuters及澳洲ABC報道公司公告。",
+          "analysis": "電商付款流程的第三方供應鏈可形成資料暴露風險；估計受影響的人數不等於已證實有相同數量卡資料外洩或欺詐。發卡及收單端需依正式通知判斷風險。",
+          "development": "補錄公司27日披露的可能影響範圍。",
+          "watch": "公司向客戶及監管通知、實際外洩範圍、發卡端後續處理。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/legal/government/electrolux-says-cyberattack-australian-online-stores-may-impact-18000-customers-2026-12-27/",
+              "publishedAt": "2026-12-27T07:11:42Z"
+            },
+            {
+              "name": "ABC News",
+              "url": "https://www.abc.net.au/news/2026-12-27/electrolux-malicious-code-18000-customers/107538966",
+              "publishedAt": "2026-12-27"
+            }
+          ]
+        },
+        {
+          "id": "cameroon-yaounde-concert-crowd-crush-2026",
+          "category": "國際政治及地緣政治",
+          "importance": 3,
+          "status": "突發",
+          "confidence": "多方來源確認",
+          "title": "喀麥隆雅溫得演唱會人群擠壓事故，總統府公布初步傷亡",
+          "summary": "Reuters引述喀麥隆總統府聲明，雅溫得一場演唱會前發生人群擠壓事故，初步至少21人死亡、31人受傷；AP獨立引述當局及醫院確認事故。",
+          "background": "當局正進行緊急救援及調查。",
+          "analysis": "死亡與受傷數字仍為暫定；事故原因與責任未有最終調查。大型活動的人流管理、緊急救援與場地安全將是後續關注焦點。",
+          "development": "總統府27日確認初步傷亡數字。",
+          "watch": "官方調查及醫院更新。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/africa/least-21-killed-cameroon-stadium-crush-ahead-concert-2026-12-27/",
+              "publishedAt": "2026-12-27T14:43:21Z"
+            },
+            {
+              "name": "AP",
+              "url": "https://apnews.com/article/2f01f474e6097b44f3e03a3930d94324",
+              "publishedAt": "2026-12-27T11:05:08Z"
+            }
+          ]
+        },
+        {
+          "id": "hk-christmas-new-year-border-traffic-2026",
+          "category": "香港及中國",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "單一來源",
+          "title": "香港長周末最後一日截至21時逾109萬出入境人次",
+          "summary": "香港電台報道截至21時入境逾66.4萬人次、出境逾42.9萬人次，其中香港居民入境逾51.2萬人次。",
+          "background": "聖誕長周末最後一日，早前報告已提示回港高峰。",
+          "analysis": "淨流入反映回港需求增加；人次並非獨立人數或消費額，不能直接推算零售收入。",
+          "development": "新增21時的階段性出入境數字，並非全日結算。",
+          "watch": "入境處全日數據、口岸和跨境交通復常。",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1883019-20261227.htm",
+              "publishedAt": "2026-12-27T22:36:00+08:00"
+            }
+          ]
+        },
+        {
+          "id": "cathay-cx257-chengdu-diversion-dec-2026",
+          "category": "商業及企業動態",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "國泰香港往倫敦CX257因技術問題轉降成都，乘客及機組安全",
+          "summary": "國泰回覆SCMP及香港電台，指CX257因技術問題預防性轉降成都，乘客及機組安全，安排替代飛機將旅客送返香港再接續旅程；原飛機正接受檢查。",
+          "background": "聖誕期間航空需求偏高，替代航班及轉機安排可能受限。",
+          "analysis": "安全降落得到航空公司確認，但故障原因未公布，不應據此判斷機型存在系統性安全問題。",
+          "development": "27日確認轉降與後續旅客安排。",
+          "watch": "替代航班實際安排、技術檢查結果。",
+          "sources": [
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/news/hong-kong/transport/article/3379458/cathay-pacific-london-bound-flight-diverts-chengdu-over-technical-issue",
+              "publishedAt": "2026-12-27T19:48:00+08:00"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1883015-20261227.htm",
+              "publishedAt": "2026-12-27T21:28:00+08:00"
+            }
+          ]
+        },
+        {
+          "id": "renault-alpine-a390-stop-drive-recall-2026",
+          "category": "商業及企業動態",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "Renault約2,200輛Alpine A390電動車因潛在火警風險召回",
+          "summary": "Renault發言人向媒體確認，全球約2,200輛Alpine A390因部件可能過熱而需要停止駕駛及召回，其中約半數在法國；公司當時未收到相關火警報告。香港電台引述新華社報道逾1,100輛停駛，未明示與全球數字是否同一統計範圍。",
+          "background": "公司正為受影響車主安排替代交通。",
+          "analysis": "此為特定車型和批次安全措施，不能外推至所有Renault或電動車。召回成本、替代交通及車主信任是企業影響。",
+          "development": "補錄26至27日公司向媒體確認的緊急安全措施。",
+          "watch": "車主應依品牌正式通知及車架號查詢受影響範圍；關注修復安排。",
+          "sources": [
+            {
+              "name": "Investing.com",
+              "url": "https://www.investing.com/news/stock-market-news/renault-warns-alpine-a390-owners-to-stop-driving-over-faulty-rearmotor-inverter-5104155",
+              "publishedAt": "2026-12-26"
+            },
+            {
+              "name": "Times of India（引述公司發言人）",
+              "url": "https://timesofindia.indiatimes.com/business/international-business/renault-recalls-2200-alpine-a390-electric-cars-over-potential-engine-fire-risk/articleshow/137076280.cms",
+              "publishedAt": "2026-12-27T11:59:50+05:30"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882995-20261227.htm",
+              "publishedAt": "2026-12-27T17:57:00+08:00"
+            }
+          ]
+        },
+        {
+          "id": "iss-cooling-loop-repair-2026",
+          "category": "科學、醫療及健康",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "NASA確認國際太空站第二次出艙維修已開始",
+          "summary": "NASA公布太空人開始第二次出艙，繼續處理故障冷卻迴路。另一冷卻迴路仍正常，太空站運行狀態穩定；截稿未核實維修完成。",
+          "background": "12月21日一條外部冷卻迴路停止運作；24日首次維修未完成泵組件更換。",
+          "analysis": "冷卻冗餘有助維持運作，但完整冗餘是否恢復須看替換及測試結果。",
+          "development": "27日第二輪出艙由計劃進入執行階段。",
+          "watch": "NASA宣布維修結果及冷卻功能測試。",
+          "sources": [
+            {
+              "name": "NASA",
+              "url": "https://www.nasa.gov/blogs/spacestation/2026/12/27/second-spacewalk-begins-to-replace-failed-pump-module/",
+              "publishedAt": "2026-12-27T07:21:00-05:00"
+            },
+            {
+              "name": "NASA",
+              "url": "https://www.nasa.gov/blogs/spacestation/2026/12/27/astronauts-prep-for-spacewalk-to-continue-thermal-repairs/",
+              "publishedAt": "2026-12-27T06:03:00-05:00"
+            }
+          ]
+        },
+        {
+          "id": "abbott-therapeutic-nutrition-recall-dec-2026",
+          "category": "科學、醫療及健康",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "Abbott自願回收52個批次治療營養產品，主要供美國等醫療機構",
+          "summary": "美國FDA 26日轉載Abbott 23日召回公告，涉及52個批次、8液量盎司紙盒裝的指定治療營養產品，因可能變質。主要銷往美國及部分加勒比地區醫療機構及分銷商。不涉及嬰兒配方奶或一般零售塑膠瓶裝產品。",
+          "background": "部分受影響產品亦可於網上購得；應按FDA及Abbott公布的產品和批次核對。",
+          "analysis": "醫療機構應核實批次及替代供應；召回不等於品牌所有產品有問題，亦未確認香港供應受影響。",
+          "development": "補錄FDA公告及27日晚香港媒體跟進。",
+          "watch": "FDA及各地監管機構公告、具體批次與回收進度。",
+          "sources": [
+            {
+              "name": "FDA（Abbott公告）",
+              "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/abbott-voluntarily-recalls-select-therapeutic-nutrition-products-sold-predominantly-institutional",
+              "publishedAt": "2026-12-26"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1883014-20261227.htm",
+              "publishedAt": "2026-12-27T21:21:00+08:00"
+            }
+          ]
+        },
+        {
+          "id": "japan-year-end-heavy-snow-2026",
+          "category": "科學、醫療及健康",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "單一來源",
+          "title": "日本北陸、岐阜仍有大雪，交通風險未解除",
+          "summary": "香港電台引述NHK，預測至當地28日中午的24小時降雪可達北陸50厘米、岐阜40厘米，山區尤須留意。",
+          "background": "此前北海道機場及鐵路已受大雪影響。",
+          "analysis": "降雪預報不是實測積雪，交通及航班仍可能變動。",
+          "development": "27日晚新增北陸及岐阜降雪預報。",
+          "watch": "當地氣象部門與鐵路、航空營運公告。",
+          "sources": [
+            {
+              "name": "香港電台（引述NHK）",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882996-20261227.htm",
+              "publishedAt": "2026-12-27T18:58:00+08:00"
+            }
+          ]
+        }
+      ],
+      "note": "23:00 Night Digest；實際截稿及提交 23:11:21 HKT（延期）。研究窗口自12月27日18:03:17 HKT至本次截稿，另補錄此前未涵蓋的實質發展。",
+      "dailyRecap": [
+        "早上：中東及紅海地區緊張，烏克蘭節日停火後供暖受阻；印度Jio Payments Bank欺詐疑案及香港節日出入境受關注。",
+        "中午：中國11月工業利潤按年增4.9%，較10月增20.1%放緩；香港海關金錢服務經營者網安指引、Coinbase公司資金事故、日本數碼機構資料風險及SK hynix HBM4E更新。",
+        "傍晚：黎巴嫩安全局勢惡化、貝魯特機場部分復常；剛果Ebola疫情數據上升；香港政府AI項目及印度CSB Bank事故補錄。",
+        "夜間：中方完成對美貿易壁壘調查；伊朗預算及以色列央行交接，金融網安多宗事故補錄，香港回港潮及公共安全事件更新。",
+        "全日主線：地緣政治、貿易政策、支付系統及供應鏈安全風險仍須分辨確定事實與未證實消息。"
+      ],
+      "tomorrowWatch": [
+        "孟加拉前總理Hasina是否按其政黨所稱於28日返回，雙方政府是否調整立場。",
+        "俄烏下一段節日停火準備、基輔民生系統恢復，以及摩爾多瓦空域事件調查。",
+        "中美貿易調查正式結論、油價與匯率於交易日的反應、伊朗與以色列財政政策。",
+        "內地銀企直連事件是否有監管或機構確認；印度銀行案件追回進度及香港Livi Bank FPS恢復公告。",
+        "剛果Ebola官方新數據、NASA冷卻系統維修結論、香港出入境全日結算及赴日交通狀況。",
+        "塞爾維亞總統選舉投票結束後的正式結果及獨立監察報告（未有結果前不作推斷）。"
+      ]
     }
   ]
 }
