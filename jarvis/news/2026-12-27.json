@@ -1,0 +1,376 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-27",
+  "editions": [
+    {
+      "slot": "08:00",
+      "publishedAt": "2026-12-27T08:07:53+08:00",
+      "summary": "沙特與胡塞武裝衝突再造成人員死傷，也門塔伊茲收容設施遇襲；基輔近3,000幢住宅一度失去供暖。美國南佛州部分航班改道，古巴軍事行動未獲確認；Hasina再重申孟加拉回國計劃。尼日利亞Bauchi再次發生慈善活動人群擠壓事故。中國工信部部署2027年工業政策，印度Jio Payments Bank據報涉3,630萬盧比網絡欺詐。補錄伊拉克外交通話、加沙身份確認、台灣以東執法結束、AI詞元統計、香港冷鋒與過關人流。",
+      "importance": 4,
+      "highlights": [
+        "沙特民防確認平民傷亡，也門收容設施遇襲責任待獨立核實。",
+        "基輔近3,000幢住宅一度缺乏供暖；美古緊張局勢下的航班限制原因尚未證實。",
+        "印度Jio Payments Bank據報涉第三方系統事故及約₹3,630萬欺詐。",
+        "中國公布2027年工業政策安排；香港早上實測9度。"
+      ],
+      "stories": [
+        {
+          "id": "saudi-houthi-energy-risk-2026",
+          "category": "國際政治及地緣政治",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "沙特民防確認利雅得再出現平民傷亡，沙特與胡塞武裝衝突升溫",
+          "summary": "沙特民防部門26日公布，攔截安全威脅後的墜落碎片導致首都利雅得平民死傷。沙方歸責於也門胡塞武裝；胡塞方面則稱其行動回應沙特在也門的軍事行動。對個別聲稱的能源設施損傷，暫無全面獨立驗證。",
+          "background": "近期沙特與胡塞武裝的跨境衝突持續，24日報道的攔截事件未有傷亡，此次情況有別。",
+          "analysis": "平民安全、區域航空、保險及能源設施的營運風險均可能受影響。然而，不能由個別事件推論沙特整體能源供應已中斷。",
+          "development": "補錄26日晚間沙特官方傷亡通報及Reuters報道。",
+          "watch": "沙特及胡塞方面正式通報、能源生產與航運保障措施、外交降溫安排。",
+          "sources": [
+            {
+              "name": "Saudi Press Agency（民防通報）",
+              "url": "https://www.spa.gov.sa/en/N2765327",
+              "publishedAt": "2026-12-26"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/middle-east/two-women-killed-by-shrapnel-intercepted-houthi-missile-riyadh-region-saudi-2026-12-26/",
+              "publishedAt": "2026-12-26T14:58:23Z"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882946-20261226.htm?spTabChangeable=0",
+              "publishedAt": "2026-12-26T22:43:00+08:00"
+            }
+          ]
+        },
+        {
+          "id": "yemen-taiz-humanitarian-crisis-2026",
+          "category": "國際政治及地緣政治",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "也門塔伊茲收容流離失所者的學校遇襲，政府呼籲國際介入",
+          "summary": "也門獲國際承認的政府通報塔伊茲一所收容流離失所者的學校遇襲，造成平民傷亡。Reuters亦向當地醫護人員核實有平民死亡；政府指責胡塞武裝，但Reuters未能獨立核實襲擊來源。也門人權部其後要求國際社會採取行動。",
+          "background": "聯合國近期指塔伊茲約100萬人受衝突及援助受阻影響。",
+          "analysis": "避難設施受損會增加二次流離失所、醫療超負荷及人道援助需求。事件存在不同立場，應區分傷亡消息與尚未獨立證實的歸責。",
+          "development": "補錄26日事件與政府後續呼籲。",
+          "watch": "聯合國或獨立人道組織的情況評估、援助通道及事故調查。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/middle-east/seven-killed-strike-school-yemens-taiz-medical-sources-say-2026-12-26/",
+              "publishedAt": "2026-12-26T13:14:44Z"
+            },
+            {
+              "name": "Anadolu Agency",
+              "url": "https://h.aa.com.tr/en/middle-east/yemen-calls-for-urgent-international-action-to-stop-houthi-attacks-on-civilians-in-taiz/4172006",
+              "publishedAt": "2026-12-26"
+            }
+          ]
+        },
+        {
+          "id": "ukraine-holiday-ceasefire-2026",
+          "category": "國際政治及地緣政治",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "基輔近3,000幢住宅一度失去供暖，俄烏互指違反節日停火",
+          "summary": "Reuters及烏克蘭UNN報道，烏克蘭官員稱截至26日上午基輔近3,000幢住宅未恢復供暖，其中約2,000幢在停火前已受影響，另約1,000幢屬新增。部分地區供水及供電亦受影響，維修正在進行。俄烏雙方均指責對方違反停火，說法未經獨立全面核實。",
+          "background": "26日早晚兩期已報道首段停火期滿後基輔受襲，此次補充民生服務規模及既有停供與新增之別。",
+          "analysis": "冬季供暖與供電中斷是民生及戰後復原的重要風險；停火安排的成效須視實際執行情況，不能以片面統計下結論。",
+          "development": "補錄具體供暖規模；尚未核實27日早上仍未供暖的實際數字。",
+          "watch": "供暖、供電及供水修復率，美方斡旋及下一段節日停火能否執行。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/europe/mayor-says-missiles-struck-kyiv-after-christmas-ceasefire-2026-12-25/",
+              "publishedAt": "2026-12-25T23:42:39Z"
+            },
+            {
+              "name": "UNN",
+              "url": "https://unn.ua/en/news/in-kyiv-up-to-3000-buildings-are-without-heat-as-a-result-of-enemy-strikes",
+              "publishedAt": "2026-12-26T11:06:00+02:00"
+            }
+          ]
+        },
+        {
+          "id": "us-cuba-pressure-2026",
+          "category": "國際政治及地緣政治",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "美國南佛羅里達部分國際航班改道，古巴局勢仍具不確定性",
+          "summary": "Anadolu及香港電台報道，美國聯邦航空局（FAA）因未具體說明的特殊行動要求部分南佛羅里達國際抵達航班按調整航線飛行。Reuters亦核實聖誕期間有美國軍艦出現在古巴近海的影像。美國尚未公布對古巴採取軍事行動的決定，兩件事是否相關亦無官方確認。",
+          "background": "此前美國總統特朗普表示仍在評估對古巴政策，古巴政府反對美方威脅。",
+          "analysis": "兩項訊息可能影響航空與政治風險評估，但不足以證實即將發生軍事行動。民航改道不等同全面停航，而原因仍可能涉及其他政府活動。",
+          "development": "27日03:28 HKT香港電台跟進民航限制；補錄此前未涵蓋的Reuters影像核實。",
+          "watch": "FAA後續公告、美古外交聲明、實際民航服務及安全風險。",
+          "sources": [
+            {
+              "name": "Anadolu Agency",
+              "url": "https://u.aa.com.tr/en/americas/citing-unspecified-special-operations-us-aviation-regulator-reroutes-south-florida-bound-flights-in-area-near-cuba/4171466",
+              "publishedAt": "2026-12-26"
+            },
+            {
+              "name": "Reuters（Investing.com刊載）",
+              "url": "https://www.investing.com/news/world-news/us-warship-spotted-off-cuba-as-fears-of-military-strike-mount-5104126",
+              "publishedAt": "2026-12-26T01:14:00Z"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882952-20261227.htm?spTabChangeable=0",
+              "publishedAt": "2026-12-27T03:28:00+08:00"
+            }
+          ]
+        },
+        {
+          "id": "bangladesh-hasina-return-unrest-2026",
+          "category": "國際政治及地緣政治",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "孟加拉前總理Hasina再確認周一擬回國，政府否定其安排可行性",
+          "summary": "Reuters報道流亡印度的孟加拉前總理Sheikh Hasina再次表示擬於12月28日回國，孟加拉政府方面則表示她不能繞過司法程序及旅行規定。AP記者報道孟加拉當局已提高保安戒備及局部出現政治不穩。截稿時她仍未實際回國。",
+          "background": "Hasina於2024年政局變動後離國，現面對缺席死刑判決；25日相關政黨已稱擬於28日返回。",
+          "analysis": "事件可能引發集會、交通及商業活動受阻，亦考驗孟印司法及外交合作。前總理的計劃與實際能否入境須分開判斷。",
+          "development": "補錄26日Hasina本人重申及政府回應，以及AP核實的戒備升級。",
+          "watch": "28日是否成行、印度及孟加拉政府正式決定、公共秩序及司法程序。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/asia-pacific/ousted-bangladeshi-pm-hasina-reaffirms-return-plan-government-dismisses-it-2026-12-26/",
+              "publishedAt": "2026-12-26T11:56:50Z"
+            },
+            {
+              "name": "Associated Press",
+              "url": "https://apnews.com/article/5cd12d293e8804191896e0fa318c16e8",
+              "publishedAt": "2026-12-26T02:38:26Z"
+            }
+          ]
+        },
+        {
+          "id": "nigeria-bauchi-crowd-crush-2026",
+          "category": "國際政治及地緣政治",
+          "importance": 4,
+          "status": "突發",
+          "confidence": "多方來源確認",
+          "title": "尼日利亞Bauchi聖誕食物分發活動發生致命人群擠壓事故",
+          "summary": "尼日利亞Bauchi州州長及警方26日通報，聖誕慈善相關活動發生人群擠壓事故，至少20人死亡，活動已暫停。Reuters、AP及香港電台均有報道。",
+          "background": "這是繼25日Calabar另一宗人群擠壓事故後，兩日內再發生類似悲劇；兩起事故屬不同事件。",
+          "analysis": "高生活成本及對食物援助的需求可能令大型派發活動面對更大人流壓力；具體成因須由警方調查。公共活動的容量規劃、人流管理及分批派發是重要安全議題。",
+          "development": "27日凌晨香港電台報道第二宗事故；補錄26日國際通訊社消息。",
+          "watch": "官方調查、傷者支援及後續大型慈善活動的安全安排。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/africa/christmas-crowd-crush-kills-least-20-northern-nigeria-governor-says-2026-12-26/",
+              "publishedAt": "2026-12-26T13:23:02Z"
+            },
+            {
+              "name": "Associated Press",
+              "url": "https://apnews.com/article/687c1dbfe11a9c975ba1b5fa7f575d1b",
+              "publishedAt": "2026-12-26T13:55:37Z"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882949-20261227.htm?spTabChangeable=0",
+              "publishedAt": "2026-12-27T01:37:00+08:00"
+            }
+          ]
+        },
+        {
+          "id": "china-industrial-policy-2027",
+          "category": "香港及中國",
+          "importance": 4,
+          "status": "一般",
+          "confidence": "官方確認",
+          "title": "工信部部署2027年工業政策，AI製造、產能調控及電池追溯列重點",
+          "summary": "中國工信部26日發布全國工業和信息化工作會議消息。2027年工作包括推動AI終端消費與智能製造，發展6G及智算集群，推進新能源汽車動力電池數字身份管理，調控光伏、鋰電池產能，以及清理拖欠企業帳款。",
+          "background": "內地此前部署較積極財政政策，此次公布具體的工業及信息化工作方向。",
+          "analysis": "產業政策可能支持自動化、先進製造及算力需求，也反映監管部門關注部分行業供過於求及非理性競爭。工作部署不等於補貼金額、強制產能削減或具體實施標準已經確定。",
+          "development": "補錄26日發布的年度工業政策安排。",
+          "watch": "後續正式政策文件、企業投資及產能利用率、電池數字身份制度的實施範圍。",
+          "sources": [
+            {
+              "name": "中國工業和信息化部",
+              "url": "https://www.miit.gov.cn/xwfb/bldhd/art/2026/art_1743ee71b5ad410f94f4322bb7f7f4eb.html",
+              "publishedAt": "2026-12-26T11:07:00+08:00"
+            },
+            {
+              "name": "新華社",
+              "url": "https://www.xinhuanet.com/fortune/20261226/8a3b70025fa24cbd9aca995c20c1f0ff/c.html",
+              "publishedAt": "2026-12-26T15:17:39+08:00"
+            }
+          ]
+        },
+        {
+          "id": "jio-payments-bank-third-party-fraud-2026",
+          "category": "銀行、金融科技及支付",
+          "importance": 4,
+          "status": "突發",
+          "confidence": "單一來源",
+          "title": "印度Jio Payments Bank據報涉3,630萬盧比欺詐，警方調查第三方系統",
+          "summary": "Times of India引述印度孟買新城警方及報案資料，指Jio Payments Bank疑因外判交易服務商系統遭未授權存取，出現約110宗未經授權轉帳，涉款約₹3,630萬；警方稱已凍結約₹680萬。Hindustan Times亦獨立報道同一地區及金額的支付銀行案件，未點名銀行。尚未找到銀行正式事故公告。",
+          "background": "案情顯示可能涉及銀行代理服務及第三方系統；與其他印度銀行近期事故或香港FPS事件是否有關，並無證據。",
+          "analysis": "事涉第三方風險、交易監控、受款方追索及賠償責任。警方凍結款項不表示資金已悉數歸還，也不能推定所有零售客戶資產受影響。 銀行名稱暫只見Times of India具名報道，另一媒體核對事故而非獨立確認銀行身份。",
+          "development": "補錄26日媒體披露、警方立案及初步資金追蹤。",
+          "watch": "Jio正式聲明、監管披露、受影響服務與客戶範圍、追回及賠償成效。",
+          "sources": [
+            {
+              "name": "Times of India",
+              "url": "https://timesofindia.indiatimes.com/city/navi-mumbai/jio-payments-bank-suffers-rs-3-63-crore-cyber-fraud-after-hackers-compromise-a-software-firms-system-triggering-110-unauthorised-transfers-police-trace-funds-to-mule-accounts-across-india/articleshow/137053226.cms",
+              "publishedAt": "2026-12-26T09:56:00+05:30"
+            },
+            {
+              "name": "Hindustan Times",
+              "url": "https://www.hindustantimes.com/cities/mumbai-news/363-cr-siphoned-off-from-payments-bank-in-cyberattack-101798222540027.html",
+              "publishedAt": "2026-12-26T07:38:30+05:30"
+            }
+          ]
+        },
+        {
+          "id": "gaza-aid-access-eisenkot-2026",
+          "category": "國際政治及地緣政治",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "哈馬斯確認一名約旦河西岸領導層成員在加沙死亡",
+          "summary": "哈馬斯26日發聲明證實組織一名西岸領導層成員在加沙死亡；以色列方面早前確認打擊一名哈馬斯高級人員。對以方所指具體行為及事件其他細節，仍未全面獨立核實。",
+          "background": "昨晚已報道加沙再傳致命襲擊，此次是相關身份的後續確認，而非另行重複計算傷亡。",
+          "analysis": "事件可能令解除武裝及停火斡旋更為複雜。對平民保護、人道援助的需要沒有因此降低。",
+          "development": "27日04:37 HKT香港電台報道哈馬斯確認；Reuters更新報道亦有引述。",
+          "watch": "各方停火安排、談判消息及援助通行。",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882955-20261227.htm?spTabChangeable=0",
+              "publishedAt": "2026-12-27T04:37:00+08:00"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/middle-east/israeli-strikes-gaza-kill-eight-people-palestinian-officials-say-2026-12-26/",
+              "publishedAt": "2026-12-26T14:25:27Z"
+            }
+          ]
+        },
+        {
+          "id": "iraq-kuwait-regional-security-dec-2026",
+          "category": "國際政治及地緣政治",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "伊拉克與伊朗外長通話，伊方表達避免巴格達局勢升級意願",
+          "summary": "伊拉克外交部表示，兩國外長26日通電話；伊朗外長阿拉格齊表達關切，稱伊朗致力避免局勢升級並願提供協助。",
+          "background": "昨晚已有伊拉克全國安全戒備升級的報告，此次補充外交層面的反應。",
+          "analysis": "外交溝通顯示各方有管理危機的需要，但尚未代表相關武裝組織停止威脅或伊拉克安全風險已解除。",
+          "development": "補錄26日22:58 HKT香港電台引述外交部的報道。",
+          "watch": "兩國後續公開聲明、伊拉克政府安全措施及地區外交進展。",
+          "sources": [
+            {
+              "name": "香港電台（引述伊拉克外交部）",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882947-20261226.htm?spTabChangeable=0",
+              "publishedAt": "2026-12-26T22:58:00+08:00"
+            }
+          ]
+        },
+        {
+          "id": "china-taiwan-east-maritime-enforcement-2026",
+          "category": "國際政治及地緣政治",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "中方宣布台灣以東海上交通執法及救援演練結束",
+          "summary": "中國央視26日報道交通運輸部宣布第二次台灣以東海域海上交通專項執法與救助演練完成，稱期間核查205艘次過往船舶。中方將活動與日菲海域劃界談判聯繫；相關主權與管轄立場存在爭議。",
+          "background": "24日已追蹤該行動開始。",
+          "analysis": "新增資訊是中方宣布完成，並非新的常態化管轄已獲國際承認。需觀察周邊各方後續外交及船舶通行安排。",
+          "development": "補錄26日結束通報及官方數據。",
+          "watch": "台灣、日本、菲律賓方面的公開回應及海上交通實際影響。",
+          "sources": [
+            {
+              "name": "央視新聞（中安在線刊載）",
+              "url": "https://api.app.anhuinews.com/pc/content/10014918.html",
+              "publishedAt": "2026-12-26T16:16:36+08:00"
+            }
+          ]
+        },
+        {
+          "id": "hk-christmas-new-year-border-traffic-2026",
+          "category": "香港及中國",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "單一來源",
+          "title": "香港26日晚上9時出入境逾110萬人次，今日料回港高峰",
+          "summary": "香港電台26日晚報道，截至當晚9時香港錄得逾110萬出入境人次，包括逾54萬入境、約56.2萬出境。政府早前預計27日陸路入境人次約74.4萬。",
+          "background": "上一期只涵蓋下午4時的截段數字，今次補充晚間數字。",
+          "analysis": "回程口岸與接駁運輸需求可能在假期尾段集中；預測不等於今日實際數字，昨日晚上9時的統計亦非全日數據。",
+          "development": "補錄26日22:34 HKT更新。",
+          "watch": "出入境全日統計、口岸輪候和公共交通實際情況。",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882945-20261226.htm?spTabChangeable=0",
+              "publishedAt": "2026-12-26T22:34:00+08:00"
+            },
+            {
+              "name": "香港政府新聞網（回程高峰預測）",
+              "url": "https://www.news.gov.hk/chi/2026/12/20261223/20261223_121216_480.html",
+              "publishedAt": "2026-12-23"
+            }
+          ]
+        },
+        {
+          "id": "hk-cold-surge-dec-2026",
+          "category": "香港及中國",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "香港天文台錄9度，創入冬以來新低",
+          "summary": "香港電台引述天文台，截至27日上午6時30分天文台錄得最低9°C，為入冬以來最低紀錄；新界部分地方嚴寒、高地接近冰點。天文台預料28日早上仍然寒冷。",
+          "background": "昨日預測市區最低約9度；今早已有實際觀測。",
+          "analysis": "寒冷及乾燥天氣對戶外活動、長者與慢性病患者的照顧安排有影響；整體氣溫有地域差異。",
+          "development": "06:55 HKT公布實際氣溫，而非預測。",
+          "watch": "天文台最新警告、實際氣溫及避寒支援服務。",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882959-20261227.htm?spTabChangeable=0",
+              "publishedAt": "2026-12-27T06:55:00+08:00"
+            },
+            {
+              "name": "香港天文台（九天天氣預報）",
+              "url": "https://www.hko.gov.hk/textonly/forecast/nday.htm",
+              "publishedAt": "2026-12-26T23:20:00+08:00"
+            }
+          ]
+        },
+        {
+          "id": "china-ai-token-usage-2026",
+          "category": "AI、科技及網絡安全",
+          "importance": 3,
+          "status": "一般",
+          "confidence": "官方確認",
+          "title": "中國國家數據局稱日均AI詞元調用量逾1,200萬億",
+          "summary": "新華社26日引述國家數據局表示，截至11月底中國日均詞元（Token）調用量超過1,200萬億，6月約500萬億。國家數據局另公布2027年將進一步推進行業數據集、數據標注、全國算力網及可信數據空間。",
+          "background": "Token是模型用於處理及生成資訊的單位；數據局的年度工作會議25日舉行。",
+          "analysis": "官方統計顯示AI服務需求及算力使用量的增長，但Token數不等於獨立用戶數、付費收入或生產力；不同模型和統計口徑不可直接互比。",
+          "development": "補錄26日公布的11月底數據及新年度工作方向。",
+          "watch": "統計口徑、算力投資、模型服務收入及行業應用實際效益。",
+          "sources": [
+            {
+              "name": "新華社（引述國家數據局）",
+              "url": "https://www2.xinhuanet.com/tech/20261226/ee61662950ab4b7d941f98b65092443d/c.html",
+              "publishedAt": "2026-12-26T15:38:48+08:00"
+            },
+            {
+              "name": "國家數據局（年度會議）",
+              "url": "https://www.nda.gov.cn/sjj/swdt/xwfb/1225/20261225215628469257796_mobile.html",
+              "publishedAt": "2026-12-25"
+            }
+          ]
+        }
+      ],
+      "note": "08:00 Morning Brief；實際截稿及提交 08:07:53 HKT（延期）。研究窗口自12月26日23:06:07 HKT至本次截稿，另補錄此前未涵蓋的實質發展。"
+    }
+  ]
+}
