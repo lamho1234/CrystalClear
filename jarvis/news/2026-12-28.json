@@ -793,6 +793,303 @@
         }
       ],
       "note": "12:00 Midday Update；實際截稿及提交 12:11:29 HKT（延期）。研究窗口自12月28日08:04:16 HKT至本次截稿，另補錄此前未涵蓋的實質發展。"
+    },
+    {
+      "slot": "18:00",
+      "publishedAt": "2026-12-28T18:06:43+08:00",
+      "summary": "美國確認對古巴採取軍事行動，局勢急升；孟加拉前總理返國受阻，馬來西亞王宮確認政府續任，俄方拒絕現階段永久停火。港股復市恒生科技指數跌3.48%。金融方面，中國大型銀行據報擬增加網安預算，台灣銀行整併進入跨年系統切換；補錄日本郵貯銀行跨境匯款資料外洩與杜拜銀行換股整併。港府確認緬甸領導人訪港及公布「智通行」。",
+      "importance": 5,
+      "highlights": [
+        "美古局勢由施壓升級至軍事行動，古巴及俄羅斯譴責。",
+        "孟加拉前總理Hasina返國失敗；馬來西亞政府暫續任；俄羅斯拒絕現階段永久停火。",
+        "港股復市恒指跌1.38%，恒生科技指數跌3.48%。",
+        "中國大型銀行據報增加網安預算，尚待官方確認；台灣銀行跨年切換將影響部分ATM、金融卡及支付服務。",
+        "補錄日本郵貯銀行國際匯款資料外洩及Emirates NBD擬取得DIB多數股權。"
+      ],
+      "stories": [
+        {
+          "id": "us-cuba-pressure-2026",
+          "category": "國際政治及地緣政治",
+          "importance": 5,
+          "status": "突發",
+          "confidence": "多方來源確認",
+          "title": "美國宣布對古巴採取軍事行動，美古緊張局勢急劇升級",
+          "summary": "特朗普及美國國防部長確認美軍已對古巴採取軍事行動，聲稱目的為消除對美國的潛在安全威脅。古巴否認構成威脅並譴責侵犯主權；俄羅斯亦譴責美方行動。攻擊成效、完整損害及美方所指威脅的性質仍未獲獨立確認。",
+          "background": "此前美國持續以經濟及能源制裁施壓，古巴面臨供電、燃料及民生困難。加勒比共同體（CARICOM）此前曾提出外交斡旋。",
+          "analysis": "美方以國家安全為由，古巴則強調主權及自衛權；美國國會亦有議員質疑軍事行動的授權及必要性。升級可能增加加勒比地區人道、航空、海運及外交風險，但尚不能推論將出現長期戰爭或其他大國直接介入。",
+          "development": "由口頭威脅和斡旋提議演變為美方確認已採取實際軍事行動；古巴駐西班牙大使重申自衛立場，俄方公開反對。",
+          "watch": "古巴政府進一步公告、民間安全與人道情況、外交斡旋、聯合國反應、美國國會及航空航運安排。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/americas/trump-says-us-military-launched-precision-strike-against-cuba-2026-12-28/",
+              "publishedAt": "2026-12-28T15:17:35+08:00"
+            },
+            {
+              "name": "Associated Press",
+              "url": "https://apnews.com/article/31f06da8fbbb543007301cf1b18bf8d1",
+              "publishedAt": "2026-12-28T15:32:38+08:00"
+            },
+            {
+              "name": "Reuters：俄羅斯回應",
+              "url": "https://www.reuters.com/world/americas/kremlin-calls-us-strike-cuba-an-unprovoked-act-aggression-that-may-hurt-us-2026-12-28/",
+              "publishedAt": "2026-12-28T17:36:17+08:00"
+            },
+            {
+              "name": "Reuters：古巴駐西班牙大使",
+              "url": "https://www.reuters.com/world/americas/cuban-envoy-spain-condemns-us-strike-says-cuba-will-defend-itself-2026-12-28/",
+              "publishedAt": "2026-12-28T17:52:29+08:00"
+            }
+          ]
+        },
+        {
+          "id": "bangladesh-hasina-return-unrest-2026",
+          "category": "國際政治及地緣政治",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "孟加拉前總理Hasina返國失敗，政治僵局持續",
+          "summary": "Sheikh Hasina未能從印度進入孟加拉。她表示被拒入境；孟加拉邊防官員向Reuters確認她折返印度。她表示仍會嘗試回國，但其子認為政府未更換前再度嘗試的可能性低。",
+          "background": "Hasina於2024年失去政權後流亡印度，並於2025年被孟加拉法院判處死刑；她否認裁決公正，孟方要求印度引渡她。",
+          "analysis": "短期內返國造成的直接政治對峙有所緩和，但引渡爭議、示威及政黨參與問題未解決。印度與孟加拉關係及成衣供應鏈可能受政治不穩影響，不能據此斷定生產或出口已受阻。",
+          "development": "從中午報道的計劃返國，確認未能入境；家屬對未來行程的預期與本人公開說法存在差異。",
+          "watch": "兩國外交及引渡安排、政治集會與公共安全、成衣企業實際營運資訊。",
+          "sources": [
+            {
+              "name": "Associated Press",
+              "url": "https://apnews.com/article/0792fda17e9416a24e32b97669751553",
+              "publishedAt": "2026-12-28T12:55:27+08:00"
+            },
+            {
+              "name": "Reuters：家屬訪問",
+              "url": "https://www.reuters.com/world/asia-pacific/sheikh-hasina-unlikely-attempt-another-return-bangladesh-until-government-2026-12-28/",
+              "publishedAt": "2026-12-28T16:49:46+08:00"
+            }
+          ]
+        },
+        {
+          "id": "malaysia-unity-government-crisis-2026",
+          "category": "國際政治及地緣政治",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "馬來西亞王宮確認團結政府續任，未訂提前大選日期",
+          "summary": "馬來西亞國家王宮表示，團結政府將繼續運作，直至總理安華建議解散國會；最高元首同意相關部長返回職務及有限度內閣調整。提前大選的具體日期未有決定。",
+          "background": "國陣（BN）與巫統（UMNO）此前要求提前選舉，執政聯盟的穩定性受到關注。",
+          "analysis": "王宮公告降低政府即時瓦解的可能，但沒有消除聯盟各黨對選舉時間及政策的分歧。財政、招商及政策執行暫有延續性，仍須觀察國會支持與未來選舉安排。",
+          "development": "上午安華覲見最高元首的計劃，下午已有正式王宮聲明。",
+          "watch": "內閣調整詳情、國會支持、各黨對選舉日期的正式立場。",
+          "sources": [
+            {
+              "name": "Bernama：國家王宮聲明",
+              "url": "https://www.bernama.com/en/news.php?id=2652591",
+              "publishedAt": "2026-12-28T14:45:00+08:00"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/asia-pacific/malaysias-anwar-meet-king-amid-political-crisis-2026-12-28/",
+              "publishedAt": "2026-12-28T09:49:02+08:00"
+            }
+          ]
+        },
+        {
+          "id": "ukraine-holiday-ceasefire-2026",
+          "category": "國際政治及地緣政治",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "俄外長明言不接受現階段永久停火，節日停火不等於和平協議",
+          "summary": "俄羅斯外長Lavrov接受TASS訪問時表示，俄方不接受現階段永久停火方案，並指仍需先達成符合俄方要求的政治安排。此前俄方曾表示籌備下一輪節日停火。",
+          "background": "烏方此前強調利用停火保護生命；俄方則聲稱無政治協議的長期停火會讓烏方重整軍力。",
+          "analysis": "俄方公開立場確認談判與停火條件仍有重大落差；短暫節日停火可能提供人道喘息，但不能視為持久和平已近。俄方對烏方意圖的指控不是獨立確認事實。",
+          "development": "補錄中午截稿前數分鐘發布的俄外長明確表態。",
+          "watch": "節日停火能否實施及遵守、雙方對安全保障和政治安排的具體回應。",
+          "sources": [
+            {
+              "name": "TASS：Lavrov原訪問",
+              "url": "https://tass.com/politics/2241843"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/europe/russia-wont-agree-permanent-ceasefire-lavrov-tells-tass-2026-12-28/",
+              "publishedAt": "2026-12-28T12:06:17+08:00"
+            },
+            {
+              "name": "烏克蘭總統府（12月24日）",
+              "url": "https://www.president.gov.ua/en/news/kozhnu-godynu-tishi-u-vijni-mi-vikoristayemo-dlya-zahistu-zh-107953"
+            }
+          ]
+        },
+        {
+          "id": "asia-market-chip-risk-2026-12-22",
+          "category": "全球經濟及金融市場",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "港股聖誕後復市下跌，恒生科技指數重挫3.48%",
+          "summary": "恒指收報22,383.55點，跌1.38%；恒生科技指數收報3,495.72點，跌3.48%；國企指數跌1.79%至7,609.85點。全日成交約1,576.89億港元。AI及半導體股受壓。",
+          "background": "特朗普早前表示不簽署美國出口管制現代化法案，但亦不否決。中國外交部今日重申反對及將採取必要措施維護中方權益。",
+          "analysis": "晶片出口管制不確定性令市場重新評估AI算力供應、企業盈利及估值，並可能影響科技企業融資成本。單一交易日跌幅亦可能反映年末流動性及獲利回吐，不能把全部跌幅歸因於單一政策。",
+          "development": "早上為政策進展，下午取得收市數據及中方回應。",
+          "watch": "美國法案實際成法及實施細則、中方反制是否落實、科技股成交與企業訂單資訊。",
+          "sources": [
+            {
+              "name": "智通財經／Investing.com",
+              "url": "https://hk.investing.com/news/stock-market-news/article-1820381",
+              "publishedAt": "2026-12-28T16:25:00+08:00"
+            },
+            {
+              "name": "優分析",
+              "url": "https://uanalyze.com.tw/articles/7294565351",
+              "publishedAt": "2026-12-28T16:14:00+08:00"
+            },
+            {
+              "name": "香港電台：中國外交部回應",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1883117-20261228.htm?spTabChangeable=0",
+              "publishedAt": "2026-12-28T15:43:00+08:00"
+            }
+          ]
+        },
+        {
+          "id": "china-bank-cyber-pqc-investment-2027",
+          "category": "銀行、金融科技及支付",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "單一來源",
+          "title": "Reuters：中國大型銀行擬增加2027年網安預算，支付終端探索後量子加密",
+          "summary": "Reuters引述知情人士稱，工行、農行及建行計劃將2027年網安開支提高約10%至15%，並報道中國銀聯探索在支付終端測試後量子密碼技術。銀行的具體預算及銀聯項目的部署範圍未獲官方確認。",
+          "background": "生成式AI可能降低部分網攻門檻，金融機構亦開始準備未來量子計算對現行公鑰密碼的風險。",
+          "analysis": "若計劃落實，受惠領域可能包括安全監控、身分驗證、密鑰管理、測試和第三方供應鏈防護。後量子加密（PQC）是預防性遷移準備，不代表目前支付加密已被量子電腦破解，也不代表所有終端將立即升級。",
+          "development": "新增針對2027年預算及支付終端測試的媒體報道；數字仍屬匿名消息。",
+          "watch": "大型銀行正式預算、監管標準、銀聯招標或試點披露、終端兼容性及遷移時間表。",
+          "sources": [
+            {
+              "name": "Reuters（獨家報道）",
+              "url": "https://www.reuters.com/world/chinese-banks-raise-cybersecurity-spending-2027-ai-hacking-fears-mount-sources-2026-12-28/",
+              "publishedAt": "2026-12-28T16:50:14+08:00"
+            }
+          ]
+        },
+        {
+          "id": "taiwan-bank-merger-system-cutover-2027",
+          "category": "銀行、金融科技及支付",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "台灣銀行整併進入跨年系統切換，部分金融卡、ATM及電子支付將暫停",
+          "summary": "台新與新光銀行、永豐與京城銀行的整併進入系統切換階段。台新自12月28日起有部分服務調整；永豐及京城公告跨年期間部分金融卡、ATM、網銀及連結支付服務將暫停，不同銀行、服務及卡種的時段不一。",
+          "background": "銀行法律合併與核心系統、卡片、清算及客戶資料整合通常分階段進行；公告所述為計劃性維護，不是網安事故。",
+          "analysis": "切換期間交易失敗、重試及退款對帳壓力可能上升，尤其是海外提款、電子錢包綁定及跨行轉帳。商戶、收單及銀行應區分計劃停機與異常交易，留意恢復後的對帳及客戶通知。",
+          "development": "12月28日開始部分前置服務限制；京城公告部分金融卡及ATM自12月31日15時至1月2日18時暫停，永豐部分服務於1月1日5時至1月2日18時暫停。以上為台灣時間即HKT，實際以各項官方公告為準。",
+          "watch": "分服務恢復時間、跨境ATM及電子支付成功率、客戶通知及補償安排。",
+          "sources": [
+            {
+              "name": "永豐銀行：合併系統轉換服務調整",
+              "url": "https://bank.sinopac.com/sinopacBT/merge/merge/maintenance.html"
+            },
+            {
+              "name": "台新銀行：12月23日重要公告",
+              "url": "https://taishinbank.com.tw/TSB/personal/common/important-notice/TSBankImportantNotice-001628/"
+            },
+            {
+              "name": "今周刊（12月27日）",
+              "url": "https://www.businesstoday.com.tw/article/category/183017/post/202612270005/"
+            }
+          ]
+        },
+        {
+          "id": "japan-post-bank-remittance-cyber-2026",
+          "category": "銀行、金融科技及支付",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "補錄：日本郵貯銀行披露國際匯款服務資料外洩",
+          "summary": "日本郵貯銀行12月25日公告，國際匯款服務涉及未獲授權存取，已確認涉及379名匯款人及360名收款人的資料；兩組不能直接當作去重後的受影響總人數。銀行表示截至該公告未確認未授權匯款，亦未確認PIN、密碼或結餘遭外洩。",
+          "background": "跨境匯款需處理匯款及收款雙方的身分與銀行資料，資料外洩可衍生針對性釣魚及冒認風險。",
+          "analysis": "即使未發現資金損失，仍須重視受影響客戶通知、第三方服務安全及匯款欺詐監測；事件可能對客戶信任及營運復原造成壓力。已登記使用者數並非確認受影響數。",
+          "development": "補錄此前未涵蓋的12月25日正式披露：涉事網上服務已於12月24日停止；尚未核實截至本期的實際恢復狀況。",
+          "watch": "銀行更新、服務恢復、調查最終範圍及是否發現後續欺詐。",
+          "sources": [
+            {
+              "name": "Japan Post Bank（日文公告，12月25日）",
+              "url": "https://www.jp-bank.japanpost.jp/news/2026/news_id002656.html"
+            },
+            {
+              "name": "Japan Post Bank（英文公告，12月25日）",
+              "url": "https://www.jp-bank.japanpost.jp/en/ir/press/2026/pdf/pr26122502.pdf"
+            }
+          ]
+        },
+        {
+          "id": "emirates-nbd-dib-majority-stake-2026",
+          "category": "銀行、金融科技及支付",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "Emirates NBD簽署換股協議，擬取得Dubai Islamic Bank多數股權",
+          "summary": "Emirates NBD與Investment Corporation of Dubai（ICD）於12月23日簽署換股收購協議；待既定Emirates Islamic整併及本交易完成後，Emirates NBD擬持Dubai Islamic Bank（DIB）約51.4%股權；ICD在Emirates NBD的持股將由約40.9%升至45%。Reuters今日報道DIB早段升3.9%。",
+          "background": "交易以發行新股支付，無現金認購款，仍需監管、股東及先前整併等條件完成。",
+          "analysis": "交易旨在整合伊斯蘭金融能力及跨境銀行服務、擴大規模，但利益能否實現取決於營運整合、資本安排及監管批准；新股發行亦改變持股結構。",
+          "development": "補錄12月23日未涵蓋的正式協議及今日市場反應，並非交易已交割。",
+          "watch": "阿聯酋監管機構及股東批准、完成時間及客戶服務整合計劃。",
+          "sources": [
+            {
+              "name": "Emirates NBD／ICD聯合公告（12月23日）",
+              "url": "https://feeds.dfm.ae/documents/2026/Dec/23/38a9e1e2-ee24-4c03-9c1c-d08a1d064c94/Press%20Release%20%20%20ICD%20And%20ENBD%20Sign%20Agreement%20For%20EN.pdf"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/middle-east/most-gulf-bourses-gain-us-iran-hopes-saudi-shares-slip-2026-12-28/",
+              "publishedAt": "2026-12-28T15:59:12+08:00"
+            }
+          ]
+        },
+        {
+          "id": "myanmar-china-lancang-mekong-visit-2026",
+          "category": "香港及中國",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "港府確認緬甸領導人將訪港，行政長官30日會面",
+          "summary": "香港政府12月28日確認緬甸領導人一行將於12月29日至30日訪港，行政長官將於30日與其會面。",
+          "background": "此前緬甸方面已透露相關訪問計劃，現獲香港官方確認。",
+          "analysis": "訪問可能涉及經貿及地區合作，但正式會談議題與成果仍待公布。緬甸政治及人權爭議亦令外界關注有關接觸的政策意義，不能預先推定有新協議。",
+          "development": "補錄中午前發布的香港官方接待安排。",
+          "watch": "正式會談內容、公開協議或雙方聲明。",
+          "sources": [
+            {
+              "name": "香港政府新聞公報",
+              "url": "https://www.info.gov.hk/gia/general/202612/28/P2026122800226.htm",
+              "publishedAt": "2026-12-28T12:00:00+08:00"
+            }
+          ]
+        },
+        {
+          "id": "hk-smart-vehicle-immigration-pilot-2026",
+          "category": "香港及中國",
+          "importance": 3,
+          "status": "一般",
+          "confidence": "多方來源確認",
+          "title": "香港入境處公布跨境私家車「智通行」，1月4日起先導",
+          "summary": "入境處宣布港珠澳大橋香港口岸將由2027年1月4日起推出先導計劃，已登記的合資格跨境私家車乘員可留在車內以容貌識別辦理入境手續。首階段適用於11歲或以上香港永久居民及合資格個人名義登記的私家車。",
+          "background": "港珠澳大橋跨境車流增加，當局以新技術改善通關效率，首階段先設一條指定入境車道。",
+          "analysis": "可減少下車及證件核驗所需時間，但實際效益取決於登記覆蓋、辨識表現、車流及例外處理；生物辨識資料保護與替代程序亦值得監察。",
+          "development": "今日公布計劃並開放預先登記；初期適用五人或以下私家車。",
+          "watch": "首階段通關實測、例外情況處理、私隱保障及擴展安排。",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1883112-20261228.htm?spTabChangeable=0",
+              "publishedAt": "2026-12-28T15:05:00+08:00"
+            },
+            {
+              "name": "香港商報",
+              "url": "https://www.hkcd.com.hk/hkcdweb/content/2026/12/28/content_8792804.html"
+            }
+          ]
+        }
+      ],
+      "note": "18:00 Evening Brief；實際截稿及提交 18:06:43 HKT（延期）。研究窗口自12月28日12:11:29 HKT至本次截稿，另補錄此前未涵蓋的實質發展。"
     }
   ]
 }
