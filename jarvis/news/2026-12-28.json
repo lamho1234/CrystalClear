@@ -404,6 +404,395 @@
         }
       ],
       "note": "08:00 Morning Brief；實際截稿及提交 08:04:16 HKT（延期）。研究窗口自12月27日23:11:21 HKT至本次截稿，另補錄此前未涵蓋的實質發展。"
+    },
+    {
+      "slot": "12:00",
+      "publishedAt": "2026-12-28T12:11:29+08:00",
+      "summary": "中國綜合性AI法草案首次提審，人行法及銀行監管法修訂推進；Maybank新加坡確認未授權轉帳及補償，香港Livi Bank恢復FPS；日本央行意見摘要反映弱日圓與通脹壓力；孟加拉前總理據報已展開返國行程，海灣航運再有事故；三星供應商網安事件、Megaspeed正式被控，內地港澳人才簽注擴至全國。",
+      "importance": 4,
+      "highlights": [
+        "中國AI基礎立法首次審議，與金融監管修法同日推進；草案尚未生效。",
+        "Maybank Singapore確認138名客戶未授權轉帳涉S$227,000；Livi Bank則宣布FPS復常，兩者不可混為同一事故。",
+        "日本央行會議摘要顯示政策分歧；霍爾木茲海峽航運安全及孟加拉政治局勢仍具不確定性。",
+        "港澳人才簽注擴至全國；新加坡Megaspeed正式被控；三星供應商網安事件引發監管調查。"
+      ],
+      "stories": [
+        {
+          "id": "bangladesh-hasina-return-unrest-2026",
+          "category": "國際政治及地緣政治",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "孟加拉前總理Hasina據報已展開返國行程，尚未確認入境",
+          "summary": "Reuters及印度媒體引述人民聯盟人士，指流亡印度的Sheikh Hasina已展開返國行程。孟加拉政府堅持循正式引渡程序處理，並警告其入境後可能被捕；安全形勢緊張。",
+          "background": "Hasina於2024年政權倒台後流亡印度，在孟加拉被缺席判處死刑。昨日已報道其回國計劃及印孟立場分歧。",
+          "analysis": "支持者視返國為政治重返，孟方政府則強調司法程序。雙方立場不容混淆，行程消息亦不代表已完成入境。若局勢升級，可能影響印孟關係、跨境商貿及交通。",
+          "development": "較昨日意向聲明，黨方今天表示行程已展開；尚無獨立的正式入境確認。",
+          "watch": "觀察孟加拉政府、印度當局及法院公告、政治協商和邊境正常運作情況。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/asia-pacific/bangladeshs-ousted-pm-hasina-heads-home-despite-death-sentence-2026-12-28/",
+              "publishedAt": "2026-12-28T10:57:09+08:00"
+            },
+            {
+              "name": "The Indian Express（含PTI採訪）",
+              "url": "https://indianexpress.com/article/world/awami-league-leaders-sheikh-hasina-return-to-bangladesh-kolkata-india-petrapole-border-dhaka-on-high-alert-11023410/",
+              "publishedAt": "2026-12-28T09:52:00+08:00"
+            }
+          ]
+        },
+        {
+          "id": "iran-hormuz-diplomacy",
+          "category": "國際政治及地緣政治",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "霍爾木茲海峽再有油輪安全事故，船員平安",
+          "summary": "英國海事貿易行動辦公室（UKMTO）通報霍爾木茲海峽一宗新的油輪遇襲事件，船員安全，暫無環境影響報告；有關當局正在調查，責任方未確定。",
+          "background": "早報已報道美方據報邀請伊朗直接談判；過去一周海灣多宗商船事故提升能源運輸風險。",
+          "analysis": "外交和商船實際安全情況須分開評估。若事故持續，保險、油輪運費和交付不確定性可能維持高位；但不能從單宗事故推斷海峽將封閉或歸責特定一方。",
+          "development": "補錄早報前公布但未收錄的新增海事通報，非早報外交消息的重複。",
+          "watch": "UKMTO後續通報、船舶保險與實際通航狀況、伊朗及美國外交回應。",
+          "sources": [
+            {
+              "name": "UKMTO 官方通報 273-26",
+              "url": "https://www.ukmto.org/-/media/ukmto/products/20261227-ukmto_warning_273-26.pdf"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/middle-east/tanker-struck-by-unknown-projectile-off-omans-khasab-ukmto-says-2026-12-27/",
+              "publishedAt": "2026-12-28T05:39:06+08:00"
+            }
+          ]
+        },
+        {
+          "id": "china-hk-macao-talent-endorsement-2026",
+          "category": "香港及中國",
+          "importance": 4,
+          "status": "突發",
+          "confidence": "官方確認",
+          "title": "內地赴港澳人才簽注擴至全國，香港高才通名單同步更新",
+          "summary": "國家出入境管理局宣布即日將港澳人才簽注試點擴至全國。六類符合資格人才可按規定申請一年、三年或五年多次往來簽注，每次停留不超過30日。香港政府另宣布2027年1月1日起，高才通合資格大學名單更新至197間。",
+          "background": "兩項政策分屬不同制度：人才簽注便利短期交流，高才通則為香港入境人才計劃。",
+          "analysis": "全國擴圍可降低跨境科研、專業服務和商業交流成本；高才通更新反映人才招攬篩選標準調整。短期簽注並不自動授予香港工作或居留權，不能把兩者等同。",
+          "development": "今天正式宣布全國擴圍及香港名單更新。",
+          "watch": "出入境申請細則、使用量、高才通申請結構及對香港人才流動的實際影響。",
+          "sources": [
+            {
+              "name": "央視新聞／澎湃新聞",
+              "url": "https://m.thepaper.cn/newsDetail_forward_34800515",
+              "publishedAt": "2026-12-28T10:08:00+08:00"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1883061-20261228.htm?archive_date=2026-12-28",
+              "publishedAt": "2026-12-28T10:18:00+08:00"
+            },
+            {
+              "name": "香港政府新聞公報",
+              "url": "https://www.info.gov.hk/gia/general/202612/28/P2026122400237.htm",
+              "publishedAt": "2026-12-28T09:00:00+08:00"
+            }
+          ]
+        },
+        {
+          "id": "boj-rate-normalisation",
+          "category": "全球經濟及金融市場",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "日本央行會議意見摘要：弱日圓及輸入成本推高加息壓力",
+          "summary": "日本央行12月會議意見摘要顯示，委員關注日圓疲弱、AI需求和中東能源運輸成本可能延續物價壓力；亦有委員憂慮消費疲弱及金融市場動盪。",
+          "background": "央行12月18日把政策利率升至1.5%，為多年高位；本次公布的是當時會議意見，而非今日再次調息。",
+          "analysis": "輸入通脹推動緊縮，但家庭消費與中小企融資成本限制政策空間。日圓走勢亦取決於美日利差，不能把部分委員觀點當成下次決議。",
+          "development": "今日公布意見摘要，Reuters在早報截稿後補充政策分歧。",
+          "watch": "2027年1月21至22日央行會議、日圓、工資與核心通脹、消費數據。",
+          "sources": [
+            {
+              "name": "日本央行｜12月會議意見摘要",
+              "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/opinion_2026/opi261218.pdf",
+              "publishedAt": "2026-12-28T07:50:00+08:00"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/business/boj-debated-inflationary-impact-weak-yen-december-meeting-summary-shows-2026-12-28/",
+              "publishedAt": "2026-12-28T08:15:31+08:00"
+            }
+          ]
+        },
+        {
+          "id": "singapore-maybank-cyber-incident-2026",
+          "category": "銀行、金融科技及支付",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "Maybank新加坡確認138名客戶未授權轉帳，涉22.7萬新加坡元",
+          "summary": "Maybank Singapore公布約1,160名客戶受未授權活動影響，其中138名客戶涉及合共22.7萬新加坡元的未授權資金轉移；銀行稱將補償相關損失。網頁銀行受限，流動銀行、借記卡、信用卡及ATM仍可使用；部分轉帳及跨境支付設臨時限額。",
+          "background": "銀行12月24日發現異常，25日起限制網頁銀行。本地及海外轉帳包括FAST/PayNow、電匯、PayNow Overseas及DuitNow掃碼服務的限額均受調整。",
+          "analysis": "這是已確認涉及客戶資金的事故，不能等同一般服務故障。分渠道限制可保留必要支付服務，同時控制即時及跨境資金外流；但客戶會承受交易延誤、額外驗證及限額摩擦。事件成因仍待調查，不能推論其他銀行事件與之同源。",
+          "development": "補錄27日銀行重要公告；28日上午Reuters再次確認，並報道當局跟進。",
+          "watch": "銀行補償進度、限額及網銀恢復時間、MAS及其他執法或網安機關的調查結論。",
+          "sources": [
+            {
+              "name": "Maybank Singapore 官方公告",
+              "url": "https://www.maybank2u.com.sg/en/personal/about_us/important-notices/2026/update-temporary-unavailability-maybank2u-online-banking.page",
+              "publishedAt": "2026-12-27"
+            },
+            {
+              "name": "CNA",
+              "url": "https://www.channelnewsasia.com/singapore/maybank-cyber-breach-227000-unauthorised-fund-transfers-6738401",
+              "publishedAt": "2026-12-27T23:17:00+08:00"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/asia-pacific/malaysias-maybank-restricts-web-banking-singapore-after-cyberattack-2026-12-28/",
+              "publishedAt": "2026-12-28T10:41:48+08:00"
+            }
+          ]
+        },
+        {
+          "id": "hk-livi-bank-fps-suspension-dec-2026",
+          "category": "銀行、金融科技及支付",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "理慧銀行Livi App轉數快服務恢復，稱未發現未授權資金轉帳",
+          "summary": "香港電台引述理慧銀行最新公布，個人客戶App的FPS服務已恢復正常；銀行完成全面網安檢查及額外保安措施，調查暫未發現未經授權資金轉帳。",
+          "background": "理慧銀行25日發現有限度異常活動，其後預防性暫停個人客戶App轉數快功能，其他銀行服務不受影響；金管局已跟進。",
+          "analysis": "針對高風險功能隔離而非全面停業，有助平衡客戶服務與資金防護。恢復服務是重要進展，但並不意味異常成因已公開，亦不能視作未來沒有風險的保證。",
+          "development": "相較26日的停用通報，今天已報道正式恢復；銀行網站的較早停用公告仍在搜尋快取中，未能獨立即時測試App。",
+          "watch": "銀行或金管局是否公布事故範圍、成因、後續監察及客戶通知。",
+          "sources": [
+            {
+              "name": "香港電台（引述銀行）",
+              "url": "https://gbcode.rthk.hk/TuniS/news.rthk.hk/rthk/ch/component/k2/1883071-20261228.htm?spTabChangeable=0",
+              "publishedAt": "2026-12-28T11:09:00+08:00"
+            },
+            {
+              "name": "南華早報｜此前停用及金管局回應",
+              "url": "https://www.scmp.com/news/hong-kong/society/article/3379431/hong-kongs-livi-bank-suspends-fps-transfers-app-after-detecting-unusual-activity",
+              "publishedAt": "2026-12-27T11:46:00+08:00"
+            }
+          ]
+        },
+        {
+          "id": "china-financial-law-reform-2026",
+          "category": "銀行、金融科技及支付",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "人行法修訂二審、銀行監管法三審：宏觀審慎與數碼監管加強",
+          "summary": "全國人大常委會審議中國人民銀行法修訂草案二審稿，明確金融體系整體穩定及防範系統性風險的宏觀審慎目標，增列金融科技及網安相關職責。銀行業監督管理法三審稿加強數碼化監管，涉及數據私隱、AI使用及第三方專業服務責任。",
+          "background": "兩項草案屬金融基礎立法改革；12月24日人大法工委已預告相關審議。",
+          "analysis": "對銀行及支付機構而言，未來規則可能更重視全局風險監測、數據治理及外部服務商管理。人行法草案亦明確禁止非法貨幣或代幣票券代替人民幣流通，不能解讀為所有代幣用途均被新法禁止。制度細節仍取決於最終文本。",
+          "development": "本日進入實際審議，新條文內容曝光；尚未確認通過或生效。",
+          "watch": "人大表決、最終條文、實施日期及監管配套規定。",
+          "sources": [
+            {
+              "name": "中國新聞網",
+              "url": "https://www.chinanews.com/gn/2026/12-28/10755812.shtml",
+              "publishedAt": "2026-12-28T10:26:40+08:00"
+            },
+            {
+              "name": "格隆匯｜銀行業監管草案",
+              "url": "https://www.gelonghui.com/live/2831094",
+              "publishedAt": "2026-12-28"
+            },
+            {
+              "name": "人民日報｜人大法工委記者會",
+              "url": "https://politics.people.com.cn/BIG5/n1/2026/1225/c1001-40857487.html",
+              "publishedAt": "2026-12-25T06:19:00+08:00"
+            }
+          ]
+        },
+        {
+          "id": "hsbc-hk-property-credit-risk-2026",
+          "category": "銀行、金融科技及支付",
+          "importance": 4,
+          "status": "分析",
+          "confidence": "單一來源",
+          "title": "FT：滙豐及恒生年末加強房地產貸款追收",
+          "summary": "《Financial Times》根據法院紀錄、企業披露及業界消息報道，滙豐12月參與向兩家內地發展商提出清盤呈請，涉及合計逾2億美元貸款及相關費用；滙豐及恒生亦有住宅按揭債務訴訟。",
+          "background": "滙豐已完成恒生收購；旭輝12月22日在港交所披露清盤呈請，當時已報道。FT本次綜合其他案件及銀行貸款組合處置，呈現更廣泛趨勢。",
+          "analysis": "加快處置不良貸款可能改善資產負債表及控風險，但亦可能加重個別發展商再融資壓力。個案訴訟不足以證實整體按揭市場出現系統性危機，不能將傳媒所述清理趨勢視為所有客戶政策。滙豐表示定期審視貸款組合。",
+          "development": "新增FT整體貸款風險報道；旭輝呈請本身非新事件，僅作佐證。",
+          "watch": "銀行下一期業績、資產質素、減值及香港房貸拖欠率，並留意法院程序。",
+          "sources": [
+            {
+              "name": "Financial Times（收費文章）",
+              "url": "https://www.ft.com/content/4cc65452-7b63-4437-a2aa-cdaa52fc8145",
+              "publishedAt": "2026-12-28T09:31:51+08:00"
+            },
+            {
+              "name": "旭輝控股｜港交所披露",
+              "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/1222/2026122200010_c.pdf",
+              "publishedAt": "2026-12-22"
+            }
+          ]
+        },
+        {
+          "id": "china-ai-framework-law-2026",
+          "category": "AI、科技及網絡安全",
+          "importance": 4,
+          "status": "突發",
+          "confidence": "官方確認",
+          "title": "中國首部綜合性人工智能法草案提交人大初審",
+          "summary": "新華社報道，《中華人民共和國人工智能法（草案）》提交十四屆全國人大常委會初次審議，共六章81條，涵蓋AI發展、全生命週期風險管理、分級分類治理、倫理、國際合作及法律責任。",
+          "background": "此前AI治理主要按不同服務及應用場景形成監管制度；本草案旨在建立整體性基礎法律框架。",
+          "analysis": "分層監管有可能在安全要求與產業創新之間按場景分配合規成本。關鍵AI將面臨更具體要求，但分類定義、審查門檻、執行方式和過渡期仍未知。跨境企業應關注與其他司法管轄區AI規則的差異。",
+          "development": "本日正式進入首次審議，並非法律已通過。",
+          "watch": "草案全文、公開徵詢及後續審議，尤其關鍵AI定義及安全責任。",
+          "sources": [
+            {
+              "name": "新華社",
+              "url": "https://www1.xinhuanet.com/politics/20261228/cecb266678354c819fd48d442d3c0a62/c.html",
+              "publishedAt": "2026-12-28T10:09:09+08:00"
+            },
+            {
+              "name": "Reuters（引述新華社）",
+              "url": "https://www.reuters.com/technology/china-submits-draft-ai-bill-top-legislature-first-review-xinhua-reports-2026-12-28/",
+              "publishedAt": "2026-12-28T10:27:25+08:00"
+            }
+          ]
+        },
+        {
+          "id": "samsung-electronics-vendor-cyber-incident-2026",
+          "category": "AI、科技及網絡安全",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "三星電子供應商網安事件波及員工聯絡資料，韓國監管機構調查",
+          "summary": "Reuters引述韓國國會議員及政府網安機構資料稱，第三方服務商遭入侵後波及三星電子系統，涉及逾1,600個電話號碼及145個員工姓名。韓國個人資訊保護委員會已調查，三星表示等待結果。",
+          "background": "近期韓國多個行業出現網安事故，供應商是大型企業治理的潛在風險點。",
+          "analysis": "員工聯絡資料外洩可增加社交工程與冒充風險；第三方依賴使企業本身投入大量保安資源仍不能完全避免事故。現時沒有證據確認晶片研發或製造技術資料外洩。",
+          "development": "28日Reuters補錄及確認議員與監管調查消息；仍待官方最終調查。",
+          "watch": "實際受影響範圍、第三方存取管理、主管機關調查與通知。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/legal/government/hackers-breached-samsung-electronics-systems-by-infiltrating-vendor-mp-says-2026-12-28/",
+              "publishedAt": "2026-12-28T10:05:52+08:00"
+            },
+            {
+              "name": "韓聯社",
+              "url": "https://www.yna.co.kr/view/AKR20261227055200001",
+              "publishedAt": "2026-12-27T18:10:00+08:00"
+            },
+            {
+              "name": "韓民族日報",
+              "url": "https://www.hani.co.kr/arti/economy/economy_general/1293821.html",
+              "publishedAt": "2026-12-27"
+            }
+          ]
+        },
+        {
+          "id": "singapore-megaspeed-export-control-investigation-2026",
+          "category": "AI、科技及網絡安全",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "新加坡正式起訴Megaspeed兩項涉犯罪得益罪名",
+          "summary": "新加坡檢方今日就涉嫌不法轉移含Nvidia AI晶片的伺服器，向雲端企業Megaspeed提出兩項與犯罪得益有關的控罪。Reuters引述警方指整宗案件已有五名個人及七間公司被控，涉及576部伺服器；案件押後至2027年2月22日。",
+          "background": "12月24日已報道檢方擬提控；此次是正式法庭程序。新加坡過去說明不直接施行其他司法管轄區的單方面出口管制，但會依本地法處理欺詐等行為。",
+          "analysis": "AI硬件供應鏈需要更嚴格驗證買方、最終使用者及交易文件；本案可能提高物流和雲端算力交易的合規成本。控罪不代表定罪，亦未確認所有涉案設備最終流向。",
+          "development": "正式起訴取代原先預告。",
+          "watch": "後續法庭程序、警方與出口管制部門公告、硬件供應商合規措施。",
+          "sources": [
+            {
+              "name": "Reuters｜檢方控罪及警方消息",
+              "url": "https://www.reuters.com/world/asia-pacific/singapore-prosecutors-say-they-have-informed-megaspeed-intent-press-charges-2026-12-28/",
+              "publishedAt": "2026-12-28T10:12:57+08:00"
+            },
+            {
+              "name": "新加坡警察部隊｜此前案件進展",
+              "url": "https://www.police.gov.sg/media-hub/news/2026/11/20261113_fifth_individual_and_two_additional_companies_charged_in_relation_to_the_case_involving_fraud_by_false_representation_on_suppliers_of_servers",
+              "publishedAt": "2026-11-13T10:43:00+08:00"
+            }
+          ]
+        },
+        {
+          "id": "us-tohono-oodham-border-wall-injunction-2026",
+          "category": "美國及歐洲",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "單一來源",
+          "title": "美國上訴法院暫緩原住民族土地部分邊境牆工程",
+          "summary": "Reuters引述法院命令，哥倫比亞特區聯邦上訴法院合議庭以2比1暫時阻止特朗普政府在Tohono O’odham Nation所涉土地展開相關工程，等待緊急禁制令動議審理。",
+          "background": "原住民族主張土地權益，政府推動美墨邊境牆計劃；較早下級法院曾拒絕部族訴求。",
+          "analysis": "裁決暫時限制特定土地工程，並不等於全美邊境牆建設遭禁止，亦不是實體爭議最終裁決。移民政策推行仍面臨土地、管轄及訴訟限制。",
+          "development": "周末法院命令在28日獲報道，新的程序性限制。",
+          "watch": "緊急禁制令結果、政府回應及後續土地權益訴訟。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/legal/government/us-court-temporarily-blocks-border-wall-opposed-by-native-americans-2026-12-28/",
+              "publishedAt": "2026-12-28T11:21:24+08:00"
+            }
+          ]
+        },
+        {
+          "id": "gold-year-end-rate-pressure-2026",
+          "category": "全球經濟及金融市場",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "單一來源",
+          "title": "現貨金價亞洲時段跌約1%，年內跌幅逾16%",
+          "summary": "Reuters報道，香港時間10:33現貨金價每盎司約3,602.04美元，跌1%；白銀約41.92美元，跌1.2%。黃金年內跌幅逾16%，仍屬未收市的市場快照。",
+          "background": "美元表現與市場對聯儲局進一步加息的預期影響無息資產吸引力。",
+          "analysis": "年末交易量較低，價格可能更易受倉位調整影響。實質利率上升通常不利黃金，但地緣風險、央行需求與美元可令走勢改變。加息預期不是聯儲局承諾。",
+          "development": "今日亞洲時段再下跌，季度跌幅逾13%。",
+          "watch": "聯儲局12月會議紀錄、美元及實質收益率、年末流動性。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/india/gold-slips-firm-dollar-fed-rate-hike-bets-weigh-2026-12-28/",
+              "publishedAt": "2026-12-28T10:50:35+08:00"
+            }
+          ]
+        },
+        {
+          "id": "mistral-sandbox-security-incident-2026",
+          "category": "AI、科技及網絡安全",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "Mistral披露部分AI測試沙盒遭網安事件",
+          "summary": "法國AI公司Mistral確認部分受控測試環境發生網安事故，稱已控制事件、撤銷受影響憑證、停用相關環境及通知受影響客戶。事件發生日期、客戶數及完整資料影響尚未公開。",
+          "background": "AI研發及代理服務可能藉沙盒隔離執行與測試活動，仍需獨立的安全控制。",
+          "analysis": "事故提醒企業不能只重視模型本身的安全，也須重視運行環境、權限隔離和憑證生命週期。但現有披露不足以推斷模型權重、全部客戶資料或所有API受影響。",
+          "development": "補錄早報前數分鐘發布的公司聲明相關報道。",
+          "watch": "公司事故報告、受影響服務與客戶資料範圍、修復後安全驗證。",
+          "sources": [
+            {
+              "name": "Reuters（引述公司聲明）",
+              "url": "https://www.reuters.com/legal/government/frances-mistral-says-security-incident-hit-sandboxes-2026-12-27/",
+              "publishedAt": "2026-12-28T07:58:16+08:00"
+            }
+          ]
+        },
+        {
+          "id": "everest-sct650c-licensing-2026",
+          "category": "商業及企業動態",
+          "importance": 3,
+          "status": "一般",
+          "confidence": "單一來源",
+          "title": "雲頂新耀取得炎症疾病候選抗體大中華區獨家權利",
+          "summary": "Reuters引述雲頂新耀公告，旗下公司取得SCT650C相關產品於中國內地、香港、澳門及台灣的獨家開發與商業化權利，授權費2.2億元人民幣，另附最多8.1億元開發等里程碑款項及33.5億元有條件銷售里程碑款項。",
+          "background": "該候選抗體正在進行銀屑病及強直性脊柱炎第三期臨床試驗，也有其他適應症的第二期試驗。",
+          "analysis": "藥企可藉授權加快產品管線布局，里程碑設計使部分付款取決於商業與臨床成果。上述最高金額不是保證支出，亦不代表藥物已獲批准或證實臨床療效。",
+          "development": "本日披露交易。",
+          "watch": "交易正式公告、臨床試驗結果、監管審批及實際銷售里程碑。",
+          "sources": [
+            {
+              "name": "Reuters（引述公司）",
+              "url": "https://www.reuters.com/legal/litigation/everest-medicines-secures-china-rights-experimental-antibody-drug-inflammatory-2026-12-28/",
+              "publishedAt": "2026-12-28T08:56:36+08:00"
+            }
+          ]
+        }
+      ],
+      "note": "12:00 Midday Update；實際截稿及提交 12:11:29 HKT（延期）。研究窗口自12月28日08:04:16 HKT至本次截稿，另補錄此前未涵蓋的實質發展。"
     }
   ]
 }
