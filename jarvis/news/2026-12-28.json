@@ -1090,6 +1090,357 @@
         }
       ],
       "note": "18:00 Evening Brief；實際截稿及提交 18:06:43 HKT（延期）。研究窗口自12月28日12:11:29 HKT至本次截稿，另補錄此前未涵蓋的實質發展。"
+    },
+    {
+      "slot": "23:00",
+      "publishedAt": "2026-12-28T23:03:37+08:00",
+      "summary": "古巴宣布與美國斷交，要求聯合國緊急介入；伊朗拒絕現有直接談判框架，區域風險未解除。香港11月出口升43.3%，美國商品貿易逆差初值擴至1,627億美元，美股早段走弱。渣打多市場數碼銀行服務中斷，HDFC商戶確認服務受第三方故障影響；全球銀行網絡防禦投資及新加坡Maybank客戶支援值得追蹤。",
+      "importance": 5,
+      "highlights": [
+        "古巴宣布與美國斷交，要求聯合國介入；美方正式回應尚待確認。",
+        "伊朗拒絕無解除制裁及封鎖條件的直接談判。",
+        "香港11月出口貨值按年升43.3%；美國11月商品貿易逆差初值擴至1,627億美元。",
+        "美股22:51早段三大指數下跌，納指跌1.05%，並非收市。",
+        "渣打多市場數碼銀行中斷、HDFC商戶第三方故障均被銀行初步界定為技術問題，不應與已披露的網絡攻擊混同。"
+      ],
+      "stories": [
+        {
+          "id": "us-cuba-pressure-2026",
+          "category": "國際政治及地緣政治",
+          "importance": 5,
+          "status": "突發",
+          "confidence": "官方確認",
+          "title": "古巴宣布與美國斷交，要求聯合國介入",
+          "summary": "古巴外長宣布切斷與美國的外交關係，要求美方外交人員離境，並暫停接收美國遣返移民的航班；古方要求聯合國安理會及大會召開緊急會議。",
+          "background": "今日早前美古關係因美方軍事行動急劇惡化。古巴否認美方為行動提出的理由，中國亦表示強烈反對。",
+          "analysis": "斷交令外交調解、領事服務與遣返合作面臨更大阻力。古巴強調避免局勢失控，但保留自衛權；美方聲稱存在對話，古方則否認正在談判。斷交不等於宣戰，緊急會議亦未確定召開。區內企業應關注旅行、跨境服務及既有制裁執行風險。",
+          "development": "由軍事及外交抗議升級為正式宣布斷交，並提出聯合國程序要求。",
+          "watch": "美國正式回應、聯合國是否安排會議、領事服務及區域外交調解。",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1883171-20261228.htm?spTabChangeable=0",
+              "publishedAt": "2026-12-28T22:27:00+08:00"
+            },
+            {
+              "name": "The Wall Street Journal",
+              "url": "https://www.wsj.com/livecoverage/us-cuba-conflict-latest-news/card/cuba-breaks-off-diplomatic-ties-with-the-u-s--4nosE0VapDmhQ2HPNVI9",
+              "publishedAt": "2026-12-28T22:39:45+08:00"
+            },
+            {
+              "name": "Associated Press",
+              "url": "https://apnews.com/article/31f06da8fbbb543007301cf1b18bf8d1"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/americas/cubas-diaz-canel-rejects-us-justification-strike-says-military-ready-respond-2026-12-28/",
+              "publishedAt": "2026-12-28T19:41:46+08:00"
+            },
+            {
+              "name": "Reuters（中國反應）",
+              "url": "https://www.reuters.com/world/china/china-strongly-condemns-us-strike-cuba-urges-immediate-stop-military-operations-2026-12-28/",
+              "publishedAt": "2026-12-28T19:44:57+08:00"
+            }
+          ]
+        },
+        {
+          "id": "iran-hormuz-diplomacy",
+          "category": "國際政治及地緣政治",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "伊朗拒絕無解除制裁及封鎖條件的直接談判",
+          "summary": "伊朗外交部發言人表示，美方曾提出直接談判，但若不涉及解除制裁、結束海上封鎖及各戰線的戰事，談判沒有意義。",
+          "background": "早前有關美伊直接接觸的消息曾引起對局勢降溫的期待。",
+          "analysis": "伊朗公開列明先決條件，顯示雙方對談判範圍仍有分歧。美方尚未就相關說法作出可核實的即時回應；不能將提出會談等同於停火或霍爾木茲海峽恢復正常航運。能源及航運保險風險仍須依實際通航狀況評估。",
+          "development": "伊朗正式說明拒絕目前談判框架的原因。",
+          "watch": "美方有否修訂條件、第三方斡旋及海峽商船通行。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/middle-east/iran-says-no-talks-with-us-unless-sanctions-lifted-naval-blockade-ended-2026-12-28/",
+              "publishedAt": "2026-12-28T18:20:32+08:00"
+            },
+            {
+              "name": "Anadolu Agency",
+              "url": "https://h.aa.com.tr/en/middle-east/iran-says-direct-talks-with-us-meaningless-without-addressing-sanctions/4173462"
+            }
+          ]
+        },
+        {
+          "id": "hk-external-trade-nov-2026",
+          "category": "香港及中國",
+          "importance": 4,
+          "status": "一般",
+          "confidence": "官方確認",
+          "title": "香港11月出口貨值按年增43.3%，增速較10月放緩",
+          "summary": "統計處公布11月出口貨值為6,721億港元，按年升43.3%；進口7,085億港元，升36.9%；有形貿易逆差364億港元。首11個月出口貨值按年升47%。",
+          "background": "10月出口增幅為65.6%。政府指出AI相關電子產品需求為重要帶動因素。",
+          "analysis": "強勁出口有利轉口、物流、貿易融資及相關服務，但貨值包含價格與產品組合因素，不能直接視為實質出口或本地GDP增幅。高基數及全球貿易政策仍構成風險。",
+          "development": "補錄16:30公布、早前版本未涵蓋的官方數據。",
+          "watch": "電子產品出口、主要市場需求、貿易限制與下一期數據。",
+          "sources": [
+            {
+              "name": "香港政府統計處",
+              "url": "https://www.info.gov.hk/gia/general/202612/28/P2026122800305.htm",
+              "publishedAt": "2026-12-28T16:30:00+08:00"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1883128-20261228.htm?spTabChangeable=0",
+              "publishedAt": "2026-12-28T16:48:00+08:00"
+            }
+          ]
+        },
+        {
+          "id": "serbia-factory-blasts-investigation-2026",
+          "category": "美國及歐洲",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "塞爾維亞總統選舉近完成點票，學生支持候選人領先",
+          "summary": "近98%票站完成呈報，Saicic取得約84.75%選票，投票率約33%；執政黨抵制投票。歐洲理事會主席已表示祝賀。",
+          "background": "早前預測顯示學生運動支持的候選人將大勝，惟仍須以官方最終結果為準。",
+          "analysis": "大幅領先反映政治動員能力，但低投票率及抵制令代表性需要審慎評估。總統選舉結果不等同於政府已完成改組；歐盟合作與國內改革仍取決於後續制度安排。",
+          "development": "近完整點票結果取代早前初步預測。",
+          "watch": "正式結果認證、反對及執政陣營後續行動、歐盟合作。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/landslide-win-serbias-presidential-vote-underlines-student-movements-ascendancy-2026-12-28/",
+              "publishedAt": "2026-12-28T19:04:10+08:00"
+            },
+            {
+              "name": "Associated Press",
+              "url": "https://apnews.com/article/serbia-election-president-students-vucic-99d4d34c95b6f22140acd264265b77ca",
+              "publishedAt": "2026-12-28T17:30:58+08:00"
+            }
+          ]
+        },
+        {
+          "id": "us-market-rebound-2026-12-18",
+          "category": "全球經濟及金融市場",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "美股早段下跌，科技股跌幅較大",
+          "summary": "截至香港電台22:51報道，道指50,357點，跌0.36%；標普500報7,386點，跌0.60%；納指24,922點，跌1.05%。皆為盤中報價。",
+          "background": "美古緊張及美國晶片限制相關政策不確定性影響風險情緒。",
+          "analysis": "科技股對估值、政策及供應鏈風險較敏感。盤中價格反映當前交易情緒，不能據此確定收市結果或單一事件為所有跌幅的原因。",
+          "development": "美股由期貨階段轉為現貨交易，早段指數下跌。",
+          "watch": "美股收市表現、半導體股、債息及能源價格。",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1883172-20261228.htm?spTabChangeable=0",
+              "publishedAt": "2026-12-28T22:51:00+08:00"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/business/us-stock-futures-fall-cuba-strikes-looming-chip-curbs-sap-risk-appetite-2026-12-28/"
+            },
+            {
+              "name": "Associated Press",
+              "url": "https://apnews.com/article/a810c9f2147ee8a8e9b1cfc45771f3fe"
+            }
+          ]
+        },
+        {
+          "id": "us-goods-trade-deficit-nov-2026",
+          "category": "全球經濟及金融市場",
+          "importance": 4,
+          "status": "一般",
+          "confidence": "官方確認",
+          "title": "美國11月商品貿易逆差初值擴至1,627億美元",
+          "summary": "美國人口普查局先行報告顯示，11月商品貿易逆差由10月1,497億美元增至1,627億美元，升約8.7%。出口2,109億美元，進口3,736億美元。",
+          "background": "這是商品貿易的名義金額初值，不包括服務貿易。",
+          "analysis": "逆差擴大反映出口減少及進口增加，可能對第四季淨出口構成壓力；但服務、價格調整及存貨等仍會影響GDP，不能直接推出確切經濟增速。",
+          "development": "公布11月初步官方數字。",
+          "watch": "完整商品及服務貿易報告、修訂及GDP估算。",
+          "sources": [
+            {
+              "name": "US Census Bureau",
+              "url": "https://www.census.gov/econ/indicators/2026/advance_report2611.pdf#page=1"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1883166-20261228.htm?spTabChangeable=0",
+              "publishedAt": "2026-12-28T22:46:00+08:00"
+            }
+          ]
+        },
+        {
+          "id": "standard-chartered-digital-banking-outage-2026",
+          "category": "銀行、金融科技及支付",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "渣打多市場數碼銀行服務故障，部分服務恢復",
+          "summary": "渣打在香港、新加坡、馬來西亞及肯尼亞等市場出現數碼銀行服務中斷。銀行表示初步原因為技術問題，並非網絡安全事件；香港部分服務恢復，新加坡數碼渠道據銀行表示已恢復。",
+          "background": "Reuters指這是渣打本月第二次網上銀行服務中斷。不同市場與渠道影響程度有別。",
+          "analysis": "多市場中斷突顯跨境金融機構對共用技術及營運韌性的依賴。初步排除網絡攻擊不代表完整根因已查明；也不能把網銀登入失敗等同於借記卡、ATM、清算渠道全面停擺或客戶資金受損。",
+          "development": "確認事件跨越多個市場，並獲得部分恢復情況。",
+          "watch": "各市場全數恢復公告、根因分析、未完成交易及重複扣賬處理。",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1883151-20261228.htm?spTabChangeable=0",
+              "publishedAt": "2026-12-28T19:17:00+08:00"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/asia-pacific/standard-chartered-hit-by-second-online-banking-outage-this-month-across-asia-2026-12-28/",
+              "publishedAt": "2026-12-28T21:37:42+08:00"
+            },
+            {
+              "name": "Bloomberg via The Edge Malaysia",
+              "url": "https://theedgemalaysia.com/node/831183"
+            }
+          ]
+        },
+        {
+          "id": "india-bank-cyber-incidents-dec-2026",
+          "category": "銀行、金融科技及支付",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "HDFC商戶服務受第三方技術故障影響，UPI核心支付正常",
+          "summary": "HDFC Bank表示第三方SaaS服務故障影響商戶App及Soundbox音訊確認；靜態UPI二維碼付款處理與核心銀行服務正常，銀行否認遭網絡攻擊。印度其他銀行數碼服務問題仍在跟進。",
+          "background": "印度近日有多宗銀行服務中斷，事件性質及根因不能混為一談。",
+          "analysis": "交易通知中斷與款項實際清算失敗不同。商戶若因缺少即時通知而要求重付，可能造成重複付款與對賬爭議。第三方服務依賴需要獨立的交易查證及備援。",
+          "development": "HDFC說明第三方技術故障；沒有證據支持將事件與其他銀行中斷視為同一攻擊。",
+          "watch": "商戶確認服務恢復、未明交易處理及各銀行獨立根因。",
+          "sources": [
+            {
+              "name": "Financial Express",
+              "url": "https://www.financialexpress.com/business/banking-finance-hdfc-bank-reports-glitch-in-merchant-services-4420862/",
+              "publishedAt": "2026-12-28T20:29:24+08:00"
+            },
+            {
+              "name": "Business Today",
+              "url": "https://www.businesstoday.in/amp/industry/banks/story/hdfc-bank-says-no-cyber-attack-after-merchant-services-face-disruption-from-third-party-provider-575925-2026-12-28"
+            },
+            {
+              "name": "Economic Times",
+              "url": "https://economictimes.indiatimes.com/industry/banking/finance/banking/hdfc-bank-merchant-app-soundbox-services-hit-by-technical-glitch-core-banking-unaffected/articleshow/137108330.cms",
+              "publishedAt": "2026-12-28T19:51:56+08:00"
+            }
+          ]
+        },
+        {
+          "id": "global-bank-ai-cyber-budget-2027",
+          "category": "銀行、金融科技及支付",
+          "importance": 4,
+          "status": "分析",
+          "confidence": "單一來源",
+          "title": "全球銀行重新分配科技資源，提升AI時代網絡防禦",
+          "summary": "Reuters訪問銀行與監管人士；Bank of America表示每年約140億美元科技預算中約10億用於網絡安全。英國FCA相關主管指出工作量上升；JPMorgan管理層認為AI提高利用既有漏洞的效率。",
+          "background": "AI工具降低部分攻防工作的成本，同時令安全團隊面對更快的風險評估週期。",
+          "analysis": "這表示銀行面臨防禦投入與產品開發的資源取捨，而非已證明所有銀行預算同步上升。AI可提升安全測試及偵測效率，亦可能放大網絡犯罪能力。應以獨立安全測試、實際損失及營運韌性衡量成效。",
+          "development": "新增具名業界與監管人士的看法及BofA預算數字；仍屬同一通訊社的採訪。",
+          "watch": "2027科技及安全預算、監管要求、AI安全控制及事故數據。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/legal/government/global-banks-focusing-tech-resources-on-cyber-defenses-ai-fuels-hacking-threats-2026-12-28/",
+              "publishedAt": "2026-12-28T19:02:26+08:00"
+            },
+            {
+              "name": "Reuters（消費者影響分析）",
+              "url": "https://www.reuters.com/legal/government/ai-raises-cyber-risks-financial-firms-what-does-it-mean-consumers-2026-12-28/",
+              "publishedAt": "2026-12-28T19:02:00+08:00"
+            }
+          ]
+        },
+        {
+          "id": "myanmar-china-lancang-mekong-visit-2026",
+          "category": "國際政治及地緣政治",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "瀾湄合作峰會通過桂林宣言，中泰續議跨境打擊電詐",
+          "summary": "瀾滄江—湄公河合作領導人會議在桂林舉行並發表宣言；李強與泰方會晤，提出加強中泰緬協調打擊電信網絡詐騙。",
+          "background": "湄公河區跨境詐騙涉及資金流、電信、人口販運與多國執法協作。",
+          "analysis": "政府間協調有助情報交換、司法互助及資金追查，但政治承諾不等於已有拘捕、追贓或營運成果。支付機構仍需依適用法規審查個別交易。",
+          "development": "峰會正式舉行並公布共同宣言，雙邊會談提出合作方向。",
+          "watch": "具體執法合作安排、跨境資金追蹤與受害者支援。",
+          "sources": [
+            {
+              "name": "中國外交部",
+              "url": "https://www.mfa.gov.cn/zyxw/202612/t20261228_12087212.shtml"
+            },
+            {
+              "name": "中國政府網",
+              "url": "https://big5.www.gov.cn/gate/big5/www.gov.cn/yaowen/liebiao/202612/content_7089819.htm"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1883170-20261228.htm?spTabChangeable=0",
+              "publishedAt": "2026-12-28T22:49:00+08:00"
+            }
+          ]
+        },
+        {
+          "id": "hk-building-maintenance-support-2026",
+          "category": "香港及中國",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "香港加強舊樓維修支援，聯絡約1,800宗待聘承建商個案",
+          "summary": "政府表示將由今日起聯絡約1,800宗未聘任承建商的原招標妥個案，約70名員工參與；另有約600宗未驗樓個案，最快明年1月安排顧問。",
+          "background": "舊樓維修涉及業主協調、招標監督及工程品質。",
+          "analysis": "主動支援可減低流程障礙，但工程進度仍取決於專業顧問、承建商供應與業主決策。資助與參與要求須按官方個案指引處理。",
+          "development": "公布具體聯絡與協助安排。",
+          "watch": "個案實際進度、資助條件及工程監管。",
+          "sources": [
+            {
+              "name": "香港政府新聞公報",
+              "url": "https://www.info.gov.hk/gia/general/202612/28/P2026122800568.htm",
+              "publishedAt": "2026-12-28T19:24:00+08:00"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1883158-20261228.htm?spTabChangeable=0",
+              "publishedAt": "2026-12-28T19:57:00+08:00"
+            }
+          ]
+        },
+        {
+          "id": "singapore-maybank-cyber-incident-2026",
+          "category": "銀行、金融科技及支付",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "單一來源",
+          "title": "新加坡Maybank事件後部分分行出現查賬人龍",
+          "summary": "The Straits Times報道，有客戶因擔心帳戶安全到分行查詢，個別分行等候時間較長。未有核實全國分行同樣受影響或新損失總額。",
+          "background": "早前披露有客戶發現未經授權交易，銀行正處理相關事件。",
+          "analysis": "事件的影響由數碼渠道延伸至分行及客服；受影響客戶可能需要交易查證與爭議處理，而非只等待系統恢復。現場報道不能代表全部分行。",
+          "development": "新增個別分行客戶等候情況；未確認新損失數字。",
+          "watch": "官方恢復公告、退款進度、客戶服務安排及監管後續。",
+          "sources": [
+            {
+              "name": "The Straits Times",
+              "url": "https://www.straitstimes.com/business/concerned-customers-head-to-maybank-branches-to-check-on-accounts-following-cyberattack",
+              "publishedAt": "2026-12-28T19:53:00+08:00"
+            }
+          ]
+        }
+      ],
+      "note": "23:00 Night Digest；實際截稿及提交 23:03:37 HKT（延期）。研究窗口自12月28日18:06:43 HKT至本次截稿，另補錄此前未涵蓋的實質發展。",
+      "dailyRecap": [
+        "外交：美古緊張由早前軍事行動及抗議升級為古巴宣布斷交；伊朗由美方接觸消息轉為公開拒絕現有談判框架。",
+        "歐洲：塞爾維亞總統選舉學生支持候選人獲大幅領先，最終認證仍待確認。",
+        "市場：恒指收22,383.55點跌1.38%，恒生科技指數跌3.48%；香港出口數據強勁，美股早段下跌。",
+        "政策與科技：中國AI相關立法及美國晶片限制持續受關注；美國相關法案的最終法律狀態未經本期核實。",
+        "金融營運：Maybank網絡安全事件、Livi FPS服務恢復、渣打及印度銀行技術故障，顯示應分辨網絡攻擊、系統中斷與個別支付通道問題。"
+      ],
+      "tomorrowWatch": [
+        "美古斷交後美方正式回應、聯合國會議安排及領事措施。",
+        "伊朗談判條件有否改變及霍爾木茲海峽通航、能源市場。",
+        "美股12月28日收市結果及亞洲市場反應；美國晶片限制法案法律狀態。",
+        "渣打、Maybank、HDFC及其他受影響銀行的渠道恢復、退款、爭議及根因公告。",
+        "緬甸方面12月29日至30日訪港安排及跨境區域合作後續。"
+      ]
     }
   ]
 }
