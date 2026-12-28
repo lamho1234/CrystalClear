@@ -154,6 +154,13 @@ weeks[3].daily=weeks[3].daily||{};
 weeks[3].daily["2026-12-26"]={"date":"2026-12-26","summary":"新增跑步5.01km/31:57及瑜伽9:06；累積6課、2:45:51。","analysis":"跑步均配速6:23/km、平均心率140、步頻168；五公里分段6:55/6:26/6:34/6:13/5:46，平均心率126/138/138/147/153。後段加速，不能判定心率漂移。海拔、跑步功率及等價配速明顯存疑，COROS無氧分類與負荷可能受影響，不作強度定論。連續三日跑步，跑步時數達全週目標137.8%；單車41.6%，兩次均高於原定功率。","advice":"週日優先休息或輕鬆步行；若完全恢復且希望活動，可選15–20分鐘非常輕鬆跑走，RPE2–3，不加速；有痛或疲勞則停止。不補課，正式課表不變，待週日完整評估。"};
 // DAILY_W3_20261226_END
 
+// DAILY_W4_20261228_BEGIN
+weeks[4]=weeks[4]||{};
+weeks[4].actual={"totalMinutes":0,"swimKm":0,"bikeKm":0,"runKm":0,"sessions":0,"completion":"Plan pending · not assessable","notes":"截至28 Dec HKT，COROS暫無完成運動紀錄；不等於確認休息。Week 4正式課表尚待確認，不計算完成率。","logs":[]};
+weeks[4].daily=weeks[4].daily||{};
+weeks[4].daily['2026-12-28']={"date":"2026-12-28","summary":"本週暫無新增COROS運動紀錄；上週仍為6課、2:45:51。","analysis":"上週單車29.08km/1:00:19、跑步14.44km/1:36:26、瑜伽9:06。Week 4正式課表尚待確認，無法計算計劃比例；無新分段可分析。","advice":"假期期間以恢復及輕鬆活動為主；若精神及雙腿良好，可選20–30分鐘談話強度跑走，不做間歇或補課。正式課表及上週週結不變。"};
+// DAILY_W4_20261228_END
+
 const ms=86400000,rt=Date.parse(race.date+'T00:00:00Z'),st=Date.parse(race.start+'T00:00:00Z');
 const esc=s=>String(s??'').replace(/[&<>"']/g,x=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[x]));
 const fmt=new Intl.DateTimeFormat('en-GB',{day:'numeric',month:'short',timeZone:'UTC'});
