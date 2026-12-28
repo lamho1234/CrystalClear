@@ -1,0 +1,409 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-28",
+  "editions": [
+    {
+      "slot": "08:00",
+      "publishedAt": "2026-12-28T08:04:16+08:00",
+      "summary": "美方據報邀請伊朗直接談判，伊方未回覆；特朗普改口不簽署AI晶片出口法案但不阻止成法，另擬禁止美國向索馬里匯款。塞爾維亞總統選舉學生支持候選人大幅領先；加勒比共同體提出美古斡旋，蘇丹召回駐埃塞俄比亞大使。Axis Bank及Vodafone披露網安事故，Google部署Gemini加密分析安全措施；三井住友據報擬控股Yes Bank。智利延長銅礦停產令，NASA備用冷卻泵安裝成功。",
+      "importance": 4,
+      "highlights": [
+        "美伊直接談判邀請獲媒體交叉報道，伊方未回覆，航運及能源風險仍在。",
+        "特朗普改變AI晶片出口法案簽署立場，並擬限制美國向索馬里匯款；兩者均需跟進正式法律程序。",
+        "塞爾維亞選舉初步數字顯示Saicic大幅領先；加勒比、蘇丹及馬來西亞外交政治事態有進展。",
+        "印度Axis Bank及英國Vodafone披露網安事故；Google開始部署加密分析防護，Yes Bank確認將討論集資。",
+        "智利Los Bronces銅礦停產令延長，國際太空站冷卻泵完成主要更換工作。"
+      ],
+      "stories": [
+        {
+          "id": "iran-hormuz-diplomacy",
+          "category": "國際政治及地緣政治",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "美方據報邀請伊朗直接談判，德黑蘭尚未回覆",
+          "summary": "Reuters引述伊朗高層官員稱，美國副總統JD Vance本月初提出直接談判邀請；Axios另取得相關訊息，報道財長Scott Bessent亦參與。伊朗尚未回覆，美方政府部門暫未公開確認。",
+          "background": "雙方在核計劃、制裁、安全保障及霍爾木茲海峽航行限制等問題仍有分歧。",
+          "analysis": "直接接觸可能降低誤判及能源供應中斷風險，但伊朗仍要求解除限制等先決條件，邀請不等於接受、停火或海峽恢復正常。",
+          "development": "較昨晚伊朗預算消息新增美伊直接接觸的具體披露，尚未形成談判安排。",
+          "watch": "雙方正式回應、會談日期與議程、任何海峽航運或制裁實質變化。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/middle-east/us-asked-iran-direct-talks-says-senior-iranian-official-2026-12-27/",
+              "publishedAt": "2026-12-27T20:25:36Z"
+            },
+            {
+              "name": "Axios",
+              "url": "https://www.axios.com/2026/12/27/vance-bessent-iran-direct-talks",
+              "publishedAt": "2026-12-27T19:37:11Z"
+            }
+          ]
+        },
+        {
+          "id": "us-cuba-pressure-2026",
+          "category": "國際政治及地緣政治",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "加勒比共同體提出美古斡旋，美國國會亦出現反對軍事升級聲音",
+          "summary": "CARICOM發聲明表示願在美古雙方同意下促進對話及降溫。美國部分民主黨及共和黨議員警告不應進一步軍事對抗。古巴重申願在互相尊重的基礎上建立關係，但會捍衛主權。",
+          "background": "美古關係及古巴能源經濟形勢緊張；CARICOM內部對聲明亦有不同立場。",
+          "analysis": "區域斡旋可增加外交選項，惟缺乏雙方明確接受，且區內未形成一致立場，不能視為危機已解除。能源、旅遊和區域經濟仍可能受影響。",
+          "development": "加共體公開提出居中協調；美國尚未確認接受斡旋或採取軍事行動。",
+          "watch": "美古政府是否接受斡旋、國會辯論及實際外交通報。",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1883028-20261228.htm",
+              "publishedAt": "2026-12-28T04:31:00+08:00"
+            },
+            {
+              "name": "AP",
+              "url": "https://apnews.com/article/276cb60ce690e4b05964f61d926bd9dd",
+              "publishedAt": "2026-12-27T16:46:23Z"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/us/us-democrats-some-republicans-warn-against-trump-attack-cuba-2026-12-27/",
+              "publishedAt": "2026-12-27T19:04:24Z"
+            }
+          ]
+        },
+        {
+          "id": "serbia-factory-blasts-investigation-2026",
+          "category": "國際政治及地緣政治",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "塞爾維亞總統選舉：學生運動支持的Saicic大幅領先",
+          "summary": "公民團體宣布大學教授Radomir Saicic勝出。Crta初步估算其得票83.7%、投票率33.2%；官方部分點票亦顯示其大幅領先，最終結果仍待正式確認。",
+          "background": "前執政黨SNS抵制今次投票，新國會多數陣營尚未組成政府。",
+          "analysis": "選舉反映政權更迭，但低投票率和看守政府意味政治代表性及執行力仍有不確定性。總統權力相對有限，制度改革、工廠事故調查和加入歐盟進程更取決於新政府。",
+          "development": "昨日選舉開始後首次取得大幅領先的點票及估算。",
+          "watch": "選委會最終結果、新政府組成及獨立調查進展。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/serbia-choose-president-vote-overshadowed-by-deadly-munitions-plant-explosion-2026-12-26/"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1883032-20261228.htm",
+              "publishedAt": "2026-12-28T06:12:00+08:00"
+            }
+          ]
+        },
+        {
+          "id": "sudan-ethiopia-border-conflict-2026",
+          "category": "國際政治及地緣政治",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "蘇丹召回駐埃塞俄比亞大使，兩國外交關係進一步惡化",
+          "summary": "蘇丹外長宣布召回駐埃塞俄比亞大使磋商，並提出涉及埃方的跨境指控。埃方早前否認相關指控；本次具體軍事說法尚未獲獨立證實。",
+          "background": "蘇丹內戰持續，跨境安全指控近日令兩國關係惡化。",
+          "analysis": "召回大使是可核實的外交升級，不等於正式斷交或證實另一方參戰。若外交化解失敗，區域人道救援、難民收容及非盟斡旋難度可能增加。",
+          "development": "由口頭指控升級至正式外交召回。",
+          "watch": "埃方正式回應、非盟調解、外交關係及人道准入。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/africa/sudan-says-it-recalled-ambassador-ethiopias-addis-ababa-after-border-conflict-2026-12-27/",
+              "publishedAt": "2026-12-27T19:51:12Z"
+            },
+            {
+              "name": "Anadolu",
+              "url": "https://h.aa.com.tr/en/world/sudan-recalls-ambassador-to-ethiopia-accuses-ethiopian-aircraft-of-attacking-its-territory/4172762",
+              "publishedAt": "2026-12-27"
+            }
+          ]
+        },
+        {
+          "id": "malaysia-unity-government-crisis-2026",
+          "category": "國際政治及地緣政治",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "馬來西亞國陣主席稱將恢復副總理職務，安華今天覲見最高元首",
+          "summary": "國陣主席Ahmad Zahid Hamidi稱最高元首要求他及國陣部長恢復原職；總理Anwar Ibrahim表示將於28日覲見最高元首，討論當前政治形勢。總檢察署重申任命須依憲法程序。",
+          "background": "國陣領導層此前撤回對團結政府的支持，扎希德等人提出辭職。",
+          "analysis": "若各方達成共識，有助短期政策連續性；但恢復職務的說法及實際憲制程序需要區分，議會多數及聯盟穩定仍有變數。",
+          "development": "扎希德公開表示願復職，安華安排覲見；未見正式新任命文件。",
+          "watch": "首相與最高元首會面結果、內閣任命以及議會支持。",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1883022-20261228.htm",
+              "publishedAt": "2026-12-28T00:41:00+08:00"
+            },
+            {
+              "name": "Bernama",
+              "url": "https://www.bernama.com/en/general/news.php?id=2652378",
+              "publishedAt": "2026-12-27T17:25:00+08:00"
+            },
+            {
+              "name": "Malay Mail",
+              "url": "https://www.malaymail.com/news/malaysia/2026/12/27/king-appoints-pm-advises-agc-lays-down-the-law-amid-political-turmoil/248674",
+              "publishedAt": "2026-12-27T19:26:00+08:00"
+            }
+          ]
+        },
+        {
+          "id": "us-ai-chip-export-tracking-2026",
+          "category": "美國及歐洲",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "特朗普改口不簽署AI晶片出口管制法案，但稱不阻止其成為法律",
+          "summary": "特朗普27日表明不簽署國會通過的Export Controls Modernization Act of 2026（S.6088），但會容許法案在無總統簽署情況下成為法律。法律程序尚未完成。",
+          "background": "國會此前一致通過法案，文本涉及先進晶片出口許可、追蹤及盟友設備出口限制。特朗普24日曾表示會簽署；中方此前反對。",
+          "analysis": "總統不簽署不代表否決。如果法律按程序生效，晶片設計商、經銷商及設備供應商將面對更高合規成本；中國可能採取反制或加速國產替代。最終實施範圍取決於法律與細則。",
+          "development": "總統由承諾簽署改為不簽署但不阻止立法。",
+          "watch": "正式成法日期、BIS實施規則、中方回應及企業披露。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/us/trump-says-he-will-let-export-control-bill-become-law-without-his-signature-2026-12-27/",
+              "publishedAt": "2026-12-27T21:39:55Z"
+            },
+            {
+              "name": "美國政府出版局（國會法案文本 S.6088）",
+              "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/pdf/BILLS-119s6088enr.pdf"
+            },
+            {
+              "name": "AP",
+              "url": "https://apnews.com/article/c71d4ef00d5decd2a4ab04734edd265d",
+              "publishedAt": "2026-12-27T21:54:10Z"
+            }
+          ]
+        },
+        {
+          "id": "us-somalia-remittance-ban-2026",
+          "category": "銀行、金融科技及支付",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "特朗普擬禁止美國向索馬里匯款，行政命令尚未公布",
+          "summary": "特朗普公開指示政府籌備禁止美國向索馬里的匯款，稱將透過行政命令落實，並以反欺詐及國家安全為理由。截稿時尚未核實正式命令、適用範圍及生效日；不能把針對整個社群的未證實指控視為事實。",
+          "background": "IMF指出僑匯為索馬里家庭收入及外匯的重要來源；Reuters引述IMF估計，2026年全球流入索馬里僑匯約28億美元，相當於GDP約20%，非單指美國流入額。",
+          "analysis": "全面限制可能影響合法家庭匯款及金融服務，同時增加銀行、支付機構的路由篩查、退款及客戶通知壓力。反欺詐與反洗錢目標須與合法匯款及人道需求平衡，實際影響取決於文本與豁免。",
+          "development": "目前屬政策意向，並非已生效禁令。",
+          "watch": "白宮行政命令原文、財政部指引、例外安排及實際支付限制。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/business/finance/trump-seeks-ban-somalis-sending-money-us-somalia-2026-12-27/",
+              "publishedAt": "2026-12-27T17:26:13Z"
+            },
+            {
+              "name": "AP",
+              "url": "https://apnews.com/article/786f0b8001c10e7ad2d720772d0fa32f",
+              "publishedAt": "2026-12-27T19:45:56Z"
+            },
+            {
+              "name": "IMF（背景）",
+              "url": "https://www.imf.org/en/news/articles/2026/10/05/pr26319-somalia-imf-staff-concludes-2026-article-iv-consultation-mission",
+              "publishedAt": "2026-10-05"
+            }
+          ]
+        },
+        {
+          "id": "india-bank-cyber-incidents-dec-2026",
+          "category": "銀行、金融科技及支付",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "印度Axis Bank披露網安事故，稱營運未受影響",
+          "summary": "Axis Bank向交易所披露偵測到網安事故，表示已採補救措施且營運沒有受影響。銀行未公布事故範圍、涉及資料或具體資金損失。",
+          "background": "印度近期有多家金融機構先後披露數碼銀行、未授權交易或網安事故，各事件根因不可假定相同。",
+          "analysis": "營運正常不等於已證明沒有資料外洩或其他風險。銀行及支付服務商需要評估客戶影響、第三方依賴、通報及業務持續性。",
+          "development": "Axis Bank是本期新披露，與早前其他印度銀行案件分開看待。",
+          "watch": "銀行及監管機構後續公告、事故定性、受影響範圍及客戶保護措施。",
+          "sources": [
+            {
+              "name": "Reuters（引述銀行交易所披露）",
+              "url": "https://www.reuters.com/world/india/axis-bank-says-it-detected-cybersecurity-incident-no-impact-operations-2026-12-27/",
+              "publishedAt": "2026-12-27T18:37:25Z"
+            }
+          ]
+        },
+        {
+          "id": "smfg-yes-bank-majority-stake-2026",
+          "category": "銀行、金融科技及支付",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "三井住友金融集團據報擬增持Yes Bank至51%，銀行確認周三研商集資",
+          "summary": "Reuters引述知情人士稱SMFG擬經SMBC將持股由24.99%增至51%。Nikkei報道總投資可能超過1.3萬億日圓，包括原有持股。Yes Bank交易所公告確認12月30日董事會將考慮發行股份或其他證券集資，但未確認收購條款。",
+          "background": "SMBC於2025年開始投資Yes Bank，其後持股增至24.99%。",
+          "analysis": "若取得控股權，可擴大日資銀行印度零售及企業業務，亦可能推動跨境金融整合；交易仍涉及資本安排、少數股東及監管審批，不能視為已成交。",
+          "development": "補錄昨晚未涵蓋的控股計劃報道及正式董事會公告。",
+          "watch": "12月30日董事會決議、收購方公告、交易價格及印度監管批准。",
+          "sources": [
+            {
+              "name": "Yes Bank（印度國家證券交易所公告）",
+              "url": "https://nsearchives.nseindia.com/corporate/YESBANK_27122026153846_SE_Intimation_Reg_29_disclosure.pdf",
+              "publishedAt": "2026-12-27"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/india/japans-smfg-plans-buy-indias-yes-bank-sources-say-2026-12-27/",
+              "publishedAt": "2026-12-27T14:16:00Z"
+            },
+            {
+              "name": "Financial Express",
+              "url": "https://www.financialexpress.com/business/banking-finance/yes-bank-board-to-meet-this-week-as-smfg-eyes-doubling-stake/4420418/lite/",
+              "publishedAt": "2026-12-27"
+            }
+          ]
+        },
+        {
+          "id": "google-gemini-cryptography-safeguards-2026",
+          "category": "AI、科技及網絡安全",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "Google DeepMind為Gemini推出加密分析安全限制",
+          "summary": "DeepMind宣布開始在Gemini Carbon及Neon部署專門安全措施，以限制使用模型削弱廣泛使用的加密方案，並將更新生成式AI使用政策。合法防禦工作、使用加密程式庫及後量子密碼學遷移仍獲支援。",
+          "background": "本月初美國安全機構已呼籲加快後量子加密遷移；Google等企業承諾支援。",
+          "analysis": "措施反映AI與量子技術使部分長期加密風險更值得關注，但不表示所有主流加密已被破解。金融與基建機構應以風險為本梳理密碼資產及安排遷移，亦需留意工具誤拒合法研究。",
+          "development": "DeepMind正式開始推出針對性模型限制，並公布政策修訂方向。",
+          "watch": "其他AI供應商措施、後量子遷移標準及企業實施進展。",
+          "sources": [
+            {
+              "name": "Google DeepMind",
+              "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+              "publishedAt": "2026-12-27"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/legal/litigation/google-rolls-out-gemini-safeguards-curb-cryptography-risks-2026-12-27/",
+              "publishedAt": "2026-12-27T21:36:57Z"
+            }
+          ]
+        },
+        {
+          "id": "vodafone-uk-cyber-incident-dec-2026",
+          "category": "AI、科技及網絡安全",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "英國Vodafone確認部分客戶資料遭未授權存取，通訊服務未受影響",
+          "summary": "Vodafone表示有限範圍的數碼環境遭未授權存取，部分客戶的有限資料被取用；已隔離相關系統及直接通知受影響客戶。公司稱通訊服務不受影響，暫未發現後續可疑活動。未公布確切客戶數及完整資料類型。",
+          "background": "近期全球電訊、零售和金融服務業均有資料安全事故報告；事件是否有共同原因未獲證實。",
+          "analysis": "客戶資料即使不含支付憑證，也可能助長冒充客服等社交工程風險。公司需維持服務、透明通報及妥善處理後續客戶保護。",
+          "development": "補錄昨日稍早公布且未涵蓋的公司確認；未證實有支付資料外洩或客戶資金損失。",
+          "watch": "Vodafone正式通知、監管機構回應及後續調查。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/business/media-telecom/vodafone-hit-by-cyberattack-before-christmas-times-reports-2026-12-27/",
+              "publishedAt": "2026-12-27T15:38:39Z"
+            },
+            {
+              "name": "AP",
+              "url": "https://apnews.com/article/cc2facd4cbe91853f9dfa14572ae3614",
+              "publishedAt": "2026-12-27T15:18:02Z"
+            },
+            {
+              "name": "Sky News",
+              "url": "https://news.sky.com/story/vodafone-hit-by-cyber-attack-as-thousands-of-customers-told-of-information-breach-13627846",
+              "publishedAt": "2026-12-27T15:21:00Z"
+            }
+          ]
+        },
+        {
+          "id": "anglo-american-los-bronces-spill-2026",
+          "category": "商業及企業動態",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "智利延長Anglo American旗下Los Bronces銅礦停產令至1月15日",
+          "summary": "智利政府27日確認環境法院批准續期停產措施至2027年1月15日；政府稱過去24小時未有新排放，部分污染指標改善，仍在執行17項要求及跟進補救賠償。",
+          "background": "礦場此前因排放影響河流及部分飲用水供應風險而暫停營運。Reuters指該礦2025年產銅16.46萬噸。",
+          "analysis": "停產延長可能增加銅供應不確定性與企業修復成本；若污染繼續改善，民生影響或減輕。產量、成本及責任仍待公司披露和調查，不宜推定全球銅價必然上升。",
+          "development": "法院延長停產措施，政府公布最新環境改善指標，補錄前期未涵蓋的重要進展。",
+          "watch": "水質監測、賠償及法律程序、供應中斷程度和復產條件。",
+          "sources": [
+            {
+              "name": "智利政府",
+              "url": "https://www.gob.cl/noticias/los-bronces-extienden-paralizacion-de-la-faena-hasta-el-15-de-en/",
+              "publishedAt": "2026-12-27"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/legal/litigation/chilean-court-orders-extension-shutdown-anglo-americans-copper-mine-2026-12-26/"
+            }
+          ]
+        },
+        {
+          "id": "year-end-oil-market-2026",
+          "category": "全球經濟及金融市場",
+          "importance": 3,
+          "status": "一般",
+          "confidence": "單一來源",
+          "title": "年末亞洲時段油價回落，Brent近90美元",
+          "summary": "《華爾街日報》28日07:55 HKT報道，亞洲早段近月WTI約80.37美元/桶，跌0.7%；Brent約90.06美元，跌0.8%。屬盤中報價而非結算價。",
+          "background": "年末假期成交較薄，中東地緣政治仍是能源市場的重要風險變數。",
+          "analysis": "短線價格回落不代表供應風險消失；倘談判或航運實質改善，風險溢價可能下降，反之亦然。低流動性下需避免將盤中波動過度解讀。",
+          "development": "補充聖誕假期後最新亞洲早段市場報價。",
+          "watch": "油價、航運、原油供應及歐美市場重新開市後流動性。",
+          "sources": [
+            {
+              "name": "The Wall Street Journal",
+              "url": "https://www.wsj.com/finance/commodities-futures/oil-falls-amid-holiday-thinned-trade-but-may-be-supported-by-mideast-tensions-1971b7ff",
+              "publishedAt": "2026-12-27T23:55:00Z"
+            }
+          ]
+        },
+        {
+          "id": "iss-cooling-loop-repair-2026",
+          "category": "科學、醫療及健康",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "國際太空站成功安裝備用冷卻泵，尚待完成連接",
+          "summary": "NASA確認第二次出艙維修已完成主要設備更換及短暫電動機測試，仍有四條流體管線待接。第三次出艙最快12月29日進行。",
+          "background": "國際太空站外部冷卻系統其中一個迴路的泵組此前失效；首輪維修未能完成。",
+          "analysis": "備用泵安裝及測試成功是重要里程碑，但不等於冷卻迴路已全面復原，仍需完成管線及持續運行測試。",
+          "development": "由昨日開始第二輪出艙進展至備用泵已安裝及初步測試成功。",
+          "watch": "第三輪出艙、流體管線連接和系統全面復原。",
+          "sources": [
+            {
+              "name": "NASA",
+              "url": "https://www.nasa.gov/blogs/spacestation/2026/12/27/spacewalkers-successfully-install-spare-pump-module/",
+              "publishedAt": "2026-12-27T13:56:00-05:00"
+            }
+          ]
+        },
+        {
+          "id": "tatyana-tarasova-death-2026",
+          "category": "體育",
+          "importance": 3,
+          "status": "一般",
+          "confidence": "官方確認",
+          "title": "俄羅斯花式溜冰名教練Tatyana Tarasova逝世，享年79歲",
+          "summary": "俄羅斯花式溜冰總會宣布教練Tatyana Tarasova逝世。她曾培訓多位奧運金牌選手，俄羅斯體育界及國際花滑界表示哀悼。",
+          "background": "Tarasova數十年來指導多代單人、雙人及冰舞選手，對前蘇聯及俄羅斯花滑傳統影響深遠。",
+          "analysis": "其逝世屬國際體育界的重要人物消息，不涉及賽事結果；其訓練及表演風格對後世的影響可從運動員與教練傳承觀察。",
+          "development": "補錄昨夜未涵蓋的花滑總會公布消息。",
+          "watch": "國際滑冰聯盟及各國運動員的紀念與致敬。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/sports/tatyana-tarasova-coach-many-olympic-champions-dies-79-2026-12-27/",
+              "publishedAt": "2026-12-27T16:42:04Z"
+            },
+            {
+              "name": "AFP",
+              "url": "https://www.afp.com/en/russian-figure-skating-legend-tarasova-dies-79",
+              "publishedAt": "2026-12-27"
+            }
+          ]
+        }
+      ],
+      "note": "08:00 Morning Brief；實際截稿及提交 08:04:16 HKT（延期）。研究窗口自12月27日23:11:21 HKT至本次截稿，另補錄此前未涵蓋的實質發展。"
+    }
+  ]
+}
