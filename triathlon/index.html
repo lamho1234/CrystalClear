@@ -161,6 +161,13 @@ weeks[4].daily=weeks[4].daily||{};
 weeks[4].daily['2026-12-28']={"date":"2026-12-28","summary":"本週暫無新增COROS運動紀錄；上週仍為6課、2:45:51。","analysis":"上週單車29.08km/1:00:19、跑步14.44km/1:36:26、瑜伽9:06。Week 4正式課表尚待確認，無法計算計劃比例；無新分段可分析。","advice":"假期期間以恢復及輕鬆活動為主；若精神及雙腿良好，可選20–30分鐘談話強度跑走，不做間歇或補課。正式課表及上週週結不變。"};
 // DAILY_W4_20261228_END
 
+// DAILY_W4_20261229_BEGIN
+weeks[4]=weeks[4]||{};
+weeks[4].actual={"totalMinutes":0,"swimKm":0,"bikeKm":0,"runKm":0,"sessions":0,"completion":"Plan pending · not assessable","notes":"截至29 Dec 22:26 HKT，28–29 Dec所有運動類別均無完成紀錄；不等於確認休息。Week 4正式課表尚待確認，不計算完成率。","logs":[]};
+weeks[4].daily=weeks[4].daily||{};
+weeks[4].daily["2026-12-29"]={"date":"2026-12-29","summary":"本週仍無新增COROS運動紀錄；上週6課、2:45:51。","analysis":"無新分段或強度分布可分析；正式課表尚待確認。上週單車29.08km、跑步14.44km及瑜伽9:06。","advice":"假期後如泳課恢復，可先做輕鬆技術練習；或選20–30分鐘低強度單車，RPE2–3，不補課、不測FTP。正式課表及上週週結不變。"};
+// DAILY_W4_20261229_END
+
 const ms=86400000,rt=Date.parse(race.date+'T00:00:00Z'),st=Date.parse(race.start+'T00:00:00Z');
 const esc=s=>String(s??'').replace(/[&<>"']/g,x=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[x]));
 const fmt=new Intl.DateTimeFormat('en-GB',{day:'numeric',month:'short',timeZone:'UTC'});
