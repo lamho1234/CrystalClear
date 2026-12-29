@@ -659,6 +659,391 @@
         }
       ],
       "note": "12:00 Midday Update；實際截稿及提交 12:07:44 HKT（延後）。研究窗口自12月29日08:02:47 HKT至本次截稿，另補錄此前未涵蓋的實質發展。"
+    },
+    {
+      "slot": "18:00",
+      "publishedAt": "2026-12-29T18:05:34+08:00",
+      "summary": "美國提高古巴旅行警告並面臨國內外質疑；烏方稱12月30日交換戰俘名單已敲定。渣打確認受影響數碼銀行服務恢復，香港金管局要求徹查；貼現窗據報創歷史高位，隔夜拆息續升。內地四類貸款貼息延至2027年底，香港推出CorpID「智企理」；美國正式公布移除長鑫存儲1260H列名。飛鵝山事故拘捕增至17人，明德醫院資料事故受查；港股升0.5%，另跟進中緬合作、韓國稅階、證券無紙化、低軌衛星及瑪麗醫院搬遷。",
+      "importance": 4,
+      "highlights": [
+        "古巴危機延續：美國旅行警告升級，軍事行動理由及國會授權受到質疑。",
+        "渣打確認受影響數碼服務恢復，香港金管局要求徹查、提升穩定性及保障客戶。",
+        "香港隔夜拆息再升，貼現窗歷史紀錄比較獲市場報道；毋須將個別系統事故與流動性事件混為一談。",
+        "內地延長四類貸款貼息，香港推出逾200項服務的企業數碼身份平台；長鑫存儲被移出1260H名單。",
+        "飛鵝山調查擴大，明德醫院個人資料事故受查。"
+      ],
+      "stories": [
+        {
+          "id": "us-cuba-pressure-2026",
+          "category": "國際政治及地緣政治",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "美國提高古巴旅行警告，對古巴軍事行動的理由面臨國內外質疑",
+          "summary": "美國國務院將古巴旅行警告提高至第3級，呼籲重新考慮赴當地；美國多地出現反戰示威。路透引述兩名熟悉情報的美國官員，稱未見古巴具備直接攻擊美國的相關能力；白宮仍主張國家安全理由，古巴否認。",
+          "background": "昨日美國對古巴採取軍事行動，古巴宣布斷交，聯合國安理會主席已宣布將召開緊急會議。",
+          "analysis": "旅行警告升級反映領事及民用風險增加；美方的威脅判斷面臨政治和證據層面的爭議。國會民主黨人擬推動限制對古巴軍事行動的決議，加拿大、巴西、墨西哥要求克制。特朗普稱安排國務卿與古方接觸，但談話是否落實及內容仍待確認。",
+          "development": "新增美國旅行警告、國會與情報層面的質疑、美國境內示威。",
+          "watch": "安理會會議結果、國會戰爭權力議案、外交對話及領事安排。",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1883262-20261229.htm",
+              "publishedAt": "2026-12-29T16:08:00+08:00"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1883268-20261229.htm",
+              "publishedAt": "2026-12-29T17:17:00+08:00"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/legal/government/trump-faces-mounting-questions-over-cuba-strikes-us-weighs-next-steps-2026-12-29/",
+              "publishedAt": "2026-12-29T14:03:48+08:00"
+            },
+            {
+              "name": "The Wall Street Journal",
+              "url": "https://www.wsj.com/livecoverage/us-cuba-conflict-latest-news/card/state-department-urges-americans-to-reconsider-travel-to-cuba-h30VMBXmdanEC4y66rdn",
+              "publishedAt": "2026-12-29T15:38:49+08:00"
+            }
+          ]
+        },
+        {
+          "id": "ukraine-holiday-ceasefire-2026",
+          "category": "美國及歐洲",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "烏方稱12月30日新一輪戰俘交換已敲定；跨年停火仍待落實",
+          "summary": "烏克蘭執政黨國會黨團領袖Davyd Arakhamia表示，新一輪交換名單已達成協議，預計12月30日有另外700名烏方被俘人員回國。美聯社今日跟進報道；俄方的獨立確認及實際交換結果仍待核實。",
+          "background": "美國斡旋下，俄烏近期安排多輪假期停火及戰俘交換，惟戰事持續，政治分歧尚無突破。",
+          "analysis": "釋放戰俘具有直接人道價值，也反映談判渠道仍存在；但不代表領土、安全保證與長期停火問題已有協議。烏方對跨年停火前風險仍有警告，停火是否遵守須以實際情況評估。",
+          "development": "補錄28日晚烏方公布的交換安排及29日美聯社跟進；未將計劃視為已完成。",
+          "watch": "12月30日交換結果、俄方聲明、跨年停火的實際執行情況。",
+          "sources": [
+            {
+              "name": "Ukrinform",
+              "url": "https://www.ukrinform.net/rubric-society/4199667-ukrainerussia-pow-swap-set-for-december-30-700-defenders-to-return-home-arakhamia.html",
+              "publishedAt": "2026-12-28T18:21:00+02:00"
+            },
+            {
+              "name": "Associated Press",
+              "url": "https://apnews.com/article/0623d819e8b66487020f87b498a89173",
+              "publishedAt": "2026-12-29T17:28:26+08:00"
+            }
+          ]
+        },
+        {
+          "id": "standard-chartered-digital-banking-outage-2026",
+          "category": "銀行、金融科技及支付",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "渣打稱受影響市場數碼銀行服務恢復；香港金管局要求徹查集團系統事故",
+          "summary": "渣打於29日表示受影響市場的網上及手機銀行服務已於昨晚恢復，初步調查認為與網絡安全事故無關。香港金管局下午表示高度關注短期內第二次多市場服務中斷，要求徹查原因、盡快提交報告、提升穩定性及加強客戶溝通。",
+          "background": "本月較早時渣打亦曾在部分亞洲及非洲市場暫停數碼服務；新加坡MAS已在本日較早時確認跟進本次事故。",
+          "analysis": "服務恢復與根因解除是不同階段。多市場共用集團系統可提升營運效率，但故障也可能跨市場傳導。監管會重視核心服務韌性、復原能力、交易處理和客戶保障；目前無證據可將事故與其他銀行支付延緩事件連結，也不能據此推定所有支付卡渠道曾受影響。",
+          "development": "新增香港金管局監管要求，以及集團確認受影響市場服務恢復。",
+          "watch": "根因報告、受影響交易及客戶的處理安排、監管整改與後續可用性。",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1883255-20261229.htm",
+              "publishedAt": "2026-12-29T15:43:00+08:00"
+            },
+            {
+              "name": "Reuters（29日更新）",
+              "url": "https://www.reuters.com/world/asia-pacific/standard-chartered-hit-by-second-online-banking-outage-this-month-across-asia-2026-12-28/",
+              "publishedAt": "2026-12-28T21:37:42+08:00"
+            }
+          ]
+        },
+        {
+          "id": "china-fiscal-loan-interest-subsidy-2027",
+          "category": "香港及中國",
+          "importance": 4,
+          "status": "突發",
+          "confidence": "官方確認",
+          "title": "內地六部門把四類貸款貼息延至2027年底，國家融資擔保基金增資100億元",
+          "summary": "財政部等六部門公布延長中小微企業、設備更新、服務業經營主體及個人消費貸款貼息至2027年12月31日。擴大經辦機構及服務業範圍，個人消費貼息延伸至消費金融和汽車金融公司；中央財政增注人民幣100億元予國家融資擔保基金。",
+          "background": "政策是財政金融協同擴內需的一部分，旨在降低合資格群體融資成本與支持民間投資。",
+          "analysis": "多類機構參與可提高政策覆蓋面，政府擔保也有望分擔合資格中小企融資風險。效果取決於借款需求、銀行審批及財政貼息的實際落地；擴張貸款並不保證消費同步增長，仍須監察資產質素和政策套利。",
+          "development": "延長四類貼息期限，涵蓋居民出行、住房服務、教育培訓、網售等生活服務領域及增加擔保基金資本。",
+          "watch": "正式細則、銀行產品及審核條件、貼息實際支出、居民消費與民企貸款增長。",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1883273-20261229.htm",
+              "publishedAt": "2026-12-29T17:23:00+08:00"
+            },
+            {
+              "name": "證券時報",
+              "url": "https://www.stcn.com/article/detail/4400216.html",
+              "publishedAt": "2026-12-29"
+            }
+          ]
+        },
+        {
+          "id": "us-cxmt-pentagon-list-removal-2026",
+          "category": "AI、科技及網絡安全",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "美國正式公布移除長鑫存儲CXMT的1260H名單列名，保留重新列入權力",
+          "summary": "美國國防部於聯邦公報公告，將長鑫存儲（ChangXin Memory Technologies）移出第1260H條所涉中國軍事企業名單，並保留基於新理由重新列入的權力。公告援引8月美國上訴法院有關禾賽科技案件的裁決。",
+          "background": "CXMT是中國重要DRAM製造商；1260H列名涉及聲譽及特定政府採購等限制，並不等同所有出口管制或金融制裁。",
+          "analysis": "移除名單有助減少部分商業不確定性，尤其客戶合規審查與政府採購相關風險。但程序性移除不代表對過往指控作出實體裁定，也不解除其他仍適用的半導體出口限制。記憶體市場供應與AI需求仍是競爭主軸。",
+          "development": "補錄早前公報預覽及12月29日正式刊載日期，未將移除解讀為美國放寬整體晶片政策。",
+          "watch": "美方是否重新列名、其他出口管制的實施、CXMT客戶和供應鏈反應。",
+          "sources": [
+            {
+              "name": "美國 Federal Register（官方公告）",
+              "url": "https://public-inspection.federalregister.gov/2026-26493.pdf",
+              "publishedAt": "2026-12-29"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/technology/us-removes-cxmt-pentagons-list-chinese-military-companies-notice-shows-2026-12-28/",
+              "publishedAt": "2026-12-28T23:24:09+08:00"
+            }
+          ]
+        },
+        {
+          "id": "hkma-discount-window-rtgs-dec-2026",
+          "category": "銀行、金融科技及支付",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "香港貼現窗借款據報創1998年有紀錄以來新高，隔夜HIBOR再升",
+          "summary": "金管局昨日貼現窗操作金額為353.09億港元，今日市場報道稱為1998年有紀錄以來最高。香港銀行公會29日11:15數據顯示隔夜HIBOR由28日4.42571厘升至4.63464厘；一個月息則為3.97393厘。",
+          "background": "金管局此前表示有個別銀行支付處理延緩，但港元即時支付結算系統RTGS運作正常。貼現窗是銀行取得短期流動性的常設安排。",
+          "analysis": "隔夜息升而一個月息降，顯示短端資金壓力不等於整條利率曲線惡化；年結及支付時間差可能影響需求。當局沒有公開涉事銀行身分，不能推斷為個別銀行償付危機或與渣打事故同因。",
+          "development": "補錄11:15定盤及午後市場報道的歷史高位比較。",
+          "watch": "今日晚間貼現窗使用額、總結餘、短期HIBOR、金管局對支付處理的後續說明。",
+          "sources": [
+            {
+              "name": "香港金管局（貨幣統計）",
+              "url": "https://www.hkma.gov.hk/eng/data-publications-and-research/data-and-statistics/daily-monetary-statistics/",
+              "publishedAt": "2026-12-28T20:30:00+08:00"
+            },
+            {
+              "name": "香港銀行公會（港元拆息）",
+              "url": "https://www.hkab.org.hk/en/rates/hibor",
+              "publishedAt": "2026-12-29T11:15:00+08:00"
+            },
+            {
+              "name": "GMT EIGHT",
+              "url": "https://gmteight.com/flash/detail/1680664",
+              "publishedAt": "2026-12-29"
+            }
+          ]
+        },
+        {
+          "id": "hk-corporate-digital-identity-corpid-2026",
+          "category": "AI、科技及網絡安全",
+          "importance": 4,
+          "status": "突發",
+          "confidence": "官方確認",
+          "title": "香港推出CorpID「智企理」企業數碼身份平台，首批對接逾200項服務",
+          "summary": "數字政策辦公室正式推出企業數碼身份「智企理」，包括企業認證、數碼簽署、表格預填、文件包和AI查詢助手，可連接逾200項公私營電子服務或表格，包括金融、稅務及貿易。初期透過商會及機構邀請合資格企業，料2027年第二季內結束先導安排。",
+          "background": "企業版數碼身份旨在減少反覆提交企業資料及提高網上服務效率。",
+          "analysis": "對企業客戶而言，身份與授權資料標準化可減少重覆開戶及行政操作；對金融機構而言，仍需驗證實益擁有人、代表權、持續盡職審查及資料使用 consent。跨境身份互認尚屬後續研究，不能把接達金融服務等同所有銀行已接受其完成KYC。",
+          "development": "平台正式推出，公布首批服務及先導註冊方式。",
+          "watch": "參與銀行及服務清單、簽署及授權流程、全面註冊時間、跨境互認可行性。",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1883266-20261229.htm",
+              "publishedAt": "2026-12-29T16:35:00+08:00"
+            },
+            {
+              "name": "數字政策辦公室（平台背景文件）",
+              "url": "https://www.digitalpolicy.gov.hk/tc/our_work/digital_government/business_facilitation/task_forces/food_businesses_and_related_services_task_force/doc/FRSTF_Paper_121_TC.pdf"
+            }
+          ]
+        },
+        {
+          "id": "hk-fei-ngo-shan-slope-collapse-2026",
+          "category": "香港及中國",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "飛鵝山斜坡致命事故：警方拘捕增至17人，包括一人涉誤殺",
+          "summary": "警務處、勞工處、入境處和屋宇署下午聯合交代案件進展。警方公布拘捕17人，涉及懷疑誤殺、非法僱用或違反逗留條件等罪行，另通緝兩人。被捕人士尚未被裁定有罪。",
+          "background": "昨日飛鵝山一幅私人斜坡在工程期間倒塌；屋宇署初步指出工程未獲事先批准。早上警方已公布五人涉嫌違反逗留條件被捕。",
+          "analysis": "調查範圍已由工人逗留身分擴展至承建及僱用責任、工地安全與工程審批。是否涉及刑事責任需視證據與司法程序而定；私人斜坡安全監管及施工責任將成為重要公共議題。",
+          "development": "拘捕人數由五人增至17人，並新增涉及誤殺等調查及通緝。",
+          "watch": "警方與屋宇署調查、是否正式檢控、斜坡安全工程及附近居民安排。",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1883272-20261229.htm",
+              "publishedAt": "2026-12-29T17:22:00+08:00"
+            },
+            {
+              "name": "星島日報（加拿大版）",
+              "url": "https://www.singtao.ca/7724789/2026-12-29/news-%E9%A3%9B%E9%B5%9D%E5%B1%B1%E9%BB%91%E5%B7%A5%E6%B4%BB%E5%9F%8B%E6%AD%BB%EF%BC%8E%E7%9B%B4%E6%92%AD%EF%BD%9C%E8%AD%A6%E6%8B%9817%E4%BA%BA%2B%E5%88%86%E6%B6%89%E8%AA%A4%E6%AE%BA%E3%80%81%E9%81%95%E5%8F%8D%E9%80%97%E7%95%99%E6%A2%9D%E4%BB%B6%E7%AD%89%E7%BD%AA%2B4%E9%83%A8%E9%96%80%E4%BA%A4%E4%BB%A3%E6%9C%80%E6%96%B0%E6%A1%88%E6%83%85/?variant=zh-cn",
+              "publishedAt": "2026-12-29"
+            }
+          ]
+        },
+        {
+          "id": "hk-matilda-hospital-data-breach-2026",
+          "category": "AI、科技及網絡安全",
+          "importance": 4,
+          "status": "突發",
+          "confidence": "官方確認",
+          "title": "明德醫院網站病人個人資料遭未經授權存取，衞生署要求四星期內交報告",
+          "summary": "衞生署表示接獲院方通報，部分病人資料於12月27日遭未經授權存取，涉及姓名、身份證及電話號碼。院方表示已通知相關執法及監管機構和受影響病人；衞生署要求四星期內交詳細調查報告。",
+          "background": "醫療機構持有高敏感度資料，網站及外部服務須與臨床系統一樣受到適當管控。",
+          "analysis": "即使暫未確認病歷內容受影響，身份及聯絡資料仍可被用於有針對性的假冒或詐騙。未經授權存取不應直接等同已確認公開洩漏或資料被出售；個案規模、原因和有否進一步使用仍未公開。",
+          "development": "衞生署公開確認調查及提交報告期限。",
+          "watch": "受影響人數、資料範圍、調查及整改結果、臨床服務是否受到影響。",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1883271-20261229.htm",
+              "publishedAt": "2026-12-29T17:19:00+08:00"
+            }
+          ]
+        },
+        {
+          "id": "myanmar-china-lancang-mekong-visit-2026",
+          "category": "國際政治及地緣政治",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "李強與敏昂萊會面，雙方提出深化經濟走廊及打擊電詐合作",
+          "summary": "李強在桂林會見緬甸總統敏昂萊，提出加強中緬經濟走廊項目、保障中方人員與項目安全、加強打擊網賭電詐。緬方表示願深化貿易、投資、電力及共同打擊電詐犯罪等合作。",
+          "background": "瀾湄合作峰會及中緬泰打擊跨境電詐行動此前已有公布。",
+          "analysis": "雙邊會談有助建立政策合作渠道，但反詐成效仍須以案件調查、受害者支援和非法資金流打擊結果衡量。緬甸國內安全局勢與監管執行能力仍構成限制。",
+          "development": "峰會後新增中緬雙邊會談的具體合作表態。",
+          "watch": "跨境執法和金融情報合作、詐騙網絡處置成效及經濟走廊項目進度。",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1883243-20261229.htm",
+              "publishedAt": "2026-12-29T13:19:00+08:00"
+            }
+          ]
+        },
+        {
+          "id": "asia-market-chip-risk-2026-12-22",
+          "category": "全球經濟及金融市場",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "港股升幅收窄至0.5%，晶片及金融股支持大市",
+          "summary": "恒指收22,496點，升112點；科技指數報3,512點，升約0.5%；主板成交近1,387億港元。金融及部分半導體股造好，主要大型互聯網股表現分化。",
+          "background": "今早亞洲股市反彈，市場持續評估美國科技限制及古巴危機。",
+          "analysis": "午前反彈未全面延續至收市，顯示市場並非一致風險偏好上升。年尾成交及政策消息可能放大板塊輪動，不能由單日股價推斷長期盈利。",
+          "development": "新增港股正式收市數據及板塊分化。",
+          "watch": "美股開市及聯儲局會議紀錄、芯片政策新細則及假期成交。",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1883264-20261229.htm",
+              "publishedAt": "2026-12-29T16:30:00+08:00"
+            },
+            {
+              "name": "Associated Press（全球市場）",
+              "url": "https://apnews.com/article/8073a570b4d5bb0bf674b10c9cfafad6",
+              "publishedAt": "2026-12-29T12:17:35+08:00"
+            }
+          ]
+        },
+        {
+          "id": "south-korea-income-tax-indexation-2027",
+          "category": "全球經濟及金融市場",
+          "importance": 3,
+          "status": "突發",
+          "confidence": "官方確認",
+          "title": "韓國擬提高低收入稅階門檻，並按通脹兩年調整一次",
+          "summary": "韓國總統辦公室宣布擬把6%及15%邊際稅率的適用收入上限分別升至1,500萬和5,300萬韓元，並把未獲僱主提供飯餐員工的每月餐費免稅額提高至25萬韓元；建議每兩年按通脹調整稅階，仍需國會批准。",
+          "background": "政府指上次2023年調整稅階後物價上升，名義工資增加可能造成隱性稅負上升。",
+          "analysis": "調整可紓緩部分家庭的實質稅負，對可支配收入有一定支持；但財政成本、哪些收入群體獲益及是否刺激消費，須看最終立法和其他扣減安排。",
+          "development": "公布具體稅階和餐費免稅額調整建議。",
+          "watch": "國會審議、最終生效日期及財政收入影響。",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1883247-20261229.htm",
+              "publishedAt": "2026-12-29T14:51:00+08:00"
+            }
+          ]
+        },
+        {
+          "id": "hk-low-earth-orbit-satellite-licensing-2026",
+          "category": "AI、科技及網絡安全",
+          "importance": 3,
+          "status": "突發",
+          "confidence": "官方確認",
+          "title": "香港簡化低軌衛星牌照，改按整個星座審批",
+          "summary": "政府公布將低軌衛星發牌模式由逐枚衛星審批簡化為按衛星星座審批，預計2027年初實施，通訊事務管理局辦公室稍後公布詳情。",
+          "background": "多衛星星座是商業低軌通訊常見營運模式，逐枚申請會增加行政成本。",
+          "analysis": "按星座發牌有望提升審批效率，吸引衛星企業建立業務；頻譜協調、國際監管和終端市場准入仍是獨立問題，簡化牌照不表示所有服務可立即在港營運。",
+          "development": "政府正式確認改革方向及實施時間。",
+          "watch": "通訊辦正式牌照條款、申請費用、首批申請及頻譜協調。",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1883275-20261229.htm",
+              "publishedAt": "2026-12-29T17:41:00+08:00"
+            }
+          ]
+        },
+        {
+          "id": "hk-usm-securities-paperless-transition-2027",
+          "category": "商業及企業動態",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "銀娛及恒隆等披露2027年無紙證券市場過渡日期",
+          "summary": "多家港股上市公司公布收悉聯交所及結算相關機構的法定期限通知；銀河娛樂擬4月9日過渡，恒隆地產及恒隆集團分別擬5月31日及6月1日實施，中國抗體及大生地產期限分別為6月7日及17日。",
+          "background": "香港無紙證券市場（USM）制度將逐步進行證券持有及轉移的電子化。",
+          "analysis": "公布具體日期將讓股份登記處、券商、託管機構及股東安排遷移與資料核對。不同公司的時間表並不一致；投資人應按各自公司公告了解是否須採取行動。",
+          "development": "新增個別發行人法定期限及過渡計劃。",
+          "watch": "各公司完整遷移通知、實體股票持有人安排、券商及託管機構系統準備。",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1883240-20261229.htm",
+              "publishedAt": "2026-12-29T13:08:00+08:00"
+            },
+            {
+              "name": "銀河娛樂公告（中財網轉載）",
+              "url": "https://www.cfi.cn/p20261229001182.html",
+              "publishedAt": "2026-12-29T15:21:44+08:00"
+            },
+            {
+              "name": "恒隆集團公告（中財網轉載）",
+              "url": "https://www.cfi.cn/p20261229001185.html",
+              "publishedAt": "2026-12-29T15:21:46+08:00"
+            }
+          ]
+        },
+        {
+          "id": "hk-queen-mary-hospital-clinical-building-2027",
+          "category": "科學、醫療及健康",
+          "importance": 3,
+          "status": "突發",
+          "confidence": "官方確認",
+          "title": "瑪麗醫院新臨床大樓1月11日起分階段啟用，新急症室目標1月20日開放",
+          "summary": "院方公布2027年1月11日起逐步搬遷臨床服務，新急症室目標1月20日啟用。新大樓可容納逾900張病床及26間手術室，心臟及腦神經科設專屬樓層，提供跨專科治療設施。",
+          "background": "大樓是醫院臨床基礎設施重整的一部分，將改善急症、重症及跨部門診療的空間。",
+          "analysis": "集中相關設施有望改善轉送效率及醫療流程；實際病人輪候及治療成效亦受人手、流程演練及需求影響。計劃日期不代表所有服務同日完成遷移。",
+          "development": "院方公布分階段搬遷日期和急症室啟用目標。",
+          "watch": "實際服務遷移、交通及急症室指引、護理人手與運作表現。",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1883251-20261229.htm",
+              "publishedAt": "2026-12-29T15:15:00+08:00"
+            }
+          ]
+        }
+      ],
+      "note": "研究窗口：2026-12-29 12:07:44 HKT 至實際截稿 18:05:34 HKT；本版於18:00時段後完成，多項較早但未收錄的重要發展已補錄。"
     }
   ]
 }
