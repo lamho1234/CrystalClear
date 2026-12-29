@@ -1044,6 +1044,481 @@
         }
       ],
       "note": "研究窗口：2026-12-29 12:07:44 HKT 至實際截稿 18:05:34 HKT；本版於18:00時段後完成，多項較早但未收錄的重要發展已補錄。"
+    },
+    {
+      "slot": "23:00",
+      "publishedAt": "2026-12-29T23:13:53+08:00",
+      "summary": "英國明確不支持美國對古巴軍事行動，安理會會議結果待核實；波蘭重申無人機俄方來源，意大利延長援烏但暫緩新增軍事供應，西班牙國王提名Feijóo。香港貼現窗今日零新增，昨日353.09億港元已退還；金管局罰圓幣錢包140萬港元。Google據報Gemini測試環境遭入侵，國資委部署央企常態化回購增持、醫管局公布收費改革成效。另跟進波斯灣航運、意大利預算、印度加密資產監管、Marelli重組、飛鵝山事故、中電出售燃煤資產、Commerzbank治理及人民幣收市。",
+      "importance": 5,
+      "highlights": [
+        "英國明確不支持美國對古巴軍事行動，安理會緊急會議結果待核實。",
+        "香港貼現窗今日零新增、昨日353.09億港元已退還；圓幣錢包因AML/CFT缺失被罰140萬元。",
+        "Google據報兩款Gemini模型程式碼被未經授權複製，受影響範圍仍未明。",
+        "波蘭、意大利及西班牙出現新的外交或政治發展；國資委明確央企回購增持及考核安排。",
+        "香港醫管局公布首11個月收費改革數據，減免額外金額約10億港元。"
+      ],
+      "stories": [
+        {
+          "id": "us-cuba-pressure-2026",
+          "category": "國際政治及地緣政治",
+          "importance": 5,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "英國明確不支持美國對古巴軍事行動，安理會緊急會議待公布結果",
+          "summary": "英國首相Andy Burnham及外相Ed Miliband表示，未見足以按國際法為美國軍事行動提供理據的證據，英方不支持行動，主張外交降溫。AP確認安理會安排於香港時間今晚23時召開緊急會議；截稿時未取得確定會議結果。",
+          "background": "古巴28日宣布與美國斷交；美方聲稱行動旨在應對安全威脅，古巴否認，美方尚未公開足以獨立驗證其完整主張的證據。",
+          "analysis": "英國立場較此前僅表達關切更明確，意味華盛頓在盟友支持及國際法理據方面面臨更大壓力。美方強調本國安全，古巴強調主權；多國要求停止升級。安理會召開不等於能通過有約束力的決議，仍須看各常任理事國立場。",
+          "development": "英方提升表態層級，安理會緊急會議列入聯合國日程；未將會議預期當作實際結果。",
+          "watch": "安理會正式紀錄及任何決議、美方是否提交進一步證據、古巴外交及民生狀況、加勒比地區調停。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/uk/britain-says-it-cannot-support-us-strike-cuba-citing-lack-evidence-2026-12-29/",
+              "publishedAt": "2026-12-29T19:17:42+08:00"
+            },
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/politics/2026/dec/29/uk-us-cuba-strike-ed-miliband",
+              "publishedAt": "2026-12-29T20:12:00+08:00"
+            },
+            {
+              "name": "Associated Press",
+              "url": "https://apnews.com/article/923b16829c5e6d42dd30a79a810ef895",
+              "publishedAt": "2026-12-29T22:33:01+08:00"
+            },
+            {
+              "name": "聯合國會議日誌",
+              "url": "https://journal.un.org/",
+              "publishedAt": "2026-12-29"
+            },
+            {
+              "name": "Security Council Report",
+              "url": "https://www.securitycouncilreport.org/whatsinblue/2026/12/emergency-meeting-on-us-strikes-in-cuba.php?print=true",
+              "publishedAt": "2026-12-28"
+            }
+          ]
+        },
+        {
+          "id": "iran-hormuz-diplomacy",
+          "category": "國際政治及地緣政治",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "單一來源",
+          "title": "波斯灣海上風險未退，UKMTO再通報伊拉克附近油輪事件",
+          "summary": "路透社引述英國海事貿易行動辦公室（UKMTO）通報，伊拉克附近海域發生新的油輪安全事件，未報告船舶損毀或環境污染；同時跟進霍爾木茲另一宗已通報的船舶事件。責任方未獲確認。",
+          "background": "此前船運安全通報及海峽運輸受阻已造成能源市場風險溢價。",
+          "analysis": "新增的伊拉克附近通報顯示風險並不局限於海峽本身；航商可能延續保險、改道及運輸費用上的風險管理。通報數量與實際出口缺口並非等同，油價方向仍取決於供需及航行恢復情況。",
+          "development": "新增伊拉克附近事件；霍爾木茲報道部分與早前官方通報可能重疊，不將其一概計作新事件。未找到可直接核實的最新原始通報，來源列為單一報道。",
+          "watch": "UKMTO及JMIC後續公告、海運保險及能源裝運量、各方外交動向。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/middle-east/tanker-attacked-off-iraq-another-hormuz-ukmto-says-2026-12-29/",
+              "publishedAt": "2026-12-29T21:22:46+08:00"
+            },
+            {
+              "name": "UKMTO／JMIC（此前安全背景）",
+              "url": "https://www.ukmto.org/-/media/ukmto/products/jmic_advisory_update_126_27-dec.pdf",
+              "publishedAt": "2026-12-27"
+            }
+          ]
+        },
+        {
+          "id": "poland-airspace-incursion-dec-2026",
+          "category": "國際政治及地緣政治",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "波蘭總理稱調查再次確認墜落無人機來自俄方，警告北約被分化",
+          "summary": "波蘭總理Donald Tusk表示，波蘭機構再次確認聖誕期間墜落的無人機為俄方來源，將向克里姆林宮提供證據並向北約盟友通報。俄羅斯總統此前否認波蘭的說法；俄方尚未就最新證據作出確認。",
+          "background": "俄方此前對芬蘭領空事件表達遺憾，但對波蘭採取不同立場，北約東翼各國關注領空安全。",
+          "analysis": "當事國對同類事件的責任歸屬存在爭議。波蘭主張共同回應，擔憂美國政策重心轉移；俄方尚未接受其調查結果。北約內部資訊共享和共同風險評估將影響後續外交與防務政策。",
+          "development": "波蘭稱完成再次確認並計劃交證據；多家獨立媒體確認其表態，不意味俄方承認或責任已獲獨立最終裁定。",
+          "watch": "證據公開程度、俄方回應、北約共同表態及領空安全措施。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/poland-warns-russian-attempts-divide-nato-over-airspace-incursions-2026-12-29/",
+              "publishedAt": "2026-12-29T20:33:02+08:00"
+            },
+            {
+              "name": "Agenzia Nova",
+              "url": "https://www.agenzianova.com/en/news/Poland-Tusk-to-Putin-Intelligence-confirmed-that-the-drone-fell-on-Saturday-and-Russian/",
+              "publishedAt": "2026-12-29"
+            }
+          ]
+        },
+        {
+          "id": "ukraine-holiday-ceasefire-2026",
+          "category": "美國及歐洲",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "意大利批准延長援烏框架，執政聯盟承諾暫緩新增軍事供應",
+          "summary": "意大利內閣批准把援烏法律框架延至2027年。副總理Matteo Salvini表示，聯盟同意在本屆議會任期結束前不新增軍事供應；人道援助仍會延續。大選日期尚未正式確定。",
+          "background": "現行援助授權年底到期；總理Giorgia Meloni支持烏克蘭，但聯盟黨對軍事援助持保留立場。",
+          "analysis": "法律授權延續與政治上暫緩執行須分開理解。折衷方案可維持人道及其他支援，同時令新增軍事援助可預見性下降；其他歐洲國家是否補足資源、以及烏方戰俘交換與跨年停火進展並無直接因果關係。",
+          "development": "意大利內閣今日作出決定，屬此前援助框架延長討論的實質進展；晚報所述明日戰俘交換仍待落實。",
+          "watch": "意大利法令正式文本、議會程序、選舉日期及歐洲其他援烏承諾；12月30日俄烏交換安排。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/italy-hold-off-military-aid-ukraine-until-after-2027-elections-2026-12-29/",
+              "publishedAt": "2026-12-29T21:22:12+08:00"
+            },
+            {
+              "name": "Anadolu（引述ANSA）",
+              "url": "https://aa.com.tr/en/europe/italy-approves-new-ukraine-aid-decree-amid-pledge-to-halt-arms-shipments/4174789",
+              "publishedAt": "2026-12-29"
+            }
+          ]
+        },
+        {
+          "id": "spain-parliament-pp-vox-2026",
+          "category": "美國及歐洲",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "西班牙國王提名Feijóo角逐首相，PP與Vox合作形式仍待談判",
+          "summary": "西班牙國會下議院議長公布，國王Felipe VI正式提名人民黨領袖Alberto Núñez Feijóo接受國會首相信任投票。人民黨134席，Vox 52席；Vox稱會支持提名，但尚未敲定合作方式。",
+          "background": "11月29日提前大選後，Pedro Sánchez以看守政府首相身分留任；350席國會絕對多數門檻為176席。",
+          "analysis": "兩黨席次合計足以達到絕對多數，但聯合執政、綱領協議或逐案支持的不同安排將影響政府穩定與政策方向。提名不等於已就任，亦不代表所有政策協議已落實。",
+          "development": "國王正式提名，候選人表示接受；信任投票日期仍未公布。",
+          "watch": "國會投票日期、PP與Vox協議及其他政黨反應。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/europe/spanish-king-nominates-conservative-feijoo-premiership-bid-2026-12-29/",
+              "publishedAt": "2026-12-29T21:35:16+08:00"
+            },
+            {
+              "name": "Cadena SER",
+              "url": "https://cadenaser.com/nacional/2026/12/29/feijoo-acepta-el-encargo-del-rey-de-presentarse-como-candidato-esta-investidura-saldra-adelante-cadena-ser/",
+              "publishedAt": "2026-12-29T22:15:25+08:00"
+            }
+          ]
+        },
+        {
+          "id": "hkma-discount-window-rtgs-dec-2026",
+          "category": "銀行、金融科技及支付",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "香港金管局：今日貼現窗沒有新增借款，昨日353.09億港元已退還",
+          "summary": "金管局29日18:30數據顯示，當日貼現窗新增操作為零，上一日353.09億港元流動資金已悉數退還；銀行體系總結餘由開市約895.16億降至收市542.08億港元。",
+          "background": "今日早報及晚報曾跟進昨日貼現窗提供的歷史高位資金，以及金管局指個別銀行曾出現支付處理延緩但RTGS正常。",
+          "analysis": "數據支持短期流動性安排回復常態的一個訊號，但不代表個別銀行的交易積壓、客戶補償或技術根因已處理。總結餘下降主要是臨時資金退還，不能直接當作資金外逃或銀行償付危機證據。",
+          "development": "首次取得29日收市貼現窗數據，取代對當晚操作的未知；官方預測30日總結餘542.57億港元，仍可變動。",
+          "watch": "年結前後的貼現窗、港元拆息、總結餘、即時支付系統運作及監管後續。",
+          "sources": [
+            {
+              "name": "香港金融管理局（每日金融數據）",
+              "url": "https://www.hkma.gov.hk/eng/data-publications-and-research/data-and-statistics/daily-monetary-statistics/",
+              "publishedAt": "2026-12-29T18:30:00+08:00"
+            }
+          ]
+        },
+        {
+          "id": "hk-rd-wallet-aml-enforcement-2026",
+          "category": "銀行、金融科技及支付",
+          "importance": 4,
+          "status": "一般",
+          "confidence": "官方確認",
+          "title": "香港金管局罰圓幣錢包140萬港元，揭客戶風險分類及交易監察缺失",
+          "summary": "金管局公布對RD Wallet Technologies Limited罰款140萬港元，指2023年11月16日至2025年3月31日的反洗錢及反恐融資管控未符合儲值支付工具牌照的最低準則。90名抽查客戶中26名高風險客戶被列為低風險，未獲適當加強盡職審查及管理層批准；另涉及持續監察、可疑交易報告與管理監督。",
+          "background": "RD Wallet屬儲值支付工具持牌機構。本次紀律處分根據《支付系統及儲值支付工具條例》，並非穩定幣發行牌照處分。",
+          "analysis": "為其他金融機構處理其客戶收付款的模式可能承擔較高間接客戶風險。監管重點不只是有否KYC政策，而是風險分類、異常交易升級、管理層介入及實際運作是否有效。金管局同時考慮已採補救措施、合作及無前科；處分本身不是認定所有相關客戶犯罪。",
+          "development": "首次公布正式處分及調查抽樣結果。",
+          "watch": "補救成效、持牌機構的商戶及金融機構盡職審查、交易監控與內部治理。",
+          "sources": [
+            {
+              "name": "香港金融管理局",
+              "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261229-4/",
+              "publishedAt": "2026-12-29"
+            },
+            {
+              "name": "香港金融管理局（紀律處分聲明）",
+              "url": "https://www.hkma.gov.hk/media/eng/doc/key-information/press-release/2026/20261229e4a1.pdf",
+              "publishedAt": "2026-12-29"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1883279-20261229.htm?archive_date=2026-12-29",
+              "publishedAt": "2026-12-29T18:23:00+08:00"
+            }
+          ]
+        },
+        {
+          "id": "google-gemini-model-code-breach-2026",
+          "category": "AI、科技及網絡安全",
+          "importance": 4,
+          "status": "突發",
+          "confidence": "單一來源",
+          "title": "Google據報確認Gemini測試環境遭入侵，兩款模型程式碼被複製",
+          "summary": "路透引述Google網誌，指出聖誕期間有第三方未經授權存取獨立雲端測試環境，取得Gemini 4 Hydrogen及Carbon兩款已公開提供的模型程式碼。Google正與執法機關合作，尚未詳述受影響程式碼範圍。",
+          "background": "AI研發環境中的模型資產、內部權限和軟件供應鏈具敏感性；此前Google亦公布針對加密技術風險的模型保障措施，兩者不應視為同一事件。",
+          "analysis": "程式碼外洩的影響取決於是否含模型權重、部署配置、專有安全控制或其他敏感資產；目前不能推定模型遭篡改、客戶資料外洩或加密系統被攻破。對企業而言，應關注供應商後續風險通告和研發環境權限治理。",
+          "development": "路透發出新報道，另有科技媒體跟進同一公司說法；未取得Google原始網誌網址，保守列為單一來源待進一步核實。",
+          "watch": "Google正式技術通告、受影響資產範圍、補救措施以及是否影響客戶或其他產品。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29/",
+              "publishedAt": "2026-12-29T22:21:39+08:00"
+            },
+            {
+              "name": "TechFlow（同一公司說法）",
+              "url": "https://techflowpost.com/en-US/newsletter/151620/google-admits-gemini-code-stolen-employee-credentials-test-environment-breach",
+              "publishedAt": "2026-12-29"
+            }
+          ]
+        },
+        {
+          "id": "china-centrally-owned-enterprise-market-stabilisation-2026",
+          "category": "香港及中國",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "國資委部署央企常態化穩市，回購增持成效納入負責人考核",
+          "summary": "國務院國資委表示，將加強央企及控股上市公司的回購增持、鼓勵使用回購增持貸款並支援地方國企制定穩市機制。穩市工作取得成效的央企負責人可獲考核加分，相關工作造成的部分負面考核影響可予剔除。",
+          "background": "中國誠通、中國國新自2025年4月被納入相關貸款政策適用範圍後，國資委稱兩者累計增持逾1000億元人民幣。",
+          "analysis": "制度安排可減輕管理層在市場急跌時採取行動的顧慮，可能改善部分央企估值與股東回報，但回購不能替代企業盈利改善，亦可能耗用資本。國資委要求依法合規、避免操縱市場及內幕交易。",
+          "development": "今日公布常態化安排及考核機制，未公布新增整體資金額度。",
+          "watch": "央企實際回購公告、資金來源、註銷比例、槓桿與盈利變化。",
+          "sources": [
+            {
+              "name": "新華社答問（中國金融信息網刊載）",
+              "url": "https://www.cnfin.com/gs-lb/detail/20261229/4515400_1.html",
+              "publishedAt": "2026-12-29"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1883294-20261229.htm?archive_date=2026-12-29",
+              "publishedAt": "2026-12-29T20:30:00+08:00"
+            }
+          ]
+        },
+        {
+          "id": "hk-public-healthcare-fee-reform-2026",
+          "category": "科學、醫療及健康",
+          "importance": 4,
+          "status": "一般",
+          "confidence": "官方確認",
+          "title": "醫管局公布收費改革首11個月數據，減免額外支出約10億港元",
+          "summary": "醫管局表示，改革後的減免潛在受惠人增至約200萬（非實際獲批人數）；截至11月30日批出322,070宗申請，獲全額減免接近30萬人。首11個月急症室求診約170萬人次，按年減1.1%；次緊急及非緊急個案減7.1%，緊急個案30分鐘內獲處理比例由82.6%升至89%。",
+          "background": "公營醫療收費改革於2026年1月1日實施，包括擴大費用減免及年度合資格收費上限。",
+          "analysis": "局方認為資源分流成效初現；非緊急求診及部分檢查缺席下降可能釋出服務容量。但前後比較未排除人口、疾病季節性和替代服務等因素，亦須觀察是否有患者因費用延誤必需治療，以及減免審批負擔。",
+          "development": "首11個月新數據及管理層評估公布；醫療費用減免的額外金額約10億港元。",
+          "watch": "兩年檢討、病人可及性、輪候時間、全年上限及醫院財政整體影響。",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1883289-20261229.htm?archive_date=2026-12-29",
+              "publishedAt": "2026-12-29T19:29:00+08:00"
+            },
+            {
+              "name": "香港電台（醫管局管理層訪問）",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1883296-20261229.htm?archive_date=2026-12-29",
+              "publishedAt": "2026-12-29T20:59:00+08:00"
+            },
+            {
+              "name": "點新聞",
+              "url": "https://www.dotdotnews.com/a/202612/29/AP6b33a55ce4b0769bc1d1ef6e.html",
+              "publishedAt": "2026-12-29"
+            }
+          ]
+        },
+        {
+          "id": "italy-2027-budget-approval",
+          "category": "全球經濟及金融市場",
+          "importance": 4,
+          "status": "一般",
+          "confidence": "多方來源確認",
+          "title": "意大利國會通過2027年財政預算，赤字目標升至GDP的3.4%",
+          "summary": "意大利參議院最終通過政府2027年度預算。赤字目標由2026年2.9%升至2027年3.4%，運用歐盟財政規則的彈性增加國防及能源相關支出；財政部預測債務佔GDP比率2027年達138.5%。",
+          "background": "這是Meloni政府下次國會大選前最後一份年度預算。路透報道意大利今年可能超越希臘成為歐元區債務比率最高國家。",
+          "analysis": "預算可為部分家庭、醫療和能源等項目提供支持，然而較高赤字及債務意味再融資成本與中期財政可信度更重要。歐盟規則彈性並不意味債務風險消失。",
+          "development": "參議院完成最終批准，區別於此前預算討論。",
+          "watch": "歐盟財政監督、意大利國債息差、經濟增長與實際財政執行。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/markets/europe/italian-parliament-gives-final-approval-governments-2027-budget-2026-12-29/",
+              "publishedAt": "2026-12-29T20:25:48+08:00"
+            },
+            {
+              "name": "DIRE",
+              "url": "https://www.dire.it/29-12-2026/1303703-via-libera-dal-senato-la-manovra-e-legge/",
+              "publishedAt": "2026-12-29T20:39:00+08:00"
+            }
+          ]
+        },
+        {
+          "id": "india-crypto-regulatory-framework-2026",
+          "category": "銀行、金融科技及支付",
+          "importance": 4,
+          "status": "一般",
+          "confidence": "多方來源確認",
+          "title": "印度國會財政委員會：尚未適宜全面監管加密資產，促加強投資者保障",
+          "summary": "印度國會財政常設委員會發布報告，認為虛擬資產的跨境及去中心化特性仍帶來風險，現階段不宜全面監管制度；同時建議研究防欺詐、網絡攻擊及平台倒閉保障，並建議禁止未成年人士開設或操作加密交易所帳戶。",
+          "background": "目前相關服務商須向印度金融情報機構登記及符合反洗錢要求，登記並非完整牌照，相關收益亦須納稅。委員會建議不具約束力。",
+          "analysis": "印度試圖平衡創新、投資者保護和資本跨境流動監管。若將來加強境外平台本地存在或申報要求，可能增加跨境業務合規成本；不表示現時已禁止加密資產或推出新牌照。",
+          "development": "新委員會報告及建議公開，未成為新法律。",
+          "watch": "政府正式回應、RBI立場、跨境外匯規則及交易平台保障。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/legal/government/india-not-ready-regulate-cryptocurrencies-lawmakers-panel-says-2026-12-29/",
+              "publishedAt": "2026-12-29T22:41:33+08:00"
+            },
+            {
+              "name": "Moneycontrol",
+              "url": "https://www.moneycontrol.com/news/cryptocurrency/parliamentary-finance-panel-seeks-clarity-on-fema-framework-for-cross-border-crypto-transactions-14113211.html",
+              "publishedAt": "2026-12-29"
+            }
+          ]
+        },
+        {
+          "id": "marelli-chapter11-restructuring-2026",
+          "category": "商業及企業動態",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "汽車零件供應商Marelli重組獲美國法院批准，計劃削債逾40億歐元",
+          "summary": "Marelli確認美國破產法院批准Chapter 11重組方案，計劃削減逾40億歐元舊債並獲逾13億歐元新增流動資金，預期2027年初退出破產保護。Strategic Value Partners預計成為最大股東。",
+          "background": "Marelli由意大利與日本汽車零件業務整合而成，全球員工約4萬。公司2025年申請破產保護。",
+          "analysis": "新融資及削債有助維持汽車供應鏈供貨能力，減低客戶短期轉換供應商壓力；但完成重組、需求、工廠整合及就業安排仍有不確定性。法院批准並不等於已脫離破產保護。",
+          "development": "法院批准重組方案，企業早前公告未見於先前三期，補錄今日路透跟進。",
+          "watch": "重組生效日期、客戶支持、工廠及員工安排、供應鏈履約。",
+          "sources": [
+            {
+              "name": "Marelli（公司原文）",
+              "url": "https://www.marelli.com/it/news/Marelli-Sets-Course-for-Stronger-Future-as-Court-Confirms-Restructuring-Plan.html",
+              "publishedAt": "2026-12-28"
+            },
+            {
+              "name": "Marelli（新聞稿）",
+              "url": "https://www.prnewswire.com/news-releases/marelli-sets-course-for-a-stronger-future-as-court-confirms-restructuring-plan-302975570.html",
+              "publishedAt": "2026-12-29T07:31:00+08:00"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/legal/litigation/auto-parts-maker-marelli-closer-exiting-bankruptcy-us-court-approves-2026-12-29/",
+              "publishedAt": "2026-12-29T22:40:15+08:00"
+            }
+          ]
+        },
+        {
+          "id": "hk-fei-ngo-shan-slope-collapse-2026",
+          "category": "香港及中國",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "飛鵝山斜坡事故：屋宇署暫認為涉人為倒塌，將依法跟進",
+          "summary": "屋宇署表示，有關私人斜坡工程未先取得批准，暫時認為事故涉及人為倒塌，並將全面調查成因、向相關責任方採取適當執法及安排緊急工程。",
+          "background": "早前警方表示就致命事故已拘捕17人，詳細刑責仍須經調查及司法程序判斷。",
+          "analysis": "屋宇署的初步定性使焦點延伸至工程批准、業主和施工方責任；緊急工程與後續追討費用是另一層面。不能以拘捕或初步判斷推定罪責。",
+          "development": "新增屋宇署對施工性質和事故原因的初步判斷；並非最終調查結論。",
+          "watch": "專業調查、斜坡穩定措施及各方執法進展。",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1883281-20261229.htm?archive_date=2026-12-29",
+              "publishedAt": "2026-12-29T18:39:00+08:00"
+            }
+          ]
+        },
+        {
+          "id": "commerzbank-unicredit-governance-2026",
+          "category": "銀行、金融科技及支付",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "補錄：Commerzbank質疑UniCredit監事會提名的獨立性及延續性",
+          "summary": "德國Commerzbank在特別股東大會文件中對UniCredit提出的十名監事會候選人表達顧慮，認為四名獨立候選人能否充分代表其他股東值得商榷，並擔心大量更換成員影響治理延續。",
+          "background": "UniCredit收購進程已推進，Commerzbank預定2027年2月4日召開特別股東大會。UniCredit曾表示不同管理層職位將分別投票。",
+          "analysis": "跨境銀行整合的經濟效益須與少數股東權益、監管責任、營運穩定等治理風險權衡。董事會改組尚待股東程序，不能當作管理層已更換或客戶服務已整合。",
+          "development": "補錄28日晚的重要治理進展，29日德國媒體亦有跟進。",
+          "watch": "特別股東大會議案、表決結果、監管及銀行營運整合安排。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/business/finance/commerzbank-raises-concerns-about-unicredits-proposal-new-supervisory-board-2026-12-28/",
+              "publishedAt": "2026-12-28T22:48:22+08:00"
+            },
+            {
+              "name": "Die Welt",
+              "url": "https://www.welt.de/article6b3389c2a11b8fcd3184d47f",
+              "publishedAt": "2026-12-29T18:22:51+08:00"
+            },
+            {
+              "name": "Commerzbank（收購問答）",
+              "url": "https://www.commerzbank.de/group/what-drives-us/commerzbank-as-a-company/2026-unicredit-position-faq.html"
+            }
+          ]
+        },
+        {
+          "id": "clp-china-coal-portfolio-disposal-2026",
+          "category": "商業及企業動態",
+          "importance": 3,
+          "status": "一般",
+          "confidence": "多方來源確認",
+          "title": "中電簽約出售內地最後一項燃煤發電權益，料錄一次性非現金虧損",
+          "summary": "中電控股公布，以約2.42億元人民幣（約2.8億港元）出售國華合營全部30%權益，預計明年完成。分類為持作出售資產後，2026年將計入約12.53億港元一次性非現金虧損。",
+          "background": "交易完成後，中電在中國內地不再持有燃煤發電業務權益；公司稱計及累計股息與出售所得，整體投資回報仍為正數。",
+          "analysis": "此舉有助調整內地發電資產組合，惟會計虧損將影響全年總盈利；現金交易金額與會計重估虧損不可混為一談，也不代表整個集團已停止燃煤。",
+          "development": "今日公布股份轉讓協議，尚未完成交割。",
+          "watch": "正式完成交易、年度業績中的一次性項目與內地零碳投資進度。",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1883283-20261229.htm?archive_date=2026-12-29",
+              "publishedAt": "2026-12-29T19:03:00+08:00"
+            },
+            {
+              "name": "The Standard",
+              "url": "https://www.thestandard.com.hk/finance/article/352605/CLP-sells-mainland-coal-fired-generation-assets-for-241-million-yuan"
+            }
+          ]
+        },
+        {
+          "id": "asia-market-chip-risk-2026-12-22",
+          "category": "全球經濟及金融市場",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "單一來源",
+          "title": "在岸人民幣收報6.6722兌一美元，創近三周高位",
+          "summary": "香港電台報道，在岸人民幣29日收市報6.6722兌一美元，按日升120點子；中間價創近四年半高位。",
+          "background": "早前亞洲市場受美國晶片出口限制預期及地緣風險影響，今日港股收高。",
+          "analysis": "較強中間價可影響短期市場信心，但年末成交偏薄可能放大波動。單日升值並不能確定新趨勢；對跨境交易，實際價格仍取決於結算貨幣、時點與金融機構報價。",
+          "development": "補充在岸人民幣收市水平，區別於中午的早段市場報價。",
+          "watch": "年結成交、人民幣中間價、美債息與美元方向。",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1883280-20261229.htm?archive_date=2026-12-29",
+              "publishedAt": "2026-12-29T19:22:00+08:00"
+            }
+          ]
+        }
+      ],
+      "note": "23:00 Night Digest 延期版；實際截稿及提交發布時間約為23:13:53 HKT。研究窗口自上一成功發布 18:05:34 HKT 至本次截稿，另補錄此前遺漏的重要消息。未確認安理會會議結果；單一來源與待核實事項已標記。",
+      "dailyRecap": [
+        "古巴危機：美國軍事行動後，古巴斷交、聯合國譴責及多方呼籲降溫；英國明確不支持，安理會結果仍待核實。",
+        "歐洲安全：烏方稱12月30日交換戰俘安排敲定；芬蘭與波蘭領空事件的俄方回應不一，意大利2027年援烏框架延長但新增軍事供應受政治承諾限制。",
+        "香港銀行與支付：貼現窗昨日提供353.09億港元、今日全數退還；渣打稱數碼銀行服務恢復，香港金管局要求徹查；圓幣錢包另因反洗錢管控缺失受罰，三者不能推定具共同成因。",
+        "內地及香港經濟：四類貸款貼息延長至2027年底，國資委推動央企常態化穩市；香港樓價回落、租金續創高位及CorpID企業身份平台推出。",
+        "科技與支付：英國FCA提醒AI代理金融中的憑證風險、中國銀聯推進智能體支付接入、美國移除CXMT的1260H列名；Google據報發生模型程式碼外洩。",
+        "公共服務與企業：飛鵝山斜坡致命事故續查，明德醫院網站資料事故受查，醫管局公布收費改革數據；中電及Marelli披露重要企業進展。"
+      ],
+      "tomorrowWatch": [
+        "安理會古巴議題會議正式紀錄、外交斡旋、任何進一步軍事或人道發展。",
+        "12月30日俄烏戰俘交換是否按計劃執行、跨年停火實況、北約盟友對波蘭通報的回應。",
+        "香港年結貼現窗及拆息、金管局及渣打事故後續、支付交易積壓與補救安排。",
+        "Google安全披露、任何客戶或模型資產影響；金融機構對AI代理授權與反洗錢控制的後續動向。",
+        "央企回購及增持公告、人民幣匯價、能源航運風險與美股收市。",
+        "聯儲局官方日曆：12月30日美東時間14:00發布12月8–9日FOMC會議紀錄，即香港時間12月31日03:00；來源：https://www.federalreserve.gov/newsevents/2026-December.htm。"
+      ]
     }
   ]
 }
