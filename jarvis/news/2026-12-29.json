@@ -331,6 +331,334 @@
         }
       ],
       "note": "08:00 Morning Brief；實際截稿及提交 08:02:47 HKT（延後）。研究窗口自12月28日23:03:37 HKT至本次截稿，另補錄此前未涵蓋的實質發展。"
+    },
+    {
+      "slot": "12:00",
+      "publishedAt": "2026-12-29T12:07:44+08:00",
+      "summary": "古巴哈瓦那示威，安理會主席宣布29日召開緊急會議；霍爾木茲新增兩宗油輪安全通報。英國FCA公布AI代理金融調查並警告勿交出登入資料，新加坡MAS跟進渣打數碼渠道故障。香港11月私人住宅樓價按月跌約0.7%、租金續創新高；亞洲股市反彈、人民幣中間價創近四年半高位。補錄銀聯智能體支付開放合作；跟進芬蘭領空、塞爾維亞大選、飛鵝山事故及香港醫藥廣告執法。",
+      "importance": 5,
+      "highlights": [
+        "古巴首都出現示威；安理會主席據AFP引述確認將召開緊急會議。",
+        "UKMTO通報霍爾木茲兩宗新增油輪安全事件；布蘭特早市逾90美元。",
+        "英國FCA公布AI代理金融使用調查，警告勿向代理交出銀行登入資料。",
+        "新加坡MAS跟進渣打數碼銀行故障；銀行稱非網安事件且與月初事故無關。",
+        "香港11月住宅售價按月跌約0.7%，租金連升13個月；亞洲早市回穩。",
+        "補錄中國銀聯APOP智能體支付合作計劃，12月21日官方宣布。"
+      ],
+      "stories": [
+        {
+          "id": "us-cuba-pressure-2026",
+          "category": "國際政治及地緣政治",
+          "importance": 5,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "古巴首都出現反美示威，安理會主席宣布召開緊急會議",
+          "summary": "古巴國家主席迪亞斯卡內爾在哈瓦那示威活動中重申拒絕受脅迫談判，但表示願在尊重主權的前提下對話。AFP引述安理會輪任主席利比里亞宣布，12月29日將應俄中要求召開緊急會議；王毅今早亦公開重申反對美方使用武力。",
+          "background": "美國對古巴採取軍事行動，雙方就威脅指控與行動合法性存在根本分歧；古巴宣布斷交，聯合國秘書長已呼籲克制。",
+          "analysis": "正式議程消息及公開示威顯示危機已進入多邊外交與國內政治並行階段。美方主張國家安全，古巴否認構成直接威脅；有關指控及行動合法性仍有爭議。安理會討論不等於將通過有效決議；旅行、商業和領事安排仍受不確定性影響。",
+          "development": "補錄早報前AFP所報安理會緊急會議安排；新增古巴示威及主席表態、中國外長公開回應。",
+          "watch": "安理會實際召開時間與會議結果、是否有調停安排、雙方是否採取降溫措施。",
+          "sources": [
+            {
+              "name": "AFP（The Straits Times刊載）",
+              "url": "https://www.straitstimes.com/world/un-security-council-to-hold-emergency-meeting-on-cuba-on-dec-29/",
+              "publishedAt": "2026-12-29T06:34:00+08:00"
+            },
+            {
+              "name": "香港電台（哈瓦那示威）",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1883228-20261229.htm?spTabChangeable=0",
+              "publishedAt": "2026-12-29T11:13:00+08:00"
+            },
+            {
+              "name": "香港電台（王毅演講）",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1883220-20261229.htm?spTabChangeable=0",
+              "publishedAt": "2026-12-29T10:24:00+08:00"
+            },
+            {
+              "name": "Reuters（Investing.com刊載）",
+              "url": "https://www.investing.com/news/world-news/thousands-of-cubans-march-in-havana-to-oppose-us-attack-5105465",
+              "publishedAt": "2026-12-28"
+            }
+          ]
+        },
+        {
+          "id": "iran-hormuz-diplomacy",
+          "category": "國際政治及地緣政治",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "霍爾木茲再有兩宗油輪遇襲通報，油價回升",
+          "summary": "英國海事貿易行動辦公室（UKMTO）發布兩份新通報（275-26、276-26），確認油輪安全事件，責任方尚未確定。Reuters報道亞洲早市布蘭特原油期貨報每桶90.56美元，WTI報80.33美元（09:05 HKT報價）。",
+          "background": "伊朗此前拒絕在不涉及解除制裁及封鎖的條件下與美國直接談判；海灣航運此前已多次受威脅。",
+          "analysis": "新增海事通報顯示外交接觸未消除實際航運風險。若商船受威脅情況持續，保險、運費及能源交付成本可能保持高位；但市場短線升幅不等於航道中斷，也不足以判定責任方或未來供應缺口。",
+          "development": "補錄早報未收錄的兩宗新編號海事通報（並非昨日日間273-26事件），並跟進今日油價反應。",
+          "watch": "UKMTO後續通報、實際運量與保險成本、伊美是否重啟談判。",
+          "sources": [
+            {
+              "name": "UKMTO 275-26",
+              "url": "https://www.ukmto.org/-/media/ukmto/products/20261228-ukmto_warning_275-26.pdf"
+            },
+            {
+              "name": "UKMTO 276-26",
+              "url": "https://www.ukmto.org/-/media/ukmto/products/20261228-ukmto_warning_276_26.pdf?rev=b8fc4ce13bcc44bebef4dbe0724d0a00"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/business/energy/oil-edges-up-hormuz-attacks-stoke-supply-concern-2026-12-29/",
+              "publishedAt": "2026-12-29T09:44:13+08:00"
+            },
+            {
+              "name": "The Wall Street Journal",
+              "url": "https://www.wsj.com/finance/commodities-futures/oil-rises-amid-diminished-prospects-of-u-s-iran-talks-to-end-conflict-d03b22ff",
+              "publishedAt": "2026-12-29T09:53:00+08:00"
+            }
+          ]
+        },
+        {
+          "id": "uk-fca-personal-ai-agent-finance-2026",
+          "category": "銀行、金融科技及支付",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "英國FCA公布AI代理金融使用調查，警告勿交出網銀登入資料",
+          "summary": "Reuters及The Times報道英國金融行為監管局（FCA）新調查：約八分之一受訪成年人願意讓AI代理在毋須逐筆批准下投資100英鎊。監管局提醒應先理解代理權限，避免提供銀行登入資料或密碼。Reuters另指HSBC等銀行限制此類代理直接操作帳戶。",
+          "background": "FCA於11月發布個人AI代理消費者指引，亦曾提醒提供受監管金融服務的科技商需要適當授權；英國開放銀行業界此前另有代理接入指引。",
+          "analysis": "AI代理的金融價值由資訊整理伸延至交易執行，但自動下單與唯讀查詢屬不同風險層級。銀行與供應商須處理同意範圍、交易限額、撤銷、身份確認及爭議責任；監管提醒不是全面禁止AI或新增法律生效。調查反映態度，不代表實際採用率。",
+          "development": "新增12月29日公布的受訪者調查及監管提醒，並以既有FCA官方指引驗證風險原則。",
+          "watch": "FCA有否發布完整調查方法、銀行與受監管第三方的接入規則、代理支付的責任及消費者保障。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/legal/litigation/uk-watchdog-tells-consumers-not-share-bank-details-with-ai-agents-2026-12-29/",
+              "publishedAt": "2026-12-29T08:04:07+08:00"
+            },
+            {
+              "name": "The Times",
+              "url": "https://www.thetimes.com/business/companies-markets/article/fca-issues-warning-over-ai-investment-5zrfn095s",
+              "publishedAt": "2026-12-29T08:01:00+08:00"
+            },
+            {
+              "name": "FCA（既有官方指引，11月30日更新）",
+              "url": "https://www.fca.org.uk/consumers/using-personal-ai-agents",
+              "publishedAt": "2026-11-24"
+            }
+          ]
+        },
+        {
+          "id": "standard-chartered-digital-banking-outage-2026",
+          "category": "銀行、金融科技及支付",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "新加坡MAS跟進渣打數碼銀行故障，部分附屬功能恢復狀況仍待核實",
+          "summary": "新加坡金融管理局（MAS）向Reuters確認獲渣打通報，正與銀行密切跟進根因及應對措施。渣打稱初步發現事故不涉網安，亦與12月初事件無關。新加坡網銀及手機銀行已據報恢復；The Business Times今早指出部分附屬服務仍顯示暫停提示。",
+          "background": "渣打昨日多個亞洲、非洲市場數碼渠道出現技術故障；12月初另有一次因加強網安控制而暫停部分服務。",
+          "analysis": "監管層跟進意味根因及復原證據是下一階段重點。可登入不一定代表申請、跨境服務或其他附屬流程均恢復；媒體看到提示也不等於目前仍全面不可用。初步排除網安不等同根因已查明，沒有充分證據指向資金損失或整體卡網絡停擺。",
+          "development": "新增MAS監管回應、銀行區分兩次事件的聲明及新加坡附屬服務復原差異。",
+          "watch": "完整根因報告、各渠道實際服務狀態、未完成交易處理及監管後續。",
+          "sources": [
+            {
+              "name": "The Business Times",
+              "url": "https://www.businesstimes.com.sg/companies-markets/stanchart-restores-online-mobile-banking-services-singapore",
+              "publishedAt": "2026-12-29T08:03:00+08:00"
+            },
+            {
+              "name": "Reuters（含MAS回應，原文12月28日、更新時間未明）",
+              "url": "https://www.reuters.com/world/asia-pacific/standard-chartered-hit-by-second-online-banking-outage-this-month-across-asia-2026-12-28/",
+              "publishedAt": "2026-12-28T21:37:42+08:00"
+            }
+          ]
+        },
+        {
+          "id": "hk-residential-property-price-nov-2026",
+          "category": "香港及中國",
+          "importance": 4,
+          "status": "一般",
+          "confidence": "官方確認",
+          "title": "香港11月私人住宅樓價再跌0.7%，租金指數續創新高",
+          "summary": "差餉物業估價署11月臨時數據：私人住宅售價指數315.9，按月跌約0.7%，連跌兩月；按年升近5.8%，首11個月累升5.4%。租金指數213.8，按月升0.09%，按年升近6.7%，連升13個月。",
+          "background": "10月樓價經修訂按月跌約0.8%。Reuters引述業界認為利率前景及股市波動令買家審慎；租住需求仍有支持。",
+          "analysis": "買賣及租賃市場分化，顯示置業承擔與租住需求不能以單一指標判斷。樓價按月回落有助部分買家負擔，但按年仍上升；租金上升可能增加租戶壓力。短期價格亦受成交組合、利率及供應影響，並不代表已確立跌市。",
+          "development": "公布11月最新官方指數及兩類市場按月變化。",
+          "watch": "12月樓價、買賣成交量、住宅供應、按揭利率及租金走勢。",
+          "sources": [
+            {
+              "name": "差餉物業估價署（物業市場統計）",
+              "url": "https://www.rvd.gov.hk/en/publications/property_market_statistics.html"
+            },
+            {
+              "name": "香港電台（樓價及租金）",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1883218-20261229.htm?spTabChangeable=0",
+              "publishedAt": "2026-12-29T10:20:00+08:00"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/business/retail-consumer/hong-kong-home-prices-ease-second-month-november-2026-12-29/",
+              "publishedAt": "2026-12-29T11:31:33+08:00"
+            }
+          ]
+        },
+        {
+          "id": "china-unionpay-agentic-payment-apop-2026",
+          "category": "銀行、金融科技及支付",
+          "importance": 4,
+          "status": "一般",
+          "confidence": "官方確認",
+          "title": "補錄：中國銀聯啟動智能體支付開放合作，APOP進入產業接入階段",
+          "summary": "中國銀聯12月21日宣布向AI代理服務商、發卡及收單機構、商戶、錢包等開放智能體支付合作。其APOP框架將可驗證代理身份、授權及交易追溯納入共通服務，並推出KYA認證中心。12月28日專業媒體週報再整理此項進展。",
+          "background": "銀聯稱此前已完成標準制訂與單點技術驗證，現轉向合作與商業落地；全球支付網絡亦正在探索代理交易。",
+          "analysis": "統一代理身份、交易意圖及可限制的付款授權，有望減少不同平台接入成本，讓發卡行識別代理交易。不過協議開放不等於已有大規模交易、跨境普遍接受或一致的責任和退款規則；須以實際參與者及技術驗證評估。",
+          "development": "補錄12月21日官方公告及12月28日行業回顧；不是今日新推出。",
+          "watch": "首批參與銀行與商戶、真實支付量、責任及退款規則、跨境互通。",
+          "sources": [
+            {
+              "name": "中國銀聯",
+              "url": "https://cn.unionpay.com/upowhtml/cn/templates/newInfo/7885004da382485e8bde5a0ba000fdd3/20261221155542.html",
+              "publishedAt": "2026-12-21"
+            },
+            {
+              "name": "移動支付網",
+              "url": "https://www.mpaypass.com.cn/news/202612/28095743.html",
+              "publishedAt": "2026-12-28T09:49:00+08:00"
+            }
+          ]
+        },
+        {
+          "id": "hk-fei-ngo-shan-slope-collapse-2026",
+          "category": "香港及中國",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "飛鵝山斜坡倒塌事故：警方確認五人被捕，重案組跟進",
+          "summary": "香港電台引述警方指，飛鵝山私人斜坡倒塌致命事故中五名工人涉嫌違反逗留條件被捕，案件由黃大仙警區重案組調查。",
+          "background": "屋宇署此前稱涉事工程初步未獲批准。",
+          "analysis": "拘捕與工程成因、承建商責任屬不同調查事項；拘捕並非定罪，也不能據此判定事故成因。",
+          "development": "由早報尚未取得警方正式確認的拘捕消息進展至警方確認及列明調查性質。",
+          "watch": "屋宇署、勞工處、警方調查與後續法定程序。",
+          "sources": [
+            {
+              "name": "香港電台（警方調查）",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1883216-20261229.htm?spTabChangeable=0",
+              "publishedAt": "2026-12-29T09:57:00+08:00"
+            }
+          ]
+        },
+        {
+          "id": "finland-airspace-drone-dec-2026",
+          "category": "美國及歐洲",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "補錄：普京公開承認芬蘭領空事件，稱俄方將調查",
+          "summary": "普京在向記者回應時承認俄方導彈進入芬蘭領空，聲稱屬技術故障，承諾調查以防重演。AP另報道普京承認另一宗俄方軍機侵犯芬蘭領空事件。",
+          "background": "早報已報道芬蘭總統府轉述普京通話中的承認；此次補錄俄方直接公開說法。",
+          "analysis": "俄方直接表態有助危機溝通，但故障原因及是否存在其他責任仍待芬方調查，並非獨立核實。雙邊外交溝通亦不等於北約風險解除。",
+          "development": "新增俄方公開確認及另一宗領空事件承認；AP原文早於本期研究窗口，作漏報補錄。",
+          "watch": "芬蘭邊防調查、俄方合作及盟友回應。",
+          "sources": [
+            {
+              "name": "香港電台（普京公開回應）",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1883217-20261229.htm?spTabChangeable=0",
+              "publishedAt": "2026-12-29T10:14:00+08:00"
+            },
+            {
+              "name": "Associated Press",
+              "url": "https://apnews.com/article/0a3806f570d0c4b0e739ba77d751c082",
+              "publishedAt": "2026-12-29T01:04:26+08:00"
+            }
+          ]
+        },
+        {
+          "id": "serbia-factory-blasts-investigation-2026",
+          "category": "美國及歐洲",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "塞爾維亞總統選舉官方初步結果：Saičić得票84.82%",
+          "summary": "塞爾維亞政府網站引述選舉委員會：Radomir Saičić取得1,800,550票、得票率84.82%；已處理8,235個票站（共8,307個），尚餘72個票站。",
+          "background": "此前近98%票站數字顯示其大幅領先，但尚未公布最終認證。",
+          "analysis": "最新初步官方結果強化選舉結果的確定性；大幅領先不等同新政府已完成組成，低投票率及部分陣營抵制仍影響政治代表性。",
+          "development": "正式初步結果取代此前近完整點票估算，仍非最終認證。",
+          "watch": "最終結果、新政府組成及歐盟合作。",
+          "sources": [
+            {
+              "name": "塞爾維亞政府（選舉委員會初步結果）",
+              "url": "https://www.srbija.gov.rs/vest/en/292596/preliminary-presidential-election-results-announced.php",
+              "publishedAt": "2026-12-28"
+            },
+            {
+              "name": "香港電台（選舉初步結果）",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1883206-20261229.htm?spTabChangeable=0",
+              "publishedAt": "2026-12-29T08:32:00+08:00"
+            }
+          ]
+        },
+        {
+          "id": "asia-market-chip-risk-2026-12-22",
+          "category": "全球經濟及金融市場",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "亞洲股市早段反彈，人民幣中間價創近四年半高位",
+          "summary": "日經225半日報60,563點，升1.03%；恒指11:27報22,629.35，升1.1%，恒生科技指數升1.9%。人民幣中間價為6.7002兌1美元。人行今日進行合共3,030億元人民幣逆回購，扣除到期量後淨回籠1,530億元。",
+          "background": "港股昨日科技指數跌3.48%，市場仍關注美國AI晶片出口管制及古巴局勢；年末流動性波動較大。",
+          "analysis": "今日反彈反映短線風險偏好改善，不代表地緣及科技限制消失。中間價不是即期成交價，逆回購淨回籠亦不等於正式加息；須同時觀察跨年資金利率及實際匯價。",
+          "development": "新增亞洲早市報價、人民幣中間價及人行操作結果；未核實港股正式半日收市。",
+          "watch": "港股收市、在岸與離岸人民幣、跨年資金利率、聯儲局議息紀錄及晶片政策。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-29/",
+              "publishedAt": "2026-12-29T08:48:32+08:00"
+            },
+            {
+              "name": "香港電台（日經半日）",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1883222-20261229.htm?spTabChangeable=0",
+              "publishedAt": "2026-12-29T11:00:00+08:00"
+            },
+            {
+              "name": "信報港股360（11:27報價）",
+              "url": "https://stock360.hkej.com/?lang=tc"
+            },
+            {
+              "name": "香港電台（人民幣中間價）",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1883212-20261229.htm?spTabChangeable=0",
+              "publishedAt": "2026-12-29T09:23:00+08:00"
+            },
+            {
+              "name": "香港電台（人行逆回購）",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1883215-20261229.htm?spTabChangeable=0",
+              "publishedAt": "2026-12-29T09:45:00+08:00"
+            },
+            {
+              "name": "新華財經",
+              "url": "https://www.cnfin.com/kx/detail/20261229/4515052_1.html",
+              "publishedAt": "2026-12-29"
+            }
+          ]
+        },
+        {
+          "id": "hk-snoring-treatment-advertising-2026",
+          "category": "科學、醫療及健康",
+          "importance": 3,
+          "status": "一般",
+          "confidence": "官方確認",
+          "title": "香港衞生署就涉嫌違規鼻鼾療程廣告發出12封警告信",
+          "summary": "香港電台調查多個激光鼻鼾療程廣告，衞生署回覆稱有商戶涉嫌違反《不良廣告（醫藥）條例》，已發12封警告信要求移除相關廣告。醫學專家指長期療效證據不足，警惕睡眠窒息症患者延誤專業評估。",
+          "background": "部分廣告宣稱可短期消除鼻鼾或改善睡眠窒息；受訪生產商指出長期療效證據有限。",
+          "analysis": "廣告承諾與臨床證據之間存在差距，消費者可能在療效與費用上承擔風險。行政警告不等同最終違法裁定，也不是對所有技術的全面否定；應區分症狀改善與疾病治療。",
+          "development": "新增衞生署對相關廣告的執法回應及專家意見。",
+          "watch": "警告後廣告是否移除、海關及消委會跟進、相關服務的監管安排。",
+          "sources": [
+            {
+              "name": "香港電台（衞生署及專家回應）",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1883210-20261229.htm?spTabChangeable=0",
+              "publishedAt": "2026-12-29T09:09:00+08:00"
+            }
+          ]
+        }
+      ],
+      "note": "12:00 Midday Update；實際截稿及提交 12:07:44 HKT（延後）。研究窗口自12月29日08:02:47 HKT至本次截稿，另補錄此前未涵蓋的實質發展。"
     }
   ]
 }
