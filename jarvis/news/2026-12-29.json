@@ -1,0 +1,336 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-29",
+  "editions": [
+    {
+      "slot": "08:00",
+      "publishedAt": "2026-12-29T08:02:47+08:00",
+      "summary": "聯合國譴責美國對古巴軍事行動，美方仍未排除後續行動；烏方更新跨年停火前風險預警，芬蘭總統府稱俄方承認領空事件來源。香港金管局貼現窗提供353.09億港元，指個別銀行支付延緩但RTGS正常；彭博據報內地加強銀企直連付款驗證。美股收市跌幅收窄，油金俱跌；另追蹤蘇丹邊境人道危機、香港斜坡事故、零跑汽車及美國FDA醫療器械授權。",
+      "importance": 5,
+      "highlights": [
+        "聯合國譴責美方對古巴軍事行動；美方未排除後續行動，民航限制延長。",
+        "香港金管局貼現窗提供353.09億港元，個別銀行支付延緩，RTGS系統本身正常。",
+        "烏方更新跨年停火前風險預警；芬蘭稱普京承認相關領空事件來源。",
+        "美股收市標普500跌0.16%、納指跌0.38%，跌幅較早段收窄。",
+        "彭博引述知情人士稱部分內地銀行加強銀企直連付款驗證，尚待官方確認。"
+      ],
+      "stories": [
+        {
+          "id": "us-cuba-pressure-2026",
+          "category": "國際政治及地緣政治",
+          "importance": 5,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "聯合國譴責美國對古巴軍事行動，美方稱是否再行動視局勢而定",
+          "summary": "聯合國秘書長古特雷斯譴責美方軍事行動，指違反國際法，呼籲克制、對話及和平解決爭端。特朗普表示目前行動已達目的，但未排除視後續局勢採取進一步行動。美國國會兩黨部分議員質疑未經國會授權。美國聯邦航空局亦延長古巴相關空域的民航限制。",
+          "background": "古巴昨日宣布與美國斷交並要求聯合國介入。美古對軍事行動的理由及是否正進行對話說法不一。",
+          "analysis": "聯合國秘書長的立場及美國國會質疑增加外交和法律壓力；並不等於已有國際司法裁決或軍事行動已永久結束。美古關係及航班變動增加旅行、領事及區域商業不確定性。美方就古巴威脅的指控仍有爭議。",
+          "development": "新增聯合國正式回應、美方後續政策聲明、國會質疑及飛行限制延長。",
+          "watch": "聯合國安理會有否另行召開會議、美古外交渠道、民航限制及多方斡旋。",
+          "sources": [
+            {
+              "name": "聯合國秘書長辦公室",
+              "url": "https://www.un.org/sg/fr/node/401528"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/americas/un-chief-guterres-condemns-us-strikes-cuba-calls-de-escalation-2026-12-28/",
+              "publishedAt": "2026-12-28T23:43:50+08:00"
+            },
+            {
+              "name": "Reuters（MarketScreener刊載）",
+              "url": "https://www.marketscreener.com/news/trump-says-the-us-won-t-be-finished-with-cuba-if-talks-don-t-go-well-ce7959dbd08df020",
+              "publishedAt": "2026-12-29T03:25:00+08:00"
+            },
+            {
+              "name": "香港電台（民航限制）",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1883194-20261229.htm?spTabChangeable=0",
+              "publishedAt": "2026-12-29T05:53:00+08:00"
+            },
+            {
+              "name": "香港電台（國會質疑）",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1883180-20261229.htm?spTabChangeable=0",
+              "publishedAt": "2026-12-29T01:17:00+08:00"
+            }
+          ]
+        },
+        {
+          "id": "ukraine-holiday-ceasefire-2026",
+          "category": "國際政治及地緣政治",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "澤連斯基再警告跨年停火前基礎設施風險，促美方斡旋",
+          "summary": "烏克蘭總統澤連斯基在28日晚間講話中表示，烏方情報顯示俄方可能在第二段節日停火前發動大規模攻擊，並要求談判代表與美方聯絡；亦稱部分已承諾的防空支援延遲。預警所述俄方計劃未獲獨立核實。",
+          "background": "俄烏聖誕期間首段有限停火已結束，下一階段停火安排與長期停火存在分歧。",
+          "analysis": "短期停火不能自動消除民生供應風險。翌段停火是否真正執行、供電供水恢復及外交協調是關鍵。烏方情報判斷不能等同已發生事件。",
+          "development": "烏方更新預警及向美方提出的外交協調要求。",
+          "watch": "跨年停火執行情況、民生基礎設施及雙方官方通報。",
+          "sources": [
+            {
+              "name": "烏克蘭總統辦公室（講話影片）",
+              "url": "https://www.president.gov.ua/en/videos/drugij-etap-pripinennya-vognyu-maye-buti-i-naperedodni-rosiy-9077",
+              "publishedAt": "2026-12-29T02:08:00+08:00"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/europe/zelenskiy-says-russia-gearing-up-new-mass-attacks-infrastructure-2026-12-28/",
+              "publishedAt": "2026-12-29T03:21:35+08:00"
+            }
+          ]
+        },
+        {
+          "id": "sudan-ethiopia-border-conflict-2026",
+          "category": "國際政治及地緣政治",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "聯合國願協助蘇丹與埃塞俄比亞降溫，邊境居民流離失所",
+          "summary": "聯合國28日簡報指出，秘書長願聯同非洲聯盟及區域夥伴提供斡旋。聯合國人道事務協調廳引述IOM資料，指蘇丹邊境相關地區約5,500人於25日流離失所。蘇丹官媒稱安理會安排閉門簡報；未見公開決議或會議結論。",
+          "background": "蘇丹此前宣布召回駐埃塞俄比亞大使，兩國對跨境衝突責任說法不一。",
+          "analysis": "斡旋及人道援助是降低衝突區域外溢風險的重要途徑，不能把任何一方的跨境指控當作既定事實。流離失所數字亦可能隨登記更新。",
+          "development": "新增聯合國斡旋表態、人道流離失所統計及安理會簡報安排。",
+          "watch": "安理會後續聲明、非洲聯盟斡旋及人道通道。",
+          "sources": [
+            {
+              "name": "聯合國28日簡報",
+              "url": "https://www.un.org/sg/fr/node/401528"
+            },
+            {
+              "name": "聯合國媒體日程",
+              "url": "https://www.un.org/en/media/accreditation/alert.shtml?cuff=3"
+            },
+            {
+              "name": "Sudan News Agency",
+              "url": "https://suna.sd/posts/at-sudans-request-un-security-council-to-hold-emergency-meeting-on-sudan-ethiopia-border-developments-next-monday"
+            }
+          ]
+        },
+        {
+          "id": "finland-airspace-drone-dec-2026",
+          "category": "美國及歐洲",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "芬蘭總統府：普京承認上周領空事件涉及俄方導彈",
+          "summary": "芬蘭總統府表示，總統Stubb與俄羅斯總統普京通話，俄方承認相關飛行物屬俄羅斯導彈，稱因技術故障進入芬蘭領空。芬方要求完整解釋，將自行及與歐盟、北約盟友共同決定後續措施。",
+          "background": "芬蘭早前通報領空事件，來源及蓄意與否當時尚未完全確認。",
+          "analysis": "俄方承認來源是重大調查進展，但技術故障的解釋及具體責任仍需證據支持。危機溝通可降低誤判，北約與俄方仍面臨持續互信風險。",
+          "development": "由疑似來源進展至俄方正式承認，未完成獨立技術核實。",
+          "watch": "芬蘭調查、俄方書面解釋及北約後續安排。",
+          "sources": [
+            {
+              "name": "芬蘭總統府",
+              "url": "https://www.presidentti.fi/presidentti-stubb-kavi-puhelinkeskustelun-presidentti-putinin-kanssa/"
+            },
+            {
+              "name": "Reuters（Investing.com刊載）",
+              "url": "https://www.investing.com/news/world-news/finland-says-putin-acknowledged-missile-incursion-blamed-technical-fault-5104856"
+            },
+            {
+              "name": "Associated Press",
+              "url": "https://apnews.com/article/3b830643ac825f3c5fafdb6bae79fd01"
+            }
+          ]
+        },
+        {
+          "id": "us-market-rebound-2026-12-18",
+          "category": "全球經濟及金融市場",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "美股收市三大指數小幅下跌，較早段跌幅收窄",
+          "summary": "12月28日美股收市：道指50,481.92點，跌0.11%；標普500報7,418.97點，跌0.16%；納指25,090.63點，跌0.38%。大型科技及部分旅遊股承壓。",
+          "background": "美古地緣政治風險與對華AI晶片政策不確定性影響風險情緒；23:00版本曾報道美股早段下跌。",
+          "analysis": "收市跌幅較早段收窄，反映市場走勢並非單向。假期後交易及個別板塊消息亦影響市場，不能以單日走勢斷定長期趨勢。",
+          "development": "正式收市數字取代昨晚盤中數據。",
+          "watch": "亞洲開市、科技股與政策進展。",
+          "sources": [
+            {
+              "name": "Associated Press",
+              "url": "https://apnews.com/article/1ddfc7c05f6a6ae4723282764044f2be",
+              "publishedAt": "2026-12-29T05:42:51+08:00"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1883196-20261229.htm?spTabChangeable=0",
+              "publishedAt": "2026-12-29T06:32:00+08:00"
+            }
+          ]
+        },
+        {
+          "id": "hkma-discount-window-rtgs-dec-2026",
+          "category": "銀行、金融科技及支付",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "香港金管局貼現窗提供353.09億港元，個別銀行支付延緩但RTGS正常",
+          "summary": "金管局表示，28日透過貼現窗向銀行提供353.09億港元流動資金，規模為至少七年來最高；留意到個別銀行支付運作延緩，影響銀行同業在即時支付結算系統（RTGS）的資金流轉，但系統本身運作正常。",
+          "background": "貼現窗屬常設流動資金安排，讓銀行按需要取得港元流動性。",
+          "analysis": "支付指令延遲可改變銀行間資金流入時間，增加臨時流動性需求。貼現窗用量較高並不單獨證明銀行資不抵債、RTGS中央系統故障或全港零售付款失效。金管局未公布涉事個別銀行身份，不能直接歸因於其他已報道銀行事故。",
+          "development": "首次獲金管局確認支付延緩及相應流動性數據。",
+          "watch": "個別銀行支付恢復、貼現窗用量及金管局後續通報。",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1883176-20261229.htm?spTabChangeable=0",
+              "publishedAt": "2026-12-29T00:18:00+08:00"
+            },
+            {
+              "name": "香港01",
+              "url": "https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60426715/%E9%87%91%E7%AE%A1%E5%B1%80%E7%B6%93%E8%B2%BC%E7%8F%BE%E7%AA%97%E5%90%91%E9%8A%80%E8%A1%8C%E6%8A%95%E6%94%BE353%E5%84%84%E5%85%83-%E6%8C%87%E5%80%8B%E5%88%A5%E9%8A%80%E8%A1%8C%E6%94%AF%E4%BB%98%E9%81%8B%E4%BD%9C%E5%BB%B6%E7%B7%A9",
+              "publishedAt": "2026-12-29T01:26:00+08:00"
+            }
+          ]
+        },
+        {
+          "id": "china-corporate-payments-ai-cyber-dec-2026",
+          "category": "銀行、金融科技及支付",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "單一來源",
+          "title": "補錄：彭博指內地銀行及企業加強銀企直連付款驗證",
+          "summary": "Bloomberg引述知情人士稱，有內地銀行及企業正加強銀企直連支付控制，部分銀行已發出或準備發出通知，對特定企業付款增加驗證。此前財新報道疑似網安事件；相關銀行名單、實施範圍及損失規模尚未完整獲官方確認。",
+          "background": "銀企直連讓企業財務軟件與銀行支付渠道相接，近期報道指部分流程受到網安風險影響。",
+          "analysis": "加強獨立驗證及審批可能降低未授權付款風險，但亦可能增加企業自動化付款摩擦及處理時間。不能從匿名報道推論整個內地零售支付系統遭入侵。",
+          "development": "補錄28日下午彭博就付款控制的新增報道，仍需待具名銀行或監管公告。",
+          "watch": "銀行正式通知、影響企業數量、補償及驗證措施實施。",
+          "sources": [
+            {
+              "name": "Bloomberg Law（Bloomberg報道）",
+              "url": "https://news.bloomberglaw.com/banking-law/china-tightens-corporate-payment-controls-following-cyberattacks",
+              "publishedAt": "2026-12-28T17:07:00+08:00"
+            },
+            {
+              "name": "中央社（背景，引述財新）",
+              "url": "https://www.cna.com.tw/news/acn/202612270144.aspx",
+              "publishedAt": "2026-12-27T18:05:00+08:00"
+            }
+          ]
+        },
+        {
+          "id": "hk-fei-ngo-shan-slope-collapse-2026",
+          "category": "香港及中國",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "飛鵝山私人斜坡倒塌致命，屋宇署初步認定工程未獲批准",
+          "summary": "香港飛鵝山私人斜坡倒塌導致一名工人死亡；屋宇署表示相關工程初步未獲事先批准，正調查工程安排與責任。附近兩戶住戶疏散。另有傳媒報道有人因疑涉非法工作被捕，未見警方正式公告確認相關身份。",
+          "background": "香港私人斜坡工程與施工安全涉及法定批准及維修責任。",
+          "analysis": "應把工程是否獲批准、事故成因及僱傭身份分開核實。未經批准不等於已確定事故成因或個別人士刑責。",
+          "development": "屋宇署初步調查結論及晚間拘捕消息；後者仍待官方確認。",
+          "watch": "屋宇署、勞工處及警方正式調查結果。",
+          "sources": [
+            {
+              "name": "香港電台（屋宇署回應）",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1883168-20261228.htm",
+              "publishedAt": "2026-12-28T22:25:00+08:00"
+            },
+            {
+              "name": "香港電台（拘捕消息）",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1883175-20261228.htm?spTabChangeable=0",
+              "publishedAt": "2026-12-28T23:28:00+08:00"
+            }
+          ]
+        },
+        {
+          "id": "year-end-oil-market-2026",
+          "category": "全球經濟及金融市場",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "國際油價收低，布蘭特報90.15美元",
+          "summary": "12月28日布蘭特原油期貨收90.15美元，跌0.7%；紐約WTI收79.89美元，跌約1.3%。早段升勢其後回吐。",
+          "background": "美古局勢與海灣航運風險仍受到市場關注。",
+          "analysis": "原油回落顯示市場未將所有地緣政治事件視為等同實質供應中斷；航運、能源出口及外交進展仍可影響未來報價。",
+          "development": "期貨正式收市報價，取代昨日早段報價。",
+          "watch": "霍爾木茲通航、能源供應及美元走勢。",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1883191-20261229.htm?spTabChangeable=0",
+              "publishedAt": "2026-12-29T05:40:00+08:00"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/business/energy/oil-falls-us-push-direct-talks-with-iran-reduces-middle-east-tensions-2026-12-28/"
+            }
+          ]
+        },
+        {
+          "id": "gold-year-end-rate-pressure-2026",
+          "category": "全球經濟及金融市場",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "美元偏強，現貨金價再跌穿3,600美元",
+          "summary": "Reuters報道紐約時間28日下午現貨金報每盎司3,590.04美元，跌1.4%；美國黃金期貨結算價3,603.10美元，跌1.2%。",
+          "background": "昨日亞洲時段金價已受美元及美國利率預期影響。",
+          "analysis": "地緣政治未必必然推升金價；美元升值與較高持有機會成本亦可能壓抑需求。現貨價格為指定時點報價，不能當作全日官方收市價。",
+          "development": "美國時段更新價格及黃金期貨正式結算。",
+          "watch": "美元、利率預期與聯儲局議息紀錄。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/india/gold-slips-firm-dollar-fed-rate-hike-bets-weigh-2026-12-28/"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1883192-20261229.htm?spTabChangeable=0",
+              "publishedAt": "2026-12-29T05:39:00+08:00"
+            }
+          ]
+        },
+        {
+          "id": "leapmotor-2026-delivery-target",
+          "category": "商業及企業動態",
+          "importance": 3,
+          "status": "一般",
+          "confidence": "官方確認",
+          "title": "補錄：零跑汽車稱2026年達百萬輛目標，2027年目標140萬輛",
+          "summary": "Leapmotor表示已達成2026年100萬輛銷售目標，2027年目標為140萬輛。公司稱年內內地銷量按年增逾46%，海外出貨增逾240%。",
+          "background": "Stellantis支持的中國電動車企業持續拓展海外市場。",
+          "analysis": "百萬輛規模有助規模經濟，但不等同盈利能力同步改善；明年目標只是公司預期，仍取決於需求、競爭、海外營運及成本。",
+          "development": "補錄昨日公司公布的重要年度里程碑。",
+          "watch": "正式全年交付數據、毛利、海外市場及明年銷量。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/asia-pacific/chinas-leapmotor-targets-sales-14-million-vehicles-2027-2026-12-28/",
+              "publishedAt": "2026-12-28T10:45:19+08:00"
+            },
+            {
+              "name": "CnEVPost",
+              "url": "https://cnevpost.com/2026/12/28/leapmotor-hits-1-million-annual-sales-target-eyes-1-4-million-2027/"
+            }
+          ]
+        },
+        {
+          "id": "us-fda-covid-device-eua-end-2026",
+          "category": "科學、醫療及健康",
+          "importance": 3,
+          "status": "一般",
+          "confidence": "官方確認",
+          "title": "美國FDA確認所有COVID-19醫療器械緊急使用授權已終止",
+          "summary": "FDA指出，COVID-19相關醫療器械的緊急使用授權（EUA）於12月26日終止，涉及部分診斷檢測、個人防護及其他醫療器械。已有一般上市許可的器械與僅依賴EUA的產品須分別理解。",
+          "background": "美國衛生部於6月29日已作相關決定，FDA於近期更新網頁及轉銜資訊。",
+          "analysis": "醫療器械供應商須確認產品是否具一般上市依據或適用轉銜安排。這是法規授權終止，不等於所有COVID-19檢測產品被召回，也不表示病毒不再構成健康風險。",
+          "development": "補錄生效安排及28日報道確認。",
+          "watch": "FDA產品清單更新、製造商轉銜及供應情況。",
+          "sources": [
+            {
+              "name": "FDA",
+              "url": "https://www.fda.gov/medical-devices/covid-19-emergency-use-authorizations-medical-devices/faqs-emergency-use-authorizations-euas-medical-devices-related-covid-19"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/legal/litigation/us-fda-ends-all-covid-19-medical-device-emergency-use-authorizations-2026-12-28/",
+              "publishedAt": "2026-12-29T00:38:31+08:00"
+            }
+          ]
+        }
+      ],
+      "note": "08:00 Morning Brief；實際截稿及提交 08:02:47 HKT（延後）。研究窗口自12月28日23:03:37 HKT至本次截稿，另補錄此前未涵蓋的實質發展。"
+    }
+  ]
+}
