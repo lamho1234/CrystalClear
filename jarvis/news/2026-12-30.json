@@ -778,6 +778,381 @@
         }
       ],
       "note": "12:00排程；實際截稿及準備發布時間 12:08:20 HKT。研究窗口自本日08:03:18 HKT已發布晨報至今，並補錄前期遺漏的實質更新；報價為各來源標明的時段。"
+    },
+    {
+      "slot": "18:00",
+      "publishedAt": "2026-12-30T18:03:44+08:00",
+      "summary": "俄烏元旦停火前烏克蘭多地停電，沙特吉贊解除警報但UKMTO收到油輪遇襲報告；中國2027首批「兩新」資金約890億元。馬耳他BOV網銀第三日停用，荷比銀行限制仍持續，巴基斯坦央行警告數碼支付或受限；香港金管局發布AI網安指引及2027測試方向。美古接觸說法仍有分歧。恒指收升227.72點，阿里發布Qwen-Image-3.5，香港社區藥物名冊正式推出。",
+      "importance": 4,
+      "highlights": [
+        "俄烏停火前再現公用服務中斷；戰俘交換及停火履約仍需觀察。",
+        "沙特吉贊危險警報解除，海事機構確認收到一宗油輪遇襲報告，責任未定。",
+        "中國下達首批890億元人民幣設備更新及消費換新資金，全年總額未公布。",
+        "歐洲與南亞銀行數碼服務風險持續；香港發布AI網安防衛實務文件。",
+        "恒指升約1.01%；香港社區藥物名冊生效。"
+      ],
+      "stories": [
+        {
+          "id": "ukraine-holiday-ceasefire-2026",
+          "category": "國際政治及地緣政治",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "俄烏元旦停火前，烏克蘭多地電力與供水受影響",
+          "summary": "路透社與美聯社報道，俄羅斯新一輪攻擊使基輔及多個地區出現緊急停電，部分地區供水受影響。烏方電網營運商稱正優先恢復醫院、水及供暖服務。俄方稱目標涉及軍事及能源設施。原定交換1,400名戰俘及節日停火仍待進一步確認。",
+          "background": "此前俄烏在美方斡旋下同意短期節日停火及人員交換；雙方曾互指對方違反聖誕停火。",
+          "analysis": "冬季公共服務中斷會放大人道及經濟成本。俄方將能源攻擊解釋為削弱戰爭能力，烏方質疑其傷害平民。交換戰俘與短暫停火仍可能實施，但不代表領土與安全保障分歧已消除。",
+          "development": "較早報告的交換與停火安排之外，多地公用服務中斷已得到獨立媒體跟進。",
+          "watch": "電網與供水恢復、被困礦工救援情況、戰俘交換是否全部完成、停火實際遵守程度。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/russian-air-attack-strikes-buildings-kyiv-mayor-says-2026-12-29/"
+            },
+            {
+              "name": "Associated Press",
+              "url": "https://apnews.com/article/russia-ukraine-war-attack-prisoner-swap-ceasefire-d0b8232d8d353420dae9849ba5166116",
+              "publishedAt": "2026-12-30"
+            }
+          ]
+        },
+        {
+          "id": "saudi-houthi-energy-risk-2026",
+          "category": "國際政治及地緣政治",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "沙特吉贊解除危險警報；UKMTO確認收到油輪遇襲報告",
+          "summary": "沙特民防部門表示吉贊地區的危險警報已解除。英國海事貿易行動辦公室（UKMTO）發布通告，指可信來源報告一艘油輪遇襲，船員安全，暫未發現環境影響。事件責任及與警報的關聯未確認。",
+          "background": "今晨胡塞武裝曾提出涉及沙特能源及航運的威脅與攻擊聲稱，當時未獲獨立證實。",
+          "analysis": "此消息確認一宗海事安全報告的存在，不等於胡塞所有聲稱為真，也未證實煉油或出口設施停產。若不確定性持續，航運保險、改道和能源風險溢價可能上升，但是否形成供應衝擊取決於運作及物流。",
+          "development": "由單方聲稱進展至海事機構發布通告；沙特民防解除警報。",
+          "watch": "沙特及Aramco對設施運作的確認、UKMTO後續通報、船舶安全及油價反應。",
+          "sources": [
+            {
+              "name": "UKMTO",
+              "url": "https://www.ukmto.org/-/media/ukmto/products/20261230-ukmto_warning_280_26.pdf?rev=113a79557d40429bab2ea0499e90c432",
+              "publishedAt": "2026-12-30"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/middle-east/saudi-civil-defence-lifts-danger-warning-jazan-after-houthi-threats-2026-12-30/",
+              "publishedAt": "2026-12-30T02:22:52Z"
+            }
+          ]
+        },
+        {
+          "id": "china-consumer-trade-in-2027",
+          "category": "香港及中國",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "中國下達2027首批「兩新」資金約890億元人民幣",
+          "summary": "據發改委消息，首批超長期特別國債資金約490億元用於約2,500個設備更新項目，另400億元支持消費品換新。後者較2026年首批625億元低36%；2027全年額度未公布。",
+          "background": "今午已報道2027補貼品類及比例調整；今次補錄上午公布的首批資金規模。",
+          "analysis": "首批資金在年初假期前到位，利於地方啟動新政策，但較上年首批規模小，手機與傳統家電退出全國統一清單，部分需求可能承壓。設備更新支持工業、交通、醫療等投資；不能把首批變化等同全年財政收縮。",
+          "development": "確認兩類首批資金及項目規模，而非僅有補貼比例。",
+          "watch": "後續批次、各地補充方案、春節實際消費增幅及補貼兌付效率。",
+          "sources": [
+            {
+              "name": "新華網（發改委微信公布）",
+              "url": "https://www.xinhuanet.com/fortune/20261230/9a0048b343aa482b9fb1f1474b4f7ebb/c.html",
+              "publishedAt": "2026-12-30T11:00:53+08:00"
+            },
+            {
+              "name": "優分析",
+              "url": "https://uanalyze.com.tw/articles/3243565674",
+              "publishedAt": "2026-12-30T14:00:00+08:00"
+            },
+            {
+              "name": "Reuters（2026首批比較背景）",
+              "url": "https://www.reuters.com/world/asia-pacific/china-issues-134-billion-treasury-bonds-support-equipment-upgrades-2026-01-22/",
+              "publishedAt": "2026-01-22"
+            }
+          ]
+        },
+        {
+          "id": "malta-bov-cyber-incident-2026",
+          "category": "銀行、金融科技及支付",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "馬耳他最大銀行網銀連續三日停用，央行協助關鍵付款",
+          "summary": "Bank of Valletta（BOV）因疑似網安事件暫停網銀及手機銀行。銀行承認部分基本客戶資料保密性受影響，表示尚無相關未授權交易證據；實體商戶刷卡和ATM仍可用。馬耳他央行協助銀行處理薪資、退休金等關鍵款項。",
+          "background": "BOV處理馬耳他近半銀行交易，數碼中斷可超出單一銀行客戶範圍。",
+          "analysis": "可用性、資料保密性與資金完整性是三種不同風險。卡片在POS及ATM可用，不代表網銀轉賬、網購或所有認證流程正常。停用服務能降低進一步暴露，但也會累積付款延誤、客戶服務壓力及商戶現金流風險。",
+          "development": "補錄28日銀行公告及29日央行介入；30日路透確認網上服務第三日仍未恢復。",
+          "watch": "復原日期、受影響資料總量、支付清算積壓、監管及獨立調查結論。",
+          "sources": [
+            {
+              "name": "Bank of Valletta（交易所公告）",
+              "url": "https://cdn.borzamalta.com.mt/download/announcements/BOV619.pdf",
+              "publishedAt": "2026-12-28"
+            },
+            {
+              "name": "Central Bank of Malta",
+              "url": "https://www.centralbankmalta.org/en/news/94/2026/11444",
+              "publishedAt": "2026-12-29"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/technology/maltas-biggest-bank-keeps-online-services-suspended-third-day-over-cyber-fears-2026-12-30/",
+              "publishedAt": "2026-12-30T09:00:50Z"
+            }
+          ]
+        },
+        {
+          "id": "netherlands-bank-cyber-incidents-dec-2026",
+          "category": "銀行、金融科技及支付",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "單一來源",
+          "title": "荷蘭NIBC再停儲蓄帳戶登入，比利時Degroof Petercam亦持續限制服務",
+          "summary": "路透社引述各銀行聲明：NIBC短暫恢復後再次暫停儲蓄帳戶登入；比利時Degroof Petercam連續第二日限制網上服務，稱需完成安全檢查。Ayvens網站已恢復但仍處理App問題；BNG此前預計30日繼續中斷。",
+          "background": "今晨已報道荷蘭三家銀行的服務限制。比利時另有銀行採取防禦性停用措施。",
+          "analysis": "預防性修補不等於成功入侵。反覆停用顯示短期復原與完整安全驗證仍有取捨；企業及公共機構的付款批次、薪資和結算尤其依賴可用性。暫無證據可認定所有銀行由同一攻擊者或漏洞造成。",
+          "development": "NIBC此前恢復登入，現再次中斷；Degroof Petercam納入跟進，Ayvens不同渠道復原有差異。",
+          "watch": "各銀行正式復原公告、客戶交易或資料有否受損、跨機構共通風險是否獲確認。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/technology/belgian-dutch-banks-continue-limit-services-due-cyber-threats-2026-12-30/",
+              "publishedAt": "2026-12-30T09:33:07Z"
+            },
+            {
+              "name": "Tweakers（29日比利時背景）",
+              "url": "https://tweakers.net/nieuws/255990/belgische-banken-nagelmackers-en-degroof-petercam-halen-website-en-app-offline.html",
+              "publishedAt": "2026-12-29"
+            }
+          ]
+        },
+        {
+          "id": "hk-ai-cyber-risk-taskforce-2026",
+          "category": "銀行、金融科技及支付",
+          "importance": 4,
+          "status": "一般",
+          "confidence": "官方確認",
+          "title": "香港金管局發布AI網安實務指南及防衛用例，擬2027測試",
+          "summary": "金管局牽頭的跨監管專責小組公布實務指引和用例集，涵蓋AI代理治理、紀錄監測、事件處理，以及AI輔助電郵威脅偵測等。具潛力用例可納入GenA.I. Sandbox++網絡專用通道，於2027年實測。",
+          "background": "專責小組6月開始運作；研討會至今逾6,000人參與，涵蓋約500間金融機構。",
+          "analysis": "AI既提升防衛效率，也為資料外洩、錯判、權限濫用和供應商依賴帶來風險。指南有助把AI治理、人工審批、日誌與復原演練連結起來。目前發布屬實務參考資源，不等同新增法定強制要求。",
+          "development": "補錄上午11時39分報道，含兩份已公開文件與2027測試方向。",
+          "watch": "沙盒參與者、測試結果、監管機構是否進一步建立具體要求或業界共同標準。",
+          "sources": [
+            {
+              "name": "香港金融管理局",
+              "url": "https://www.hkma.gov.hk/chi/news-and-media/press-releases/2026/12/20261230-3/",
+              "publishedAt": "2026-12-30"
+            },
+            {
+              "name": "HKMA 實務指引",
+              "url": "https://www.hkma.gov.hk/media/eng/doc/key-information/press-release/2026/20261230e3a1.pdf",
+              "publishedAt": "2026-12-30"
+            },
+            {
+              "name": "HKMA 防衛用例集",
+              "url": "https://www.hkma.gov.hk/media/eng/doc/key-information/press-release/2026/20261230e3a2.pdf",
+              "publishedAt": "2026-12-30"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1883369-20261230.htm",
+              "publishedAt": "2026-12-30T11:39:00+08:00"
+            }
+          ]
+        },
+        {
+          "id": "pakistan-bank-cyber-resilience-2026",
+          "category": "銀行、金融科技及支付",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "巴基斯坦央行警告數碼銀行及網上支付或暫時受限",
+          "summary": "巴基斯坦央行（SBP）表示銀行及支付服務商正在加固系統和安裝修補程式，部分數碼服務可能暫時受限。央行稱客戶資金與存款安全。路透報道部分錢包用戶反映登入及付款問題；JazzCash稱升級可能造成間歇延誤。",
+          "background": "多國銀行近日採取網安防禦及服務限制措施，但事件之間的關聯尚未確認。",
+          "analysis": "對依賴流動錢包或數碼銀行的用戶，短期營運中斷亦可帶來匯款及商戶收款延誤。預防性停用可降低暴露，並不表示已成功入侵。跨境服務商需注意渠道可用性、交易狀態及客戶通知。",
+          "development": "央行發出正式公共公告，確認部分服務可能暫停；未公布哪些機構曾遭成功攻擊。",
+          "watch": "各支付商復原進度、未完成交易處理、是否披露實際資安事故。",
+          "sources": [
+            {
+              "name": "State Bank of Pakistan",
+              "url": "https://www.sbp.org.pk/assets/documents/press-release/PR-30-December-2026.pdf",
+              "publishedAt": "2026-12-30"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/asia-pacific/pakistan-central-bank-says-financial-firms-may-suspend-online-services-due-cyber-2026-12-30/",
+              "publishedAt": "2026-12-30"
+            }
+          ]
+        },
+        {
+          "id": "us-cuba-pressure-2026",
+          "category": "國際政治及地緣政治",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "美方聲稱正與古巴接觸，古巴聯合國代表否認曾有會談",
+          "summary": "特朗普稱國務卿Marco Rubio正與古巴方面接觸，Rubio未公開接觸對象、條件或結果。美聯社報道古巴常駐聯合國代表此前否認與美方會談。雙方是否建立實質外交協商機制仍不清楚。",
+          "background": "安理會此前就美國對古巴採取軍事行動召開緊急會議，未採取集體措施；多國質疑行動。",
+          "analysis": "美方的表述可能反映尋求施壓後的外交出路；古方否認說明接觸渠道及定義可能不一致，也可能仍未進入正式談判。不可把美方單方說法當成雙邊已達成協議。",
+          "development": "補錄美方在29日當地時間的表態及香港時間30日下午發布的Reuters影像報道，與古方否認並列。",
+          "watch": "古巴政府是否確認接觸、雙方是否公布具體談判條件、航空及旅行限制變化。",
+          "sources": [
+            {
+              "name": "Reuters（MarketScreener刊載）",
+              "url": "https://www.marketscreener.com/news/trump-says-us-patience-with-cuba-is-not-unlimited-talks-ongoing-ce7959d8dc8ef026",
+              "publishedAt": "2026-12-30T13:25:00+08:00"
+            },
+            {
+              "name": "Associated Press",
+              "url": "https://apnews.com/article/923b16829c5e6d42dd30a79a810ef895",
+              "publishedAt": "2026-12-29T14:33:01Z"
+            }
+          ]
+        },
+        {
+          "id": "hk-kai-tak-cruise-tenancy-2028",
+          "category": "香港及中國",
+          "importance": 3,
+          "status": "一般",
+          "confidence": "官方確認",
+          "title": "啟德郵輪碼頭新營運合約批出，2028年起十年",
+          "summary": "香港政府宣布由Wallem與Global Ports Holding成立的合營公司獲啟德郵輪碼頭營運權，2028年6月1日起為期十年，表現合格可延長五年。每月固定租金約41.7萬港元，另付年度總收入8%。",
+          "background": "現營運商租約至2028年5月底；新合約增設考核及第三年起不達標的賠償條款。",
+          "analysis": "政府以每年140次郵輪靠泊、20項非郵輪活動、2.5萬非郵輪活動訪客及90%商業出租率為考核。這可強化問責，但客流、交通接駁與郵輪市場需求仍決定實際表現。",
+          "development": "補錄上午公布的招標結果，午後港台報道確認新合營安排。",
+          "watch": "交接計劃、郵輪公司部署、碼頭接駁及商業空間使用率。",
+          "sources": [
+            {
+              "name": "香港政府新聞公報",
+              "url": "https://www.info.gov.hk/gia/general/202612/30/P2026123000173.htm",
+              "publishedAt": "2026-12-30T11:00:00+08:00"
+            },
+            {
+              "name": "RTHK",
+              "url": "https://news.rthk.hk/rthk/en/component/k2/1883384-20261230.htm?spTabChangeable=0",
+              "publishedAt": "2026-12-30T13:22:00+08:00"
+            }
+          ]
+        },
+        {
+          "id": "asia-market-chip-risk-2026-12-22",
+          "category": "全球經濟及金融市場",
+          "importance": 3,
+          "status": "一般",
+          "confidence": "單一來源",
+          "title": "港股收市回升逾1%，日韓股市走勢分歧",
+          "summary": "信報收市數據：恒指22,723.81點，升227.72點，約1.01%；國指7,732.12，升約1.12%；恒生科指3,525.40，升約0.37%，成交約1,716億港元。日經61,060.46，升約0.5%；韓國KOSPI 5,177.80，跌約1.16%。",
+          "background": "午報所載為早市行情，今日適逢年底及月末期貨結算。",
+          "analysis": "港股回升與韓股下跌並存，未足以推論亞洲科技股全面轉勢。節日期間成交及結算亦會影響價格，應分辨政策刺激、資金流與技術性交易。",
+          "development": "以收市數據取代早市觀察，並非重複早段報價。",
+          "watch": "下一個交易日流動性及成交、內需與科技股表現、年底基金再平衡。",
+          "sources": [
+            {
+              "name": "信報港股360（收市快照）",
+              "url": "https://stock360.hkej.com/",
+              "publishedAt": "2026-12-30T16:09:00+08:00"
+            }
+          ]
+        },
+        {
+          "id": "eurozone-business-bank-lending-nov-2026",
+          "category": "全球經濟及金融市場",
+          "importance": 3,
+          "status": "一般",
+          "confidence": "單一來源",
+          "title": "據報歐元區11月企業新增銀行貸款增至310億歐元",
+          "summary": "《華爾街日報》引述歐洲央行數據，11月企業新增銀行貸款約310億歐元，10月為170億歐元；企業貸款按年增4.8%，前月4.5%。本輪尚未取得11月ECB完整原始發布，數字以媒體引述為準。",
+          "background": "ECB今年因能源價格及通脹壓力加息。較早的ECB經濟公報顯示部分企業信貸條件收緊。",
+          "analysis": "貸款增長可能反映投資或營運資金需求，亦可能是企業面對成本上升的短期融資安排。單月回升不能證明信貸普遍放寬或加息周期結束。",
+          "development": "新增11月信貸報道，與此前利率展望並非同一數據。",
+          "watch": "ECB原始數據、企業貸款用途、銀行信貸調查及下一次利率決定。",
+          "sources": [
+            {
+              "name": "The Wall Street Journal",
+              "url": "https://www.wsj.com/economy/global/new-bank-lending-to-eurozone-businesses-jumped-in-november-575ad6d8",
+              "publishedAt": "2026-12-30T09:29:00Z"
+            }
+          ]
+        },
+        {
+          "id": "alibaba-qwen-image-3-5-2026",
+          "category": "AI、科技及網絡安全",
+          "importance": 3,
+          "status": "一般",
+          "confidence": "官方確認",
+          "title": "阿里巴巴發布Qwen-Image-3.5圖像生成及編輯模型",
+          "summary": "Qwen團隊發布新模型，支援文字及圖像生成、連續多輪修改、最多十張參考圖、透明背景及多語言文字處理。廠商宣稱提升速度、指令跟隨與長輪次編輯一致性。",
+          "background": "圖像模型競爭逐步由一次生成轉向可反覆修訂的生產流程。",
+          "analysis": "若模型在長輪修改中能維持人物與品牌元素，一些廣告、商品視覺及分鏡製作的返工成本有望降低。產品可信度仍要看真實工作流程、價格以及獨立評測，廠商示範不等於所有場景均有效。",
+          "development": "今日正式發布，非此前未公開的模型傳聞。",
+          "watch": "實測一致性、API可用性及成本、素材授權和生成內容標記。",
+          "sources": [
+            {
+              "name": "Qwen Team",
+              "url": "https://qwen.ai/blog?id=qwen-image-3.5",
+              "publishedAt": "2026-12-30"
+            },
+            {
+              "name": "IT之家",
+              "url": "https://www.ithome.com/1/049/815.htm",
+              "publishedAt": "2026-12-30T16:04:43+08:00"
+            }
+          ]
+        },
+        {
+          "id": "aldi-uk-christmas-trading-2026",
+          "category": "商業及企業動態",
+          "importance": 3,
+          "status": "一般",
+          "confidence": "單一來源",
+          "title": "Aldi英國聖誕交易達6,500萬宗，銷售額持平",
+          "summary": "Aldi英國表示截至平安夜四星期錄得創新高的6,500萬宗交易，售出商品較去年同期多900萬件；銷售額16.5億英鎊，與去年相若，期內價格較去年低約1.1%。",
+          "background": "聖誕購物季交易更新是觀察英國家庭開支及零售競爭的重要資料。",
+          "analysis": "交易和商品數量上升但金額持平，反映價格與銷量效應不同。折扣零售商可能受惠於消費者節省開支，但單一商戶不能代表整個零售行業；利潤率也未披露。",
+          "development": "今日公布聖誕檔期交易數及營業額。",
+          "watch": "其他超市節日交易更新、食品價格及市佔率變化。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/business/retail-consumer/aldis-british-arm-reports-record-christmas-transactions-price-cuts-keep-sales-2026-12-30/",
+              "publishedAt": "2026-12-30T09:19:04Z"
+            },
+            {
+              "name": "The Retail Bulletin",
+              "url": "https://www.theretailbulletin.com/grocer/aldi-christmas-sales-hit-1-65bn-with-record-65m-transactions-30-12-2026/",
+              "publishedAt": "2026-12-30"
+            }
+          ]
+        },
+        {
+          "id": "hk-community-drug-formulary-2026",
+          "category": "科學、醫療及健康",
+          "importance": 3,
+          "status": "一般",
+          "confidence": "官方確認",
+          "title": "香港社區藥物名冊今天生效，擴至151項藥物",
+          "summary": "社區藥物名冊今天在基層醫療共治網絡推出，新增38項藥物至151項，覆蓋更多疾病種類。第一層每項藥物每星期共付2港元，第二層每星期30港元；合資格參與者另有每年200港元第一層藥物共付資助。",
+          "background": "香港政府11月25日已公布推出安排，今天實際啟用。",
+          "analysis": "集中採購和資助可減輕部分長期病人的用藥負擔，並增加家庭醫生可選藥物。適用對象及處方須按計劃和臨床需要，並非所有市民均自動享有相同價格。",
+          "development": "由預先公布進展至正式生效；港台訪問醫生談處方選擇。",
+          "watch": "參與人數、社區藥房配套、藥物名冊將來擴展及真正節省金額。",
+          "sources": [
+            {
+              "name": "香港政府新聞公報",
+              "url": "https://www.info.gov.hk/gia/general/202611/25/P2026112500208.htm",
+              "publishedAt": "2026-11-25"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1883389-20261230.htm?spTabChangeable=0",
+              "publishedAt": "2026-12-30T14:50:00+08:00"
+            }
+          ]
+        }
+      ],
+      "note": "本期以12:08:20 HKT上次成功發布為研究起點，亦補錄早前漏載而具公共價值的消息。實際截稿：18:03:19 HKT；按18:00時段追加。"
     }
   ]
 }
