@@ -1153,6 +1153,401 @@
         }
       ],
       "note": "本期以12:08:20 HKT上次成功發布為研究起點，亦補錄早前漏載而具公共價值的消息。實際截稿：18:03:19 HKT；按18:00時段追加。"
+    },
+    {
+      "slot": "23:00",
+      "summary": "俄烏確認首批各350名戰俘已返回，元旦停火仍待履行；三井住友與Yes Bank公布增持至62%–74%及最多57億美元注資方案。香港金管局披露本月掃描後十多宗網安通報，新加坡銀行業承諾賠償銀行或外判商防線失守造成的帳戶損失；中國企業付款增設人工覆核、印度據報要求銀行網安壓測。馬耳他BOV恢復部分關鍵付款，Jio正式披露供應商事故。法國首相稱網攻規模空前；Snap最高5億美元和解、Reckitt最高4.25億美元和解。美股窄幅波動，油價跌逾2%，聯儲局會議紀要尚待公布。",
+      "importance": 4,
+      "highlights": [
+        "俄烏：首批共700名戰俘已交換，餘下安排及元旦停火仍待執行。",
+        "銀行：SMBC擬將Yes Bank持股提高至62%–74%，雙方已公布方案，尚待審批。",
+        "香港與新加坡：金管局披露本地網安通報數據；ABS承諾銀行或外判商防線失守造成的帳戶損失獲賠償。",
+        "內地、印度及馬耳他：付款人工覆核、據報要求網安壓測、部分關鍵付款恢復；Jio確認第三方系統事故。",
+        "法國公布加強網安方向；Snap及Reckitt各達重大和解安排。",
+        "聯儲局紀要香港時間明早03:00發布；油價盤中跌逾2%，並非結算價。"
+      ],
+      "stories": [
+        {
+          "id": "ukraine-holiday-ceasefire-2026",
+          "category": "國際政治及地緣政治",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "俄烏各350名戰俘已返回，元旦停火尚未開始",
+          "summary": "美聯社報道，俄羅斯國防部確認雙方各交還350人，烏克蘭總統澤連斯基亦確認350名軍人返國。美國總統特朗普稱已與普京通電話。原定跨兩天的交換仍未全部完成。",
+          "background": "本月雙方已分批交換戰俘，早前公布最後階段擬交換1,400人；烏克蘭公用服務仍受戰事影響。",
+          "analysis": "已完成部分交換反映雙方仍有可運作的人道協商渠道，但不代表政治分歧消失或停火可持久。特朗普的樂觀表述不構成和平協議。",
+          "development": "由18:00仍待確認的交換計劃，進展至兩方確認首批人員返回；對餘下規模不採用尚不一致的說法。",
+          "watch": "餘下交換人數、48小時停火遵守情況、能源與民生服務復原。",
+          "sources": [
+            {
+              "name": "AP（更新版）",
+              "url": "https://apnews.com/article/d0b8232d8d353420dae9849ba5166116",
+              "publishedAt": "2026-12-30T08:40:40Z"
+            },
+            {
+              "name": "Reuters（總統通話）",
+              "url": "https://www.reuters.com/world/europe/trump-says-he-speaks-putin-about-prisoner-swap-russia-pounds-ukraine-2026-12-30/",
+              "publishedAt": "2026-12-30"
+            }
+          ]
+        },
+        {
+          "id": "smfg-yes-bank-majority-stake-2026",
+          "category": "銀行、金融科技及支付",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "SMBC擬控股Yes Bank至62%–74%，最高注資57億美元",
+          "summary": "Yes Bank董事會批准合併及集資方案。日本三井住友銀行（SMBC）擬合併四家印度本土分行至Yes Bank、按每股22.1盧比認購最多5,318億盧比新股，並公開收購最多擴大後股本的26%。完成後持股料介乎62%至74%，非目前持股。",
+          "background": "SMBC現持24.9%；此前媒體傳出擬增至51%。印度Yes Bank曾於2020年由央行主導救援。",
+          "analysis": "本次方案可把日本跨境企業銀行網絡與印度零售及商業銀行基礎結合，強化資本及印日支付、貿易融資能力。實際注資額受公開收購結果影響，整合、資料遷移、監管及股東批准仍有風險。",
+          "development": "由28日傳聞及董事會預告進展至雙方正式公布交易架構，控股比例高於早前報道。",
+          "watch": "印度及日本監管批准、公開收購結果、整合時間表與最終資本額。",
+          "sources": [
+            {
+              "name": "Yes Bank／NSE（董事會公告）",
+              "url": "https://nsearchives.nseindia.in/corporate/YESBANK_30122026151815_YBLSEIntimationoutcome.pdf#page=27",
+              "publishedAt": "2026-12-30"
+            },
+            {
+              "name": "SMBC（正式公告）",
+              "url": "https://www.smbc.co.jp/news_e/pdf/e20261230_01.pdf#page=2",
+              "publishedAt": "2026-12-30"
+            },
+            {
+              "name": "Reuters／MarketScreener",
+              "url": "https://ca.marketscreener.com/news/japan-s-smbc-to-invest-5-7-billion-in-india-s-yes-bank-take-controlling-stake-ce7959d8de89f722",
+              "publishedAt": "2026-12-30"
+            }
+          ]
+        },
+        {
+          "id": "hk-ai-cyber-risk-taskforce-2026",
+          "category": "銀行、金融科技及支付",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "金管局披露掃描後十多宗網安通報，約八成針對銀行系統",
+          "summary": "香港電台及界面新聞引述金管局副總裁阮國恒的公開文章：本月中旬要求本地銀行檢查互聯網可接達系統以來，收到十多宗網安通報，約八成針對銀行系統。兩宗未經授權交易被偵測，款項已撤回或啟動追討；另有企業客戶自身系統遭入侵後蒙受較大損失。",
+          "background": "以往銀行事故多源於第三方供應商；本次是仍在進行的掃描初步結果，不代表全港八成銀行受侵或八成事故成功。",
+          "analysis": "銀行自身防線及客戶端均有風險；有效攔截與部分損失同時存在，支持多層監控、交易驗證及快速追討。預防性暫停部分服務或增加短期摩擦，惟有助控制損害。",
+          "development": "補錄17:21港台及19:22界面新聞披露的具體事故統計；與18:00已報的AI實務指南互補。新韌性測試框架預計未來數月推出。",
+          "watch": "掃描最終結果、新測試框架、服務中斷公告及客戶補救安排。",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1883411-20261230.htm?archive_date=2026-12-30",
+              "publishedAt": "2026-12-30T17:21:00+08:00"
+            },
+            {
+              "name": "界面新聞",
+              "url": "https://www.jiemian.com/article/15506808.html",
+              "publishedAt": "2026-12-30T19:22:00+08:00"
+            }
+          ]
+        },
+        {
+          "id": "singapore-financial-sector-cyber-alert-2026",
+          "category": "銀行、金融科技及支付",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "新加坡銀行業協會承諾賠償銀行或外判商網安失守造成的帳戶損失",
+          "summary": "新加坡銀行公會（ABS）聲明指，因銀行自身或外判服務商網絡防禦遭攻破造成的客戶帳戶損失會獲賠償；其他情況則逐案評估及考慮酌情補償。銀行可能降低轉帳上限、加強驗證或暫停部分網上服務。",
+          "background": "新加坡已提升威脅警戒，Maybank當地近期亦披露未授權轉帳事故及補償安排。",
+          "analysis": "行業共同承諾使第三方外判責任更明確，並承認安全與便利的取捨。但並非承諾所有詐騙損失全額賠償，關鍵仍在於事故歸因及個案認定。",
+          "development": "補錄下午公布的全行業聲明，較個別銀行賠償承諾涵蓋更廣。",
+          "watch": "實際補償標準、處理時間、轉帳新限額和各銀行服務狀態。",
+          "sources": [
+            {
+              "name": "CNA",
+              "url": "https://www.channelnewsasia.com/singapore/banks-cybersecurity-maybank-abs-6739296",
+              "publishedAt": "2026-12-30T15:35:00+08:00"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/legal/transactional/singapore-banks-pledge-compensation-losses-cyberattacks-2026-12-30/",
+              "publishedAt": "2026-12-30T08:06:32Z"
+            }
+          ]
+        },
+        {
+          "id": "china-corporate-payments-ai-cyber-dec-2026",
+          "category": "銀行、金融科技及支付",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "內地銀行據報恢復部分企業付款人工審核，人行回應行業風險排查",
+          "summary": "Reuters引述四名知情人士，指四大國有銀行與部分股份制銀行提高企業付款審查、要求企業檢查自身及第三方系統。人行回覆Reuters稱中國支付清算協會已要求銀行與支付機構加強安全及風險排查。",
+          "background": "彭博此前獨立報道銀企直連付款控制收緊；攻擊規模及各銀行措施未完整公布。",
+          "analysis": "自動化付款可提高直通處理效率，但企業端出現未授權指令時，格式及身分驗證不一定能確認真實交易意圖。高風險交易人工覆核可降低部分損失，亦可能延長處理時間；具體AI參與程度未獲獨立核實。",
+          "development": "新增四大銀行與股份制銀行被指採取的措施及人行回應；並非全國所有企業支付強制改為手動。",
+          "watch": "各銀行正式政策、分級限額、第三方接口恢復、損失核實與責任劃分。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/legal/litigation/chinese-banks-tighten-payment-controls-after-ai-powered-cyberattacks-sources-say-2026-12-30/",
+              "publishedAt": "2026-12-30T08:21:58Z"
+            },
+            {
+              "name": "Bloomberg（先前獨立報道）",
+              "url": "https://news.bgov.com/privacy-and-data-security/china-tightens-corporate-payment-controls-following-cyberattacks",
+              "publishedAt": "2026-12-29T08:53:00Z"
+            }
+          ]
+        },
+        {
+          "id": "india-rbi-cyber-stress-tests-dec-2026",
+          "category": "銀行、金融科技及支付",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "單一來源",
+          "title": "據報印度央行要求銀行模擬逾24種網絡及欺詐情境",
+          "summary": "Reuters引述三名知情人士，稱印度央行已發出書面指引，要求銀行壓力測試逾24種情境，涵蓋客戶認證、IMPS即時轉帳及RTGS高額結算；據稱完成後十日內提交報告。央行未即時回覆，尚無公開指引可獨立覆核。",
+          "background": "印度多家銀行於12月披露網安事故，監管部門近日亦關注銀行防禦準備。",
+          "analysis": "如報道屬實，監管將更着重銀行能否在真實事故下維持服務及復原，較只做定期合規檢查更具實際影響。小型機構測試資源和補救成本可能增加。",
+          "development": "補錄午後獨家報道，尚未作為官方已確認要求。",
+          "watch": "RBI是否公開文件、銀行測試日期、整改及報告要求。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/india/india-asks-banks-simulate-cyberattacks-ai-powered-threats-mount-sources-say-2026-12-30/",
+              "publishedAt": "2026-12-30"
+            }
+          ]
+        },
+        {
+          "id": "malta-bov-cyber-incident-2026",
+          "category": "銀行、金融科技及支付",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "單一來源",
+          "title": "馬耳他BOV處理部分薪金及學生津貼，手機銀行尚未全面復常",
+          "summary": "Reuters更新指出，Bank of Valletta已處理若干工資、私人企業薪酬及學生津貼付款；客戶仍反映不能使用手機銀行。銀行此前承認部分基本客戶資料受影響，但稱未發現相關未授權交易。",
+          "background": "BOV為當地主要銀行，網上服務自周初受限；央行協助關鍵付款。",
+          "analysis": "關鍵付款先恢復顯示以業務連續性為先，但不代表客戶渠道、對帳及所有排隊交易已恢復。年底薪金及商戶結算仍可能延遲，外洩資料亦可能引發後續假冒詐騙。",
+          "development": "由18:00只知央行協助，更新至銀行已完成部分關鍵付款；尚不能宣稱全面復常。",
+          "watch": "網銀與App重啟、未完成款項、事故範圍及調查。",
+          "sources": [
+            {
+              "name": "Reuters（更新版）",
+              "url": "https://www.reuters.com/technology/maltas-biggest-bank-keeps-online-services-suspended-third-day-over-cyber-fears-2026-12-30/",
+              "publishedAt": "2026-12-30T09:00:50Z"
+            },
+            {
+              "name": "BOV／馬耳他交易所（此前公告）",
+              "url": "https://cdn.borzamalta.com.mt/download/announcements/BOV619.pdf#page=1",
+              "publishedAt": "2026-12-28"
+            }
+          ]
+        },
+        {
+          "id": "france-national-cyber-defence-2026",
+          "category": "AI、科技及網絡安全",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "法國首相指網攻規模及強度空前，擬加快政府系統防護",
+          "summary": "法國首相Sébastien Lecornu表示近期網攻規模及強度異常，AI助長攻擊的大規模化。政府將加快強化資訊系統，並與包括Mistral在內的歐洲科技企業合作。法國國民議會網頁及其他政府數碼服務近日受影響。",
+          "background": "法國此前已有公部門與企業個別網安事件。",
+          "analysis": "政府將預防性暫停服務納入遏止事故選項，意味公共服務持續可用與風險控制需共同管理。現階段不能據此判定每宗攻擊均由AI引發或具有同一來源。",
+          "development": "由個別機構通報進展至首相公開國家級應對方向；尚無完整新增預算或具體時間表。",
+          "watch": "ANSSI及政府後續措施、受影響公共服務復原、事故歸因。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/legal/litigation/france-facing-wave-cyberattacks-unprecedented-intensity-pm-lecornu-says-2026-12-30/",
+              "publishedAt": "2026-12-30T11:52:17Z"
+            },
+            {
+              "name": "Le Monde",
+              "url": "https://www.lemonde.fr/politique/article/2026/12/30/pour-lutter-contre-la-vague-de-cyberattaques-sans-precedent-et-les-menaces-de-l-ia-sebastien-lecornu-veut-accelerer-la-securisation-des-systemes-informatiques_6826594_823448.html",
+              "publishedAt": "2026-12-30"
+            }
+          ]
+        },
+        {
+          "id": "snap-us-youth-safety-settlement-2026",
+          "category": "AI、科技及網絡安全",
+          "importance": 4,
+          "status": "突發",
+          "confidence": "多方來源確認",
+          "title": "Snap擬與美國多地檢察長和解，最高5億美元並加強青少年使用限制",
+          "summary": "Snap公布約3.5億美元的和解安排，若更多司法管轄區加入，總額可達5億美元。協議涵蓋青少年每日使用時間、夜間限制、上學時段通知、年齡核實及家長監護，尚待法院批准。",
+          "background": "多地檢察長指控社交平台設計及安全表述對未成年人造成傷害；Meta今年亦達成相關和解。",
+          "analysis": "和解使競爭不只取決於用戶增長和廣告曝光，也取決於年齡適當設計及合規成本。改善成效尚待執行後評估，和解不等於法院已裁定全部指控成立。",
+          "development": "22:06香港時間Reuters報道公司新協議，Axios另行確認及引述SEC申報。",
+          "watch": "法院是否批准、參與地區、功能落地及其他平台後續協議。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/business/snapchat-parent-settles-with-states-over-claims-harm-teen-mental-health-2026-12-30/",
+              "publishedAt": "2026-12-30T14:06:07Z"
+            },
+            {
+              "name": "Axios",
+              "url": "https://www.axios.com/2026/12/30/snap-meta-social-media-settlement",
+              "publishedAt": "2026-12-30"
+            }
+          ]
+        },
+        {
+          "id": "reckitt-mead-johnson-nec-litigation-2026",
+          "category": "商業及企業動態",
+          "importance": 4,
+          "status": "突發",
+          "confidence": "官方確認",
+          "title": "Reckitt最高4.25億美元解決逾15,000項美國早產兒營養產品索償",
+          "summary": "Reckitt公布和解涵蓋逾10,600項已提出及約4,400項尚未入稟的索償，金額最高4.25億美元，受參與人數影響；預期2027至2028年支付。公司暫停原5億英鎊股份回購的剩餘部分，仍有約2,600項索償待處理。",
+          "background": "訴訟主要涉及Mead Johnson供醫院使用的特定早產兒營養產品與壞死性腸炎（NEC）指控。公司否認責任及因果關係。",
+          "analysis": "和解減少財務不確定性並保留資金支付能力，但未清除所有索償或判定醫學因果關係；亦不等於一般嬰幼兒配方產品存在相同風險。",
+          "development": "正式公布大規模和解及資本分配調整，補錄白天消息與晚間市場跟進。",
+          "watch": "實際參與率、未決索償、付款、Mead Johnson業務策略。",
+          "sources": [
+            {
+              "name": "Reckitt（公司公告）",
+              "url": "https://www.reckitt.com/news/reckitt-resolves-more-than-80-percent-of-filed-claims-against-mead-mohnson-in-us-nec-litigation/",
+              "publishedAt": "2026-12-30"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/legal/litigation/reckitt-pay-up-425-million-settle-major-us-baby-formula-claims-2026-12-30/",
+              "publishedAt": "2026-12-30"
+            }
+          ]
+        },
+        {
+          "id": "us-cuba-pressure-2026",
+          "category": "國際政治及地緣政治",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "教宗呼籲美古進行對話及尊重古巴主權",
+          "summary": "教宗良十四世在公開接見活動中促請美國與古巴進行有建設性的協商，避免加劇古巴民眾面對的經濟困難，並尊重國家主權和人權。",
+          "background": "美古對是否已有外交接觸說法不一；安理會此前未採取集體行動。",
+          "analysis": "教廷介入為外交呼籲增加聲量，但不是正式調停協議，也未證實兩國已建立有效談判渠道。",
+          "development": "增加教廷的公開立場，非重複美古各自表態。",
+          "watch": "雙方外交正式聲明、民生影響與是否出現可核實的協商。",
+          "sources": [
+            {
+              "name": "AP",
+              "url": "https://apnews.com/article/9bccb4dea0beeb827ea956235acda35c",
+              "publishedAt": "2026-12-30T10:05:35Z"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/americas/pope-leo-calls-sincere-constructive-us-cuba-talks-after-airstrikes-2026-12-30/",
+              "publishedAt": "2026-12-30T10:03:51Z"
+            }
+          ]
+        },
+        {
+          "id": "hk-designated-training-visa-2027",
+          "category": "香港及中國",
+          "importance": 3,
+          "status": "一般",
+          "confidence": "官方確認",
+          "title": "香港公布指定培訓計劃簽證細則，擬2027年第一季接受申請",
+          "summary": "政府公布新簽證實施方案，年滿18歲的非本地學員可參與經認可的全日制培訓，逗留一般不超過12個月，不得帶同受養人；除獲准課程實習外不得工作，亦無直接留港就業安排。",
+          "background": "2026年施政報告提出以香港作為區域培訓中心。",
+          "analysis": "可吸引海外與內地專業學員，推廣香港行業經驗；並非一般外勞或人才入境計劃，實際成效取決於認可課程質量及入境監察。",
+          "development": "補錄今日正式實施方案，具體資格及工作限制明確。",
+          "watch": "公布首批指定課程及機構、正式接受申請日。",
+          "sources": [
+            {
+              "name": "香港政府新聞公報",
+              "url": "https://www.info.gov.hk/gia/general/202612/30/P2026123000213.htm",
+              "publishedAt": "2026-12-30T16:00:00+08:00"
+            }
+          ]
+        },
+        {
+          "id": "us-market-rebound-2026-12-18",
+          "category": "全球經濟及金融市場",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "美股早段窄幅上落，聯儲局12月會議紀要尚待發布",
+          "summary": "AP及市場媒體報道，美股早段在淡靜交投中小幅波動。聯儲局官方日程列12月30日美東時間14:00公布會議紀要，即香港時間31日03:00。截稿時尚未公布。",
+          "background": "聯儲局本月加息25個基點，美股近兩個交易日回落。",
+          "analysis": "投資者關注通脹持續性、委員對利率路徑的分歧及AI投資支出的可持續性。年底薄量使短期波動可能被放大，不宜用早段報價推斷收市。",
+          "development": "新增美股開市後狀況及核對紀要發布時間。",
+          "watch": "紀要、收市價格、年末美債收益率及美元。",
+          "sources": [
+            {
+              "name": "AP（更新版）",
+              "url": "https://apnews.com/article/0251181728131a5f5d53b2f2fbecf9ad",
+              "publishedAt": "2026-12-30T05:10:01Z"
+            },
+            {
+              "name": "Federal Reserve（官方日程）",
+              "url": "https://www.federalreserve.gov/?page_id=5"
+            }
+          ]
+        },
+        {
+          "id": "year-end-oil-market-2026",
+          "category": "全球經濟及金融市場",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "單一來源",
+          "title": "油價盤中下跌超過2%，市場關注美國官方庫存",
+          "summary": "Reuters報道，21:27 HKT布蘭特期油報每桶87.43美元、跌約2.2%；WTI報77.12美元、跌約2.3%。美國石油協會（API）初步庫存估算增加850萬桶；官方EIA數據在截稿前仍待推出。",
+          "background": "紅海及中東能源供應風險未解除，市場同時預期2027年供應較充裕。",
+          "analysis": "即使地緣政治風險存在，供應過剩預期及庫存仍可能主導短期價格。若實際供應中斷擴大或官方庫存意外下降，走勢可能逆轉。",
+          "development": "由亞洲早市跌約1%進展至美國早段跌逾2%，非正式結算價。",
+          "watch": "EIA庫存數據、兩項期油結算價、實質能源出口障礙。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/business/energy/oil-prices-dip-despite-fresh-houthi-strikes-saudi-energy-facilities-2026-12-30/",
+              "publishedAt": "2026-12-30"
+            }
+          ]
+        },
+        {
+          "id": "jio-payments-bank-third-party-fraud-2026",
+          "category": "銀行、金融科技及支付",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "Jio Payments Bank正式披露供應商系統網安事故",
+          "summary": "Jio Financial Services向交易所披露，旗下支付銀行的代理銀行業務網絡供應商系統於19日發現事故。公司稱已完成鑑證、原因分析與整改並通報監管機構，不構成重大營運影響。",
+          "background": "27日報道曾引述警方指疑似未授權轉帳；當時未有銀行正式確認。",
+          "analysis": "第三方渠道亦是支付銀行運作的一部分，需明確隔離、監控及報告責任。所謂無重大營運影響不代表個別損失為零，本次閱及的正式披露轉述未確認先前報道的損失金額。",
+          "development": "由警方或媒體報道進展至公司披露確認事故及整改；補錄下午未納入的Reuters及PTI報道。",
+          "watch": "監管或公司是否披露實際損失、追討、個別客戶及第三方責任。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/legal/government/indias-jio-financial-services-reports-cyber-incident-payments-bank-unit-2026-12-30/",
+              "publishedAt": "2026-12-30T06:50:06Z"
+            },
+            {
+              "name": "PTI／ETBFSI",
+              "url": "https://bfsi.economictimes.indiatimes.com/articles/jio-payments-bank-reports-cyber-incident-involving-vendor-system-no-material-impact-on-company/137165087",
+              "publishedAt": "2026-12-30T14:55:00+05:30"
+            }
+          ]
+        }
+      ],
+      "dailyRecap": [
+        "國際政治：美古在安理會後仍未確認有效談判渠道，教廷加入對話呼籲；俄烏首批各350人交換已確認，節日停火仍待履行；沙特民防解除吉贊警報、海事機構收到油輪遇襲報告，損害和責任仍有未知。",
+        "香港及中國：中國公布2027年消費補貼新清單及首批兩新資金890億元人民幣；啟德郵輪碼頭新營運合約批出，香港新增指定培訓簽證方案及社區藥物名冊生效。",
+        "金融：韓國反壟斷機構否決Naver Financial－Dunamu交易；SMBC公布控股Yes Bank方案，香港、內地、新加坡、印度及歐洲銀行加強網安防線，部分支付服務仍受限。",
+        "市場：恒指收22,723.81點，升約1.01%；人民幣中間價6.6998；美股早段窄幅上落，油價盤中跌超過2%，美國會議紀要及官方庫存尚未發布。",
+        "科技、商業與民生：阿里發布Qwen-Image-3.5，美國AI企業CEO聽證日期公布；Snap及Reckitt公布和解；NASA確認國際太空站冷卻迴路恢復，美國CDC更新麻疹數據。"
+      ],
+      "tomorrowWatch": [
+        "俄烏剩餘戰俘交換及48小時停火有否實際落實；美古有否核實的正式談判。",
+        "香港時間03:00聯儲局12月議息紀要；美國12月30日收市和EIA原油庫存；年末薄量下的收益率、美元及油價走勢。",
+        "香港金管局及銀行服務公告；新加坡ABS賠償承諾的落實、BOV及荷比銀行復原、內地企業付款額外審查。",
+        "Yes Bank及SMBC交易審批與公開收購文件；印度央行壓測指引是否公開。",
+        "12月31日除夕部分市場及銀行營業時間調整，注意官方渠道公布的實際付款及結算時間。"
+      ],
+      "note": "本期屬12月30日23:00 Night Digest，實際截稿 2026-12-30 23:08:28 HKT。研究窗口自18:03:44 HKT上次成功發布起，補錄白天未涵蓋的重大或重要消息。更新版報道的首次發布時間可能早於更新內容；時間不明之來源僅列日期或省略。",
+      "publishedAt": "2026-12-30T23:08:47+08:00"
     }
   ]
 }
