@@ -393,6 +393,391 @@
         }
       ],
       "note": "08:00 Morning Brief 延期版；實際截稿及提交發布時間約為08:03:18 HKT。研究窗口自上一成功發布 2026-12-29 23:13:53 HKT 至本次截稿，另補錄此前遺漏重大或重要消息。相關方未獲獨立確認的聲稱已標明。"
+    },
+    {
+      "slot": "12:00",
+      "publishedAt": "2026-12-30T12:08:20+08:00",
+      "summary": "中國公布2027年國補細則，首次購置新能源車納入、手機及傳統家電退出統一清單；韓國反壟斷監管機構否決Naver Financial收購Upbit母企Dunamu。金正恩有條件表達改善美朝關係意願，伊拉克政府與武裝組織緊張或緩和。美國Truth API優先取得政府資訊安排面臨司法挑戰；據報Oracle擬以157億美元融資採購AI晶片，尚未獨立核實。人民幣中間價升至6.6998，油價早段走低；ISS冷卻功能恢復。",
+      "importance": 4,
+      "highlights": [
+        "中國2027年消費補貼重新定位，新能源汽車首次購入納入支持。",
+        "韓國否決約113億美元Naver Financial－Dunamu交易，支付及穩定幣競爭成為關鍵。",
+        "美朝接觸條件及伊拉克武裝組織協議重申，均未等於具體成果。",
+        "Truth API司法程序有新進展；AI晶片融資傳聞仍待企業確認。",
+        "亞洲早市科技股承壓、人民幣中間價創近四年半高位；太空站冷卻功能已恢復。"
+      ],
+      "stories": [
+        {
+          "id": "china-consumer-trade-in-2027",
+          "category": "香港及中國",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "中國2027年國補轉向新能源車及居家安全節能，手機和傳統家電退出統一清單",
+          "summary": "國家發改委與財政部公布2027年「兩新」方案。新能源乘用車及皮卡新購補貼車價6%（上限人民幣1.3萬元）、置換8%（1.5萬元）、報廢舊車後購買12%（2萬元）。掃地及擦窗機械人補貼15%，每件上限500元；燃氣安全、節水、適老化改造亦受支持。手機、平板、冰箱、電視及傳統燃油乘用車不再列入全國統一消費品補貼清單。",
+          "background": "政策自2024年推出，2027年繼續以超長期特別國債支持設備更新及消費品換新，惟本次未公布新年度資金總額。",
+          "analysis": "政策由普遍刺激耐用品轉向新能源替代及民生安全，首次購買新能源車也能申領，可能改變車企競爭及零售促銷。家電及手機需求可能少了政策助力，但地方另行補貼、企業降價和居民收入均可改變結果；補貼促銷額亦不等於真正新增消費額。",
+          "development": "補錄29日正式文件及今早香港電台報道，確認細分補助比例。",
+          "watch": "地方落地細則、預算額、汽車訂單與補貼退出品類的零售表現。",
+          "sources": [
+            {
+              "name": "國家發改委、財政部",
+              "url": "https://www.ndrc.gov.cn/xxgk/zcfb/tz/202612/t20261229_1410918.html",
+              "publishedAt": "2026-12-29"
+            },
+            {
+              "name": "國家發改委補助標準附件",
+              "url": "https://www.ndrc.gov.cn/xwdt/tzgg/202612/P020261229674372709351.pdf#page=1",
+              "publishedAt": "2026-12-29"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/business/retail-consumer/china-renews-consumer-goods-trade-in-scheme-leaves-out-smartphones-petrol-cars-2026-12-29/",
+              "publishedAt": "2026-12-29"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1883347-20261230.htm",
+              "publishedAt": "2026-12-30T09:15:00+08:00"
+            }
+          ]
+        },
+        {
+          "id": "south-korea-naver-dunamu-merger-2026",
+          "category": "銀行、金融科技及支付",
+          "importance": 4,
+          "status": "突發",
+          "confidence": "多方來源確認",
+          "title": "韓國公平交易委員會否決Naver Financial收購Upbit母企Dunamu",
+          "summary": "韓國公平交易委員會（FTC）否決Naver Financial以換股取得Dunamu的計劃，原交易對Dunamu估值約15.1萬億韓圜（約113億美元）。當局認為搜尋、網上支付及加密資產交易等市場的結合可能限制競爭，亦憂慮未來韓圜穩定幣生態被少數平台主導。",
+          "background": "兩家公司2025年底公布交易；Upbit約佔韓國加密資產交易市場七成。監管機構認為即使附加行為限制，也難充分解除疑慮。",
+          "analysis": "企業可透過整合支付場景、用戶基礎和數碼資產服務取得協同效益，但同一集團控制發行、分銷與使用入口可能損害競爭選擇。否決交易並不等於禁止商業合作或否定穩定幣本身；市場結構仍取決於後續立法和其他參與者。",
+          "development": "今早FTC最終否決原收購方案，與早前審查及有條件批准建議有實質差別。",
+          "watch": "兩企會否提出申覆、修改架構或改為非股權合作，韓圜穩定幣相關立法。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/legal/litigation/south-korea-blocks-navers-11-billion-takeover-crypto-exchange-operator-2026-12-30/",
+              "publishedAt": "2026-12-30T11:02:49+08:00"
+            },
+            {
+              "name": "Yonhap News Agency",
+              "url": "https://en.yna.co.kr/view/AEN20261230003500320",
+              "publishedAt": "2026-12-30T11:00:00+08:00"
+            },
+            {
+              "name": "Invest Chosun",
+              "url": "https://www.investchosun.com/m/article.html?contid=2026123080071",
+              "publishedAt": "2026-12-30T11:00:00+08:00"
+            }
+          ]
+        },
+        {
+          "id": "us-north-korea-summit-2027",
+          "category": "國際政治及地緣政治",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "金正恩有條件為美朝改善關係留門，未承諾峰會或無核化",
+          "summary": "朝鮮官媒公布金正恩在最高人民會議的發言。他表示與美國總統特朗普私人關係仍好，但若要改善美朝關係，美方須尊重朝鮮現行憲法所界定的國家地位並改變敵對政策；同時批評美方對古巴採取軍事行動。韓國方面表示將與美方協調，推動對話。",
+          "background": "特朗普本月曾表示擬於2027年與金正恩會晤，當時未獲朝方確認。",
+          "analysis": "朝方釋出外交接觸空間，但仍堅持核地位和安全立場，美韓則以無核化及降溫為政策方向，雙方談判基礎差距甚大。私人關係不能等同政府達成協議；峰會日期、議程和任何政策讓步仍不明。",
+          "development": "補錄今晨朝鮮官媒放出的條件及後續韓方回應。",
+          "watch": "美方正式回應、外交接觸及任何議程安排，韓朝緊張是否緩和。",
+          "sources": [
+            {
+              "name": "Reuters（更新報道）",
+              "url": "https://www.reuters.com/world/asia-pacific/north-koreas-kim-says-he-has-good-feelings-towards-trump-state-media-reports-2026-12-29/",
+              "publishedAt": "2026-12-30T06:30:39+08:00"
+            },
+            {
+              "name": "Yonhap News Agency（引朝中社）",
+              "url": "https://en.yna.co.kr/view/AEN20261230001151315?section=nk%2Fnk",
+              "publishedAt": "2026-12-30T07:26:00+08:00"
+            }
+          ]
+        },
+        {
+          "id": "iraq-state-militia-tensions-2026",
+          "category": "國際政治及地緣政治",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "伊拉克總理與Kataib Hezbollah會面，武裝組織重申遵守既有武器管理協議",
+          "summary": "伊朗支持的伊拉克武裝組織Kataib Hezbollah在與總理Ali al-Zaidi會面後表示，繼續遵守9月與政府達成的武器管理安排，並稱會面具正面成果。地方媒體Shafaq亦報道相關會談，另引述匿名人士稱談及移交武器及整編，但細節尚無正式共同確認。",
+          "background": "伊拉克早前因政府與親伊朗武裝組織的緊張關係而提高戒備。",
+          "analysis": "政府希望把武裝力量納入中央指揮，相關組織則力求保留影響力。會談可能降低短期對抗，但重申協議未必等於實際解除武裝或完成整編；尚不能宣告安全危機解除。",
+          "development": "今早有協議重申及地方獨立新聞機構報道；執行情況仍未明。",
+          "watch": "政府及組織有無公布共同文件、是否實際推進協議，以及戒備狀態改變。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/middle-east/iraqs-kataib-hezbollah-reaffirms-commitment-weapons-agreement-with-government-2026-12-30/",
+              "publishedAt": "2026-12-30"
+            },
+            {
+              "name": "Shafaq News",
+              "url": "https://api.shafaq.com/en/Iraq/Source-Kataib-Hezbollah-joins-disarmament-process",
+              "publishedAt": "2026-12-30T05:58:26+08:00"
+            }
+          ]
+        },
+        {
+          "id": "us-truth-api-public-information-lawsuit-2026",
+          "category": "美國及歐洲",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "美國聯邦法官認為Truth Social付費優先取得總統公告安排可能違憲",
+          "summary": "聯邦地區法官J. Paul Oetken認為，Truth API讓付費客戶較早取得可能影響金融市場的政府訊息，原告就平等取得官方資訊提出的憲法主張很可能成立。法院拒絕駁回案件，但要求雙方進一步提交書面意見，尚未發出最終禁制令。白宮表示將上訴。",
+          "background": "原告是The Intercept與Freedom of the Press Foundation，爭議涉及政府訊息公開和市場資訊公平。",
+          "analysis": "資訊先後差異對高頻交易可能有經濟價值；原告著重公眾的平等知情權，平台及白宮則辯稱服務屬商業及總統通訊安排。現階段不應將法院初步判斷視為最終違憲裁決，亦不代表已禁止所有總統社交媒體發言。",
+          "development": "補錄今晨報道的司法程序進展及雙方立場。",
+          "watch": "禁制令的範圍、1月中進一步法律文件、上訴及服務是否調整。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/legal/government/judge-says-paid-access-trumps-social-media-posts-likely-unconstitutional-2026-12-29/",
+              "publishedAt": "2026-12-30T06:09:55+08:00"
+            },
+            {
+              "name": "Associated Press",
+              "url": "https://apnews.com/article/68b02853967c3d9ce7179a49639e3c48",
+              "publishedAt": "2026-12-30T05:02:08+08:00"
+            },
+            {
+              "name": "The Desk",
+              "url": "https://thedesk.net/2026/12/judge-says-trumps-truth-api-likely-violates-law/",
+              "publishedAt": "2026-12-29"
+            }
+          ]
+        },
+        {
+          "id": "oracle-openai-broadcom-chip-financing-2026",
+          "category": "AI、科技及網絡安全",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "單一來源",
+          "title": "據報Oracle擬以近157億美元供應商融資採購OpenAI自研晶片，安排未獲確認",
+          "summary": "專業媒體The Information引述知情人士稱，Oracle安排向Broadcom借款最多157億美元以購入OpenAI自研的資料中心晶片Jalapeño，可能以持有及租賃方式供OpenAI使用。Reuters轉述並明言未能獨立核實，當事公司沒有即時回覆。Reuters指出兩家上市公司此前分別披露相同規模的融資安排，但未指明對方身份。",
+          "background": "OpenAI於6月公布與Broadcom共同設計的推理晶片，AI基建投入正帶來不同融資及設備租賃安排。",
+          "analysis": "若報道屬實，可減輕開發者先期資本支出並推動自研晶片部署，但融資方的信用風險、設備殘值與客戶集中度亦須評估。現有披露不構成對三方交易或具體租賃條款的確認。",
+          "development": "新出現有關資金用途與交易對手的具體媒體報道，仍屬未獨立核實的單一消息鏈。",
+          "watch": "Oracle、Broadcom、OpenAI正式回應、財務披露、合約條款及實際部署。",
+          "sources": [
+            {
+              "name": "Reuters（轉述The Information，不算獨立證實）",
+              "url": "https://www.reuters.com/technology/oracle-borrowing-up-16-billion-buy-openais-jalapeo-chips-information-reports-2026-12-30/",
+              "publishedAt": "2026-12-30T10:51:07+08:00"
+            }
+          ]
+        },
+        {
+          "id": "us-cuba-pressure-2026",
+          "category": "國際政治及地緣政治",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "美國FAA縮小古巴空域限制，歐洲EASA仍建議避開",
+          "summary": "美國聯邦航空管理局（FAA）發布修訂航行通告，縮窄對美國受規管航空業者的古巴空域限制範圍；歐洲航空安全局（EASA）原有避開古巴飛航情報區的建議仍有效至1月4日，除非提前調整。部分航空公司仍有取消或改道安排。",
+          "background": "美國對古巴採取軍事行動後，加勒比航空交通受到影響。",
+          "analysis": "規管機構有不同風險判斷及適用範圍。縮窄限制並不意味全面安全或航班即時恢復，航空公司亦須考慮自身安全評估和轉機調度。",
+          "development": "補錄FAA在香港時間今晨生效的修訂通告，係前期民航改道的實質更新。",
+          "watch": "FAA與EASA後續公告、航空公司復航與旅遊業影響。",
+          "sources": [
+            {
+              "name": "FAA修訂NOTAM（香港時間30日02:43生效）",
+              "url": "https://www.faa.gov/air_traffic/publications/us_restrictions/KICZ_NOTAM_A0062_26_CUBA.pdf"
+            },
+            {
+              "name": "EASA",
+              "url": "https://www.easa.europa.eu/en/domains/air-operations/czibs/czib-2026-10",
+              "publishedAt": "2026-12-28"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/us/miami-airport-flags-caribbean-travel-disruption-following-us-attacks-cuba-2026-12-29/",
+              "publishedAt": "2026-12-29"
+            }
+          ]
+        },
+        {
+          "id": "hk-power-bank-safety-2026",
+          "category": "香港及中國",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "單一來源",
+          "title": "香港首11個月錄84宗外置充電器火警，議員倡設專門認證",
+          "summary": "消防處向香港電台提供初步數字，2026年首11個月有84宗外置充電器起火事故，比2025年全年多42%。海關抽查發現部分產品不符安全要求；有立法會議員建議設立專門認證制度，政府表示將適時檢視。",
+          "background": "現時外置充電器受一般消費品安全規管。",
+          "analysis": "事故數目增加值得重視，但欠缺銷售量及使用量，不能推算每部產品的起火機率。專門認證及產品追溯可改善識別及召回，但可能增加進口商及零售商合規成本。議員倡議並非新規定。",
+          "development": "今早披露消防處與海關數據及政府回應。",
+          "watch": "海關檢測及召回公告、政府有否提出具體規管或諮詢。",
+          "sources": [
+            {
+              "name": "香港電台（消防處及海關回覆）",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1883339-20261230.htm",
+              "publishedAt": "2026-12-30T08:09:00+08:00"
+            },
+            {
+              "name": "香港電台（政府回應）",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1883340-20261230.htm",
+              "publishedAt": "2026-12-30T08:13:00+08:00"
+            }
+          ]
+        },
+        {
+          "id": "asia-market-chip-risk-2026-12-22",
+          "category": "全球經濟及金融市場",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "亞洲科技股早段偏弱，人民幣中間價升穿6.70水平",
+          "summary": "Reuters報道亞洲早市MSCI亞太區（日本除外）指數跌0.55%，韓國KOSPI跌1.3%；日本股市盤中有波動，非收市結果。人民幣兌美元中間價報6.6998，為2022年7月以來最強；離岸人民幣早市約6.67兌一美元。",
+          "background": "市場正評估AI企業網安風險、中美科技政策及稍後公布的美聯儲12月會議紀要。",
+          "analysis": "年末流動性偏低可能放大價格波動。美元對多種貨幣仍強而人民幣相對有韌性，兩者並不矛盾；利率預期、人民幣政策中間價與跨境資金流均可影響人民幣。不能單靠日內行情推斷全年趨勢。",
+          "development": "早市報價與今日人民幣中間價均為新資料，非昨晚收盤數字。",
+          "watch": "港股正式半日及全日收市價、美聯儲紀要與人民幣成交價。",
+          "sources": [
+            {
+              "name": "Reuters（亞洲市場）",
+              "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-30/",
+              "publishedAt": "2026-12-30"
+            },
+            {
+              "name": "Reuters（匯率）",
+              "url": "https://www.reuters.com/world/africa/dollar-perched-near-22-month-high-ahead-fed-minutes-2026-12-30/",
+              "publishedAt": "2026-12-30T10:03:00+08:00"
+            },
+            {
+              "name": "香港文匯報",
+              "url": "https://www.wenweipo.com/a/202612/30/AP6b3463a8e4b0ab208cde1d2c.html",
+              "publishedAt": "2026-12-30T09:51:35+08:00"
+            },
+            {
+              "name": "Wall Street Journal",
+              "url": "https://www.wsj.com/finance/stocks/asian-stocks-mixed-amid-light-trading-ahead-of-fed-minutes-9a8e16c3",
+              "publishedAt": "2026-12-30"
+            }
+          ]
+        },
+        {
+          "id": "year-end-oil-market-2026",
+          "category": "全球經濟及金融市場",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "單一來源",
+          "title": "亞洲時段油價延續跌勢，API初步庫存數據指向增加",
+          "summary": "Reuters報道，09:27 HKT布蘭特期油約88.62美元，WTI約78.46美元。其消息人士指American Petroleum Institute估算上周美國原油庫存增加850萬桶；官方EIA數據尚待公布。",
+          "background": "今晨報告已記錄前一交易日結算價格及中東航運不確定性。",
+          "analysis": "市場早段更重視潛在庫存上升，惟初步行業數據可能與政府統計不同；油價下跌也不能證明地緣風險或供應中斷已消失。",
+          "development": "新增亞洲開市後價格反應及API初步數字。",
+          "watch": "EIA正式數據、實際出口量與能源航運安全。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/business/energy/oil-prices-dip-despite-fresh-houthi-strikes-saudi-energy-facilities-2026-12-30/",
+              "publishedAt": "2026-12-30T10:01:19+08:00"
+            }
+          ]
+        },
+        {
+          "id": "south-korea-industrial-output-nov-2026",
+          "category": "全球經濟及金融市場",
+          "importance": 3,
+          "status": "一般",
+          "confidence": "單一來源",
+          "title": "韓國11月總產出回升，零售和設備投資仍下滑",
+          "summary": "韓聯社引述韓國數據統計部，11月全產業生產按月增0.6%，服務業增1%；礦業及製造業跌0.2%，晶片及汽車產量分別跌1.9%和2.6%。零售銷售跌1.8%，設備投資跌1.3%。",
+          "background": "服務業回升抵銷部分製造業減幅，但消費復甦仍不均衡。",
+          "analysis": "總產出增長與內需疲弱並存，顯示不能僅看總指標便判斷經濟全面回暖。若出口持續強勁可支持收入，惟較高生活成本及利率仍可能抑制消費和投資。",
+          "development": "今早公布11月最新月度統計；本次直接來源為轉述官方數據的韓聯社。",
+          "watch": "12月出口、零售與生產數據、央行政策評估。",
+          "sources": [
+            {
+              "name": "Yonhap News Agency",
+              "url": "https://en.yna.co.kr/view/AEN20261230001352320",
+              "publishedAt": "2026-12-30T08:27:00+08:00"
+            }
+          ]
+        },
+        {
+          "id": "sbi-october-data-exposure-2026",
+          "category": "銀行、金融科技及支付",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "印度政府披露State Bank of India舊有資料外洩事件影響4,280名客戶",
+          "summary": "印度財政部國務部長在國會書面答覆稱，SBI於10月出現部分資料在暗網外洩，銀行通報4,280名客戶受影響，並稱業務連續性未受重大影響。CERT-In曾協調補救；銀行稱已通知受影響客戶及完成獨立鑑證調查。",
+          "background": "此為10月事件的政府補充披露，並非今晨Bandhan Bank等機構的另一宗同類事故。",
+          "analysis": "銀行資料保密與服務可用性是不同風險指標。服務正常不能排除客戶資料被用於詐騙的後續風險；目前未能獨立確定資料類型、後續損失或每名客戶實際風險，不宜與其他事故混為一談。",
+          "development": "補錄28日國會書面答覆及29日獨立媒體跟進。",
+          "watch": "正式調查報告、客戶補救、監管及有無新披露。",
+          "sources": [
+            {
+              "name": "PTI（The Week刊載）",
+              "url": "https://www.theweek.in/wire-updates/business/2026/12/28/sbi-data-exposure-on-dark-web-affected-4-280-customers-no-material-impact-on-operations-chaudhary.amp.html",
+              "publishedAt": "2026-12-28T22:15:00+08:00"
+            },
+            {
+              "name": "IANS（Zee News刊載）",
+              "url": "https://english.zeenews.com/business/article-data-of-4280-sbi-customers-affected-in-dark-web-exposure-govt-3166161",
+              "publishedAt": "2026-12-29T15:49:00+08:00"
+            }
+          ]
+        },
+        {
+          "id": "iss-cooling-loop-repair-2026",
+          "category": "科學、醫療及健康",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "NASA確認國際太空站冷卻迴路B恢復正常",
+          "summary": "NASA表示，太空人完成備用泵安裝的剩餘連接工作，地面團隊成功啟動新泵，外部冷卻迴路B正常運行。未來數日將逐步恢復因故障暫停的非必要系統及科研設備。",
+          "background": "冷卻迴路B自12月21日停運，之前的出艙活動已進行部分維修。",
+          "analysis": "冷卻功能恢復可降低設備熱管理限制並讓科研工作逐步恢復，但正式復電及設備測試仍需時間。",
+          "development": "補錄NASA在香港時間今晨的維修完成公告，較先前報道有實質進展。",
+          "watch": "非必要系統及科研設備恢復進度、後續冷卻系統運作。",
+          "sources": [
+            {
+              "name": "NASA",
+              "url": "https://www.nasa.gov/blogs/spacestation/2026/12/29/astronauts-complete-spacewalk-restore-station-cooling-functionality/",
+              "publishedAt": "2026-12-30T02:49:00+08:00"
+            }
+          ]
+        },
+        {
+          "id": "nba-warriors-wizards-davis-green-trade-2026",
+          "category": "體育",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "多家媒體報道勇士擬換入Anthony Davis，Draymond Green將轉往巫師，尚待正式程序",
+          "summary": "ESPN與AP分別引述消息人士報道，Golden State Warriors與Washington Wizards就Anthony Davis交易達成安排，Draymond Green、Kristaps Porzingis及Moses Moody將成為交易的一部分；據ESPN另涉及2032年首輪選秀權。AP報道交易尚待聯盟批准。",
+          "background": "Davis曾為湖人贏得2020年總冠軍，Green是勇士長期核心成員。",
+          "analysis": "若交易完成，勇士可增強內線攻守並重新配置Stephen Curry身邊陣容；巫師則可取得球員及未來資產。球員健康、合約和配合程度均會影響實際效果。",
+          "development": "補錄今晨多家獨立媒體報道；不把交易視為已正式完成。",
+          "watch": "球會及聯盟公告、最終交易條款及球員後續安排。",
+          "sources": [
+            {
+              "name": "Associated Press（CBS News刊載）",
+              "url": "https://www.cbsnews.com/sanfrancisco/news/warriors-wizards-trade-anthony-davis-draymond-green/",
+              "publishedAt": "2026-12-30T03:33:00+08:00"
+            },
+            {
+              "name": "ESPN（ABC7刊載）",
+              "url": "https://abc7news.com/post/sources-warriors-land-anthony-davis-ship-draymond-green-wizards/20204984/",
+              "publishedAt": "2026-12-29"
+            },
+            {
+              "name": "NBA.com（Fantasy News，非正式交易公告）",
+              "url": "https://www.nba.com/stats/fantasynews?Team=warriors",
+              "publishedAt": "2026-12-29"
+            }
+          ]
+        }
+      ],
+      "note": "12:00排程；實際截稿及準備發布時間 12:08:20 HKT。研究窗口自本日08:03:18 HKT已發布晨報至今，並補錄前期遺漏的實質更新；報價為各來源標明的時段。"
     }
   ]
 }
