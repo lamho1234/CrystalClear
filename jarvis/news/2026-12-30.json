@@ -1,0 +1,398 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-30",
+  "editions": [
+    {
+      "slot": "08:00",
+      "publishedAt": "2026-12-30T08:03:18+08:00",
+      "summary": "安理會緊急會議結束，英法不支持美國對古巴軍事行動；胡塞武裝發布沙特紅海航運警告，攻擊及損害未核實；俄方確認擬交換1,400名戰俘。荷蘭三家銀行限制網上服務，BNG料30日仍未復常；美國國會公布五大AI企業CEO聽證日期，CDC更新麻疹確診近萬宗；美股科技股承壓。",
+      "importance": 5,
+      "highlights": [
+        "古巴：安理會緊急會議結束，英法不支持美國行動，未採取集體行動。",
+        "紅海：胡塞武裝發布航運警告，相關攻擊聲稱及實際損害未獲獨立確認。",
+        "俄烏：俄方確認兩日擬交換共1,400名戰俘，未完成交接。",
+        "荷蘭：三家銀行限制網上服務，BNG預計30日仍不能復常。",
+        "AI：美國國會公布2027年2月9日五大AI企業CEO聽證。",
+        "公共衞生：CDC確認今年麻疹近萬宗，相關死亡統計增至23宗。"
+      ],
+      "stories": [
+        {
+          "id": "us-cuba-pressure-2026",
+          "category": "國際政治及地緣政治",
+          "importance": 5,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "安理會就古巴召開緊急會議：英法不支持美方行動，未採取集體行動",
+          "summary": "聯合國安理會已召開緊急會議。秘書長重申對美國軍事行動的譴責；英國稱未見足以證明符合國際法的理據，法國認為行動違反國際法。美方維持國家安全理由，古巴指責侵犯主權。會議結束未採取集體行動。",
+          "background": "古巴28日宣布與美國斷交，事態由雙邊外交衝突升級至多邊安全議題。",
+          "analysis": "英法與美國在國際法理據上的分歧公開化，顯示盟友未必支持所有美方行動。華盛頓強調國家安全，古巴及多國著重主權和降溫；安理會未採取行動不等於認可美方主張，也尚未形成有效調停機制。美方所稱威脅的證據及其法律評估仍未充分公開。",
+          "development": "由昨晚預告會議進展至會議完成，英法在安理會正式表態，未有集體行動。",
+          "watch": "有無後續外交斡旋、安理會決議、公開法律理據及加勒比地區民航和人道影響。",
+          "sources": [
+            {
+              "name": "英國外交部",
+              "url": "https://www.gov.uk/government/speeches/the-united-kingdom-is-concerned-by-developments-in-cuba-uk-statement-at-the-un-security-council",
+              "publishedAt": "2026-12-29"
+            },
+            {
+              "name": "聯合國秘書長發言人",
+              "url": "https://www.un.org/sg/fr/node/401528?ut=",
+              "publishedAt": "2026-12-29"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/americas/france-uk-make-rare-break-with-nato-ally-us-over-cuba-strikes-un-2026-12-29/",
+              "publishedAt": "2026-12-30T03:04:22+08:00"
+            },
+            {
+              "name": "Associated Press（WV News刊載）",
+              "url": "https://www.wvnews.com/article/un-security-council-airs-condemnations-but-takes-no-action-on-cuba-strike-as-us--b073dd",
+              "publishedAt": "2026-12-29"
+            }
+          ]
+        },
+        {
+          "id": "saudi-houthi-energy-risk-2026",
+          "category": "國際政治及地緣政治",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "單一來源",
+          "title": "胡塞武裝發布沙特港口安全警告，聲稱對能源設施採取行動；損害未核實",
+          "summary": "路透社今晨報道，也門胡塞武裝聲稱對沙特能源設施採取軍事行動，並發布紅海航運警告。沙特方面未即時確認相關聲稱，實際損害及能源供應中斷情況未知。",
+          "background": "沙特與胡塞武裝衝突加劇，紅海是部分波斯灣能源出口的替代通道。",
+          "analysis": "航商與保險公司可能更審慎評估航運安排，能源供應替代路徑也可能面對額外風險；但武裝組織的聲稱不等同實際受損、港口停運或供應中斷，不能據此量化油市影響。",
+          "development": "今晨出現新的航運警告和攻擊聲稱，尚缺沙特或獨立機構確認。",
+          "watch": "沙特及港務、能源企業的公告、獨立航運安全通報、實際運作及出口數據。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/middle-east/yemens-houthis-say-they-attacked-energy-facilities-across-saudi-arabia-2026-12-29/",
+              "publishedAt": "2026-12-30T07:29:00+08:00"
+            },
+            {
+              "name": "Associated Press（也門衝突背景）",
+              "url": "https://apnews.com/article/14fe687d9650df92c03f78dee0b45b84",
+              "publishedAt": "2026-12-29T18:30:22+08:00"
+            }
+          ]
+        },
+        {
+          "id": "ukraine-holiday-ceasefire-2026",
+          "category": "國際政治及地緣政治",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "俄方確認兩日交換共1,400名戰俘，節日停火仍待執行",
+          "summary": "俄方談判代表確認12月30至31日擬與烏方交換共1,400名戰俘，雙方各700人，為本月約3,400人交換安排的最後部分。美方亦公開談及安排。元旦及東正教聖誕停火仍待實際履行。",
+          "background": "美國斡旋的節日停火與交換戰俘安排已有部分成果；俄烏對領土、長期安全保障等核心議題仍存在分歧。",
+          "analysis": "交換安排若落實將是可核實的人道成果及維持談判渠道的信號，但不能推斷雙方已接近全面停火或和平協議。仍須區分已宣布安排與完成交接。",
+          "development": "此前僅有烏方對交換的說法；俄方確認規模及跨兩天安排。",
+          "watch": "實際交接及雙方確認人數、節日停火遵守情況、後續談判是否有新共識。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/europe/russia-ukraine-exchange-1400-prisoners-war-december-30-31-2026-12-29/",
+              "publishedAt": "2026-12-30T01:01:30+08:00"
+            },
+            {
+              "name": "Associated Press",
+              "url": "https://apnews.com/article/0623d819e8b66487020f87b498a89173",
+              "publishedAt": "2026-12-29T17:28:26+08:00"
+            }
+          ]
+        },
+        {
+          "id": "netherlands-bank-cyber-incidents-dec-2026",
+          "category": "銀行、金融科技及支付",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "荷蘭三家銀行限制網上服務，BNG料30日仍未能恢復付款平台",
+          "summary": "NIBC、Ayvens Bank及主要服務公共機構的BNG Bank因網安事件或異常活動限制數碼服務。NIBC據報已恢復儲蓄帳戶登入但開戶仍受限；Ayvens稱暫未見客戶存款受損。BNG當地29日晚上更新，預計30日仍無法復常。",
+          "background": "BNG向地方政府、學校及醫院提供金融服務；荷蘭公共廣播NOS報道部分市鎮福利款項受阻。",
+          "analysis": "此案反映安全隔離與支付可用性之間的取捨：即使沒有確認資金損失，公共部門不能發出或授權付款，仍會造成實質民生影響。三家銀行是否受到同一組織攻擊、是否涉及AI及有否資料外洩，均未確認。",
+          "development": "補錄29日早段遺漏消息；BNG晚間正式更新顯示中斷可能延續至30日。",
+          "watch": "BNG預定30日當地12時（HKT 19時）更新、Ayvens復常、監管機構及客戶損失評估。",
+          "sources": [
+            {
+              "name": "BNG Bank服務公告（29日19時更新）",
+              "url": "https://www.bngbank.nl/en/news/temporary-disruption-to-my-bng-access",
+              "publishedAt": "2026-12-30T02:00:00+08:00"
+            },
+            {
+              "name": "Ayvens Bank服務公告",
+              "url": "https://www.ayvensbank.nl/hulp-en-contact/beschikbaarheid",
+              "publishedAt": "2026-12-29T06:00:00+08:00"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/legal/litigation/three-dutch-banks-limit-service-due-cybersecurity-threats-2026-12-29/",
+              "publishedAt": "2026-12-29T20:00:43+08:00"
+            },
+            {
+              "name": "NOS",
+              "url": "https://nos.nl/artikel/2645777-storing-bij-drie-banken-raakt-spaarders-en-gemeenten-vier-vragen-en-antwoorden",
+              "publishedAt": "2026-12-30T00:50:00+08:00"
+            }
+          ]
+        },
+        {
+          "id": "us-ai-regulatory-framework-2026",
+          "category": "AI、科技及網絡安全",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "美國國會擬2月9日召集五大AI企業CEO聽證，監管議程升溫",
+          "summary": "美國眾議院能源及商務委員會候任主席Frank Pallone公告，2027年2月9日將舉行AI聽證，名單包括Anthropic的Dario Amodei、Google的Sundar Pichai、Meta的Mark Zuckerberg、OpenAI的Sam Altman及SpaceX的Elon Musk。",
+          "background": "民主黨將於新一屆眾議院掌握多數，期望建立聯邦AI規則；現政府傾向較輕監管。",
+          "analysis": "聽證將使AI安全、責任及監管成本進入更正式的立法討論。產業可能希望統一規則以減少州際差異，同時避免限制創新；消費者保障及審計要求可能有所提升。聽證本身既非立法通過，也不代表監管細節已敲定。",
+          "development": "由企業領袖提出聯邦監管主張，進展至委員會公布正式聽證日期和證人名單。",
+          "watch": "聽證議程、證人書面陳述、兩黨法案及聯邦與州監管分工。",
+          "sources": [
+            {
+              "name": "美國眾議院能源及商務委員會民主黨",
+              "url": "https://democrats-energycommerce.house.gov/media/press-releases/pallone-announces-february-9-hearing-ai-ceos",
+              "publishedAt": "2026-12-29"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/us-house-panel-sets-february-hearing-with-leading-ai-executives-2026-12-29/",
+              "publishedAt": "2026-12-30T00:13:56+08:00"
+            }
+          ]
+        },
+        {
+          "id": "north-korea-crypto-theft-2026",
+          "category": "AI、科技及網絡安全",
+          "importance": 4,
+          "status": "分析",
+          "confidence": "多方來源確認",
+          "title": "韓國情報部門估計北韓2026年涉海外虛擬資產盜竊69.5億美元",
+          "summary": "韓國國家情報院年度評估稱，2026年北韓相關網絡活動涉及從海外虛擬資產企業取得約9.3萬億韓圜（約69.5億美元），並包含10月大型交易平台事故的估算。路透社及Anadolu均報道該估算。",
+          "background": "韓方長期指北韓利用網絡活動獲取外匯，相關歸因及損失量化具高度技術及情報不確定性。",
+          "analysis": "此估算凸顯交易平台資產保管、供應鏈防禦、反洗錢及制裁合規的重要性。數字屬韓國情報部門評估，不等同每宗指控均經司法裁決或獨立審計；目前也不能確定可追回金額。",
+          "development": "補錄29日發布的年度評估，區別於單一舊事故。",
+          "watch": "公開技術歸因、司法及監管後續、資產追回及平台風險管理措施。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/legal/government/north-korea-stole-virtual-assets-worth-69-billion-2026-seoul-says-2026-12-29/",
+              "publishedAt": "2026-12-29T14:41:18+08:00"
+            },
+            {
+              "name": "Anadolu Agency",
+              "url": "https://www.aa.com.tr/en/asia-pacific/seoul-says-north-korean-hackers-stole-69b-from-digital-asset-companies-in-2026/4174511",
+              "publishedAt": "2026-12-29"
+            }
+          ]
+        },
+        {
+          "id": "us-measles-outbreak-2026",
+          "category": "科學、醫療及健康",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "美國麻疹全年確診近萬宗，CDC更新至23宗相關死亡",
+          "summary": "CDC於29日更新數據，截至12月28日全美2026年錄9,934宗確診病例及23宗麻疹相關死亡；2025全年確診2,289宗。紐約州衞生部數據據報增至511宗。CDC提醒病例數仍屬初步統計。",
+          "background": "美國2026年因持續本地傳播而失去麻疹消除地位。",
+          "analysis": "病例規模逾去年四倍，顯示公共衞生防控仍有缺口。接種覆蓋不足區域的傳播、醫療資源需求及跨區輸入風險值得關注；確診數非所有感染人數，相關死亡亦按統一病例定義計算。",
+          "development": "CDC將死亡統計由此前22宗更新至23宗，並公布截至28日的確診數字。",
+          "watch": "州級疫情分布、疫苗接種及防控工作、2027年1月8日恢復例行更新。",
+          "sources": [
+            {
+              "name": "美國CDC（29日更新）",
+              "url": "https://www.cdc.gov/measles/data-research/",
+              "publishedAt": "2026-12-29"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/us-cdc-reports-23-measles-related-deaths-2026-2026-12-29/",
+              "publishedAt": "2026-12-30T01:34:31+08:00"
+            },
+            {
+              "name": "Reuters（紐約州數據）",
+              "url": "https://www.reuters.com/legal/litigation/new-york-measles-cases-rise-511-this-year-state-health-department-says-2026-12-29/",
+              "publishedAt": "2026-12-30T02:33:28+08:00"
+            }
+          ]
+        },
+        {
+          "id": "korea-chief-justice-impeachment-2026",
+          "category": "國際政治及地緣政治",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "韓國最高法院院長彈劾案展開首次準備聆訊",
+          "summary": "韓國憲法法院29日舉行最高法院院長Jo Hee-de彈劾案首次準備聆訊。Jo的律師要求駁回，稱議會濫權；議會代表則認為程序合法，旨在追究涉嫌違憲及違法責任。",
+          "background": "韓國國會12月10日通過彈劾，Jo暫停職務，社會此前有反對彈劾集會。",
+          "analysis": "案件涉及司法獨立、立法機關問責權與權力分立的界線。準備聆訊僅處理正式審理前議題，不能預判憲法法院的裁決或指控成立。",
+          "development": "補錄29日司法程序實質進展。",
+          "watch": "正式聆訊及憲法法院裁決、各方對權力分立的法理論證。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/asia-pacific/south-korea-chief-justice-seeks-dismissal-historic-impeachment-case-2026-12-29/",
+              "publishedAt": "2026-12-29T18:03:35+08:00"
+            },
+            {
+              "name": "Yonhap",
+              "url": "https://en.yna.co.kr/view/AEN20261229002254315",
+              "publishedAt": "2026-12-29"
+            }
+          ]
+        },
+        {
+          "id": "hk-fei-ngo-shan-slope-collapse-2026",
+          "category": "香港及中國",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "香港警方正式公布飛鵝山斜坡致命事故改列誤殺案",
+          "summary": "警方30日凌晨發布新聞公報，確認29日已將飛鵝山私人斜坡致命事故改列誤殺案，拘捕地段所屬公司一名董事及其他16人，東九龍總區重案組調查。",
+          "background": "屋宇署此前初步認為相關工程未獲批准，事故可能涉及人為因素。",
+          "analysis": "由工業意外改列刑事案件顯示警方調查方向改變，但並非證明被捕人士有罪。施工批准、監管責任、僱用安排及安全措施仍須由調查和司法程序釐清。",
+          "development": "此前已報17人被捕及一人涉嫌誤殺；今期只更新警方正式案件分類及公報。",
+          "watch": "警方與屋宇署調查進展、檢控決定、施工責任及安全改善。",
+          "sources": [
+            {
+              "name": "香港政府新聞公報／警方",
+              "url": "https://www.info.gov.hk/gia/general/202612/30/P2026123000014p.htm",
+              "publishedAt": "2026-12-30T00:17:00+08:00"
+            }
+          ]
+        },
+        {
+          "id": "us-market-rebound-2026-12-18",
+          "category": "全球經濟及金融市場",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "美股連續第二個交易日回落，科技股承壓，美債息一度升至5.105%",
+          "summary": "29日道指收50,455.94點，跌0.05%；標普500收7,393.40點，跌0.34%；納指收24,936.33點，跌0.61%。10年期美債收益率一度達5.105%。",
+          "background": "年末成交偏淡，投資者評估AI資本開支回報、出口管制及利率前景。",
+          "analysis": "長期債息高企提高估值折現率及融資成本，對高估值科技股尤其敏感；年底低成交量意味短線波動未必反映新一年的完整趨勢。",
+          "development": "補充美股正式收市數據，取代昨晚的盤中報價。",
+          "watch": "美聯儲12月會議紀錄、10年期美債利率、科技企業盈利與投資支出。",
+          "sources": [
+            {
+              "name": "Associated Press",
+              "url": "https://apnews.com/article/a258be904578b15928e8122c9aebd531",
+              "publishedAt": "2026-12-30T05:33:23+08:00"
+            },
+            {
+              "name": "Reuters（收市版）",
+              "url": "https://www.reuters.com/business/us-stock-futures-slip-ai-trade-cuba-jitters-persist-yields-jump-2026-12-29/",
+              "publishedAt": "2026-12-29"
+            }
+          ]
+        },
+        {
+          "id": "year-end-oil-market-2026",
+          "category": "全球經濟及金融市場",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "Brent收89.37美元，WTI收78.93美元，供應憂慮未能扭轉跌勢",
+          "summary": "29日Brent期油跌0.87%至每桶89.37美元；WTI跌1.20%至78.93美元。年末交投淡靜。",
+          "background": "中東航運風險持續，但市場同時評估替代運輸及石油庫存。",
+          "analysis": "價格下跌不表示實體航運已安全；供應仍能流動與需求、庫存預期可抵銷部分地緣溢價。今晨新航運警告發出於美國期油收市後，不應用29日收市價推斷市場已消化消息。",
+          "development": "補充29日正式結算價，區別於前期亞洲時段報價。",
+          "watch": "美國EIA庫存數據、紅海和波斯灣實際貨運量與期油開市反應。",
+          "sources": [
+            {
+              "name": "Reuters（結算版）",
+              "url": "https://www.reuters.com/business/energy/oil-edges-up-hormuz-attacks-stoke-supply-concern-2026-12-29/",
+              "publishedAt": "2026-12-29"
+            },
+            {
+              "name": "The Wall Street Journal",
+              "url": "https://www.wsj.com/finance/commodities-futures/oil-rises-amid-diminished-prospects-of-u-s-iran-talks-to-end-conflict-d03b22ff",
+              "publishedAt": "2026-12-30T05:01:00+08:00"
+            }
+          ]
+        },
+        {
+          "id": "india-bank-cyber-incidents-dec-2026",
+          "category": "銀行、金融科技及支付",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "印度Bandhan Bank披露網安事件，稱支付服務正常",
+          "summary": "Bandhan Bank向交易所披露28日發現網安事故，初步評估業務及數碼銀行、支付服務未受影響，正在深入調查。印度小額信貸機構CreditAccess Grameen亦披露獨立網安事件，初稱無財務影響。",
+          "background": "印度多家金融機構近期披露網安事故，但事件未必屬同一攻擊。",
+          "analysis": "供應商風險、事件通報及業務連續性值得持續監測。初步無影響不代表最終調查不會發現資料、資金或其他損失；也不應推定其他銀行有相同漏洞。",
+          "development": "補錄29日市場跟進及先前未涵蓋的兩家機構披露。",
+          "watch": "後續交易所公告、客戶影響、監管調查及服務可用性。",
+          "sources": [
+            {
+              "name": "Bandhan Bank／NSE公告",
+              "url": "https://nsearchives.nseindia.com/corporate/BANDHANBNK_28122026233042_SE_Disclosure_CyberAttack_28122026_sd.pdf#page=1",
+              "publishedAt": "2026-12-28"
+            },
+            {
+              "name": "Mint",
+              "url": "https://www.livemint.com/market/stock-market-news/bandhan-bank-stock-in-focus-today-after-lender-reports-cyber-security-incident-read-full-statement-11798512781731.html",
+              "publishedAt": "2026-12-29T10:58:00+08:00"
+            },
+            {
+              "name": "Moneycontrol",
+              "url": "https://www.moneycontrol.com/news/business/markets/creditaccess-grameen-bandhan-bank-info-edge-shares-under-pressure-after-flagging-cybersecurity-incidents-here-s-what-companies-said-14112896.html",
+              "publishedAt": "2026-12-29"
+            }
+          ]
+        },
+        {
+          "id": "johnson-johnson-talc-settlement-2026",
+          "category": "商業及企業動態",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "Johnson & Johnson推進約55億美元滑石粉訴訟和解，首期擬明年首季付出",
+          "summary": "Johnson & Johnson稱和解計劃已獲廣泛原告支持，擬2027年首季支付首期30億美元，總額料接近此前公布的約55億美元；原告律師則估計最終金額可能達58億美元。",
+          "background": "計劃旨在解決大量指稱滑石粉產品與卵巢癌有關的民事訴訟。此前7月和解方案須取得足夠原告同意才推進。",
+          "analysis": "方案落實可能降低重大未決訴訟的不確定性，但實際支付取決於最終參與人數及行政程序，不能視為所有案件已終結，也不能視和解為法院對因果關係的裁決。",
+          "development": "公司宣布獲足夠支持並公布首期支付預期。",
+          "watch": "實際付款、最終參與人數、餘下案件與財務披露。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/jj-moves-ahead-with-55-billion-talc-settlement-2026-12-29/",
+              "publishedAt": "2026-12-30T00:20:07+08:00"
+            },
+            {
+              "name": "The Wall Street Journal",
+              "url": "https://www.wsj.com/health/pharma/j-j-moves-forward-with-5-5-billion-settlement-over-talc-lawsuits-3e665662",
+              "publishedAt": "2026-12-30T02:54:00+08:00"
+            }
+          ]
+        },
+        {
+          "id": "france-avian-influenza-2026",
+          "category": "科學、醫療及健康",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "單一來源",
+          "title": "法國農業部據報確認新增禽流感疫情，無疫狀態將再失去",
+          "summary": "路透引述法國農業部稱，法國西部一處蛋雞農場24日晚檢出高致病性禽流感；當局29日確認該事件，將失去數日前宣布恢復的禽流感無疫狀態。",
+          "background": "法國自11月20日起列入高風險級別，歐洲冬季禽流感仍在傳播。",
+          "analysis": "可能再影響部分禽類產品出口認可及農場防疫成本，但各地進口限制取決於其具體規則及區域化安排。農場疫情不代表已發現人類感染。",
+          "development": "農業部確認新增養殖場病例，逆轉此前恢復無疫狀態的進展。",
+          "watch": "法國農業部正式更新、貿易措施、養殖場監測及防疫安排。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/france-loses-bird-flu-free-status-with-new-farm-outbreak-2026-12-29/",
+              "publishedAt": "2026-12-30T01:51:52+08:00"
+            },
+            {
+              "name": "法國農業部（疫情背景）",
+              "url": "https://agriculture.gouv.fr/influenza-aviaire-la-situation-en-france",
+              "publishedAt": "2026-12-04"
+            }
+          ]
+        }
+      ],
+      "note": "08:00 Morning Brief 延期版；實際截稿及提交發布時間約為08:03:18 HKT。研究窗口自上一成功發布 2026-12-29 23:13:53 HKT 至本次截稿，另補錄此前遺漏重大或重要消息。相關方未獲獨立確認的聲稱已標明。"
+    }
+  ]
+}
