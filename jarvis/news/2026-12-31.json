@@ -723,6 +723,447 @@
       ],
       "note": "實際截稿：2026-12-31 12:11 HKT。研究窗口自同日08:02:50 HKT上一成功版本至截稿，另補錄此前未收錄的重要發展；午間版延後發布。港股半日市最終收市數據未及查核，留待後續更新。",
       "publishedAt": "2026-12-31T12:11:55+08:00"
+    },
+    {
+      "slot": "18:00",
+      "publishedAt": "2026-12-31T18:10:45+08:00",
+      "summary": "美國NSA等機構明確列出公鑰密碼風險，NIST提前後量子密碼轉型時間表；中國三部金融法律獲通過，2027年4月1日施行。美國元旦起對進口精煉銅徵15%關稅，2028年預定升至30%。意大利CSE預定暫停網銀逾三日，荷蘭ASN Bank暫停新客戶開戶及投保。美古危機出現匿名情報報道引發政策質疑；土耳其要求美國解除制裁，蘇丹與埃塞俄比亞跨境危機仍有爭議。香港公布企業財資中心稅惠改革、財政帳目及創科基金進展；恒指2026年跌11.15%，科指跌逾36%。",
+      "importance": 5,
+      "highlights": [
+        "美國五機構公布後量子密碼遷移優先清單，NIST修訂過渡日期；未確認普遍破解。",
+        "中國三部金融法律確定2027年4月1日起實施。",
+        "美國對精煉銅新關稅正式公布；2027年15%、2028年30%。",
+        "意大利CSE及荷蘭ASN Bank採取不同程度的網銀或開戶限制；香港公布企業財資中心改革。",
+        "香港恒指全年跌11.15%，恒生科技指數跌逾36%；本財年首八月綜合盈餘包括淨發債。"
+      ],
+      "stories": [
+        {
+          "id": "us-cryptography-ai-risk-2026",
+          "category": "AI、科技及網絡安全",
+          "importance": 5,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "美國NSA與NIST公布加密算法風險清單，提前後量子密碼轉型時間表",
+          "summary": "美國NSA、NIST、CISA等五個機構於美東12月30日發出聯合聲明，優先遷移部分傳統公鑰密碼算法，包括P-256、Ed25519及若干舊式簽署和密鑰交換算法。NIST修訂標準時間表：較小橢圓曲線已列為棄用，2027年底後不再准用（既有受保護資訊的簽署驗證和密鑰重算除外）；2028年底後RSA等其他量子脆弱算法列為棄用，2032年底後計劃普遍禁用。",
+          "background": "12月2日美方已就前沿AI實驗室的數學研究提出警告，但當時未公開具體算法範圍。",
+          "analysis": "這是從抽象風險提示轉向可執行的遷移優先次序，影響網站信任、銀行及支付驗證、企業憑證與身份系統。NIST標準日期並非所有司法管轄區及機構的統一法定期限。官方維持原有風險評估，未宣布已發生普遍破解或所有現有加密失效；轉換成本、舊系統兼容及供應商支援仍是關鍵。",
+          "development": "補錄31日06:02 HKT Reuters報道及美方30日兩份官方文件；新增具體算法及過渡日期，區別於先前金融業轉型倡議。",
+          "watch": "NIST後續算法狀態更新、各行業監管採納、軟硬件及金融清算網絡的遷移計劃。",
+          "sources": [
+            {
+              "name": "NSA等五機構聯合聲明",
+              "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/",
+              "publishedAt": "2026-12-30"
+            },
+            {
+              "name": "NIST",
+              "url": "https://csrc.nist.gov/News/2026/accelerating-cryptographic-algorithm-transition",
+              "publishedAt": "2026-12-30"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/business/finance/after-weeks-speculation-nsa-identifies-vulnerable-cryptographic-algorithms-2026-12-30/",
+              "publishedAt": "2026-12-30T22:02:06Z"
+            },
+            {
+              "name": "Financial Times",
+              "url": "https://www.ft.com/content/6310144b-27b6-4157-816e-99761d277ee7",
+              "publishedAt": "2026-12-30T22:27:46Z"
+            }
+          ]
+        },
+        {
+          "id": "china-financial-law-reform-2026",
+          "category": "銀行、金融科技及支付",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "中國三部金融領域重要法律獲通過，2027年4月1日施行",
+          "summary": "全國人大常委會通過金融法、修訂銀行業監督管理法及修改中國人民銀行法的決定，三者均於2027年4月1日生效。金融法提供整體框架；銀行監管加強穿透式、數碼化監管及消費者保障；人行法完善中央銀行及宏觀審慎管理體系。",
+          "background": "28日已報道相關法律草案審議。",
+          "analysis": "金融機構日後需更全面掌握業務實質、客戶權益、第三方及跨境風險。Reuters引述三審稿指出跨境金融產品及服務可能涉及更明確的准入規則，但詳細義務須以最終法文與配套規定為準。香港與境外金融機構不能僅憑草案推斷現有業務已被禁止。",
+          "development": "由草案審議推進至正式表決及確定生效日期。",
+          "watch": "正式法律全文、監管細則、跨境服務及持牌業務的適用範圍與過渡安排。",
+          "sources": [
+            {
+              "name": "新華社",
+              "url": "https://www.xinhuanet.com/politics/20261231/71eab9e4a0bf4a4085adbd739a88dcc2/c.html",
+              "publishedAt": "2026-12-31T15:09:06+08:00"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/china-passes-financial-sector-law-tighten-oversight-protect-investors-2026-12-31/",
+              "publishedAt": "2026-12-31T16:38:30+08:00"
+            }
+          ]
+        },
+        {
+          "id": "us-refined-copper-tariff-2027",
+          "category": "美國及歐洲",
+          "importance": 4,
+          "status": "突發",
+          "confidence": "官方確認",
+          "title": "美國元旦起對進口精煉銅徵15%關稅，2028年預定升至30%",
+          "summary": "白宮公布總統已簽署公告，精煉銅及指定合金進口關稅於2027年1月1日定為15%，2028年1月1日提高至30%；銅礦石、精礦及廢銅不屬今次範圍。Reuters指出部分符合條件的出口製造可申請退稅。銅價消息後走高。",
+          "background": "2025年美國已對部分銅製成品徵收關稅，但精煉銅此前獲豁免。",
+          "analysis": "美方目標是扶持本土冶煉及供應鏈安全；但美國在2025年的精煉銅產量僅約本土消費的一半。短期供應調配、電網、數據中心及製造業投入成本或受壓，成本能否轉嫁取決於合同、庫存與替代來源。",
+          "development": "補錄午報前白宮公告及今早報道；下午新增市場反應與適用範圍。",
+          "watch": "美國與主要供應國的談判、COMEX與LME價差、庫存轉移，以及下游企業成本。",
+          "sources": [
+            {
+              "name": "白宮",
+              "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/",
+              "publishedAt": "2026-12-30"
+            },
+            {
+              "name": "Reuters 關稅範圍",
+              "url": "https://www.reuters.com/world/us/what-do-trumps-new-copper-tariffs-cover-who-supplies-us-2026-12-31/",
+              "publishedAt": "2026-12-31T16:11:06+08:00"
+            },
+            {
+              "name": "Reuters 市場反應",
+              "url": "https://www.reuters.com/world/americas/reaction-us-imposing-import-tariffs-refined-copper-2026-12-31/",
+              "publishedAt": "2026-12-31T14:00:42+08:00"
+            }
+          ]
+        },
+        {
+          "id": "italy-cse-banking-service-suspension-2026",
+          "category": "銀行、金融科技及支付",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "意大利銀行IT供應商CSE將暫停網銀及應用程式逾三日",
+          "summary": "CSE公布在意大利時間12月31日下午6時至1月4日早上7時停用網上服務進行特別維護。La Repubblica訪問其行政總裁，指措施旨在降低節日網攻風險及修復弱點。該供應商服務逾200家金融機構及中介，實際受影響客戶數未確認。",
+          "background": "意大利政府昨日公布第四季已確認造成影響的網安事件大增；CSE與另一家供應商Xchanging Italy的事故屬兩宗不同事件。",
+          "analysis": "共同IT供應商成為業務集中風險，節日期間實體分行亦可能關閉。暫停服務有助減少暴露面，但會令付款、現金調度及客戶支援受壓。不可直接推定所有銀行卡、ATM或全部清算服務均停止。",
+          "development": "新增具體停用時段及受訪管理層的原因說明；Reuters下午跟進。",
+          "watch": "各參與銀行的替代渠道、1月4日實際復常、監管通報及是否有資料或資金受損。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/legal/litigation/italian-banking-it-provider-cse-suspend-online-services-2026-12-31/",
+              "publishedAt": "2026-12-31T16:24:53+08:00"
+            },
+            {
+              "name": "La Repubblica",
+              "url": "https://www.repubblica.it/economia/2026/12/30/news/home_banking_app_sospese_cse-425837022/amp/",
+              "publishedAt": "2026-12-31T07:00:00+01:00"
+            }
+          ]
+        },
+        {
+          "id": "netherlands-bank-cyber-incidents-dec-2026",
+          "category": "銀行、金融科技及支付",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "荷蘭ASN Bank預防性暫停新客戶開戶及投保，現有付款仍正常",
+          "summary": "ASN Bank在31日宣布暫停新客戶於網上及分行開立往來或儲蓄帳戶及購買保險，指網攻企圖持續，但截至公告未造成系統問題。現有客戶的付款、轉帳、存取款及按揭申請不受此次措施影響。Reuters稱BNG、NIBC及Ayvens仍有不同程度限制。",
+          "background": "荷蘭及比利時銀行早前因網安風險限制部分服務，荷蘭NCSC昨日就金融業威脅發布警示。",
+          "analysis": "與全面停用網銀不同，ASN選擇收窄新客戶流程而維持日常服務，顯示金融機構可按風險場景分段保護；但可能暫時影響營銷與開戶轉化，並增加人工支援成本。銀行確認措施不等於確認已有資料外洩。",
+          "development": "在既有荷比銀行事件之外，新增ASN官方措施及其他銀行目前服務狀態。",
+          "watch": "ASN開戶恢復、NIBC及BNG實際復常、監管後續要求及銀行對客戶的通知。",
+          "sources": [
+            {
+              "name": "ASN Bank",
+              "url": "https://newsroom.asnbank.nl/asn-bank-tijdelijk-geen-rekeningen-of-verzekeringen-voor-nieuwe-klanten/",
+              "publishedAt": "2026-12-31T07:30:00+01:00"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/legal/litigation/dutch-lender-asn-bank-limits-services-after-cyber-threat-warning-2026-12-31/",
+              "publishedAt": "2026-12-31T16:18:58+08:00"
+            }
+          ]
+        },
+        {
+          "id": "us-cuba-pressure-2026",
+          "category": "國際政治及地緣政治",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "美古危機：Reuters及CNN引述匿名消息質疑美方行動依據",
+          "summary": "Reuters引述三名熟悉評估人士，指美國情報機構未得出古巴正在發展可攻擊美國本土的導彈計劃的結論；CNN另引述匿名人士，報道CIA近期評估對美方所稱的直接威脅提出疑問。古巴否認具有攻擊美國意圖；白宮早前則稱行動旨在保護國家安全。兩項情報說法均未有公開解密文件獨立證實。",
+          "background": "本周美古關係急劇惡化，安理會多國質疑行動正當性。",
+          "analysis": "獨立媒體的報道增加國會與國際社會對政策依據的審視壓力，但匿名情報報道不可視作正式情報結論，亦不足單獨裁定行動合法性。需區分各方公開表態、媒體報道和未公開機密。",
+          "development": "新增31日Reuters對具體情報質疑的報道，並對照CNN另一項報道及此前白宮立場；可信度標籤指多家媒體確實有報道，不指機密情報已獲證實。",
+          "watch": "美國國會監督及政府公開證據、古方與區域各國回應、外交斡旋。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/business/aerospace-defense/us-intelligence-has-not-found-that-cuba-is-developing-missiles-cited-by-trump-2026-12-31/",
+              "publishedAt": "2026-12-31T13:32:14+08:00"
+            },
+            {
+              "name": "CNN（KRDO刊載）",
+              "url": "https://krdo.com/news/2026/12/30/exclusive-recent-cia-assessment-about-cuban-drone-capability-calls-into-question-trumps-justification-for-strikes/",
+              "publishedAt": "2026-12-30"
+            },
+            {
+              "name": "白宮（此前立場）",
+              "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-trump-takes-decisive-action-to-eliminate-cubas-drone-and-missile-threat-to-the-american-homeland/",
+              "publishedAt": "2026-12-28"
+            }
+          ]
+        },
+        {
+          "id": "hk-corporate-treasury-tax-reform-2026",
+          "category": "銀行、金融科技及支付",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "香港企業財資中心稅惠改革公布諮詢總結，部分指引即日修訂",
+          "summary": "財庫局及稅務局公布兩級稅惠改革的諮詢總結。第一級已透過修訂DIPN 52澄清現行規則；擬議第二級為獲預先批准的企業財資中心提供五年有效期的額外稅惠及彈性，關聯企業數量門檻擬由六間降至四間，並擬容許特定利息扣除額結轉。目標2027年上半年提交修例。",
+          "background": "政府6月公布企業財資中心發展行動計劃，旨在吸引跨國企業在港配置財資功能。",
+          "analysis": "若第二級落實，可降低集團內部融資及資金管理的稅務不確定性，為跨境現金管理、集中付款、外匯與流動性方案帶來商機。現階段只有部分行政釐清生效，其他安排仍須立法及符合批准條件。",
+          "development": "諮詢完成、即時發布修訂指引，並調整第二級立法方案。",
+          "watch": "立法草案、預審資格、利息扣除規則、企業及銀行實際採用。",
+          "sources": [
+            {
+              "name": "財庫局及稅務局",
+              "url": "https://www.info.gov.hk/gia/general/202612/31/P2026123100449.htm",
+              "publishedAt": "2026-12-31T17:00:00+08:00"
+            }
+          ]
+        },
+        {
+          "id": "turkey-us-sanctions-normalisation-2026",
+          "category": "國際政治及地緣政治",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "土耳其要求美國推進解除制裁，美方稱仍須核查及走法律程序",
+          "summary": "土耳其國防部稱已移除引發雙方長期爭議的俄製防空系統，今日要求美方加快解除制裁、恢復其參與美國戰機計劃的資格。美國駐土耳其大使則表示，核查完成後兩項法律程序仍須分別進行並涉及國會。",
+          "background": "相關防務爭議曾令兩個北約成員的安全與產業合作受阻。",
+          "analysis": "若美方完成核查及法律程序，或有助改善北約內部合作和土耳其防務製造業前景；然而官方表態並非解除制裁決定，相關裝備的最終去向尚未由各方確認。",
+          "development": "土方正式提出解除限制的要求，美方公開說明核查及國會程序。",
+          "watch": "美國核查、國會程序、制裁正式決定與土耳其的對俄關係。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/business/aerospace-defense/turkey-says-us-must-lift-sanctions-restrictions-after-removal-s-400-systems-2026-12-31/",
+              "publishedAt": "2026-12-31T17:06:28+08:00"
+            },
+            {
+              "name": "Rudaw（引述美國駐土耳其大使）",
+              "url": "https://www.rudaw.net/english/categories/turkey/1080853/us-verification-next-after-turkey-removes-russian-s-400s-barrack",
+              "publishedAt": "2026-12-31"
+            }
+          ]
+        },
+        {
+          "id": "sudan-ethiopia-border-conflict-2026",
+          "category": "國際政治及地緣政治",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "蘇丹否認埃塞俄比亞跨境攻擊指控，據報提出聯合國調查",
+          "summary": "埃塞俄比亞外交部指控蘇丹軍方的跨境攻擊造成平民傷亡及民用設施損毀。Reuters31日引述蘇丹主權委員會顧問否認指控，並稱蘇丹已要求安理會派獨立調查團，亦提議設非軍事緩衝區。責任及具體傷亡尚未獨立核實。",
+          "background": "蘇丹內戰的跨境外溢令兩國外交關係惡化，早報已涵蓋聯合國移民機構的流離失所統計。",
+          "analysis": "雙方指控互相矛盾，將內戰外溢升格為國與國爭議可能增加區域衝突、人道援助通道中斷及難民壓力。獨立查證與外交降溫機制比未核實數據更具判斷價值。",
+          "development": "31日新增蘇丹方面對埃方的反駁、據報向安理會提出調查及緩衝區。",
+          "watch": "聯合國及非盟回應、是否接受獨立調查、邊境與人道通道的狀況。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/africa/ethiopia-says-sudan-shelling-killed-scores-civilians-border-town-2026-12-31/",
+              "publishedAt": "2026-12-31T17:08:16+08:00"
+            },
+            {
+              "name": "Associated Press（背景及雙方表態）",
+              "url": "https://apnews.com/article/ab66da704291e699f00a6cb680a9f368",
+              "publishedAt": "2026-12-30T10:20:20Z"
+            }
+          ]
+        },
+        {
+          "id": "malaysia-unity-government-crisis-2026",
+          "category": "國際政治及地緣政治",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "馬來西亞巫統將留任團結政府決定延至1月9日",
+          "summary": "巫統公布將於2027年1月9日的特別代表大會決定部長及副部長是否繼續留在安華內閣，沒有依照首相原定12月31日的回覆期限作最終決定。",
+          "background": "國陣較早撤回支持，最高元首介入；安華改組內閣，扎希德不再出任副首相。",
+          "analysis": "延後決議讓各方保留協商空間，但政治不確定性仍可能拖累政策協調和投資信心；不等於政府已倒台或將提前大選。",
+          "development": "補錄31日早段遺漏的巫統正式時間表及CNA獨立跟進。",
+          "watch": "首相對逾期回覆的處理、個別部長的正式決定及1月9日大會。",
+          "sources": [
+            {
+              "name": "CNA",
+              "url": "https://www.channelnewsasia.com/asia/umno-zahid-hamidi-anwar-cabinet-reshuffle-malaysia-6742451",
+              "publishedAt": "2026-12-31T00:41:00+08:00"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/asia-pacific/malaysias-umno-delays-decision-remaining-government-january-2026-12-31/",
+              "publishedAt": "2026-12-31"
+            }
+          ]
+        },
+        {
+          "id": "hk-fiscal-position-nov-2026",
+          "category": "香港及中國",
+          "importance": 3,
+          "status": "一般",
+          "confidence": "官方確認",
+          "title": "香港本財年首八月錄82億元綜合盈餘，但未計債券仍赤字",
+          "summary": "截至11月底，政府收入4,224億元、開支5,040億元，未計發債及還本時赤字約816億元；計入淨發債約898億元後，綜合帳目錄約82億元盈餘，財政儲備6,737億元。",
+          "background": "政府主要稅項多在財年後段收取；修訂預算將於2027年2月24日與新預算案公布。",
+          "analysis": "綜合盈餘部分源於債務融資而非收入已完全覆蓋開支，不能直接解讀為結構性赤字消失。須觀察後續稅收、開支紀律與債務成本。",
+          "development": "今日公布11月底最新官方財政數據。",
+          "watch": "財年餘下月份的稅收和地價收入、政府債項及2月預算案。",
+          "sources": [
+            {
+              "name": "香港特區政府",
+              "url": "https://www.info.gov.hk/gia/general/202612/31/P2026123100319.htm",
+              "publishedAt": "2026-12-31T16:30:00+08:00"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1883544-20261231.htm?spTabChangeable=0",
+              "publishedAt": "2026-12-31T17:19:00+08:00"
+            }
+          ]
+        },
+        {
+          "id": "hk-itif-first-subfund-2026",
+          "category": "香港及中國",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "香港創科產業引導基金首隻子基金成立，規模將達40億元",
+          "summary": "政府與大灣區發展基金管理有限公司完成簽約，首隻子基金預計規模40億港元，政府出資10億元，其餘30億元由市場募得。整體引導基金各子基金預期規模合共達400億元。",
+          "background": "2024年施政報告提出以100億元引導基金帶動民間資本投入策略性產業。",
+          "analysis": "公私資本共同參與可擴大初創及產業升級的融資來源；效果仍取決於募資能力、專業投資決策、項目落地及退出渠道，預計規模不代表已全數投資。",
+          "development": "從政策框架推進至首隻基金成立及簽約。",
+          "watch": "市場募資完成情況、首批投資項目、其餘子基金成立與實際回報。",
+          "sources": [
+            {
+              "name": "創新科技及工業局",
+              "url": "https://www.info.gov.hk/gia/general/202612/31/P2026123100287.htm",
+              "publishedAt": "2026-12-31T12:46:00+08:00"
+            }
+          ]
+        },
+        {
+          "id": "asia-market-chip-risk-2026-12-22",
+          "category": "全球經濟及金融市場",
+          "importance": 3,
+          "status": "一般",
+          "confidence": "多方來源確認",
+          "title": "港股與內地股市2026年收官：恒指全年跌11.15%，科指跌逾36%",
+          "summary": "31日港股半日市恒指收22,773點，升49點約0.2%，全年下跌11.15%；恒生科技指數收3,528點，全年跌逾36%。上證指數收3,610點、全年跌逾9%；創業板指數全年跌逾30%。日韓股市全年表現相對較強。",
+          "background": "年內中美科技限制、地緣風險、AI投資回報及融資成本影響亞洲市場，但各地板塊及指數結構不同。",
+          "analysis": "收官小幅回升不代表趨勢逆轉；年度跌幅顯示成長股與科技板塊壓力。新年行情仍取決於企業盈利、利率及出口政策，不能以年度表現推定2027年方向。",
+          "development": "新增香港及內地正式年末收市數據，未將歐美盤中數據誤作全年收市。",
+          "watch": "新年復市資金流、利率政策、企業盈利及晶片出口管制。",
+          "sources": [
+            {
+              "name": "香港電台英文（AFP及Reuters）",
+              "url": "https://news.rthk.hk/rthk/en/component/k2/1883513-20261231.htm",
+              "publishedAt": "2026-12-31T12:46:00+08:00"
+            },
+            {
+              "name": "香港電台港股",
+              "url": "https://gbcode.rthk.hk/TuniS/news.rthk.hk/rthk/ch/component/k2/1883508-20261231.htm?spTabChangeable=0",
+              "publishedAt": "2026-12-31T12:29:00+08:00"
+            },
+            {
+              "name": "香港電台A股",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1883527-20261231.htm?spTabChangeable=0",
+              "publishedAt": "2026-12-31T15:22:00+08:00"
+            },
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/business/china-business/article/3379834/mainland-china-hong-kong-stocks-end-bruising-year-after-stimulus-hopes-fade-whats-next",
+              "publishedAt": "2026-12-31T17:00:00+08:00"
+            }
+          ]
+        },
+        {
+          "id": "hk-banking-monetary-mortgage-nov-2026",
+          "category": "銀行、金融科技及支付",
+          "importance": 3,
+          "status": "一般",
+          "confidence": "官方確認",
+          "title": "香港11月人民幣存款增4.8%，貿易結算匯款增至1.22萬億元人民幣",
+          "summary": "金管局公布11月銀行存款及貸款按月各增0.2%。人民幣存款增4.8%至11,929億元人民幣；跨境貿易結算人民幣匯款由10月11,441億元增至12,225億元。同期香港使用貸款跌0.4%，境外使用貸款增1.9%；新申請住宅按揭按月跌3.1%，按揭拖欠率0.11%。",
+          "background": "月度存款、貸款及按揭統計可反映銀行資產負債、資金流與貸款需求。",
+          "analysis": "離岸人民幣資金及跨境貿易結算規模增加，可能擴大企業財資與支付服務機會，但季節因素與企業資金流亦可造成波動。按揭申請下降而取用額增加，反映不同階段的業務變動，不應單月推斷樓市趨勢。",
+          "development": "今日16:30公布兩份官方11月統計；同日D-SIB名單及額外資本要求維持不變。",
+          "watch": "12月及季度數據、跨境人民幣結算、企業貸款需求及按揭資產質素。",
+          "sources": [
+            {
+              "name": "金管局貨幣統計",
+              "url": "https://www.info.gov.hk/gia/general/202612/31/P2026123100488.htm",
+              "publishedAt": "2026-12-31T16:30:00+08:00"
+            },
+            {
+              "name": "金管局按揭調查",
+              "url": "https://www.info.gov.hk/gia/general/202612/31/P2026123100486.htm",
+              "publishedAt": "2026-12-31T16:30:00+08:00"
+            },
+            {
+              "name": "金管局D-SIB公告",
+              "url": "https://www.info.gov.hk/gia/general/202612/31/P2026123100492.htm",
+              "publishedAt": "2026-12-31T17:00:00+08:00"
+            }
+          ]
+        },
+        {
+          "id": "siic-environment-privatisation-2026",
+          "category": "商業及企業動態",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "上實環境獲每股2港元私有化建議，新加坡股份收升15.1%",
+          "summary": "上海實業牽頭的財團提出以協議安排私有化上實環境（SIIC Environment），現金作價每股2港元，估值約51.5億港元；新加坡上市股份今日半日市收0.305新元，升15.1%。提案仍待相關程序。",
+          "background": "公司在新加坡及香港雙重上市，主要從事水務及環境基礎設施。",
+          "analysis": "私有化或改善股權架構和長期資本配置，並為流動性較低的股東提供退出途徑。但現價與作價差距反映市場對完成時間、交易條件及失敗風險的評估。",
+          "development": "補錄30日聯合公告；31日下午新加坡媒體更新正式半日市收價。",
+          "watch": "股東及法院等所需批准、正式計劃文件、時間表及退市安排。",
+          "sources": [
+            {
+              "name": "The Business Times",
+              "url": "https://www.businesstimes.com.sg/companies-markets/siic-environment-15-1-after-controlling-shareholder-launches-privatisation-offer-hk2-share",
+              "publishedAt": "2026-12-31T09:21:00+08:00"
+            },
+            {
+              "name": "聯合早報（英文版）",
+              "url": "https://www.zaobao.com.sg/en/finance/singapore/siic-environment-shares-jump-much-19-hk2-share-privatisation-offer",
+              "publishedAt": "2026-12-31"
+            }
+          ]
+        },
+        {
+          "id": "hk-influenza-winter-2026",
+          "category": "科學、醫療及健康",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "香港流感陽性率升至11.38%，衞生署提醒學校復課防疫",
+          "summary": "衞生防護中心公布12月20日至26日流感病毒陽性率為11.38%，前周9.18%；每萬人口流感相關公院入院率由0.49增至0.62。中心已致函全港學校，預料復課後校內爆發可能增加，流感活躍程度或於農曆新年前維持高水平。",
+          "background": "冬季流感與持續多月的夏季流感季節重疊；早報已涵蓋兒童重症累計數字。",
+          "analysis": "陽性率及入院率同向上升，比單一病例更能反映醫療需求壓力。季節預測不是確定結果；中心建議加強通風、感染控制及合資格人士接種季節性流感疫苗。",
+          "development": "今日新增官方周度監測及向學校發出的復課防控提示，不重複早報重症累計數字。",
+          "watch": "未來數周陽性率、入院率、校內爆發及醫療服務需求。",
+          "sources": [
+            {
+              "name": "衞生署衞生防護中心",
+              "url": "https://www.info.gov.hk/gia/general/202612/31/P2026123100308.htm",
+              "publishedAt": "2026-12-31T14:30:00+08:00"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1883534-20261231.htm?spTabChangeable=0",
+              "publishedAt": "2026-12-31T16:37:00+08:00"
+            }
+          ]
+        }
+      ],
+      "note": "本期為18:00 Evening Brief延後刊發，實際截稿及提交發布時間約為18:10:45 HKT；主要研究窗口自12:11:55 HKT上一成功版至本次截稿，另補錄此前遺漏重大消息。未確認俄烏第二批跨年戰俘交換已完成；體育暫無重要更新。"
     }
   ]
 }
