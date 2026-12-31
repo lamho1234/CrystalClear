@@ -1,0 +1,387 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-31",
+  "editions": [
+    {
+      "slot": "08:00",
+      "summary": "聯儲局紀要確認幾乎所有與會者預期2027年仍須加息；美股連跌三日。新加坡監管確認Maybank交易驗證弱點，意大利第四季已確認影響的網安事件逾十倍增。俄烏或於1月再談判，跨年短期停火執行待核實；內地公布外賣補貼十項規範。美國原油庫存意外增加，油價收低。",
+      "importance": 4,
+      "highlights": [
+        "聯儲局會議紀要偏鷹，未承諾下一次加息幅度或時間。",
+        "Maybank網銀交易驗證缺陷獲監管確認；意大利網安事件大增。",
+        "俄烏新一輪談判最快1月，跨年短期停火是否遵守仍待核實。",
+        "內地外賣補貼新增十項規範；美股及油價收低。"
+      ],
+      "stories": [
+        {
+          "id": "us-fed-rate-path-dec-2026",
+          "category": "全球經濟及金融市場",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "聯儲局紀要：幾乎所有與會者預期仍須加息，通脹進展停滯",
+          "summary": "12月8日至9日會議紀要於香港時間31日03:00發布。幾乎所有與會者認為其基準展望下仍需加息；少數與會者認為若通脹未能明顯向2%目標回落，單次加幅可超過25基點。",
+          "background": "12月會議一致批准加息25基點至4%–4.25%。",
+          "analysis": "紀要認為需求仍具韌性、價格壓力擴散，意味2027年融資成本或維持較高水平；但勞動市場、科技投資降溫及金融波動亦構成下行風險。對加息的預期並非已決定的利率路徑。紀要另提及網安對金融基建和支付系統的風險。",
+          "development": "昨晚尚待公布的紀要現已公開，確認政策制定者的顧慮與分歧。",
+          "watch": "1月26日至27日議息會議、通脹和就業數據、金融市場及支付系統韌性。",
+          "sources": [
+            {
+              "name": "Federal Reserve 會議紀要",
+              "url": "https://www.federalreserve.gov/monetarypolicy/files/fomcminutes20261209.pdf",
+              "publishedAt": "2026-12-30T14:00:00-05:00"
+            },
+            {
+              "name": "Federal Reserve 發布日程",
+              "url": "https://www.federalreserve.gov/newsevents/2026-December.htm"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1883459-20261231.htm?spTabChangeable=0",
+              "publishedAt": "2026-12-31T05:28:00+08:00"
+            }
+          ]
+        },
+        {
+          "id": "singapore-maybank-cyber-incident-2026",
+          "category": "銀行、金融科技及支付",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "新加坡監管機構確認Maybank網銀驗證存在弱點，修復後仍需測試",
+          "summary": "新加坡金管局（MAS）和網絡安全局（CSA）聯合說明，Maybank Singapore未授權轉帳事件涉及其個人網銀驗證流程缺陷，包括第二重交易驗證的防護失效。銀行已處理相關弱點，待進一步測試後才恢復個人網銀。",
+          "background": "早前銀行披露138名客戶涉及約22.7萬新加坡元未授權轉帳。",
+          "analysis": "事件顯示多因素驗證存在不代表整個付款流程已充分受控；銀行須獨立驗證登入、交易授權、異常監察及資金追回安排。監管機構表示其他主要銀行的檢查未發現相同弱點，但不能由此推斷其他系統完全無風險。",
+          "development": "調查由確認損失推進至監管機構確認根本原因，據報銀行已向受影響客戶賠償。",
+          "watch": "網銀復常時間、獨立測試結果、監管後續要求及客戶補救安排。",
+          "sources": [
+            {
+              "name": "CNA（引述MAS及CSA聯合聲明）",
+              "url": "https://www.channelnewsasia.com/singapore/maybank-cyberattack-weaknesses-authentication-process-csa-mas-6743336",
+              "publishedAt": "2026-12-30T23:25:00+08:00"
+            },
+            {
+              "name": "The Straits Times",
+              "url": "https://www.straitstimes.com/singapore/maybank-cyberbreach-stemmed-from-weakness-in-banks-authentication-process-mas-csa"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/legal/government/maybank-singapore-cyberattack-caused-by-authentication-flaws-central-bank-says-2026-12-30/",
+              "publishedAt": "2026-12-30T15:59:07Z"
+            }
+          ]
+        },
+        {
+          "id": "ukraine-holiday-ceasefire-2026",
+          "category": "國際政治及地緣政治",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "克里姆林宮稱美方籌備1月新一輪俄烏談判，跨年停火進入約定時段",
+          "summary": "俄方總統助理Ushakov在普京與特朗普通話後表示，美方正推動最快1月於阿布扎比再辦俄烏和平談判。跨年短期停火已進入約定時段，實際遵守情況尚待獨立核實。",
+          "background": "11月阿布扎比談判並無突破，先前已完成多輪戰俘交換。",
+          "analysis": "確定的外交接觸與可能的談判安排值得關注，但不等同雙方已同意和平條件。俄方重視長期政治安排，烏方重視安全保證及主權；短期停火在缺乏監察機制下難以推論戰爭趨勢。",
+          "development": "昨晚的戰俘交換後，出現新一輪談判安排訊號；具體日期未確認。",
+          "watch": "烏方及美方正式回應、停火實際執行情況、談判議程及安全保證。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/europe/us-working-new-round-russia-ukraine-peace-talks-january-kremlin-says-2026-12-30/",
+              "publishedAt": "2026-12-30T17:10:52Z"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/30/new-ukraine-peace-talks-possible-in-january-kremlin-says"
+            },
+            {
+              "name": "AFP（BSS刊載）",
+              "url": "https://www.bssnews.net/international/462116"
+            }
+          ]
+        },
+        {
+          "id": "china-food-delivery-subsidy-rules-2026",
+          "category": "香港及中國",
+          "importance": 4,
+          "status": "突發",
+          "confidence": "官方確認",
+          "title": "內地公布外賣平台補貼十項規範，限制排他及低於成本競爭",
+          "summary": "市場監管總局30日20:00發布十項補貼規範，不容許以長期大額補貼排除或限制競爭、強制商戶分攤補貼或促使商戶低於成本銷售擾亂價格秩序，並要求至少提前7日公布主要交易規則。",
+          "background": "美團、阿里及京東在即時零售及外賣市場進行激烈補貼競爭。",
+          "analysis": "有望降低不理性價格戰和商戶被迫承擔成本的風險，但亦可能令低價優惠縮減，平台需重新調整獲客策略。規範並非全面禁止所有補貼，實際效果取決於執法尺度和平台整改。",
+          "development": "補錄昨晚發布而未納入夜報的具體監管文件。",
+          "watch": "平台後續整改、補貼條款及費用變化、監管執法。",
+          "sources": [
+            {
+              "name": "國家市場監督管理總局",
+              "url": "https://www.samr.gov.cn/xw/zj/art/2026/art_351c7447805047c38ab0ac4e529852a0.html",
+              "publishedAt": "2026-12-30T20:00:00+08:00"
+            },
+            {
+              "name": "Bloomberg（The Edge Singapore刊載）",
+              "url": "https://www.theedgesingapore.com/news/china/china-issues-new-rules-curb-food-delivery-subsidy-competition",
+              "publishedAt": "2026-12-30T21:39:00+08:00"
+            }
+          ]
+        },
+        {
+          "id": "italy-national-cyber-incidents-dec-2026",
+          "category": "AI、科技及網絡安全",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "意大利政府公布第四季已確認造成影響的網安事件增逾十倍",
+          "summary": "意大利政府稱10月1日至12月28日有1,422宗確認造成影響的網安事件，上年同期為137宗；銀行、保險、能源、電訊及金融業IT服務商均受關注。政府召集網安及情報部門協調應對。",
+          "background": "歐洲及亞洲近期有多宗銀行業網安事件；意大利支付商Nexi早前亦披露事故。",
+          "analysis": "高度集中於關鍵基建的事件增加跨機構連鎖中斷風險，有必要檢視第三方依賴、服務恢復與事件通報。事件數不等同所有事件皆為AI所致，也不代表所有機構均已遭資料外洩。",
+          "development": "補錄30日政府公布的全國性統計與跨部門應對。",
+          "watch": "監管措施、事件分類及攻擊歸因、支付和金融服務可用性。",
+          "sources": [
+            {
+              "name": "Reuters（引述意大利政府）",
+              "url": "https://www.reuters.com/legal/litigation/italy-reports-surge-cyberattacks-banks-energy-it-firms-2026-12-30/",
+              "publishedAt": "2026-12-30T15:38:03Z"
+            },
+            {
+              "name": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/30/p.chigi-quadro-aggravato-degli-attacchi-cyber-101-solo-nella-settimana_1de82307-74c1-4acd-ae99-fed3686307de.html",
+              "publishedAt": "2026-12-30T15:33:00+01:00"
+            }
+          ]
+        },
+        {
+          "id": "sudan-ethiopia-border-conflict-2026",
+          "category": "國際政治及地緣政治",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "蘇丹與埃塞俄比亞邊境危機：聯合國移民機構統計逾萬人流離失所",
+          "summary": "AP引述IOM數據，12月5日以來蘇丹Gedaref州兩個地區逾10,000人逃離住所，其中逾3,500人在週末離開。英國呼籲停止衝突，埃塞俄比亞批評英方立場，否認相關跨境指控。",
+          "background": "蘇丹內戰自2023年持續，近期與埃塞俄比亞的外交關係惡化。",
+          "analysis": "人口流離失所數字反映人道壓力加劇，援助通道與難民接收能力可能受損。各方對跨境活動的指控仍有爭議，不能視為已證實事實。",
+          "development": "本輪補充IOM較長期間的統計及英埃外交回應。",
+          "watch": "非洲聯盟與聯合國斡旋、人道通道、邊境管控及各方獨立核實。",
+          "sources": [
+            {
+              "name": "Associated Press",
+              "url": "https://apnews.com/article/ab66da704291e699f00a6cb680a9f368"
+            },
+            {
+              "name": "Sudan Tribune",
+              "url": "https://sudantribune.com/article/322936"
+            },
+            {
+              "name": "Anadolu Agency",
+              "url": "https://u.aa.com.tr/en/europe/uk-voices-concern-over-rsf-offensive-into-eastern-sudan-from-ethiopian-territory/4175690"
+            }
+          ]
+        },
+        {
+          "id": "tesla-electronic-door-handle-probe-2026",
+          "category": "商業及企業動態",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "美國擴大Tesla電子車門把手安全調查至約370萬輛",
+          "summary": "NHTSA將電子車門把手問題的初步調查升級為工程分析（EA26008），估計涵蓋3,702,444輛Tesla，涉及Model S、X、3、Y及Cybertruck相關年份。監管部門研究低電壓情況下無法從外部進入車輛等安全問題，尚未作出召回決定。",
+          "background": "調查於2025年由部分Model Y投訴開始。",
+          "analysis": "調查範圍擴大可能提高合規、改裝和召回成本，亦突顯安全設計與電子化便利之間的取捨。工程分析不表示已確定所有車輛存在缺陷。",
+          "development": "補錄前一日公開、昨晚香港電台報道的重大監管進展。",
+          "watch": "NHTSA工程分析、Tesla回應、是否發出召回或整改通知。",
+          "sources": [
+            {
+              "name": "NHTSA 調查文件EA26008",
+              "url": "https://static.nhtsa.gov/odi/inv/2026/INOA-EA26008-95646.pdf#page=1"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/legal/litigation/us-expands-tesla-door-handle-probe-37-million-vehicles-2026-12-29/",
+              "publishedAt": "2026-12-29T09:41:22Z"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1883413-20261230.htm?spTabChangeable=0",
+              "publishedAt": "2026-12-30T20:05:00+08:00"
+            }
+          ]
+        },
+        {
+          "id": "iran-hormuz-diplomacy",
+          "category": "國際政治及地緣政治",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "單一來源",
+          "title": "路透：美國國安官員據報討論伊朗下一步，尚無決策公布",
+          "summary": "Reuters引述兩名知情人士稱，特朗普的國家安全高層就伊朗未來政策進行討論；一名消息人士稱古巴亦可能在議程內。白宮未即時回應報道，未見已作出新軍事或外交決策的確認。",
+          "background": "美伊關係及霍爾木茲海峽安全持續影響航運、能源與外交。",
+          "analysis": "消息反映政策選項仍在討論，而非已決定升級。若緊張加劇，航運保險、油價及金融制裁合規風險可能上升，但不能由匿名消息推斷實際行動。",
+          "development": "新增匿名消息人士披露的政策討論；僅一間通訊社報道。",
+          "watch": "白宮或相關政府正式公告、外交接觸、海上安全及能源價格。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/us/trump-aides-meet-iran-next-steps-possibly-cuba-sources-say-2026-12-30/",
+              "publishedAt": "2026-12-30T22:18:12Z"
+            }
+          ]
+        },
+        {
+          "id": "us-cuba-pressure-2026",
+          "category": "國際政治及地緣政治",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "美國延長古巴部分空域限制至1月1日美東下午，部分民航逐步復飛",
+          "summary": "香港電台引述FAA公告稱，古巴部分空域航行限制延至美東1月1日下午（香港時間1月2日凌晨）。Reuters報道部分貨運及包機已復飛，而歐洲航空安全局指引仍建議相關營運商避開古巴空域。",
+          "background": "此前FAA已縮窄限制區域，保留部分限制。",
+          "analysis": "不同航空安全主管機關的風險評估並不一致；部分復飛不表示航空風險已解除。旅客及承運人仍面對航班調整、轉乘及保險變動。",
+          "development": "新一輪空域限制延長，部分民航恢復。",
+          "watch": "FAA與EASA後續公告、航空公司航班安排及外交動向。",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1883457-20261231.htm?spTabChangeable=0",
+              "publishedAt": "2026-12-31T05:07:00+08:00"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/business/aerospace-defense/american-commercial-jets-fly-over-cuba-en-route-jamaica-first-since-military-2026-12-30/",
+              "publishedAt": "2026-12-30T16:18:13Z"
+            }
+          ]
+        },
+        {
+          "id": "us-market-rebound-2026-12-18",
+          "category": "全球經濟及金融市場",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "美股連跌三日，道指跌493點，網安股逆市上升",
+          "summary": "12月30日美股收市：道指49,962.51（跌0.98%），標普500為7,331.44（跌0.84%），納指24,729.82（跌0.83%）。AP稱標普約86%成分股下跌；多隻網安股逆市上升。",
+          "background": "昨晚港時23:00附近美股仍窄幅上落，聯儲局紀要尚未發布。",
+          "analysis": "鷹派政策預期、AI投資回報疑問及年末流動性均可能影響股價，並非單一因果。網安股相對走強顯示市場對防護需求的預期，但短期走勢不能證明長期盈利。",
+          "development": "更新完整交易日收市結果。",
+          "watch": "最後交易日成交、下一批通脹及失業救濟數據、科技企業盈利與投資。",
+          "sources": [
+            {
+              "name": "Associated Press",
+              "url": "https://apnews.com/article/0251181728131a5f5d53b2f2fbecf9ad"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/legal/government/wall-st-futures-subdued-ai-jitters-persist-fed-minutes-tap-2026-12-30/"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1883460-20261231.htm?spTabChangeable=0",
+              "publishedAt": "2026-12-31T05:55:00+08:00"
+            }
+          ]
+        },
+        {
+          "id": "year-end-oil-market-2026",
+          "category": "全球經濟及金融市場",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "EIA確認美國商業原油庫存升496萬桶，油價收低近3%或以上",
+          "summary": "截至12月25日的EIA數據顯示，美國商業原油庫存由4.23309億桶升至4.28269億桶，增加496萬桶。Brent期油收87.03美元，跌2.6%；WTI收76.36美元，跌3.3%。",
+          "background": "先前API數據已顯示庫存可能增加，昨晚尚待官方數據。",
+          "analysis": "庫存增加意味短期供需較市場原先預期寬鬆，抵銷部分地緣風險溢價。然而單週庫存受煉油、進出口和節日因素影響，不宜直接外推長期供求。",
+          "development": "由產業初步數字及盤中價格更新至官方數據及收市價。",
+          "watch": "下一期庫存、OPEC+政策、航運風險與2027年供應預期。",
+          "sources": [
+            {
+              "name": "EIA官方每週庫存",
+              "url": "https://www.eia.gov/dnav/pet/pet_stoc_wstk_dcu_NUS_W.htm"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1883462-20261231.htm?spTabChangeable=0",
+              "publishedAt": "2026-12-31T06:20:00+08:00"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/business/energy/oil-prices-dip-despite-fresh-houthi-strikes-saudi-energy-facilities-2026-12-30/"
+            }
+          ]
+        },
+        {
+          "id": "anthropic-cyber-attempts-dec-2026",
+          "category": "AI、科技及網絡安全",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "單一來源",
+          "title": "Anthropic據報阻止未遂網攻，暫無資料或模型被盜跡象",
+          "summary": "Reuters引述一名知情人士稱，Anthropic偵測及阻止入侵嘗試，目前未見原始碼、員工及客戶資料、模型或權重受影響。報道未能確認該事件與Google已公開的AI程式碼失竊是否由同一方所為。",
+          "background": "Google早前披露AI系統網安事故，AI企業的專有技術安全受關注。",
+          "analysis": "不同機構在相近時間遭遇網安風險，不等同同一攻擊者或手法。模型開發環境應與客戶資料、模型權重及部署環境分隔；但目前不能判定Anthropic發生實際外洩。",
+          "development": "新報道指出未遂事件而非成功入侵，尚無獨立確認。",
+          "watch": "Anthropic公開聲明、第三方調查及任何經證實的資料影響。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/business/media-telecom/anthropic-saw-unsuccessful-hacking-attempts-around-same-time-google-ai-breach-2026-12-30/",
+              "publishedAt": "2026-12-30T18:34:03Z"
+            }
+          ]
+        },
+        {
+          "id": "nrg-texas-ai-power-ppa-2026",
+          "category": "商業及企業動態",
+          "importance": 3,
+          "status": "突發",
+          "confidence": "官方確認",
+          "title": "NRG簽15年AI數據中心供電協議，擬投資32億美元",
+          "summary": "NRG Energy宣布與一間未具名具投資級信用的雲端及AI企業簽署15年電力購買協議，供電約1GW，擬於得州建造1.2GW天然氣電站，投資約32億美元，餘下容量可供電網。",
+          "background": "AI數據中心用電需求增長，引發電價、電網可靠性和新增發電容量的爭議。",
+          "analysis": "長期合同有助降低電站收入不確定性，亦顯示AI投資成本正延伸至發電基建；但許可、建設成本、燃料價格和客戶需求仍有變數。",
+          "development": "補錄30日已公布且此前未報道的長期供電合約。",
+          "watch": "項目審批、建設進度、供電安排、客戶身份及資本負擔。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/business/energy/nrg-invest-32-billion-texas-gas-plant-ai-data-center-deal-2026-12-30/",
+              "publishedAt": "2026-12-30T12:49:52Z"
+            },
+            {
+              "name": "NRG新聞稿（Business Wire經Yahoo Finance刊載）",
+              "url": "https://finance.yahoo.com/energy/articles/nrg-announces-power-purchase-agreement-123000058.html"
+            },
+            {
+              "name": "The Wall Street Journal",
+              "url": "https://www.wsj.com/business/energy-oil/nrg-energy-plans-3-2-billion-gas-plant-for-hyperscaler-data-center-1b0070d2",
+              "publishedAt": "2026-12-30T14:17:00Z"
+            }
+          ]
+        },
+        {
+          "id": "hk-influenza-winter-2026",
+          "category": "科學、醫療及健康",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "香港再錄兒童嚴重甲型流感個案，流感季累計34宗兒童重症",
+          "summary": "衞生防護中心30日公布，一名未接種本季流感疫苗的6歲男童確診甲型流感（H1）併發腦病變，情況危殆。自6月底至今累計34宗兒童嚴重流感個案；冬季流感與持續的夏季流感重疊。",
+          "background": "香港近數週流感活動持續上升，之前已有兒童重症個案。",
+          "analysis": "新增重症及累計數字提供公共衞生監察訊號。單一個案不能直接推算個人風險，應以衞生防護中心的整體監測和疫苗指引為準。",
+          "development": "補錄30日新公布個案及累計統計。",
+          "watch": "每週流感監測、兒童重症變化及疫苗接種指引。",
+          "sources": [
+            {
+              "name": "香港衞生防護中心",
+              "url": "https://www.info.gov.hk/gia/general/202612/30/P2026123000555.htm",
+              "publishedAt": "2026-12-30T18:40:00+08:00"
+            },
+            {
+              "name": "衞生防護中心第51周流感監測",
+              "url": "https://www.chp.gov.hk/files/pdf/covid_flux_week51_24_12_2026_eng.pdf#page=16"
+            }
+          ]
+        }
+      ],
+      "publishedAt": "2026-12-31T08:02:50+08:00",
+      "note": "原定香港時間12月31日08:00；實際截稿08:02（HKT）。研究窗口由上期成功發布（12月30日23:08:47 HKT）至截稿，並補錄前期遺漏重大消息。匿名消息按單一來源處理；未獨立核實的內容不作已確認事實。"
+    }
+  ]
+}
