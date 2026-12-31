@@ -175,6 +175,13 @@ weeks[4].daily=weeks[4].daily||{};
 weeks[4].daily["2026-12-30"]={"date":"2026-12-30","summary":"新增戶外跑步5.04km／33:30，平均6:39/km、心率140、步頻170。","analysis":"五公里分段7:10／6:52／6:36／6:33／6:04，平均心率128／138／143／145／150，最高157。漸進加速，不能直接判定心率漂移；步頻165至171、步幅0.85至0.96m。COROS跑步功率232W，較上次異常讀數合理但未獨立驗證。上週6課、2:45:51；本週尚未完成，不直接比較全週。","advice":"下一課優先輕鬆泳技術或20–30分鐘低強度單車，RPE2–3、可完整對話；不補課、不測FTP。若疲勞或痛楚則休息。正式課表及週結不變。"};
 // DAILY_W4_20261230_END
 
+// DAILY_W4_20261231_BEGIN
+weeks[4]=weeks[4]||{};
+weeks[4].actual={"totalMinutes":33.5,"swimKm":0,"bikeKm":0,"runKm":5.04,"sessions":1,"completion":"Plan pending · not assessable","notes":"截至31 Dec 22:31 HKT：1課，33:30，跑步5.04km（記錄時數100%）。28–29及31 Dec與其他運動類別無紀錄，不等於確認休息。正式課表尚待確認，不計算完成率。","logs":[["30 Dec","Outdoor run","5.04 km","33:30",140]]};
+weeks[4].daily=weeks[4].daily||{};
+weeks[4].daily["2026-12-31"]={"date":"2026-12-31","summary":"重新同步後無新增運動紀錄；本週累積1課、5.04km、33:30。","analysis":"30 Dec跑步分段再次核實，首末完整公里7:10及6:04/km，平均心率128及150；不能判定心率漂移。上週6課、2:45:51，本週尚未完結。FTP設定195W，非實測。","advice":"元旦如精神及雙腿良好，優先30分鐘輕鬆單車（主課105–120W，RPE2–3）或輕鬆泳技術；不補課、不測FTP。正式課表及週結不變。"};
+// DAILY_W4_20261231_END
+
 const ms=86400000,rt=Date.parse(race.date+'T00:00:00Z'),st=Date.parse(race.start+'T00:00:00Z');
 const esc=s=>String(s??'').replace(/[&<>"']/g,x=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[x]));
 const fmt=new Intl.DateTimeFormat('en-GB',{day:'numeric',month:'short',timeZone:'UTC'});
