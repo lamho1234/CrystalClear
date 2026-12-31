@@ -1164,6 +1164,412 @@
         }
       ],
       "note": "本期為18:00 Evening Brief延後刊發，實際截稿及提交發布時間約為18:10:45 HKT；主要研究窗口自12:11:55 HKT上一成功版至本次截稿，另補錄此前遺漏重大消息。未確認俄烏第二批跨年戰俘交換已完成；體育暫無重要更新。"
+    },
+    {
+      "slot": "23:00",
+      "publishedAt": "2026-12-31T23:16:01+08:00",
+      "summary": "伊朗外長警告可應對戰事再起，美方未公布新決定；Brent及WTI晚間盤中升逾5%。俄烏新一批700名戰俘交換完成，雙方互指違反停火。荷蘭央行確認網安事故劇增，未見全系統支付中斷。習近平公布GDP初步估計，2026年實質增長約4.6%、總量約148萬億元；WHO新增新疆MERS無症狀家居接觸者抗體陽性發現，確診仍3宗。補錄克什米爾雪崩、Woolworths約10億澳元銷售拖累、柬埔寨加密貨幣洗錢案件。美國首次申領失業救濟升至18.8萬宗；英股年升逾10%、歐洲STOXX 600升11.9%，美股仍未收市。",
+      "importance": 4,
+      "highlights": [
+        "伊朗外長警告應對戰事再起，美方尚未正式公布決定；Brent及WTI晚間盤中升逾5%。",
+        "俄烏完成新一批700名戰俘交換，但互指違反停火。",
+        "荷蘭央行確認銀行網安事件劇增，未見全系統支付中斷跡象。",
+        "習近平估計全年GDP增長約4.6%，總量約148萬億元；最終數據未公布。",
+        "WHO新增新疆MERS無症狀接觸者抗體陽性發現，確診病例仍3宗。",
+        "補錄克什米爾雪崩重大災情、Woolworths銷售拖累及柬埔寨加密貨幣洗錢指控。"
+      ],
+      "stories": [
+        {
+          "id": "iran-hormuz-diplomacy",
+          "category": "國際政治及地緣政治",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "伊朗外長警告可應對戰事再起，美方尚未公布新決定",
+          "summary": "伊朗外長阿拉格齊31日公開警告美國勿再發動攻擊，並表示伊朗已準備應對。Reuters及DW報道其表態；Axios引述匿名美方官員稱特朗普已與國安團隊商議伊朗政策，但未有最終決定。",
+          "background": "今年中東衝突持續影響航運、能源供應及外交斡旋。早報已提及美方內部討論。",
+          "analysis": "德黑蘭表態提升談判及市場的不確定性，可能是威懾訊號，不能據此判定全面戰事即將重啟。美方內部消息仍未獲正式政策公告確認；航運和能源價格已反映風險升溫。",
+          "development": "新增伊朗外長公開回應及美媒會議報道；未有可核實的新美方行動命令。",
+          "watch": "白宮及德黑蘭正式聲明、第三方斡旋進度、航運管制與能源供應。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/middle-east/iran-says-new-us-attack-would-threaten-whole-region-2026-12-31/",
+              "publishedAt": "2026-12-31T08:52:07Z"
+            },
+            {
+              "name": "DW",
+              "url": "https://amp.dw.com/en/iran-loaded-locked-against-any-renewed-us-strikes-foreign-minister/a-80324554",
+              "publishedAt": "2026-12-31"
+            },
+            {
+              "name": "Axios（匿名消息）",
+              "url": "https://www.axios.com/2026/12/30/trump-iran-meeting-national-security-team",
+              "publishedAt": "2026-12-30"
+            }
+          ]
+        },
+        {
+          "id": "ukraine-holiday-ceasefire-2026",
+          "category": "國際政治及地緣政治",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "俄烏完成新一批700名戰俘交換，互指違反跨年停火",
+          "summary": "Reuters及AP報道俄烏31日各交還350人，本週兩天合計交換1,400人。兩國在跨年短暫停火期間互指對方違約，相關指控尚未獲獨立核實。",
+          "background": "此前達成跨年及東正教聖誕期間短期停火安排，美國及阿聯酋協助戰俘交換。",
+          "analysis": "人道合作取得可量化成果，與戰場停火的實際執行須分開評價。互信不足及監測爭議可能削弱延長停火的機會，但不必然阻斷外交接觸。",
+          "development": "較午報新增完成戰俘交換及雙方違約指控。",
+          "watch": "雙方公布的履約證據、調停方的監察結果、下一輪交換及談判安排。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/europe/russia-accuses-ukraine-violating-new-year-truce-700-pows-are-exchanged-2026-12-31/",
+              "publishedAt": "2026-12-31T10:35:10Z"
+            },
+            {
+              "name": "Associated Press",
+              "url": "https://apnews.com/article/bd174b4676c52a669054ea42af13f14a",
+              "publishedAt": "2026-12-31T07:45:02Z"
+            }
+          ]
+        },
+        {
+          "id": "netherlands-bank-cyber-incidents-dec-2026",
+          "category": "銀行、金融科技及支付",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "荷蘭央行確認銀行網安事故劇增，暫無全系統支付中斷跡象",
+          "summary": "荷蘭央行DNB表示，荷蘭及歐洲多地銀行網安活動上升，尚未確定共同原因；AI可能加速漏洞利用。央行與ECB及本地監管機構協調，截至公告未發現荷蘭支付系統出現廣泛中斷。當地16時新增FAQ。",
+          "background": "多家銀行因威脅限制部分數碼服務，ASN Bank今早曾宣布暫停新客戶開戶。",
+          "analysis": "行業級風險與個別銀行服務不可用並不相同。即使沒有整體支付中斷，企業或個人仍可能不能登入、付款或開戶。DNB建議保留替代支付方式；數據備份、復原驗證及客戶通知同樣關鍵。",
+          "development": "由個別銀行公告升級至央行跨機構評估；未確認共同入侵原因。",
+          "watch": "DNB後續更新、金融機構分階段復常、支付可用性及DORA事故通報。",
+          "sources": [
+            {
+              "name": "De Nederlandsche Bank（23:00 HKT更新FAQ）",
+              "url": "https://www.dnb.nl/algemeen-nieuws/nieuws-2026/dnb-werkt-nauw-samen-met-betrokken-partijen-bij-cyberincidenten/",
+              "publishedAt": "2026-12-31"
+            },
+            {
+              "name": "Reuters（更新稿）",
+              "url": "https://www.reuters.com/legal/litigation/dutch-lender-asn-bank-limits-services-after-cyber-threat-warning-2026-12-31/",
+              "publishedAt": "2026-12-31T08:18:58Z"
+            }
+          ]
+        },
+        {
+          "id": "china-xi-new-year-address-2027",
+          "category": "香港及中國",
+          "importance": 4,
+          "status": "一般",
+          "confidence": "官方確認",
+          "title": "習近平新年賀詞：中國2026年GDP預計約148萬億元，早前估計實質增長4.6%",
+          "summary": "習近平31日晚發表2027年新年賀詞，稱2026年GDP總量預計約148萬億元人民幣；同日較早的全國政協茶話會上，估計全年經濟增長約4.6%，處於3月訂立的4.5%至5%目標區間。賀詞強調科技、AI、民生及港澳長期繁榮穩定。",
+          "background": "今日公布12月製造業PMI為49.5，需求仍弱；年內增長受出口及製造業支撐，而內需與地產復甦不均。",
+          "analysis": "GDP估計顯示目標可能達成但不是統計局最終數字。技術投資和民生是政策方向，尚未公布投入規模；2027年需觀察內需能否改善，以及外部貿易摩擦會否抵銷出口動力。",
+          "development": "新增官方新年講話及GDP總量和增長初步估計。",
+          "watch": "國家統計局預定1月18日發布全年經濟數據、2027年刺激政策及內需變化。",
+          "sources": [
+            {
+              "name": "新華社／人民網（新年賀詞）",
+              "url": "https://cpc.people.com.cn/BIG5/n1/2026/1231/c64094-40861610.html",
+              "publishedAt": "2026-12-31T20:18:00+08:00"
+            },
+            {
+              "name": "Reuters（茶話會及賀詞更新稿）",
+              "url": "https://www.reuters.com/world/china/xi-says-china-attains-years-major-economic-goals-expects-growth-about-46-2026-12-31/",
+              "publishedAt": "2026-12-31T10:27:27Z"
+            }
+          ]
+        },
+        {
+          "id": "china-xinjiang-mers-2026",
+          "category": "科學、醫療及健康",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "WHO更新新疆MERS調查：一名無症狀家居接觸者抗體陽性，感染源未明",
+          "summary": "WHO於31日公布調查更新：烏魯木齊實驗室確診病例仍為3宗（1人死亡），已完成跟進的接觸者暫未通報二代確診病例。一名無症狀成年家居接觸者的中和抗體測試陽性，正在進一步調查，不能直接視為第四宗確診病例。",
+          "background": "三宗病例目前無已知共同流行病學聯繫，未報告發病前赴烏魯木齊以外地方或已知駱駝接觸。",
+          "analysis": "血清學發現值得重視，但須以第二份血樣及調查確定其意義，不能由單一抗體結果推斷持續人傳人。WHO此前全球風險評級為中等，正持續評估新證據。",
+          "development": "新增無症狀接觸者中和抗體陽性及進一步檢驗要求，病例總數不變。",
+          "watch": "第二份血樣、接觸者監察、感染來源、動物及人類監測、WHO更新風險評級。",
+          "sources": [
+            {
+              "name": "世界衞生組織（WHO）",
+              "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON639",
+              "publishedAt": "2026-12-31"
+            }
+          ]
+        },
+        {
+          "id": "year-end-oil-market-2026",
+          "category": "全球經濟及金融市場",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "油價逆轉早報跌勢：Brent及WTI晚間均升逾5%",
+          "summary": "Reuters報道截至香港22:27，Brent期貨升5.83%至每桶89.24美元，WTI升5.57%至80.61美元。WSJ同期報道近似升幅。美方據報重新評估伊朗政策，加上區內供應風險，推高價格。以上為盤中報價而非年結收市。",
+          "background": "早報已報道美國原油庫存意外增加與油價回落；今次反彈反映供應風險再受關注。",
+          "analysis": "供應風險溢價及節日期間流動性較薄可能放大價格變動。若高油價持續，運輸與能源成本及通脹預期均可能受壓；地緣緩和或供應過剩則可能逆轉升勢。",
+          "development": "晚間價格大幅逆轉，並非單純重述早報市場跌勢。",
+          "watch": "期貨最終結算價、下一交易時段、油運保險及供應數據。",
+          "sources": [
+            {
+              "name": "Reuters（更新稿，22:27 HKT報價）",
+              "url": "https://www.reuters.com/business/energy/oil-prices-rise-more-than-2-after-fresh-houthi-strikes-riyadh-2026-12-31/",
+              "publishedAt": "2026-12-31T01:53:11Z"
+            },
+            {
+              "name": "The Wall Street Journal",
+              "url": "https://www.wsj.com/finance/commodities-futures/oil-prices-bounce-back-on-worries-about-fresh-u-s-strikes-8a542ec5",
+              "publishedAt": "2026-12-31T14:22:00Z"
+            }
+          ]
+        },
+        {
+          "id": "india-kashmir-heavy-snow-disruption-2026",
+          "category": "科學、醫療及健康",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "補錄：印控克什米爾偏遠村落遭雪崩掩埋，當局稱至少65人死亡",
+          "summary": "Reuters及AP引述印度部長Jitendra Singh稱，連日暴雪後Gurez山谷GG Sheikh村發生嚴重雪崩，至少65人死亡，仍有失蹤者。偏遠地區通訊中斷導致消息延遲，惡劣天氣阻礙救援；最終人數未定。",
+          "background": "此前報道印控克什米爾大雪及交通中斷，這是新披露的嚴重災情。",
+          "analysis": "通信與道路中斷加重救援難度；此事件要求跨機構救援、醫療和物資協調。確切災難規模及成因須以救援與氣象調查結果為準。",
+          "development": "補錄本日稍早公佈、前三版未納入的重大災情。",
+          "watch": "救援進展、失蹤者核實、交通及通訊恢復。",
+          "sources": [
+            {
+              "name": "Reuters（更新稿）",
+              "url": "https://www.reuters.com/business/environment/dozens-feared-buried-under-avalanche-indian-kashmir-official-says-2026-12-31/",
+              "publishedAt": "2026-12-31T07:38:44Z"
+            },
+            {
+              "name": "Associated Press",
+              "url": "https://apnews.com/article/ee2e7bd2c5f334c38507dff66905db9a",
+              "publishedAt": "2026-12-31T09:02:41Z"
+            }
+          ]
+        },
+        {
+          "id": "woolworths-cyber-incident-dec-2026",
+          "category": "商業及企業動態",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "補錄：澳洲Woolworths披露網攻造成約10億澳元銷售拖累",
+          "summary": "Woolworths Group向澳洲證交所更新：12月8日至30日，早前網安事故令集團銷售額較原預期受拖累約10億澳元。重要企業及倉儲系統已復原，澳洲網上購物預計1月底前逐步恢復。",
+          "background": "公司12月4日及8日披露系統遭未授權存取，受影響範圍包括供應鏈及網上零售，聖誕前旺季影響最大。",
+          "analysis": "銷售拖累不等同淨利潤損失，也不是已核實的最終經濟成本。事故顯示企業IT中斷可同時影響庫存、線下營業及電商轉化；後續復原與加固費用可能進一步改變財務影響。",
+          "development": "補錄今日公司首次對截至30日銷售影響作上述量化，非新增入侵。",
+          "watch": "1月底服務復原、2月業績公布之實際盈利影響及客戶補救措施。",
+          "sources": [
+            {
+              "name": "Woolworths Group（ASX公告）",
+              "url": "https://www.woolworthsgroup.com.au/au/en/our-newsroom/media-releases/latest-news/2026/ASX-annoucement-31-dec-update-on-Woolworths-Group-cyber-incidents.html",
+              "publishedAt": "2026-12-31"
+            },
+            {
+              "name": "ABC News",
+              "url": "https://www.abc.net.au/news/2026-12-31/impact-woolworths-cyber-attack-1-billion-dollars/107547270",
+              "publishedAt": "2026-12-31"
+            }
+          ]
+        },
+        {
+          "id": "cambodia-crypto-fraud-case-dec-2026",
+          "category": "銀行、金融科技及支付",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "補錄：柬埔寨拘押涉逾12億美元加密貨幣交易疑犯，控罪包括洗錢",
+          "summary": "Reuters及Phnom Penh Post引述金邊法院12月30日聲明，一名朝鮮籍疑犯被羈押調查，涉及網絡詐騙、洗錢與偽造文件指控，相關加密貨幣交易額逾12億美元。",
+          "background": "柬埔寨正加強打擊跨境網絡詐騙及非法資金流，法院指控涉及北美受害者。",
+          "analysis": "交易總額不等於受害者實際損失或已確定犯罪所得，案件尚未定罪，亦未確認疑犯與朝鮮政府有聯繫。此案凸顯法幣出入金、身份核證、鏈上追蹤與跨境執法協調的重要性。",
+          "development": "補錄本日Reuters報道及前一日當地法院聲明的實質案件。",
+          "watch": "法院程序、資金追蹤和受害者核實，以及各國反洗錢信息交換。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/asia-pacific/cambodia-detains-north-korean-12-billion-cryptocurrency-fraud-charges-2026-12-31/",
+              "publishedAt": "2026-12-31T04:47:17Z"
+            },
+            {
+              "name": "Phnom Penh Post",
+              "url": "https://phnompenhpost.com/national/cambodia-charges-north-korean-over-online-fraud-1-2-billion-in-crypto-transactions/",
+              "publishedAt": "2026-12-30"
+            }
+          ]
+        },
+        {
+          "id": "us-jobless-claims-cyber-dec-2026",
+          "category": "美國及歐洲",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "美國首次申領失業救濟升至18.8萬宗，網安事故仍影響數據解讀",
+          "summary": "美國勞工部21:30 HKT公布，截至12月26日一週經季節調整首次申領失業救濟18.8萬宗，按週增6,000宗；四週均值18.625萬宗。較早一週持續申領163.7萬宗。",
+          "background": "部分州失業保險申領系統受網安事故影響，Reuters指有州暫停或限制處理新申請。",
+          "analysis": "申領數仍低，但系統中斷可能使數字被低估或延後，不能單憑此數據確認勞動市場強勁。要與就業報告及後續補報互相驗證。",
+          "development": "更新上週18.1萬宗初值與本週官方數據。",
+          "watch": "州級補報、1月8日就業數據及聯儲局利率預期。",
+          "sources": [
+            {
+              "name": "美國勞工部",
+              "url": "https://oui.doleta.gov/press/2026/123126.pdf#page=1",
+              "publishedAt": "2026-12-31T08:30:00-05:00"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/us/us-weekly-jobless-claims-edged-up-last-week-2026-12-31/",
+              "publishedAt": "2026-12-31T14:06:21Z"
+            }
+          ]
+        },
+        {
+          "id": "hk-hung-shui-kiu-university-town-2026",
+          "category": "香港及中國",
+          "importance": 3,
+          "status": "一般",
+          "confidence": "多方來源確認",
+          "title": "洪水橋大學城校園區收10份建議書，預計明年首季公布結果",
+          "summary": "教育局向傳媒表示，洪水橋大學城三幅校園區用地31日截止申請，共收到合資格院校10份建議書。多間資助及自資院校提交申請。政府預計2027年首季公布獲選院校及方案。",
+          "background": "北部都會區大學城計劃把專上教育、科技與產業布局相連，並為校舍建設提供貸款安排。",
+          "analysis": "申請反應顯示院校有意擴展北都布局；實際教育容量、投資與開工時間仍取決於評審、融資及基建。收到建議書不代表已批出用地。",
+          "development": "今日截止後首次公布建議書數目。",
+          "watch": "2027年首季評審結果、校舍進度與交通基建。",
+          "sources": [
+            {
+              "name": "香港01",
+              "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60427849/%E6%B4%AA%E6%B0%B4%E6%A9%8B%E5%A4%A7%E5%AD%B8%E5%9F%8E%E7%94%A8%E5%9C%B0%E6%88%AA%E6%A8%99-%E6%95%99%E8%82%B2%E5%B1%80%E6%8E%A510%E4%BB%BD%E5%BB%BA%E8%AD%B0%E6%9B%B8-%E5%85%AB%E5%A4%A7%E5%9D%87%E5%B7%B2%E6%8F%90%E4%BA%A4%E7%94%B3%E8%AB%8B",
+              "publishedAt": "2026-12-31"
+            },
+            {
+              "name": "香港商報",
+              "url": "https://hkcd.com/hkcdweb/content/2026/12/31/content_8793375.html",
+              "publishedAt": "2026-12-31T19:22:31+08:00"
+            },
+            {
+              "name": "香港教育局（計劃背景）",
+              "url": "https://www.edb.gov.hk/tc/edu-system/postsecondary/policy-doc/nmuthsk/index.html"
+            }
+          ]
+        },
+        {
+          "id": "china-yuan-year-end-2026",
+          "category": "全球經濟及金融市場",
+          "importance": 3,
+          "status": "一般",
+          "confidence": "單一來源",
+          "title": "在岸人民幣日間收市6.6688，全年升幅約4.8%",
+          "summary": "香港電台18:17報道，在岸人民幣日間收報每美元6.6688人民幣；引用Reuters計算，全年升值約4.8%，為六年最高。CFETS人民幣匯率指數新貨幣籃子權重元旦生效。",
+          "background": "Reuters早段報道人民幣受出口及外匯流入支持，美元走勢和利差仍構成變數。",
+          "analysis": "升值降低部分外幣支付成本，但對出口企業換算收入有不同影響；人民幣有效匯率與單一美元匯價亦不完全一致。此為日間收市及媒體計算，並非夜盤最終價。",
+          "development": "較早段市場預測新增日間收市及全年計算。",
+          "watch": "夜盤最終收市、元旦後新籃子權重和美元利率變化。",
+          "sources": [
+            {
+              "name": "香港電台（引Reuters計算）",
+              "url": "https://gbcode.rthk.hk/TuniS/news.rthk.hk/rthk/ch/component/k2/1883551-20261231.htm?spTabChangeable=0",
+              "publishedAt": "2026-12-31T18:17:00+08:00"
+            },
+            {
+              "name": "Reuters（早段市場背景）",
+              "url": "https://www.reuters.com/markets/asia/chinas-yuan-poised-best-year-since-2020-exports-fx-inflows-fuel-gains-2026-12-31/",
+              "publishedAt": "2026-12-31T04:12:23Z"
+            }
+          ]
+        },
+        {
+          "id": "europe-market-year-end-2026",
+          "category": "全球經濟及金融市場",
+          "importance": 3,
+          "status": "一般",
+          "confidence": "多方來源確認",
+          "title": "英股全年漲逾10%，歐洲STOXX 600全年升11.9%",
+          "summary": "英國富時100指數縮短交易日收約10,954點，全年漲逾10%，連續第六年錄得升幅。Reuters報道STOXX 600年結升11.9%，連續第四年上升。",
+          "background": "能源、資源股在今年市場中表現突出；部分科技股受到AI投資回報及估值擔憂拖累。",
+          "analysis": "不同市場的行業成分、商品曝險及匯率令年度報酬差異顯著，不能將股市升幅直接等同當地經濟增長。英股年度升幅的媒體計算略異，故採逾10%的表述。美股尚未收市，不列全年最終數字。",
+          "development": "新增歐英年結收市結果。",
+          "watch": "2027年首個交易日、能源價格及央行利率預期。",
+          "sources": [
+            {
+              "name": "Reuters（英股，更新稿）",
+              "url": "https://www.reuters.com/business/finance/londons-ftse-muted-year-end-trade-heads-sixth-straight-annual-gain-2026-12-31/",
+              "publishedAt": "2026-12-31T10:09:48Z"
+            },
+            {
+              "name": "Reuters（歐股，更新稿）",
+              "url": "https://www.reuters.com/markets/europe/european-stocks-muted-year-end-trade-set-yearly-gain-2026-12-31/",
+              "publishedAt": "2026-12-31T08:12:47Z"
+            },
+            {
+              "name": "Proactive Investors（英股收市）",
+              "url": "https://www.proactiveinvestors.com/companies/news/1104164/markets-live-ftse-100-eyes-ninth-straight-gain-as-oil-surges-ahead-of-year-end-finish-1104164.html",
+              "publishedAt": "2026-12-31"
+            }
+          ]
+        },
+        {
+          "id": "brunello-cucinelli-cyber-incident-2026",
+          "category": "AI、科技及網絡安全",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "單一來源",
+          "title": "補錄：Brunello Cucinelli接獲資料勒索要求，營運暫正常",
+          "summary": "Reuters引述意大利奢侈品牌Brunello Cucinelli聲明稱，公司收到要求支付款項以免被公開資料的威脅。資料可能涉及顧客及員工等個人信息，範圍仍在調查；公司稱未發現資料被竄改，營運正常。",
+          "background": "公司12月16日曾披露網安事件，本次可能與之有關。",
+          "analysis": "營運正常不排除資料外洩風險。勒索方聲稱取得的內容與最終確認資料範圍可能不同；目前未取得公司公告全文，依Reuters對聲明的報道。",
+          "development": "補錄新增勒索要求及資料範圍評估。",
+          "watch": "公司法定通報、受影響人士通知及取證結論。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/legal/government/italys-brunello-cucinelli-receives-payment-demand-after-cyberattack-2026-12-31/",
+              "publishedAt": "2026-12-31"
+            }
+          ]
+        },
+        {
+          "id": "hk-colorectal-screening-2027",
+          "category": "科學、醫療及健康",
+          "importance": 3,
+          "status": "一般",
+          "confidence": "官方確認",
+          "title": "補錄：香港大腸癌篩查計劃元旦更新合資格出生年份",
+          "summary": "衞生署宣布1951至1977年出生的合資格香港居民自1月1日起可參加政府資助大腸癌篩查計劃；計劃針對50至75歲沒有相關症狀者，並按出生年份逐年更新。",
+          "background": "計劃透過家庭醫生提供大便免疫化學測試，陽性者轉介資助大腸鏡檢查。截至11月底約64萬人已參加。",
+          "analysis": "此為年度資格更新，讓新踏入目標年齡的群組獲取預防服務，而非全新篩查政策。篩查有助早期發現，須留意參與資格和醫療專業評估。",
+          "development": "補錄16:57官方公布的元旦資格變更。",
+          "watch": "新合資格人士參與情況、醫健通及家庭醫生服務安排。",
+          "sources": [
+            {
+              "name": "香港衞生署",
+              "url": "https://www.info.gov.hk/gia/general/202612/31/P2026123100517.htm",
+              "publishedAt": "2026-12-31T16:57:00+08:00"
+            }
+          ]
+        }
+      ],
+      "note": "排程時段為2026-12-31 23:00 HKT；實際截稿及提交發布時間為2026-12-31 23:16:01 HKT（延後）。研究窗口由18:10:45 HKT上一版發布起，另補錄此前未報道的重大消息。部分來源為更新稿，原始發稿時間早於最新內文；美股仍未收市，未列最終年度數據。",
+      "dailyRecap": [
+        "08:00：聯儲局12月紀要偏鷹，幾乎所有與會者預期仍須加息；Maybank新加坡網銀驗證弱點及意大利網安事故劇增受關注。",
+        "12:00：中國製造業PMI 49.5仍收縮，人行年結日淨投放7,820億元；新加坡企業新元支票明日起停止處理，IATA充電器新規亦將生效。",
+        "18:00：美國公布後量子密碼轉型優先清單，精煉銅新關稅明年15%；中國三部金融法律將於4月1日施行。香港公布財資中心稅惠改革及創科基金進展，恒指全年跌11.15%、科指跌逾36%。",
+        "23:00：伊朗外交警告推高油價，俄烏交換戰俘但停火爭議持續；荷蘭央行確認網安事件增多。習近平新年賀詞公布GDP估計，WHO公布新疆MERS血清調查新增發現。",
+        "全年市場收官尚未完整：英歐主要股指已收市，美股及紐約部分期貨仍在交易。"
+      ],
+      "tomorrowWatch": [
+        "元旦：美國對進口精煉銅15%關稅開始適用，觀察現貨及期貨價格、供應鏈與合約調整。",
+        "新加坡企業新元支票停止新清算安排，關注企業付款、替代電子轉帳及例外處理。",
+        "IATA外置充電器容量規則變更、香港大腸癌篩查出生年份更新。",
+        "俄烏跨年停火監察及伊朗、美國正式外交表態；年假後能源市場報價。",
+        "DNB、ECB及各銀行服務復原、重要付款是否暢通；MERS接觸者及救援部門是否公布新資料。",
+        "主要市場元旦休市，勿將薄弱流動性或未收市價格等同最終年度表現。"
+      ]
     }
   ]
 }
