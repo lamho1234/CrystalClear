@@ -382,6 +382,347 @@
       ],
       "publishedAt": "2026-12-31T08:02:50+08:00",
       "note": "原定香港時間12月31日08:00；實際截稿08:02（HKT）。研究窗口由上期成功發布（12月30日23:08:47 HKT）至截稿，並補錄前期遺漏重大消息。匿名消息按單一來源處理；未獨立核實的內容不作已確認事實。"
+    },
+    {
+      "slot": "12:00",
+      "summary": "中國12月製造業PMI升至49.5但仍處收縮，人行年結日淨投放7,820億元。俄方正式公布跨年停火命令，美方續助監察；Reuters調查揭中國晶片設備及維修對海外依賴。新加坡企業新元支票明日起停止清算，歐盟零毀林商品規則主要義務開始適用，IATA明日起收緊充電器容量限制。補錄美國國防部中國軍力評估與馬耳他BOV第三方付款復常。",
+      "importance": 4,
+      "highlights": [
+        "中國12月製造業仍處收縮，生產回升而新訂單偏弱。",
+        "人行年結日大額隔夜逆回購，操作利率不變。",
+        "俄方確認跨年停火命令、美方協助監察，履約仍待核實。",
+        "美國晶片限制預計成法，設備維修及零件供應受關注。",
+        "新加坡企業新元支票清算切換；歐盟EUDR主要義務開始適用。"
+      ],
+      "stories": [
+        {
+          "id": "ukraine-holiday-ceasefire-2026",
+          "category": "國際政治及地緣政治",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "俄方正式通報跨年臨時停火，美方續協助監察",
+          "summary": "俄羅斯國防部31日通報已下達跨年臨時停火命令。Reuters引述美軍歐洲司令部稱，將延續聖誕停火時所用的溝通及監察機制；烏軍仍呼籲民眾遵從空襲警報。報道當時未有即時違規消息，不代表全面核實停火。",
+          "background": "今早已報道約定的跨年停火時段開始，美方協調再一輪談判；領土與安全安排仍未解決。",
+          "analysis": "有監察機制與正式命令可降低短期誤判，為修復民生設施提供機會，但雙方對違規及回應的定義可能不同；短期停火並非永久和平協議。",
+          "development": "由約定時間開始推進至俄方公開確認命令，以及美方說明監察安排。",
+          "watch": "雙方違規指控是否獲獨立核實、人道及電力修復進度、1月談判安排。",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1883480-20261231.htm?spTabChangeable=0",
+              "publishedAt": "2026-12-31T09:09:00+08:00"
+            },
+            {
+              "name": "Reuters（更新稿，原頁初始日期較早）",
+              "url": "https://www.reuters.com/world/russian-air-attack-strikes-buildings-kyiv-mayor-says-2026-12-29/"
+            }
+          ]
+        },
+        {
+          "id": "china-pmi-dec-2026",
+          "category": "香港及中國",
+          "importance": 4,
+          "status": "突發",
+          "confidence": "官方確認",
+          "title": "中國12月製造業PMI升至49.5，仍連續三個月收縮",
+          "summary": "官方製造業PMI由49.4微升至49.5。生產指數升至51.2，新訂單降至49.3；大、中、小企業PMI分別為50.8、48.1及47.0。非製造業PMI為50.0，綜合PMI為50.4。",
+          "background": "PMI以50為榮枯分界，反映企業經營情況相對上月的變化，而非GDP增速。",
+          "analysis": "生產改善快於需求，大小企業景氣分化加劇，小企營收及資金周轉仍可能承壓。新一年消費支持及信貸措施能否轉化為訂單，較單一總指數更重要。外需和貿易摩擦仍是不確定因素。",
+          "development": "國家統計局今早公布12月數據，確認製造業未重回擴張。",
+          "watch": "2027年1月PMI、消費及出口訂單、企業盈利及政策傳導。",
+          "sources": [
+            {
+              "name": "中國國家統計局",
+              "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261231_1966220.html",
+              "publishedAt": "2026-12-31T09:30:00+08:00"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/chinas-factory-sector-extends-contraction-december-pmi-shows-2026-12-31/",
+              "publishedAt": "2026-12-31T01:39:47Z"
+            }
+          ]
+        },
+        {
+          "id": "us-ai-chip-export-tracking-2026",
+          "category": "AI、科技及網絡安全",
+          "importance": 4,
+          "status": "分析",
+          "confidence": "單一來源",
+          "title": "Reuters調查：中國晶片廠維修及設備供應依賴海外，新限制或擴大影響",
+          "summary": "Reuters檢視逾50份此前未公開報道的中國企業文件，指出部分廠商仍依賴外國設備、零件和專業維修。美國《Export Controls Modernization Act of 2026》預計美國時間1月1日成法，涉及先進晶片及相關製造設備的限制；具體執行規則仍待公布。",
+          "background": "國會已通過S.6088；特朗普早前表示不簽署但容許其成法。現有設備的服務及零件供應是新增關注點。",
+          "analysis": "維修及零件限制可能令已投產產線的稼動率和良率承壓，影響擴產；亦可能影響荷蘭、日本及美國供應商收入，加快本土替代投資。實際範圍取決於行政規則、盟友配合與豁免安排。",
+          "development": "新調查提供企業文件層面的證據；對依賴程度的判斷來自Reuters，並非獨立全面產業普查。法案文本另有官方來源。",
+          "watch": "正式成法紀錄、BIS執行細則、設備維修和零件適用範圍、中方反應。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/china/china-reliant-foreign-chipmaking-gear-us-curbs-loom-records-show-2026-12-31/",
+              "publishedAt": "2026-12-31T02:15:19Z"
+            },
+            {
+              "name": "美國Government Publishing Office（國會通過文本）",
+              "url": "https://www.govinfo.gov/app/details/BILLS-119s6088enr/summary"
+            },
+            {
+              "name": "AP（早前成法時間報道）",
+              "url": "https://apnews.com/article/c71d4ef00d5decd2a4ab04734edd265d"
+            }
+          ]
+        },
+        {
+          "id": "china-pboc-year-end-liquidity-2026",
+          "category": "全球經濟及金融市場",
+          "importance": 4,
+          "status": "突發",
+          "confidence": "多方來源確認",
+          "title": "人行隔夜逆回購9,935億元，年結日淨投放7,820億元",
+          "summary": "人民銀行今日以1.25%利率進行9,935億元人民幣隔夜逆回購，扣除2,115億元到期量後淨投放7,820億元，為12月1日以來最大單日操作規模。人民幣中間價報6.6988兌1美元，再創近四年半高位。",
+          "background": "年末銀行及企業結算需求可推高短期資金需求；中間價與市場即期匯率是不同指標。",
+          "analysis": "短期投放有助穩定年末資金市場及支付結算，並不等於降息或永久增發流動性。人民幣中間價偏強可能降低部分美元進口成本，出口商則須管理匯率風險。",
+          "development": "今早新增大額淨投放，利率未變；人民幣中間價較前日再升10點子。",
+          "watch": "跨年後公開市場操作到期情況、短期資金利率、在岸與離岸人民幣走勢。",
+          "sources": [
+            {
+              "name": "香港電台（逆回購）",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1883484-20261231.htm?spTabChangeable=0",
+              "publishedAt": "2026-12-31T09:52:00+08:00"
+            },
+            {
+              "name": "國際金融報",
+              "url": "https://ifnews.com/article/2026/12/31/899074.html",
+              "publishedAt": "2026-12-31T09:21:00+08:00"
+            },
+            {
+              "name": "香港電台（中間價）",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1883481-20261231.htm?spTabChangeable=0",
+              "publishedAt": "2026-12-31T09:22:00+08:00"
+            }
+          ]
+        },
+        {
+          "id": "singapore-sgd-corporate-cheque-cessation-2027",
+          "category": "銀行、金融科技及支付",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "新加坡企業新元支票明日起停止處理，渣打今日11時截票",
+          "summary": "新加坡銀行業協會（ABS）確認，2027年1月1日起全體銀行不再處理企業開出的新加坡元支票。渣打新加坡的今天存入截止時間為11:00；錯過須與付款方另行安排。個人新元支票、銀行本票及美元支票仍保留。",
+          "background": "銀行業已於2026年初停止提供新的新元企業支票簿等服務。EDP及EDP+專門支援延期付款。",
+          "analysis": "企業須把紙本付款、批核、對賬及例外處理移到電子支付；EDP在收款方要求付款時扣款，EDP+發出時即扣款以降低未能支付風險。風險由紙本遺失和清算延誤，部分轉向電子授權、流動性及操作韌性。",
+          "development": "今日為清算切換前最後存入日；渣打指定截票時間已過。這是既定政策落地而非新宣布。",
+          "watch": "2027年首個工作日清算及退票、電子延期付款採用率、營運和客戶支援情況。",
+          "sources": [
+            {
+              "name": "Association of Banks in Singapore（官方FAQ）",
+              "url": "https://abs.org.sg/docs/library/corporate-and-retail-faqs.pdf"
+            },
+            {
+              "name": "ABS（EDP/EDP+公告及FAQ）",
+              "url": "https://abs.org.sg/docs/library/abs-announces-launch-of-electronic-deferred-payment-solutions.pdf"
+            },
+            {
+              "name": "Standard Chartered Singapore（客戶通知）",
+              "url": "https://www.sc.com/sg/important-information/sgd-corp-cheque-cessation/"
+            }
+          ]
+        },
+        {
+          "id": "eu-deforestation-regulation-eudr-2026",
+          "category": "美國及歐洲",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "補錄：歐盟零毀林商品規則主要義務昨日開始適用",
+          "summary": "歐盟EUDR主要義務自12月30日起適用於大中型企業，以及已受舊木材規例涵蓋的微小型企業；其他符合過渡條件的小微企可至2027年6月30日。牛、可可、咖啡、棕櫚油、大豆、橡膠、木材等相關商品及衍生品須符合法規的溯源及盡職審查要求。",
+          "background": "法規2023年已生效，主要合規義務延後兩次，部分新增產品另有過渡期。",
+          "analysis": "支持者認為措施可透過採購要求降低森林破壞風險；進出口商則面對供應商資料、合規系統與追溯成本，亦可能影響小農接入歐盟市場。不是所有商品及企業同日適用。",
+          "development": "補錄12月30日既定義務進入實施期，而非宣布新禁令。",
+          "watch": "實際執法、海關處理、供應鏈資料可得性及各地出口商調整。",
+          "sources": [
+            {
+              "name": "European Commission（Access2Markets）",
+              "url": "https://trade.ec.europa.eu/access-to-markets/en/news/eudr-regulation-takes-effect-30-december-2026",
+              "publishedAt": "2026-12-17"
+            },
+            {
+              "name": "European Commission（EUDR時間表）",
+              "url": "https://environment.ec.europa.eu/topics/forests/eu-deforestation-regulation-eudr_en"
+            },
+            {
+              "name": "Le Monde",
+              "url": "https://www.lemonde.fr/en/environment/article/2026/12/30/europe-restricts-market-access-for-products-linked-to-deforestation-a-flagship-measure-of-the-green-deal_6816097_114.html",
+              "publishedAt": "2026-12-30"
+            }
+          ]
+        },
+        {
+          "id": "china-military-power-report-2026",
+          "category": "國際政治及地緣政治",
+          "importance": 4,
+          "status": "分析",
+          "confidence": "多方來源確認",
+          "title": "補錄：五角大樓發布中國軍力年度評估，關注台海危機外溢",
+          "summary": "美國國防部12月29日向國會提交年度中國軍事力量評估，認為2025年間中國軍事能力及台海周邊活動有所增強，區域危機牽涉美國及盟友的風險升高。報告亦指出軍方反腐可能短期影響指揮及現代化進程。",
+          "background": "北京主張台灣是中國一部分，台灣實行自我管治；美國與台灣維持非官方關係。",
+          "analysis": "報告代表美國國防部的安全評估而非對中國政策的獨立定論。軍事能力增長不等同已作出武力決定，更不能由此預測開戰時間；外交溝通及危機管理仍是關鍵。",
+          "development": "補錄12月29日發布、30日多家媒體跟進的年度評估。",
+          "watch": "北京及台北正式回應、美方區域政策、危機溝通及外交互動。",
+          "sources": [
+            {
+              "name": "AP",
+              "url": "https://apnews.com/article/28b02624fff6da232ee2d16468519cfe",
+              "publishedAt": "2026-12-30T10:16:19Z"
+            },
+            {
+              "name": "USNI News（報告內容）",
+              "url": "https://news.usni.org/2026/12/30/pentagon-annual-report-on-chinese-military-and-security-developments-3",
+              "publishedAt": "2026-12-30"
+            },
+            {
+              "name": "Politico",
+              "url": "https://www.politico.com/news/2026/12/30/pentagon-warns-china-is-gearing-up-for-taiwan-01230603",
+              "publishedAt": "2026-12-30T08:27:19-05:00"
+            }
+          ]
+        },
+        {
+          "id": "malta-bov-cyber-incident-2026",
+          "category": "銀行、金融科技及支付",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "單一來源",
+          "title": "補錄：馬耳他BOV行政總裁確認恢復第三方付款，網銀仍未全面復常",
+          "summary": "BOV行政總裁30日向媒體確認，銀行可再次處理客戶與第三方之間的收付款；主席稱沒有客戶存款損失。部分網上銀行服務仍停用，銀行卡在實體商戶及ATM運作。",
+          "background": "昨晚已報道部分薪金及學生津貼可處理；早前銀行披露部分基本客戶資料受影響。",
+          "analysis": "付款基礎設施與網銀介面分階段復常，顯示分離關鍵支付及客戶渠道有助降低系統性影響，但不可將恢復結算等同所有渠道安全或已完成資料外洩調查。",
+          "development": "補錄管理層直接確認第三方收付款可用，較昨晚已知的個別關鍵付款進展更明確。",
+          "watch": "手機及網銀全面復常、資料保密性調查、交易對賬及客戶補救。",
+          "sources": [
+            {
+              "name": "MaltaToday（管理層訪問）",
+              "url": "https://www.maltatoday.com.mt/news/national/146593/watch__bov_bosses_say_no_customer_deposits_lost_payment_systems_restored",
+              "publishedAt": "2026-12-30T15:51:00+01:00"
+            },
+            {
+              "name": "Reuters（先前部分復常）",
+              "url": "https://www.reuters.com/technology/maltas-biggest-bank-keeps-online-services-suspended-third-day-over-cyber-fears-2026-12-30/"
+            }
+          ]
+        },
+        {
+          "id": "iata-power-bank-rules-2027",
+          "category": "商業及企業動態",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "IATA明日起收緊外置充電器上機規則，取消超過100Wh的批准例外",
+          "summary": "IATA第68版危險品規則2027年1月1日起適用，乘客及機組人員不得攜帶超過100Wh的鋰離子外置充電器；每名乘客最多兩個，按既有規則須隨身攜帶而非寄艙。飛行期間不可為充電器本身充電；不建議以它為其他設備充電，部分航空公司另有較嚴要求。",
+          "background": "ICAO已於2026年3月修訂充電器相關技術指引。此前航空公司可酌情批准若干100至160Wh充電器。 香港此前亦公布外置充電器火警數字，屬相關安全背景。",
+          "analysis": "新限制減少高容量鋰電池引發機艙火警的風險，航空公司和機場須更新旅客資訊及安檢程序。個別承運人採用更嚴格規則的情況仍需留意。",
+          "development": "由既有安全指引推進至明日新版業界規則的容量限制。",
+          "watch": "航空公司實施細則、旅客對容量標示的理解及相關安全事件。",
+          "sources": [
+            {
+              "name": "IATA（第68版重大變更）",
+              "url": "https://www.iata.org/contentassets/9dece0d6bb3c41d2bd95456b18215908/dgr-68-en-significant-changes.pdf#page=1"
+            },
+            {
+              "name": "ICAO（2026年3月規則）",
+              "url": "https://www.icao.int/news/new-power-bank-restrictions-will-safeguard-international-aviation",
+              "publishedAt": "2026-03-27"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1883500-20261231.htm?spTabChangeable=0",
+              "publishedAt": "2026-12-31T11:37:00+08:00"
+            }
+          ]
+        },
+        {
+          "id": "south-korea-inflation-dec-2026",
+          "category": "全球經濟及金融市場",
+          "importance": 3,
+          "status": "突發",
+          "confidence": "多方來源確認",
+          "title": "韓國全年通脹升至2.7%，12月CPI按年升2.9%",
+          "summary": "韓國官方數據顯示2026年全年CPI升2.7%，高於2025年的2.1%；12月按年升2.9%，較11月2.8%加快，按月升0.4%。韓國央行副行長預期2027年1月通脹約3%。",
+          "background": "韓國央行通脹目標為2%，價格壓力仍高於目標。",
+          "analysis": "高通脹及服務價格壓力令央行較難立即放寬政策；較高融資成本可抑制家庭與企業需求。能源價格及匯率變化可能影響未來通脹走勢，央行尚未決定下次利率。",
+          "development": "今日公布年末CPI，央行亦提供1月初步展望。",
+          "watch": "下次議息、韓圜、油價、核心通脹與消費數據。",
+          "sources": [
+            {
+              "name": "Yonhap（央行展望）",
+              "url": "https://en.yna.co.kr/view/AEN20261231002100320?section=economy-finance%2Feconomy",
+              "publishedAt": "2026-12-31T10:01:00+09:00"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/asia-pacific/south-korea-inflation-quickens-27-2026-keeps-policy-tightening-bias-alive-2026-12-30/"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1883475-20261231.htm?spTabChangeable=0",
+              "publishedAt": "2026-12-31T09:04:00+08:00"
+            }
+          ]
+        },
+        {
+          "id": "hk-ipcc-appointments-2027",
+          "category": "香港及中國",
+          "importance": 3,
+          "status": "一般",
+          "confidence": "官方確認",
+          "title": "香港政府委任陳祖恒、簡慧敏為監警會副主席",
+          "summary": "政府公布新一任監警會副主席及成員名單：陳祖恒和簡慧敏任副主席，另委任四名新成員及續任六名成員，任期由2027年1月1日起為期兩年。",
+          "background": "監警會履行法定監察警方處理投訴的職能。",
+          "analysis": "換屆維持監察機構運作的延續性；人事任命本身不代表投訴審查程序或權力已改變，成效須視實際監察及透明度。",
+          "development": "今日公布名單，明日起任期生效。",
+          "watch": "新任期工作重點、監察報告及投訴處理數據。",
+          "sources": [
+            {
+              "name": "香港政府新聞公報",
+              "url": "https://www.info.gov.hk/gia/general/202612/31/P2026123000426.htm",
+              "publishedAt": "2026-12-31"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1883491-20261231.htm?spTabChangeable=0",
+              "publishedAt": "2026-12-31T10:34:00+08:00"
+            }
+          ]
+        },
+        {
+          "id": "epl-title-race-2026-27",
+          "category": "體育",
+          "importance": 3,
+          "status": "一般",
+          "confidence": "多方來源確認",
+          "title": "補錄：阿仙奴反勝富咸2比1，以六分優勢進入2027年",
+          "summary": "英超阿仙奴作客勝富咸2比1，18輪41分領先曼城六分。曼聯則以2比0擊敗新特蘭，利物浦5比2反勝阿士東維拉。",
+          "background": "阿仙奴早前和水晶宮，優勢一度收窄；曼城本輪與愛華頓打和。",
+          "analysis": "節日期間的結果令爭冠差距擴大，但賽季未過半，密集賽程及傷患仍可改變排名。",
+          "development": "補錄今早未收錄的12月30日英超賽果。",
+          "watch": "2027年1月首輪賽事、兩支爭冠球隊狀態及傷患。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/sports/soccer/arsenal-go-six-points-clear-with-win-fulham-man-utd-rise-2026-12-30/",
+              "publishedAt": "2026-12-30T21:42:14Z"
+            },
+            {
+              "name": "Arsenal官方精華",
+              "url": "https://www.youtube.com/watch?v=sR7-NUghLyA",
+              "publishedAt": "2026-12-30"
+            }
+          ]
+        }
+      ],
+      "note": "實際截稿：2026-12-31 12:11 HKT。研究窗口自同日08:02:50 HKT上一成功版本至截稿，另補錄此前未收錄的重要發展；午間版延後發布。港股半日市最終收市數據未及查核，留待後續更新。",
+      "publishedAt": "2026-12-31T12:11:55+08:00"
     }
   ]
 }
