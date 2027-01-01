@@ -182,6 +182,13 @@ weeks[4].daily=weeks[4].daily||{};
 weeks[4].daily["2026-12-31"]={"date":"2026-12-31","summary":"重新同步後無新增運動紀錄；本週累積1課、5.04km、33:30。","analysis":"30 Dec跑步分段再次核實，首末完整公里7:10及6:04/km，平均心率128及150；不能判定心率漂移。上週6課、2:45:51，本週尚未完結。FTP設定195W，非實測。","advice":"元旦如精神及雙腿良好，優先30分鐘輕鬆單車（主課105–120W，RPE2–3）或輕鬆泳技術；不補課、不測FTP。正式課表及週結不變。"};
 // DAILY_W4_20261231_END
 
+// DAILY_W4_20270101_BEGIN
+weeks[4]=weeks[4]||{};
+weeks[4].actual={"totalMinutes":33.5,"swimKm":0,"bikeKm":0,"runKm":5.04,"sessions":1,"completion":"Plan pending · not assessable","notes":"截至1 Jan 22:33 HKT：1課，33:30，跑步5.04km（記錄時數100%）。28–29 Dec、31 Dec及1 Jan與其他運動類別無紀錄，不等於確認休息。正式課表尚待確認，不計算完成率。","logs":[["30 Dec","Outdoor run","5.04 km","33:30",140]]};
+weeks[4].daily=weeks[4].daily||{};
+weeks[4].daily["2027-01-01"]={"date":"2027-01-01","summary":"重新同步所有運動類別，無新增紀錄；本週累積1課、5.04km、33:30。","analysis":"30 Dec跑步分段再次核實，首末完整公里7:10及6:04/km；配速不同，不能判定心率漂移。上週同期4課、2:04:48，本週記錄時數較少。FTP設定195W，非實測。","advice":"週末若精神及雙腿良好，優先30–45分鐘輕鬆單車，主課105–120W、RPE2–3；如有足球則避免疊加長課。可選20–30分鐘輕鬆泳技術。不補課、不測FTP，正式課表及週結不變。"};
+// DAILY_W4_20270101_END
+
 const ms=86400000,rt=Date.parse(race.date+'T00:00:00Z'),st=Date.parse(race.start+'T00:00:00Z');
 const esc=s=>String(s??'').replace(/[&<>"']/g,x=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[x]));
 const fmt=new Intl.DateTimeFormat('en-GB',{day:'numeric',month:'short',timeZone:'UTC'});
