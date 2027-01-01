@@ -375,6 +375,245 @@
         }
       ],
       "note": "未取得 scheduled_for，按執行時最近已到的香港08:00時段編製。研究窗口：2026-12-31 23:16:01 HKT（上次成功發布）至2027-01-01 08:08 HKT實際截稿；補錄上期遺漏重大新聞。部分原文僅提供日期或未明示時區，不虛構時間。延遲發布。"
+    },
+    {
+      "slot": "12:00",
+      "publishedAt": "2027-01-01T12:06:13+08:00",
+      "summary": "廣州中院宣告恒大地產集團破產；賴清德回應特朗普涉台及晶片言論；韓國全年出口首次突破萬億美元；聯合國領導及美國代表過渡；Anthropic承諾整改私隱與供應商管理；印度電子銀行欺詐補償新規生效。另補充澳門控煙規例及年結美債、匯率資料。",
+      "importance": 4,
+      "highlights": [
+        "恒大地產境內法律實體正式破產，並非所有關聯公司同步清算。",
+        "韓國12月出口增103.3%，半導體出口增258.5%。",
+        "台灣元旦談話重申兩岸交流條件及台海現狀；美國正式政策變動尚未確認。",
+        "印度電子銀行小額欺詐補償進入實施日，Anthropic承諾審查資料及供應商。"
+      ],
+      "stories": [
+        {
+          "id": "china-evergrande-onshore-bankruptcy-2026",
+          "category": "香港及中國",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "廣州中院宣告恒大地產集團破產，境內清算進入新階段",
+          "summary": "廣州中院於2026年12月31日裁定宣告恒大地產集團有限公司破產。據法院公告及媒體報道，專項審計和資產清查顯示公司不能清償到期債務、資產不足以覆蓋全部負債，亦無人提出重整或和解申請。",
+          "background": "法院早於2026年8月21日受理該公司的破產清算並委任管理人。本案是境內恒大地產集團這一法律實體的程序，須與其他關聯公司的債務及境外清盤區分。",
+          "analysis": "正式破產裁定有助明確清算路徑，但不等於所有資產即時分配或未交付住宅問題已解決。銀行、供應商及購房者的實際回收或交付情況仍取決於資產處置、債權確認與具體安排。對房地產市場的新增衝擊取決於此前風險已被吸收多少。",
+          "development": "補錄跨年裁定：今早09:33澎湃及10:16 Reuters跟進已由受理清算進展至正式破產裁定。",
+          "watch": "管理人資產處置和債權分配報告、在建項目交付安排、金融機構後續披露。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/legal/litigation/china-court-declares-evergrandes-main-property-unit-bankrupt-2027-01-01/",
+              "publishedAt": "2027-01-01T02:16:15Z"
+            },
+            {
+              "name": "澎湃新聞",
+              "url": "https://m.thepaper.cn/newsDetail_forward_34831150",
+              "publishedAt": "2027-01-01T09:33:00+08:00"
+            },
+            {
+              "name": "全國企業破產重整案件信息網（管理人早期債權公告）",
+              "url": "https://pccz.court.gov.cn/pcajxxw/pcgg/ggxq?id=4eaffaf8938d4594a275b2d59f286b51",
+              "publishedAt": "2026-08-21"
+            }
+          ]
+        },
+        {
+          "id": "us-taiwan-semiconductor-remarks-2026",
+          "category": "國際政治及地緣政治",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "賴清德元旦談話回應特朗普涉台及半導體言論，重申維持台海現狀",
+          "summary": "賴清德元旦表示願在對等、尊嚴及尊重台灣民意的基礎上與中國交流，重申反對以武力或脅迫改變現狀。在會後答問中，他否定特朗普近日將台灣晶片產業描述為中國的一部分的說法，並以台積電赴美投資為例闡述其立場。",
+          "background": "特朗普周末社交媒體涉台措辭引起台灣對美方政策是否改變的疑慮；北京一直主張對台擁有主權，台灣政府拒絕此立場。",
+          "analysis": "賴的談話同時傳遞維持交流和強化安全的訊號。重要的是區分領導人措辭與正式政策行動；目前無新證據證明美國已修改其一中政策。兩岸政治風險亦可能影響先進晶片跨境投資與供應鏈信心。",
+          "development": "新增元旦正式談話及會後公開回應，非重複昨日習近平新年賀詞。",
+          "watch": "美國國務院正式回應、北京對賴談話的回應、台海局勢及台美經貿政策。",
+          "sources": [
+            {
+              "name": "中央社",
+              "url": "https://www.cna.com.tw/news/aipl/202701010034.aspx",
+              "publishedAt": "2027-01-01T09:01:00+08:00"
+            },
+            {
+              "name": "中央社（會後答問）",
+              "url": "https://www.cna.com.tw/news/aipl/202701010044.aspx",
+              "publishedAt": "2027-01-01"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/china/taiwan-president-says-taiwan-is-taiwan-china-is-china-after-trump-remark-2027-01-01/",
+              "publishedAt": "2027-01-01T02:06:09Z"
+            }
+          ]
+        },
+        {
+          "id": "south-korea-exports-dec-2026",
+          "category": "全球經濟及金融市場",
+          "importance": 4,
+          "status": "一般",
+          "confidence": "官方確認",
+          "title": "韓國12月出口按年倍增，2026全年出口首次突破1萬億美元",
+          "summary": "韓國產業通商部公布，2026年12月出口按年增103.3%至1,413億美元，半導體出口增258.5%至744.5億美元，均創單月紀錄。全年出口增68.2%至約1.193萬億美元；全年貿易順差約4,048億美元。",
+          "background": "AI基礎設施投資與年末晶片出貨需求推高出口；半導體以外的12月出口亦按年增37%。官方預計全年出口排名升至全球第四，仍待國際完整統計。",
+          "analysis": "數據顯示AI需求已明顯傳導至實體貿易，但出口金額並非出貨量，價格、基數和庫存週期也會影響數字。高度依賴半導體意味着AI資本開支減速、保護主義及記憶體價格回落均可能放大波動。",
+          "development": "新增元旦公布的完整12月及全年官方數據。",
+          "watch": "2027年首季半導體訂單、記憶體價格、主要市場貿易措施、韓國國內需求及全年出口排名。",
+          "sources": [
+            {
+              "name": "韓國產業通商部",
+              "url": "https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172611/view",
+              "publishedAt": "2027-01-01"
+            },
+            {
+              "name": "Yonhap",
+              "url": "https://en.yna.co.kr/view/AEN20270101001452320",
+              "publishedAt": "2027-01-01T10:24:00+09:00"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/asia-pacific/south-korea-exports-post-best-year-more-than-half-century-ai-boom-2027-01-01/",
+              "publishedAt": "2027-01-01"
+            }
+          ]
+        },
+        {
+          "id": "un-secretary-general-caretaker-2027",
+          "category": "國際政治及地緣政治",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "聯合國暫任秘書長Pollard進入任期，美國另任命Zeldin為代理常駐代表",
+          "summary": "依聯合國大會此前決議，Catherine Pollard的暫任秘書長任期為1月1日至2月28日。特朗普於美國時間12月31日宣布環境保護局局長Lee Zeldin兼任美國駐聯合國代理代表，接替轉任白宮新聞秘書的Mike Waltz。",
+          "background": "安理會尚未就正式接替古特雷斯的人選達成共識。12月23日聯大已任命Pollard作過渡安排。",
+          "analysis": "聯合國領導與美國代表同時進入過渡期，可能增加秘書長遴選、維和和預算談判的不確定性。Zeldin是代理任命，是否有正式提名尚未確定；亦不能由其背景直接推斷具體投票或政策。",
+          "development": "暫任秘書長任期今日開始；補錄香港時間今晨美方宣布的新代表人事，而非重述原任命。",
+          "watch": "安理會正式接班共識、各國對預算及維和項目立場、美國是否提出正式代表人選。",
+          "sources": [
+            {
+              "name": "聯合國（任命公告）",
+              "url": "https://www.un.org/en/un-general-assembly-appoints-catherine-pollard-caretaker-secretary-general",
+              "publishedAt": "2026-12-23"
+            },
+            {
+              "name": "Associated Press",
+              "url": "https://apnews.com/article/e0c31c957591173a85a9a415cc708626",
+              "publishedAt": "2026-12-31T21:13:31Z"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/us/trump-announces-lee-zeldin-acting-us-ambassador-un-2026-12-31/",
+              "publishedAt": "2026-12-31T21:14:01Z"
+            }
+          ]
+        },
+        {
+          "id": "anthropic-privacy-vendor-audit-2027",
+          "category": "AI、科技及網絡安全",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "Anthropic因兩宗私隱事件承諾審查資料收集及第三方供應商",
+          "summary": "Anthropic技術總監Rahul Patil在公開社交平台聲明承認過去一周披露兩宗私隱事件，通知用戶速度不足；公司計劃審查供應商、減少不必要的資料收集、公開私隱原則及審查結果，並增加相關資源。",
+          "background": "早前另有Anthropic阻止未遂網攻的報道；目前不能推定這兩宗私隱事件與該未遂網攻是同一事件。",
+          "analysis": "對企業AI部署而言，第三方資料處理、保留政策、事件通報及合約監督的重要性上升。承諾屬改善計劃，不代表審查已完成，亦不代表已證實有特定客戶資料失竊。",
+          "development": "今早新增管理層公開道歉及具體整改承諾；兩個報道均以公司聲明為主，事件完整成因及涉及範圍未獲獨立確認。",
+          "watch": "供應商及資料處理審查結果、受影響用戶通知、資料刪除安排以及外部審核。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/business/anthropic-audit-data-practices-vendor-ties-after-privacy-incidents-2027-01-01/",
+              "publishedAt": "2027-01-01T03:14:33Z"
+            },
+            {
+              "name": "GMT Eight（另載公司聲明）",
+              "url": "https://gmt8press.com/flash/detail/1686402",
+              "publishedAt": "2027-01-01"
+            }
+          ]
+        },
+        {
+          "id": "rbi-fraud-liability-compensation-2027",
+          "category": "銀行、金融科技及支付",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "印度電子銀行欺詐小額補償新規正式進入生效日",
+          "summary": "印度RBI此前公布的電子銀行交易欺詐責任修訂自2027年1月1日起適用。符合條件且總損失不超過50,000盧比的受害人可獲淨損失85%或25,000盧比兩者中較低者，須按規定期限同時向銀行及國家網絡罪案渠道報告。IndusInd Bank公開客戶政策已列出相應生效日及條件。 該行政策亦列出境內及跨境欺詐投訴分別最長45及60個曆日的回覆期限。",
+          "background": "12月26日已預告規則；今日為制度生效日，並非央行發出新指令。該行政策列明須於五個曆日內報告、符合資格者一生僅一次、特殊補償適用於生效後首年發生的合資格欺詐，並非無條件賠付。",
+          "analysis": "銀行需要把借記卡、電子銀行交易等爭議的交易日期、報案時間、損失及追回款項與責任判定對接。跨境支付的調查、追索及對帳可能較複雜。消費者保障與銀行防欺詐投資將同步增加，但實際成本仍要看後續案件分布。",
+          "development": "由生效前預告進展至2027年1月1日實施日，並核對銀行已公開的客戶政策。RBI原文曾於前期核查，本次重新讀取遭網站拒絕。",
+          "watch": "銀行實際報案和補償流程、退款處理時間、跨境交易爭議以及客戶告知。",
+          "sources": [
+            {
+              "name": "Reserve Bank of India（此前指令）",
+              "url": "https://rbi.org.in/Scripts/NotificationUser.aspx?Id=13543&Mode=0",
+              "publishedAt": "2026-06-24"
+            },
+            {
+              "name": "IndusInd Bank（客戶政策）",
+              "url": "https://www.indusind.bank.in/content/dam/regulatoryDisclosure/customer-policy/customer-relation-policy.pdf#page=6"
+            },
+            {
+              "name": "Economic Times（12月31日更新）",
+              "url": "https://economictimes.indiatimes.com/wealth/invest/financial-changes-from-january-2027-new-banking-rules-sms-alerts-compensation-for-digital-fraud-credit-card-charges-tax-changes-and-more/articleshow/137054098.cms",
+              "publishedAt": "2026-12-31T14:36:22+05:30"
+            }
+          ]
+        },
+        {
+          "id": "macau-tobacco-control-2027",
+          "category": "香港及中國",
+          "importance": 3,
+          "status": "一般",
+          "confidence": "官方確認",
+          "title": "澳門擴大室外禁煙範圍，攜電子煙出入境罰款增至1萬澳門元",
+          "summary": "澳門修訂控煙法今日生效，學校、託兒所、醫院及衛生中心出入口10米內的指定範圍禁煙，違規可罰1,500澳門元；攜電子煙出入境罰款由4,000增至10,000澳門元。",
+          "background": "澳門衛生局12月30日已公布生效安排；居所外消費或管有電子煙的另一項禁令將於2027年7月1日生效，非今日開始。",
+          "analysis": "新措施主要減少公共場所二手煙與青少年接觸煙草，亦影響跨境旅客；指定範圍和執法效果值得觀察。",
+          "development": "法例由公布進入生效日期。",
+          "watch": "指定禁煙區標識及執法安排、7月電子煙新規實施。",
+          "sources": [
+            {
+              "name": "澳門衛生局",
+              "url": "https://www.gov.mo/zh-hant/news/1292050/",
+              "publishedAt": "2026-12-30T15:33:00+08:00"
+            }
+          ]
+        },
+        {
+          "id": "us-market-rebound-2026-12-18",
+          "category": "全球經濟及金融市場",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "補充年結債市：美國10年期國債息升至5.21%，美元全年偏強",
+          "summary": "美聯社今早報道12月31日美國10年期國債息升至5.21%，前一日為5.06%；美國財政部同日公布的10年期標準收益率亦為5.21%，2年期標準收益率為4.98%。Reuters年結盤中報道美元指數全年升幅約9%，非最終收市數字。",
+          "background": "今早已報道美股年結及油價，本則只補充債息和匯率。新年假期多個市場休市。",
+          "analysis": "高債息及美元偏強可能為全球美元融資成本與估值帶來壓力；外幣支付成本同時受實際匯率及費用影響。假期流動性及數據口徑限制了報價代表性。",
+          "development": "補錄早報未列出的美債具體收益率及年結匯率方向。",
+          "watch": "下周主要市場復市、美元兌日圓及英鎊、聯儲局利率預期與通脹數據。",
+          "sources": [
+            {
+              "name": "美國財政部（12月31日收益率資料）",
+              "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?data=yield&page=0",
+              "publishedAt": "2026-12-31T19:38:00Z"
+            },
+            {
+              "name": "Associated Press",
+              "url": "https://apnews.com/article/336451e25b4884a601ec0e85366b7543",
+              "publishedAt": "2027-01-01T03:02:35Z"
+            },
+            {
+              "name": "Reuters（Investing.com轉載）",
+              "url": "https://www.investing.com/news/economy-news/dollar-heads-for-best-year-since-2015-5108817",
+              "publishedAt": "2026-12-31"
+            }
+          ]
+        }
+      ],
+      "note": "12:00午報延後發出；研究窗口為2027-01-01 08:11:07至12:05:40 HKT，另補錄此前未涵蓋的重要進展及今日生效事項。"
     }
   ]
 }
