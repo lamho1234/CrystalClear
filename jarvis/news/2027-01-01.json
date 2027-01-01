@@ -614,6 +614,390 @@
         }
       ],
       "note": "12:00午報延後發出；研究窗口為2027-01-01 08:11:07至12:05:40 HKT，另補錄此前未涵蓋的重要進展及今日生效事項。"
+    },
+    {
+      "slot": "18:00",
+      "publishedAt": "2027-01-01T18:11:43+08:00",
+      "summary": "美國聯網汽車安全法案成法，中國商務部明言反制；特朗普稱暫無迫在眉睫的伊朗軍事行動，區域外交仍待落實；歐盟俄羅斯LNG長期合約進口禁令生效。烏方通報停火期間平民傷亡，加沙再傳致命暴力。香港2026年訪客5,549萬人次；印度電子交易SMS新規生效。比亞迪全年銷量約460萬輛持平，海外出貨增76.5%；補錄內地大規模汽車召回。澳門全年博彩收入近乎停滯，另有香港斜坡事故法庭進展、登革熱及印尼山洪通報。",
+      "importance": 4,
+      "highlights": [
+        "中美聯網汽車貿易限制正式成法，中方反制細節待公布。",
+        "特朗普稱暫無迫切對伊軍事行動，歐盟俄羅斯LNG長期合約進口禁令今日開始適用。",
+        "俄烏停火及加沙局勢仍有新增平民傷亡通報，部分指控及數據未獨立核實。",
+        "香港旅客人次增11%，印度電子交易通知規則生效，比亞迪海外出貨顯著增長但總銷量持平。",
+        "補錄內地汽車安全召回，澳門全年博彩毛收入微升0.1%。"
+      ],
+      "stories": [
+        {
+          "id": "iran-hormuz-diplomacy",
+          "category": "國際政治及地緣政治",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "特朗普稱暫無迫在眉睫的伊朗新軍事行動，德黑蘭擬辦區域會談",
+          "summary": "特朗普於美國除夕晚間表示，目前沒有迫在眉睫的新對伊軍事行動，但沒有排除未來採取行動。伊朗外交部表示擬與區域國家舉行會議；卡塔爾方面亦確認埃米爾與特朗普討論緩和局勢及航行自由。",
+          "background": "前一期報道美國國安團隊討論下一步及伊朗警告，霍爾木茲海峽安全及能源供應仍是全球焦點。",
+          "analysis": "美方公開表態降低立即升級的預期，但不是正式停火或長期承諾。伊朗強調備戰之餘探索外交渠道；會議參與方、條件及成果仍不明朗。航運與能源業不宜僅憑言論判定風險下降。",
+          "development": "補錄跨年後公開的特朗普本人表態及區域外交訊號，並非宣布達成協議。",
+          "watch": "區域會議是否舉行、參與方確認、海峽實際航運情況及美伊外交接觸。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/middle-east/iran-says-new-us-attack-would-threaten-whole-region-2026-12-31/",
+              "publishedAt": "2026-12-31"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps",
+              "publishedAt": "2027-01-01"
+            }
+          ]
+        },
+        {
+          "id": "us-connected-vehicle-ban-2026",
+          "category": "香港及中國",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "美國聯網汽車安全法案成法，中國商務部明言將反制",
+          "summary": "中國商務部確認特朗普於12月30日簽署《2026年聯網汽車安全法案》，表示將採取反制措施，但未披露措施內容。Reuters報道新法限制中國汽車進入美國市場至少至2042年，並設延長機制。",
+          "background": "12月18日曾報道美國國會通過法案，當時待總統簽署。美國支持者以國家安全及製造業就業為理由，中方認為措施具有保護主義性質並違反世貿原則。",
+          "analysis": "長期市場准入限制增加車企海外投資、供應鏈及合規不確定性；美國本土車企可減少直接競爭，但消費者選擇亦可能收窄。中方反制範圍及國際貿易規則爭議尚待釐清。",
+          "development": "從國會通過進展至正式成法；中方在今日12:00發出正式回應，午報未涵蓋，下午媒體跟進。",
+          "watch": "中國何時公布反制、適用範圍、法律實施細則及車企策略。",
+          "sources": [
+            {
+              "name": "中國商務部",
+              "url": "https://www.mofcom.gov.cn/syxwfb/art/2027/art_2a85ebda58ee4f839532a50eb5093383.html",
+              "publishedAt": "2027-01-01T12:00:00+08:00"
+            },
+            {
+              "name": "美國國會法案文本（GovInfo）",
+              "url": "https://www.govinfo.gov/app/details/BILLS-119hr8730enr"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/china/china-vows-countermeasures-over-us-law-banning-chinese-cars-2027-01-01/",
+              "publishedAt": "2027-01-01T13:01:00+08:00"
+            },
+            {
+              "name": "AFP",
+              "url": "https://www.afp.com/en/beijing-vows-countermeasures-after-us-bans-chinese-car-sales",
+              "publishedAt": "2027-01-01"
+            }
+          ]
+        },
+        {
+          "id": "eu-russia-lng-phaseout-2027",
+          "category": "美國及歐洲",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "歐盟元旦起禁止俄羅斯長期合約液化天然氣進口",
+          "summary": "歐盟理事會政策資料確認，俄羅斯LNG長期合約過渡期於2027年1月1日結束，進口禁令由今日適用。俄羅斯管道天然氣長期合約仍有不同過渡期，原定2027年9月30日結束，若冬季儲氣目標未達則可延至11月1日。",
+          "background": "歐盟早前已分階段限制俄羅斯天然氣進口；短期合約的過渡期較早結束。",
+          "analysis": "歐洲將進一步依賴替代LNG來源、儲氣管理及區域互聯，俄方則需尋找其他客戶。若全球海運能源供應受阻，歐洲與亞洲可能競爭有限現貨；但實際氣價取決於天氣、庫存、需求與供應，不能由禁令單獨推斷。",
+          "development": "補錄今日正式跨越長期LNG合約禁令的生效節點；不是所有俄羅斯管道氣今日同時停止。",
+          "watch": "歐盟實際進口量、儲氣水平、歐洲及亞洲天然氣價差、供應替代與執法。",
+          "sources": [
+            {
+              "name": "歐盟理事會",
+              "url": "https://www.consilium.europa.eu/en/policies/ending-russian-energy-imports/"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1883658-20270101.htm?archive_date=2027-01-01",
+              "publishedAt": "2027-01-01T11:00:00+08:00"
+            }
+          ]
+        },
+        {
+          "id": "ukraine-holiday-ceasefire-2026",
+          "category": "國際政治及地緣政治",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "單一來源",
+          "title": "烏克蘭軍方公布跨年停火期間新增平民傷亡指控",
+          "summary": "Reuters下午引述烏克蘭總參謀部，指俄方在跨年停火生效後造成平民傷亡。美軍歐洲司令部較早的評估則指停火仍然有效，監察機制有接獲局部活動報告。個別新指控及責任仍未獲獨立核實。",
+          "background": "早報已涵蓋基輔較平靜及雙方違規指控，戰俘交換亦有進展；短期節日停火不等於永久停戰。",
+          "analysis": "局部違規與整體停火尚未完全破裂可以同時成立。監察機制的獨立資訊、雙方對事件的解釋及外交調解將左右停火能否延續。",
+          "development": "新增烏方下午發出的平民傷亡通報，而非重述早報雙方指控。",
+          "watch": "獨立監察、俄方回應與下一段停火安排。",
+          "sources": [
+            {
+              "name": "Reuters（引述烏克蘭總參謀部）",
+              "url": "https://www.reuters.com/world/europe/russia-kills-six-violation-ceasefire-ukraine-says-2027-01-01/",
+              "publishedAt": "2027-01-01T07:47:36Z"
+            },
+            {
+              "name": "Ukrinform（引述EUCOM）",
+              "url": "https://www.ukrinform.net/rubric-ato/4200868-eucom-assesses-ukrainerussia-new-years-ceasefire.html",
+              "publishedAt": "2027-01-01"
+            }
+          ]
+        },
+        {
+          "id": "gaza-aid-access-eisenkot-2026",
+          "category": "國際政治及地緣政治",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "加沙元旦再傳平民傷亡，解除武裝及停火執行仍受阻",
+          "summary": "Reuters與AP各自報道加沙元旦再有致命暴力事件，當地醫療及救援人員通報平民傷亡。AP引述以軍稱其行動針對哈馬斯人員，結果仍在核查。各媒體統計口徑存差異，個別受害者身份及責任未能全面獨立核實。",
+          "background": "在以色列總理Gadi Eisenkot上任後，停火履行和哈馬斯解除武裝仍是外交磋商焦點。",
+          "analysis": "持續暴力削弱停火信任並增加援助分發風險。以方安全訴求、巴方平民保護與解除武裝的政治條件仍未形成可執行共識；不能把不同來源的初步統計相加。",
+          "development": "新增今日下午兩家獨立通訊社的跟進報道。",
+          "watch": "國際斡旋、人道援助通行、民眾保護及各方核查結果。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/middle-east/israeli-strikes-kill-nine-gaza-palestinian-health-officials-say-2027-01-01/",
+              "publishedAt": "2027-01-01T07:50:00Z"
+            },
+            {
+              "name": "Associated Press",
+              "url": "https://apnews.com/article/3f0e95770678ea3bff06f2b4313c986d",
+              "publishedAt": "2027-01-01T09:14:06Z"
+            }
+          ]
+        },
+        {
+          "id": "hk-tourism-arrivals-2026",
+          "category": "香港及中國",
+          "importance": 4,
+          "status": "一般",
+          "confidence": "官方確認",
+          "title": "香港2026年訪港旅客5,549萬人次，按年增11%並超原先估算",
+          "summary": "文化體育及旅遊局局長羅淑佩公布，2026年訪港旅客達5,549萬人次，超過原估5,380萬；其中內地旅客4,295萬人次、按年升14%，非內地旅客升4%。入境處表示全年出入境總人次逾3.6億，按年增加逾9%。",
+          "background": "節慶活動和口岸人流回升支持旅遊復甦，但先前公布的全年數字仍屬估算。",
+          "analysis": "人流顯示旅遊需求增加，利好酒店、餐飲及交通，但訪客人次不是獨立旅客數或實際消費額，內地客源佔較高比例亦意味客源集中。零售收入及旅客人均消費需另行驗證。",
+          "development": "新增局長今日正式公布的年度初步人次，以及入境處總通關量。",
+          "watch": "旅發局最終統計、過夜比例、人均消費、零售銷售及2027年旅客目標。",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1883682-20270101.htm?archive_date=2027-01-01",
+              "publishedAt": "2027-01-01T14:46:00+08:00"
+            },
+            {
+              "name": "China Daily Hong Kong",
+              "url": "https://www.chinadailyhk.com/hk/article/645048",
+              "publishedAt": "2027-01-01T12:14:00+08:00"
+            }
+          ]
+        },
+        {
+          "id": "rbi-fraud-liability-compensation-2027",
+          "category": "銀行、金融科技及支付",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "印度銀行交易通知新規生效：超500盧比須即時SMS，小額可按銀行政策決定",
+          "summary": "印度RBI同一份電子銀行客戶保障修訂自元旦起實施。Financial Express及Business Standard報道，超過₹500的電子銀行交易必須即時發送SMS；₹500或以下則由銀行內部政策決定。已提供電郵的客戶仍應收到全部電子銀行交易的電郵通知；相關SMS不得向客戶收費。",
+          "background": "午報涵蓋同一修訂的小額欺詐補償安排；本條補充通知機制，而非再次報道補償規則。",
+          "analysis": "可減低銀行大量小額交易的SMS成本，並促進App推送等渠道；若小額交易不再獲SMS提醒，依賴短訊的客戶可能較難及早發現異常。₹500是通知門檻而非支付上限，銀行亦可採取更嚴格政策。",
+          "development": "補錄今日生效的通知條文；RBI原文索引可找到，但詳細頁面讀取受阻，門檻及機制由兩家獨立財經媒體及公司披露互證。",
+          "watch": "銀行實際通知政策、送達率、客戶選擇權、欺詐投訴及支付服務商成本變化。",
+          "sources": [
+            {
+              "name": "RBI（修訂指引索引）",
+              "url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13543",
+              "publishedAt": "2026-06-24"
+            },
+            {
+              "name": "Financial Express",
+              "url": "https://www.financialexpress.com/money/new-year-2027-money-changes-7-banking-and-credit-card-rules-that-could-affect-your-wallet-4423085/",
+              "publishedAt": "2026-12-31T16:48:00+05:30"
+            },
+            {
+              "name": "Business Standard",
+              "url": "https://www.business-standard.com/industry/news/january-1-2027-rule-changes-banking-travel-aadhaar-and-online-shopping-126123100530_1.html",
+              "publishedAt": "2026-12-31"
+            },
+            {
+              "name": "Tanla Platforms交易所披露（BazaarWatch轉載）",
+              "url": "https://bazaarwatch.com/announcement/411402/tanla-platforms-limited-general-updates",
+              "publishedAt": "2026-12-30"
+            }
+          ]
+        },
+        {
+          "id": "china-nev-annual-sales-2026",
+          "category": "商業及企業動態",
+          "importance": 4,
+          "status": "一般",
+          "confidence": "多方來源確認",
+          "title": "比亞迪2026年全球銷量約460萬輛持平，海外出貨增76.5%；新勢力交付分化",
+          "summary": "Reuters於17:47 HKT報道，比亞迪公布2026年全球銷量約460萬輛，與2025年大致持平，海外乘用車及皮卡出貨量增76.5%至180萬輛。新勢力方面，小鵬全年交付454,897輛（增6%）、蔚來404,451輛（增24.1%）、理想409,264輛；小米公布超43萬輛。",
+          "background": "此前已報道零跑達到百萬輛里程碑；本期重點為其他車企年結數據與比亞迪內外市場表現。",
+          "analysis": "外銷增加但總銷量未同步增長，反映海外拓展未必足以抵銷國內競爭壓力；車企之間的不同增速亦反映產品組合、定價及渠道差異。各公司銷量、交付、出口統計不完全相同，不能直接推算盈利或市場份額。",
+          "development": "今日公司陸續發布全年業績相關銷售數據；比亞迪數字屬下午新資訊。",
+          "watch": "比亞迪完整交易所銷售公告、各公司2027年目標、單車毛利、海外生產及實際需求。",
+          "sources": [
+            {
+              "name": "Reuters（比亞迪）",
+              "url": "https://www.reuters.com/business/autos-transportation/byd-sells-46-million-vehicles-2026-growth-stays-flat-2027-01-01/",
+              "publishedAt": "2027-01-01T09:47:55Z"
+            },
+            {
+              "name": "XPENG公司新聞稿（GlobeNewswire經Yahoo Finance）",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/xpeng-announces-vehicle-delivery-results-020700636.html",
+              "publishedAt": "2026-12-31T21:07:00-05:00"
+            },
+            {
+              "name": "NIO公司新聞稿",
+              "url": "https://rss.globenewswire.com/news-release/2027/01/01/3428966/0/en/nio-inc-provides-december-fourth-quarter-and-full-year-2026-delivery-update.html",
+              "publishedAt": "2027-01-01"
+            },
+            {
+              "name": "每日經濟新聞",
+              "url": "https://m.nbd.com.cn/articles/2027-01-01/4693382.html",
+              "publishedAt": "2027-01-01"
+            }
+          ]
+        },
+        {
+          "id": "china-auto-safety-recalls-dec-2026",
+          "category": "商業及企業動態",
+          "importance": 4,
+          "status": "一般",
+          "confidence": "官方確認",
+          "title": "內地公布多宗汽車召回：BMW約68.8萬輛，Toyota及Mercedes-Benz另有召回",
+          "summary": "國家市場監督管理總局12月31日發布公告，BMW涉及687,952輛國產及進口車，2027年6月30日起召回；Mercedes-Benz涉及84,331輛進口S級，2月24日起召回；一汽豐田bZ3兩宗召回分別為88,896及57,959輛，即日起執行。豐田兩項範圍是否重疊未確認，不列為獨立車輛總數。",
+          "background": "三家召回原因不同，包括冷卻系統電氣短路風險、制動軟管及電動車喇叭或動力方面的缺陷。",
+          "analysis": "召回是產品安全及售後責任，涉及零件供應、維修能力與品牌信心。中國公告僅適用其列明的車型和範圍，不應直接推論香港或其他市場的所有同款車受影響。",
+          "development": "補錄昨日傍晚官方通知及其後媒體報道，前期未涵蓋。",
+          "watch": "實際通知車主、維修執行及其他市場監管機構是否公布對應召回；車主可向官方渠道查詢VIN。",
+          "sources": [
+            {
+              "name": "中國市場監管總局（BMW）",
+              "url": "https://www.samr.gov.cn/zlfzj/qxcpzh/zhdt/art/2026/art_6251062ef3064e5b98383325173af840.html",
+              "publishedAt": "2026-12-31T17:38:00+08:00"
+            },
+            {
+              "name": "中國市場監管總局（一汽豐田）",
+              "url": "https://www.samr.gov.cn/zlfzj/qxcpzh/zhdt/art/2026/art_d3363b8fea9b4f3c8cd293e5f474f76d.html",
+              "publishedAt": "2026-12-31T17:42:00+08:00"
+            },
+            {
+              "name": "中國市場監管總局（平治）",
+              "url": "https://www.samr.gov.cn/zlfzj/qxcpzh/zhdt/art/2026/art_d5b23744f851400e943d350dc2c751f1.html",
+              "publishedAt": "2026-12-31"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/legal/litigation/bmw-toyota-mercedes-benz-set-recall-over-900000-vehicles-china-over-safety-risks-2026-12-31/",
+              "publishedAt": "2026-12-31T10:36:18Z"
+            }
+          ]
+        },
+        {
+          "id": "macau-gaming-revenue-2026",
+          "category": "香港及中國",
+          "importance": 3,
+          "status": "一般",
+          "confidence": "官方確認",
+          "title": "澳門2026年博彩毛收入2,475.8億澳門元，全年僅增0.1%",
+          "summary": "澳門博彩監察協調局數據顯示，2026年博彩毛收入按年微升0.1%；12月約200.1億澳門元，按年跌4.2%，按月則回升約6.6%。AFP報道12月是連續第七個按年下降月份。",
+          "background": "疫後旅遊復甦帶動先前博彩收入增長，2026年下半年按年增速轉弱。",
+          "analysis": "全年收入接近停滯，不代表旅客人次或非博彩收入相同。持續按年下跌反映博彩消費需求仍面臨壓力，月度反彈也可能包含節慶因素。",
+          "development": "下午公布完整12月及全年數據。",
+          "watch": "2027年首季收入、旅客組成、非博彩支出及營運商業績。",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1883688-20270101.htm?archive_date=2027-01-01",
+              "publishedAt": "2027-01-01T16:27:00+08:00"
+            },
+            {
+              "name": "AFP（RTL Today）",
+              "url": "https://today.rtl.lu/news/world/macau-gambling-hub-records-slowest-post-covid-growth-178529781",
+              "publishedAt": "2027-01-01"
+            }
+          ]
+        },
+        {
+          "id": "hk-fei-ngo-shan-slope-collapse-2026",
+          "category": "香港及中國",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "飛鵝山斜坡致命事故：涉事公司董事及工人就入境與僱傭相關控罪提堂還押",
+          "summary": "12月31日觀塘裁判法院處理涉案公司董事及工人相關控罪，董事被控僱用不可合法受僱者及協助教唆違反逗留條件，暫毋須答辯並還押至2月25日。同日五名另案工人被控違反逗留條件，還押至2月12日。",
+          "background": "私人斜坡倒塌導致一名工人死亡，警方已將事故改列誤殺調查。",
+          "analysis": "現階段提堂罪名與誤殺調查須區別；還押並非定罪，也不代表誤殺已正式起訴。跨部門調查將釐清工程合規、僱用安排及責任。",
+          "development": "補錄昨日法庭程序及兩組案件押後日期；此前僅有拘捕和調查消息。",
+          "watch": "後續提堂、警方調查與屋宇及勞工部門處理。",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1883556-20261231.htm?archive_date=2026-12-31",
+              "publishedAt": "2026-12-31T18:53:00+08:00"
+            },
+            {
+              "name": "南華早報",
+              "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3379914/5-illegal-mainland-chinese-workers-charged-kowloon-peak-landslide-case?module=top_story&pgtype=section",
+              "publishedAt": "2026-12-31T14:34:00+08:00"
+            },
+            {
+              "name": "香港警方（早期調查公告）",
+              "url": "https://www.info.gov.hk/gia/general/202612/30/P2026123000013.htm",
+              "publishedAt": "2026-12-30"
+            }
+          ]
+        },
+        {
+          "id": "hk-dengue-imported-cases-2026",
+          "category": "科學、醫療及健康",
+          "importance": 3,
+          "status": "一般",
+          "confidence": "官方確認",
+          "title": "香港新通報5宗外地傳入登革熱，2026年共55宗",
+          "summary": "衞生防護中心通報5宗外地傳入個案，患者潛伏期曾到泰國（3人）、馬爾代夫及越南（各1人）。2026年香港累計55宗，其中53宗外地傳入。",
+          "background": "登革熱透過受感染蚊媒傳播；輸入個案不等於香港本地社區爆發。",
+          "analysis": "假期跨境旅遊增加接觸蚊媒疾病的機會，但仍須以本地傳播監測和個案調查評估風險。",
+          "development": "今日下午公布最新輸入個案及全年統計。",
+          "watch": "衞生防護中心後續通報有否新增本地個案及旅遊健康資訊。",
+          "sources": [
+            {
+              "name": "香港電台（引述衞生防護中心）",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1883681-20270101.htm?archive_date=2027-01-01",
+              "publishedAt": "2027-01-01T14:42:00+08:00"
+            },
+            {
+              "name": "巴士的報英文版（衞生防護中心通報）",
+              "url": "https://www.bastillepost.com/global/article/6498841-health-authorities-warn-of-dengue-and-chikungunya-risks-amid-travel-season-and-favorable-mosquito-conditions",
+              "publishedAt": "2027-01-01T14:00:00+08:00"
+            }
+          ]
+        },
+        {
+          "id": "indonesia-central-sulawesi-flash-flood-2027",
+          "category": "科學、醫療及健康",
+          "importance": 3,
+          "status": "突發",
+          "confidence": "多方來源確認",
+          "title": "印尼中蘇拉威西山洪影響多條村落，救援持續",
+          "summary": "AP及Reuters引述地方救援及災害管理機構，確認中蘇拉威西省發生山洪，至少4人死亡；兩家通訊社分別報道13和14人失蹤，數字仍待統一。道路和橋樑受損，部分居民需撤離。",
+          "background": "強降雨期間印尼部分地區面對山洪及山泥傾瀉風險。",
+          "analysis": "基建受損可能延誤救援、物資供應與水源恢復。失蹤數字可能隨救援進展修訂。",
+          "development": "今日下午救援人員發布新傷亡及失蹤通報。",
+          "watch": "搜救進度、更新統計、交通恢復及災後援助。",
+          "sources": [
+            {
+              "name": "Associated Press",
+              "url": "https://apnews.com/article/1b059f41a51a43dfba6a0a8c3578513e",
+              "publishedAt": "2027-01-01T07:40:49Z"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/business/environment/four-dead-14-missing-after-flash-flood-indonesias-central-sulawesi-2027-01-01/",
+              "publishedAt": "2027-01-01T08:02:00Z"
+            }
+          ]
+        }
+      ],
+      "note": "未取得 scheduled_for，按最近已到的香港18:00時段編製；延後發布。研究窗口：2027-01-01 12:06:13 HKT（上次成功發布）至18:11:43 HKT實際截稿，另補錄此前未涵蓋的重要進展及今日生效事項。僅在可確認來源時間時提供具體時間；印度央行詳細原文頁讀取受阻，已利用其他獨立來源核對。"
     }
   ]
 }
