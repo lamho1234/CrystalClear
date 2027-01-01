@@ -1,0 +1,380 @@
+{
+  "schemaVersion": 1,
+  "date": "2027-01-01",
+  "editions": [
+    {
+      "slot": "08:00",
+      "publishedAt": "2027-01-01T08:11:07+08:00",
+      "summary": "港安醫院資料外洩大幅擴大，兩分院分別涉及64.66萬及96.5萬人，醫健通連接暫停。美國宣布加拿大乘用車關稅由25%升至35%；維珍尼亞州因網攻宣布緊急狀態，法國證件平台停用。美股連跌四日年結，Brent收90.33美元、年升約48%。馬耳他BOV確認恢復SWIFT付款，網銀仍無復常時間表。聯合國駐黎巴嫩維和任期屆滿；俄烏停火整體看來維持但有違規指控，美古仍無正式談判。香港CRS申報財務機構強制登記及新電費元旦實施。",
+      "importance": 5,
+      "highlights": [
+        "港安兩分院分別涉64.66萬及96.5萬人資料外洩，不能直接相加為獨立人數；全部醫健通連接暫停。",
+        "美國加拿大汽車關稅25%升至35%，生效須待商務部通知；加拿大考慮反制。",
+        "Brent年結大升7.1%，美股三大指數連跌四日；2026年仍錄正回報。",
+        "維珍尼亞州進入網安緊急狀態；法國證件服務暫停，iOS漏洞研究顯示風險提高。",
+        "BOV已恢復SWIFT但網銀未重開，香港CRS強制登記規定今日起實施。",
+        "UNIFIL正式任期屆滿，俄烏短暫停火未等於和平協議。"
+      ],
+      "stories": [
+        {
+          "id": "hk-adventist-hospital-data-breach-2026",
+          "category": "香港及中國",
+          "importance": 5,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "港安醫院資料外洩範圍擴大：兩分院分別涉64.66萬及96.5萬人",
+          "summary": "香港衞生署12月31日22:41確認，港安醫院司徒拔道病人紀錄及荃灣診斷影像部紀錄系統曾遭未經授權存取，分別涉及646,600及965,000人。兩者相加約161.16萬，但未知是否重疊，不能當作獨立受害者總數。醫衞局已暫停港安全部醫療機構與醫健通連接；醫健通本身運作正常，暫無證據顯示其資料涉及外洩。",
+          "background": "院方12月1日初步通報涉及1,244名人士的網絡事故。最新院方公告稱司徒拔道資料涉及病歷、身份證明及信用卡號碼最後四位；荃灣涉及影像報告及身份資料。",
+          "analysis": "規模及敏感程度遠超最初披露，需區分資料暴露、實際被利用及下游系統風險。醫療紀錄不能像密碼般簡單更換，與身份資料結合可能增加冒認及針對式詐騙風險。監管隔離有助防止風險擴散，但可能增加臨床流程負擔。",
+          "development": "補錄昨晚22:05及22:41的政府公告、院方調查更新；兩分院影響範圍及全部醫健通連接暫停為新披露。",
+          "watch": "受影響人士通知、私隱專員調查、衞生署四星期內要求的詳細報告、實際重疊人數及安全復接條件。",
+          "sources": [
+            {
+              "name": "香港衞生署",
+              "url": "https://www.info.gov.hk/gia/general/202612/31/P2026123100663.htm",
+              "publishedAt": "2026-12-31T22:41:00+08:00"
+            },
+            {
+              "name": "香港醫務衞生局",
+              "url": "https://www.info.gov.hk/gia/general/202612/31/P2026123100740.htm",
+              "publishedAt": "2026-12-31T22:05:00+08:00"
+            },
+            {
+              "name": "香港港安醫院",
+              "url": "https://www.hkah.org.hk/en/news-and-seminars/hong-kong-adventist-hospital-notice-regarding-data-security-incident",
+              "publishedAt": "2026-12-31"
+            }
+          ]
+        },
+        {
+          "id": "us-canada-auto-tariffs-2027",
+          "category": "美國及歐洲",
+          "importance": 4,
+          "status": "突發",
+          "confidence": "官方確認",
+          "title": "美國宣布加拿大乘用車關稅由25%升至35%，加拿大考慮反制",
+          "summary": "特朗普12月31日簽署公告，加拿大乘用車關稅由25%調高至35%，核心汽車零件亦適用35%。符合USMCA優惠資格者只按非美國成分價值徵稅；新稅率將於商務部在Federal Register刊登通知後一星期內生效。加拿大總理Carney批評措施違反協議，稱將研究應對。",
+          "background": "白宮以加拿大既有反制關稅及美國汽車產業安全為由；同日另宣布面向承諾擴充美國產能企業的關稅優惠計劃。",
+          "analysis": "政策對高度整合的北美供應鏈形成壓力；在加拿大設廠的Toyota、Honda和依賴跨境零件的美國企業均可能面對成本與生產規劃變動。加拿大反制仍未落實，合規企業實際稅負視美國成分及實施細則而定。",
+          "development": "新增已簽署公告的35%稅率及加方正式反對立場，不是早前威脅的50%。",
+          "watch": "Federal Register通知、加拿大反制方案、汽車企業調價或投產計劃及USMCA爭議。",
+          "sources": [
+            {
+              "name": "白宮關稅公告說明",
+              "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-takes-action-to-bolster-the-american-automobile-sector-by-increasing-tariffs-on-canadian-passenger-vehicles-and-core-automobile-parts/",
+              "publishedAt": "2026-12-31"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/us-raises-tariff-canadian-passenger-vehicles-35-25-2026-12-31/",
+              "publishedAt": "2026-12-31T21:47:08Z"
+            },
+            {
+              "name": "白宮美國汽車投資計劃",
+              "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-takes-further-trade-action-to-accelerate-investment-in-american-automotive-manufacturing/",
+              "publishedAt": "2026-12-31"
+            }
+          ]
+        },
+        {
+          "id": "virginia-cyber-emergency-2026",
+          "category": "AI、科技及網絡安全",
+          "importance": 4,
+          "status": "突發",
+          "confidence": "官方確認",
+          "title": "美國維珍尼亞州宣布網安緊急狀態，成12月第五個同類州份",
+          "summary": "州長Abigail Spanberger簽署第27號行政命令，因州機構遭持續網絡攻擊而宣布緊急狀態，調動國民警衛隊支援網安工作，並授權緊急資源及跨機關協調。Reuters指維珍尼亞是繼馬里蘭、密蘇里、堪薩斯及懷俄明之後，本月第五個因網攻宣布緊急狀態的州。",
+          "background": "州政府稱AI加快攻擊速度與規模；近期多個美國州份政府服務遭受網安事故。",
+          "analysis": "這反映公共服務的網絡安全風險已需要應急管理、資源調度與業務持續性措施，而不只是資訊科技部門修補。尚不能據此推斷各事故由同一攻擊者或同一漏洞引起。",
+          "development": "新增州級正式緊急命令及政府跨部門應對安排。",
+          "watch": "受影響公共服務復常、調查確認的資料暴露範圍、聯邦及州政府後續支援。",
+          "sources": [
+            {
+              "name": "維珍尼亞州長辦公室",
+              "url": "https://www.governor.virginia.gov/newsroom/news-releases/2026/december-releases/name-1131771-en.html",
+              "publishedAt": "2026-12-31"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/legal/government/virginia-governor-declares-state-emergency-response-escalating-cyber-threats-2026-12-31/",
+              "publishedAt": "2026-12-31T19:52:45Z"
+            }
+          ]
+        },
+        {
+          "id": "unifil-lebanon-withdrawal-2027",
+          "category": "國際政治及地緣政治",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "聯合國駐黎巴嫩維和部隊任期屆滿，進入為期一年撤離階段",
+          "summary": "聯合國秘書長發言人12月31日確認，1978年成立的UNIFIL正式任務屆滿，開始依安理會第2790及2844號決議有序撤離，預計一年內完成；撤離期間保留指定優先功能。",
+          "background": "12月18日安理會已通過2027年撤離安排，並非維和人員在元旦即全部撤走。",
+          "analysis": "維和監察、協調及降溫機制的轉型增加黎巴嫩南部安全責任交接的重要性。聯合國仍呼籲各方落實第1701號決議，包括以色列撤離藍線以北地區、黎巴嫩國家權力覆蓋全境及非國家武裝解除武裝。能否避免安全真空取決於各方遵守安排及替代支援。",
+          "development": "由安理會批准未來撤離，更新至官方確認任期屆滿，撤離階段開始。",
+          "watch": "2027年3月底前安理會對未來多邊支援的決定、黎巴嫩政府與軍方承接能力、邊境局勢。",
+          "sources": [
+            {
+              "name": "聯合國維和事務部聲明",
+              "url": "https://peacekeeping.un.org/en/news/statement-attributable-to-the-spokesperson-for-the-secretary-general-on-the-conclusion-of-unifils-mandate",
+              "publishedAt": "2026-12-31"
+            },
+            {
+              "name": "UNIFIL官方撤離問答",
+              "url": "https://unifil.unmissions.org/en/unifil-faqs"
+            },
+            {
+              "name": "Associated Press",
+              "url": "https://apnews.com/article/a1b7ead821411f0d34101360d4d8e21c",
+              "publishedAt": "2026-12-31T10:38:55Z"
+            }
+          ]
+        },
+        {
+          "id": "ukraine-holiday-ceasefire-2026",
+          "category": "國際政治及地緣政治",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "俄烏跨年停火：AFP現場觀察基輔較平靜，但違規指控仍未解除",
+          "summary": "AFP的12月31日晚更新指出，跨年停火整體看來大致維持，駐基輔記者未聽見平日頻繁的空襲警報；哈爾科夫仍有警報及地方當局指受到攻擊。俄方稱整體交火強度下降，同時指控烏方違約；烏方亦有違約指控。",
+          "background": "昨晚已報雙方交換戰俘及互指違反停火，現為新增獨立媒體實地觀察。",
+          "analysis": "局部平靜有助平民及基建修復，但局部觀察不等同全線停火成功。短期人道安排與永久停火、領土及安全保障仍是不同層次，下一輪協商尚未確認。",
+          "development": "新增AFP實地觀察和聯合國人權高級專員呼籲雙方遵守停火，非重報戰俘交換。",
+          "watch": "停火期結束後的民用基建情況、1月6日至8日下一段節日停火及新談判安排。",
+          "sources": [
+            {
+              "name": "AFP（頁面標示12月31日23:28，未明示時區）",
+              "url": "https://www.afp.com/en/russia-ukraine-new-year-truce-appears-hold",
+              "publishedAt": "2026-12-31"
+            },
+            {
+              "name": "Associated Press",
+              "url": "https://apnews.com/article/bd174b4676c52a669054ea42af13f14a",
+              "publishedAt": "2026-12-31T07:45:02Z"
+            }
+          ]
+        },
+        {
+          "id": "us-cuba-pressure-2026",
+          "category": "國際政治及地緣政治",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "單一來源",
+          "title": "古巴加強軍事戒備，副外長確認與美方有溝通但沒有正式談判",
+          "summary": "香港電台1月1日01:31引述Reuters目擊者，古巴首都哈瓦那的戒備有所加強。古巴副外長Carlos Fernández de Cossío表示，美古有溝通但沒有正式談判或機制，古方願以對話處理分歧，不接受將本國政制列為談判事項。",
+          "background": "12月28日起美古危機持續；古巴此前已否認正式談判，美方則稱正在接觸古巴。",
+          "analysis": "公開表態顯示溝通渠道仍存在，但軍事戒備上升與政治底線未變，並不足以證明談判即將落實。Reuters現場觀察屬單一獨立來源；UPI另外核實古方公開表態，而非軍事戒備細節。",
+          "development": "新增跨年夜報道的戒備變化；對話立場是此前立場的重申。",
+          "watch": "雙方是否建立公開外交渠道、區域斡旋及民航服務是否持續正常。",
+          "sources": [
+            {
+              "name": "香港電台（引述Reuters）",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1883610-20270101.htm?archive_date=2027-01-01",
+              "publishedAt": "2027-01-01T01:31:00+08:00"
+            },
+            {
+              "name": "UPI（古巴外交表態）",
+              "url": "https://www.upi.com/Top_News/World-News/2026/12/31/latam-cuba-no-negotiations-with-US/7721798695377/",
+              "publishedAt": "2026-12-31"
+            }
+          ]
+        },
+        {
+          "id": "us-market-rebound-2026-12-18",
+          "category": "全球經濟及金融市場",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "美股連跌四日結束2026年，三大指數全年錄得近四年最小升幅",
+          "summary": "美國12月31日收市，道指49,520.78點，跌0.88%，2026年升3.03%；標普500報7,265.61點，跌0.90%，全年升6.14%；Nasdaq報24,493.17點，跌0.96%，全年升5.38%。Reuters與AP數據一致（AP採用四捨五入）。",
+          "background": "美股前一交易日已連跌三日，聯儲局12月會議紀要偏鷹。",
+          "analysis": "全年仍錄正回報，但年末市場對AI資本開支回報、能源價格及高息環境的疑慮增加。美債孳息與油價同步攀升可能進一步抑制估值；這並不預示2027年一定延續跌市。",
+          "development": "新增全年最終收市數據及連跌第四日，取代盤中或前日報價。",
+          "watch": "1月4日美國股市假後開市、能源及債息走勢、就業與物價資料。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/business/wall-st-set-weakest-year-since-2022-ai-jitters-rate-hikes-dent-appetite-2026-12-31/",
+              "publishedAt": "2026-12-31"
+            },
+            {
+              "name": "Associated Press／ABC News",
+              "url": "https://abcnews.com/Business/wireStory/major-us-stock-indexes-fared-thursday-12312026-139288967",
+              "publishedAt": "2026-12-31T22:06:24Z"
+            }
+          ]
+        },
+        {
+          "id": "year-end-oil-market-2026",
+          "category": "全球經濟及金融市場",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "原油年結大升：Brent收90.33美元，2026年升約48%",
+          "summary": "12月31日最後交易日，Brent期貨收每桶90.33美元，升7.1%；WTI收80.87美元，升5.9%。Reuters與WSJ報道全年Brent升約48%、WTI升約41%。市場因美方據報重新評估伊朗政策而提高風險溢價，但尚未有可核實的新軍事行動決定。",
+          "background": "昨晚23:00版報道兩油盤中升逾5%，當時未有最終收市價。",
+          "analysis": "能源供應風險與年末流動性較薄同時放大價格波動。若高油價延續，運輸、航空及企業能源投入成本可能上升，亦可能限制央行放鬆政策空間；若供應回復或外交局勢改善，溢價亦可能迅速回落。",
+          "development": "新增正式收市及全年漲幅；Brent已採用新的近月合約，跨期比較須留意換月。",
+          "watch": "中東外交及航運安全、原油期貨下一交易時段、能源供需與通脹預期。",
+          "sources": [
+            {
+              "name": "Reuters（更新稿）",
+              "url": "https://www.reuters.com/business/energy/oil-prices-rise-more-than-2-after-fresh-houthi-strikes-riyadh-2026-12-31/",
+              "publishedAt": "2026-12-31T01:53:11Z"
+            },
+            {
+              "name": "The Wall Street Journal",
+              "url": "https://www.wsj.com/business/energy-oil/oil-prices-rise-over-4-as-trump-weighs-iran-strikes-1da540d1",
+              "publishedAt": "2026-12-31T20:42:00Z"
+            }
+          ]
+        },
+        {
+          "id": "malta-bov-cyber-incident-2026",
+          "category": "銀行、金融科技及支付",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "馬耳他BOV確認SWIFT國際付款恢復，網銀重開仍無時間表",
+          "summary": "12月31日記者會上，Bank of Valletta（BOV）管理層稱入侵已受控，SWIFT國際付款渠道已重新啟用，但網銀及手機銀行仍無復常時間表，受影響客戶資料及人數未完成確認。銀行稱PIN及密碼未受影響，並表示會撤銷因中斷造成的部分逾期費用。",
+          "background": "此前已報道BOV處理重點付款及恢復第三方付款；實體刷卡和ATM早前仍可使用。",
+          "analysis": "支付清算、國際匯款及客戶端網銀可分階段復原，不能以其中一項復常推斷整體服務安全。管理層承認仍需鑑證，說明安全重開要權衡資金流動、客戶便利及再次遭入侵的風險。",
+          "development": "補錄31日較晚記者會的新資訊：SWIFT渠道、費用補救及受影響客戶範圍仍未確定。",
+          "watch": "銀行正式復常公告、積壓款項清理、資料外洩最終範圍與監管處理。",
+          "sources": [
+            {
+              "name": "The Malta Independent",
+              "url": "https://www.independent.com.mt/articles/2026-12-31/local-news/BOV-unable-to-say-when-online-banking-will-resume-as-cyberattack-investigation-continues-6736295874",
+              "publishedAt": "2026-12-31T14:12:00+01:00"
+            },
+            {
+              "name": "WhosWho.mt",
+              "url": "https://whoswho.mt/en/cyber-attack-on-bov-contained-but-no-timeline-yet-set-for-resumption-of-online-banking-services",
+              "publishedAt": "2026-12-31"
+            }
+          ]
+        },
+        {
+          "id": "france-ants-cyber-incident-2026",
+          "category": "美國及歐洲",
+          "importance": 4,
+          "status": "突發",
+          "confidence": "多方來源確認",
+          "title": "法國身份證件服務平台遭資料事故，網上服務暫停至1月4日",
+          "summary": "法國內政部12月31日確認France Titres（ANTS）資料安全事故，暫停其網上證件服務。內政部長表示ANTS以及內政部相關網上服務要到1月4日才恢復。當局正調查來源及規模，網站儲存身份證、護照、駕駛執照等資料。",
+          "background": "法國政府近日已因多宗網安事件加強防護；早上駕駛執照系統的預防性停運與後來確認的資料事故不能混為一談。",
+          "analysis": "證件系統本身是身份驗證基礎設施，服務中斷可能推遲申請、行政程序及依賴可信身份資料的服務。現階段不應將網上聲稱的外洩數量視為官方結論。",
+          "development": "補錄昨晚新增的官方確認及復常安排。",
+          "watch": "官方確認外洩資料類型、人數及復常日期，並留意冒認證件機構的訊息。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/legal/litigation/frances-id-agency-suspends-services-after-data-breach-2026-12-31/",
+              "publishedAt": "2026-12-31T15:14:36Z"
+            },
+            {
+              "name": "Europe 1（引述內政部）",
+              "url": "https://www.europe1.fr/societe/cyberattaque-le-site-qui-gere-les-papiers-didentite-suspendu-apres-un-vol-de-donnees-annonce-le-ministere-de-linterieur-1266781",
+              "publishedAt": "2026-12-31T17:22:00+01:00"
+            }
+          ]
+        },
+        {
+          "id": "apple-ios-security-dec-2026",
+          "category": "AI、科技及網絡安全",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "單一來源",
+          "title": "iPhone安全研究：攻擊者正測試新漏洞組合，未更新裝置風險提高",
+          "summary": "iVerify與Report URI聯合研究報告指，研究人員觀察到未知攻擊者在實際網站環境測試及改進一套整合iOS漏洞的惡意工具，若成功可能使未修補裝置的登入工作階段等敏感資料遭竊。Reuters報道研究，Apple未就該報道回應。研究團隊建議iOS 27裝置更新至27.3.1或更高適用版本。",
+          "background": "12月23日已報Apple發布27.3.1安全更新及漏洞可能曾被利用。",
+          "analysis": "這是對風險發展速度的實證觀察，不代表已出現數億宗感染。企業須將裝置修補、工作階段撤銷及異常存取監測納入整體風險控制；即使有多重驗證仍須留意其他身份驗證風險。",
+          "development": "補錄31日新研究披露攻擊者持續試驗的證據；尚未證實大規模成功入侵。",
+          "watch": "Apple後續安全公告、研究團隊的獨立驗證及企業裝置更新率。",
+          "sources": [
+            {
+              "name": "iVerify與Report URI聯合研究",
+              "url": "https://www.iverify.com/blog/attackers-build-d0wnp0ur-ios-27-exploit-kit",
+              "publishedAt": "2026-12-31"
+            },
+            {
+              "name": "Reuters（報道同一研究）",
+              "url": "https://www.reuters.com/technology/hackers-race-weaponize-recently-discovered-ios-vulnerabilities-researchers-say-2026-12-31/",
+              "publishedAt": "2026-12-31T15:02:47Z"
+            }
+          ]
+        },
+        {
+          "id": "hk-aeoi-crs-registration-2027",
+          "category": "銀行、金融科技及支付",
+          "importance": 3,
+          "status": "一般",
+          "confidence": "官方確認",
+          "title": "香港申報財務機構強制登記制度元旦生效",
+          "summary": "香港稅務局確認，《2026年稅務（修訂）（自動交換資料）條例》及相關修訂於2027年1月1日起實施。所有香港申報財務機構一般須登記，即使沒有資料須申報；既有未登記機構須於3月31日前辦理，符合特定代為登記及申報安排者可免單獨登記。",
+          "background": "修訂條例分別在2026年6月26日和11月13日刊憲，旨在強化Common Reporting Standard（CRS）行政框架。",
+          "analysis": "金融機構須確認自身及相關實體的申報身份、登記狀況、紀錄保存和盡職審查安排。新行政罰則並非向所有一般消費者新增申報責任。",
+          "development": "今日是既公布法例正式實施日期，並非新刊憲。",
+          "watch": "3月31日登記期限、稅務局實務指引及金融機構執行情況。",
+          "sources": [
+            {
+              "name": "香港稅務局",
+              "url": "https://www.ird.gov.hk/chi/tax/aeoi/ordinance_2026.htm"
+            }
+          ]
+        },
+        {
+          "id": "datadog-partner-network-incident-2026",
+          "category": "商業及企業動態",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "Datadog稱合作夥伴網絡帳戶安全問題已處理",
+          "summary": "Datadog發言人向Reuters確認，員工憑證外洩導致少數合作夥伴網絡帳戶受影響；公司表示相關問題已修復，其他系統或客戶不受影響。The Information先前查閱合作夥伴通知後報道有設定、聯絡資料及API憑證被存取。",
+          "background": "Datadog產品與企業雲端管理及多個合作夥伴系統整合。",
+          "analysis": "即使一般客戶未直接受影響，合作夥伴存取權限可能構成下游供應鏈風險。公司稱已修復並不單獨證明所有下游影響均已排除。",
+          "development": "新增公司對先前報道的正式回應及修復聲明。",
+          "watch": "受影響合作夥伴的憑證管理及風險調查，以及公司是否修訂範圍。",
+          "sources": [
+            {
+              "name": "The Information",
+              "url": "https://www.theinformation.com/briefings/exclusive-hackers-breached-datadog-system-accessed-partner-data",
+              "publishedAt": "2026-12-31T09:30:00-08:00"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/technology/hackers-breached-datadog-system-accessed-partner-data-information-reports-2026-12-31/",
+              "publishedAt": "2026-12-31T17:55:56Z"
+            }
+          ]
+        },
+        {
+          "id": "hk-public-service-fees-2027",
+          "category": "香港及中國",
+          "importance": 3,
+          "status": "一般",
+          "confidence": "多方來源確認",
+          "title": "香港元旦多項公共服務收費調整：電費、巴士及小輪",
+          "summary": "香港電台1月1日00:50報道，中電元旦平均淨電價按年升1.8%至每度1.432港元，港燈按年升7.9%至1.762港元（較上月降2.2%）。1月3日起九巴平均加7.3%、城巴9%、新大嶼山巴士8.5%；天星小輪指定航線1月25日起加價。",
+          "background": "多項調整此前已公布；中電確認2027年基本電價維持不變，變動來自燃料調整。",
+          "analysis": "家庭及小企業的電力和交通經常開支受影響；按年與按月電價變動不同，巴士平均加幅亦非每條路線相同，須依實際用量及票價估算。",
+          "development": "今日電費正式調整，其他費用按已公布日期陸續實施。",
+          "watch": "新票價表、燃料調整費變動及各項優惠適用安排。",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1883604-20270101.htm",
+              "publishedAt": "2027-01-01T00:50:00+08:00"
+            },
+            {
+              "name": "中電2027電價調整公告",
+              "url": "https://www.clp.com.hk/en/clp-power-tariff-adjustment-2027"
+            }
+          ]
+        }
+      ],
+      "note": "未取得 scheduled_for，按執行時最近已到的香港08:00時段編製。研究窗口：2026-12-31 23:16:01 HKT（上次成功發布）至2027-01-01 08:08 HKT實際截稿；補錄上期遺漏重大新聞。部分原文僅提供日期或未明示時區，不虛構時間。延遲發布。"
+    }
+  ]
+}
