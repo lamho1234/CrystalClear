@@ -807,6 +807,277 @@
         }
       ],
       "note": "18:00 Evening Brief；實際截稿及準備發布時間 2027-01-02T18:08:13+08:00。主要研究窗口自12:03:25 HKT午間版至截稿，另補錄此前未收錄的重要實質發展。"
+    },
+    {
+      "slot": "23:00",
+      "publishedAt": "2027-01-02T23:03:42+08:00",
+      "summary": "伊朗戰事延續，美英對新軍事行動立場分歧；QatarEnergy港口作業暫停，能源與航運風險升級。澤連斯基與特朗普討論第三輪停火。補錄馬來西亞借記卡安全新規、香港銀行修例首階段生效及美國AI監管主張；Tesla交付據報超預期，白禮頓升英超第二。附全日總結及明日觀察。",
+      "importance": 5,
+      "highlights": [
+        "特朗普表明伊朗戰事將繼續，英國明確不支持美以軍事行動；安理會介入及美國國會動向待確認。",
+        "QatarEnergy暫停港口作業，霍爾木茲航運與其他海灣出口受阻的消息令能源供應風險升級。",
+        "補錄馬來西亞借記卡安全新規及香港銀行修例首階段元旦生效，均屬實際生效而非新宣布。",
+        "美國候任眾議院議長倡暫緩先進AI開發；Reuters報道Tesla第四季交付超預期。"
+      ],
+      "stories": [
+        {
+          "id": "iran-hormuz-diplomacy",
+          "category": "國際政治及地緣政治",
+          "importance": 5,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "特朗普稱伊朗戰事將繼續；英國明確不支持美以新一輪軍事行動",
+          "summary": "特朗普在1月2日記者會表示不會停止戰事，稱將公開更多情報並向國會委員會簡報。英國首相Andy Burnham在COBR會議後發表正式聲明：英國沒有參與、亦不支持美以行動，主張透過經濟壓力及外交解決；同時譴責伊朗對英國及盟友的行動。伊朗表示已要求聯合國安理會緊急開會，尚未核實正式開會安排。",
+          "background": "美以恢復大規模軍事行動，伊朗作出反擊，區域安全形勢惡化。美國民主黨將於1月3日接掌國會兩院，並主張限制戰事。",
+          "analysis": "美英在手段上出現明確分歧，但對區域安全及核不擴散仍有共同關切。美國行政部門與新國會的權力角力可能左右軍費及政策持續性；目前並無新限制法案已通過的證據。美方情報主張仍需獨立核實，伊朗領導層狀況的相互矛盾說法也未獲獨立確認。",
+          "development": "相對18時版，新增美國記者會、英國首相正式立場及伊朗要求安理會介入的消息；後者屬補錄。",
+          "watch": "安理會議程及決議、公開情報的實質內容、美國國會戰爭權力與撥款動議、英歐和海灣外交進展。",
+          "sources": [
+            {
+              "name": "英國首相辦公室",
+              "url": "https://www.gov.uk/government/news/prime-ministers-statement-on-the-middle-east-2-january-2027",
+              "publishedAt": "2027-01-02"
+            },
+            {
+              "name": "The Guardian（即時報道）",
+              "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
+              "publishedAt": "2027-01-02T14:52:13Z"
+            },
+            {
+              "name": "Associated Press",
+              "url": "https://apnews.com/article/d9b59bdb470d0c2389b49999b4b51876",
+              "publishedAt": "2027-01-02"
+            },
+            {
+              "name": "Associated Press（局勢整理）",
+              "url": "https://apnews.com/article/3a8d6e7932bd765ac519cd7775c17223",
+              "publishedAt": "2027-01-01"
+            },
+            {
+              "name": "Iran International（引述伊朗駐聯合國代表團）",
+              "url": "https://www.iranintl.com/en/202701029075",
+              "publishedAt": "2027-01-02"
+            }
+          ]
+        },
+        {
+          "id": "iran-hormuz-shipping-energy-risk-2027",
+          "category": "全球經濟及金融市場",
+          "importance": 5,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "QatarEnergy暫停港口作業，霍爾木茲航運及海灣能源供應風險升級",
+          "summary": "QatarEnergy官方確認暫停旗下兩個工業港口全部作業，直至另行通知。Reuters其後引述四名消息人士稱伊拉克南部海運石油出口受阻；The Wall Street Journal報道霍爾木茲海上交通近乎停頓。伊拉克出口中斷程度及實際供應損失仍待官方確認。",
+          "background": "海峽是全球重要石油及LNG貿易通道；戰事前已面對航運及能源供應壓力。18時版曾報道航運保障受限及周末油價報價上升。",
+          "analysis": "實際港口暫停意味着風險由預期延伸至商業運作。若停運持續，能源進口國或面對燃料及電力成本上升，船運、保險、通脹預期和央行利率路徑亦可能受牽連。不等同整個卡塔爾停產、海峽永久封閉或已量化全球實際短缺；周末報價不可當成正式期貨市場結算。",
+          "development": "補錄QatarEnergy公告；新增Reuters對其他出口受阻的報道及WSJ對航運停頓的觀察。",
+          "watch": "港口復運公告、實際裝運量、航運保險安排、亞洲周一開市時Brent及WTI、LNG報價與通脹預期。",
+          "sources": [
+            {
+              "name": "QatarEnergy",
+              "url": "https://www.qatarenergy.qa/en/MediaCenter/Pages/newsdetails.aspx?ItemId=3934",
+              "publishedAt": "2027-01-02"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/middle-east/middle-east-ports-order-vessels-leave-after-iran-threats-2027-01-02/",
+              "publishedAt": "2027-01-02T12:18:26Z"
+            },
+            {
+              "name": "The Wall Street Journal",
+              "url": "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/traffic-in-strait-of-hormuz-grinds-to-a-halt-snnDyndTivVe7UXoktH7",
+              "publishedAt": "2027-01-02"
+            }
+          ]
+        },
+        {
+          "id": "ukraine-holiday-ceasefire-2026",
+          "category": "國際政治及地緣政治",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "單一來源",
+          "title": "澤連斯基與特朗普通話，討論第三輪節日停火及防空支援",
+          "summary": "澤連斯基表示與特朗普通話，討論第三輪節日停火準備及烏克蘭防空支援。Reuters引述其Telegram訊息，報道第三輪停火預計周一開始，但去年12月烏克蘭總統府公開的較早方案是1月6日至8日，實際日期及俄方同意情況尚待各方確認。",
+          "background": "跨年短暫停火已屆滿，早期方案包括三輪節日停火。短期停火與全面和平協議不同。",
+          "analysis": "對平民而言，暫時停火仍有減輕人道壓力的價值；能否擴展至長期協議取決於雙方是否同意、遵守和建立可信監察。美方斡旋能力也受其他國際危機及國內政治變化影響。",
+          "development": "新增兩國總統通話及第三輪停火準備；未將仍有差異的日期寫成定案。",
+          "watch": "俄烏官方確認第三輪停火日期及條款、停火實際遵守、後續談判安排。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/business/aerospace-defense/zelenskiy-discussed-ceasefire-air-defence-ukraine-with-trump-2027-01-02/",
+              "publishedAt": "2027-01-02T14:18:03Z"
+            },
+            {
+              "name": "烏克蘭總統府（較早方案）",
+              "url": "https://www.president.gov.ua/en/news/prezidenti-ukrayini-ta-ssha-obgovorili-obmin-polonenimi-i-pr-107789",
+              "publishedAt": "2026-12-11"
+            }
+          ]
+        },
+        {
+          "id": "malaysia-debit-card-security-2027",
+          "category": "銀行、金融科技及支付",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "補錄：馬來西亞借記卡新規元旦生效，強化網上交易驗證與即時停卡",
+          "summary": "馬來西亞國家銀行（BNM）借記卡政策的多項規定於2027年1月1日實施，包括現有產品統一披露表、非實體卡交易強化驗證、仍用SMS OTP者的RM250交易上限（超過須用較安全方式）、安全裝置預設綁定、全天候暫停卡功能、高風險變更冷靜期，以及被拒網上交易和指定啟用功能的通知。",
+          "background": "政策文件於2025年12月19日發布，分階段實施。非實體卡及海外交易啟用控制亦有細則；若提供自助開關，部分長期未使用交易功能的停用要求可豁免。",
+          "analysis": "監管焦點由交易發生後處理轉向事前安全驗證、用戶自主控制及即時風險訊息。銀行及收單機構需兼顧合法交易成功率、客戶摩擦、海外使用及 fraud liability；RM250不是所有借記卡網上付款的上限，而是仍使用SMS OTP驗證的適用限制。實施效果未有統計。",
+          "development": "補錄1月1日正式生效的規定，並非今天新發布政策。",
+          "watch": "銀行更新產品披露、App卡片控制、驗證遷移、拒付原因及客訴數據。",
+          "sources": [
+            {
+              "name": "Bank Negara Malaysia — Debit Card and Debit Card-i，4.2、11.2、25、28、29、31、32及34段",
+              "url": "https://www.bnm.gov.my/media/syhjsxjh/debit_card_and_debit_card-i_pd.pdf",
+              "publishedAt": "2025-12-19"
+            }
+          ]
+        },
+        {
+          "id": "hk-banking-tier-reform-2027",
+          "category": "銀行、金融科技及支付",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "補錄：香港銀行業修例首階段元旦生效，兩級銀行制度進入過渡期",
+          "summary": "香港金管局通告列明，《2026年銀行業法例（雜項修訂）條例》關於銀行控股公司、委任專業人士及核數師、部分技術修訂、處置制度修訂及銀行三級制度簡化的過渡安排，自1月1日起生效。簡化為兩級制度的其餘條文於2032年1月1日生效，執法權力修訂則於2028年1月1日實施。",
+          "background": "立法會於2026年11月18日通過條例，11月27日刊憲。另有流動性比率計算基準修訂定於2027年7月1日實施。",
+          "analysis": "改革兼顧集團層級監管、監督工具與市場制度簡化。現有認可機構應按分階段要求準備；不能解讀為今年元旦所有銀行牌照立即改制，亦未直接改變零售支付或借記卡規則。",
+          "development": "補錄元旦首批條文正式生效，與原公告日期區別。",
+          "watch": "金管局補充指引、過渡期安排、集團治理與報告要求，以及7月流動性計算變更。",
+          "sources": [
+            {
+              "name": "香港金管局致所有認可機構通告",
+              "url": "https://brdr.hkma.gov.hk/eng/doc-ldg/docId/getPdf/20261127-10-EN/Circular%20to%20all%20AIs_BLMAO%202026_20261127.pdf",
+              "publishedAt": "2026-11-27"
+            },
+            {
+              "name": "香港金管局／政府新聞稿",
+              "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/11/20261118-4/",
+              "publishedAt": "2026-11-18"
+            }
+          ]
+        },
+        {
+          "id": "us-ai-federal-regulation-2027",
+          "category": "AI、科技及網絡安全",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "單一來源",
+          "title": "補錄：美國候任眾議院議長Jeffries倡暫緩前沿AI開發直至安全獲保障",
+          "summary": "Hakeem Jeffries接受Financial Times專訪，提出減慢乃至暫停最先進AI模型的開發以確保安全，並表示關注AI市場泡沫。Reuters轉述專訪，另報道主要科技公司領袖預計下月出席國會委員會聽證。",
+          "background": "民主黨將於1月3日接掌國會兩院；AI安全、網絡風險、就業及數據中心能源消耗已成政策焦點。",
+          "analysis": "這是政治主張而不是已通過法律或全面停研命令。支持者希望降低模型失控、網絡安全與社會風險；業界可能關注創新、國際競爭及合規成本。實際約束將取決於模型定義、法案文本、跨黨派協商及行政部門立場。",
+          "development": "補錄1月1日FT專訪；Reuters源自同一專訪，不當作獨立交叉確認。",
+          "watch": "國會聽證正式議程、模型安全測試提案、具體法案及行政部門反應。",
+          "sources": [
+            {
+              "name": "Financial Times（原始專訪）",
+              "url": "https://www.ft.com/content/9d9681ef-65b3-48aa-8d2e-a9081c545b38",
+              "publishedAt": "2027-01-01T15:45:08Z"
+            },
+            {
+              "name": "Reuters（轉述FT）",
+              "url": "https://www.reuters.com/legal/litigation/incoming-us-house-speaker-jeffries-urges-ai-pause-ft-reports-2027-01-01/",
+              "publishedAt": "2027-01-01T18:34:45Z"
+            }
+          ]
+        },
+        {
+          "id": "tesla-deliveries-2026",
+          "category": "商業及企業動態",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "單一來源",
+          "title": "Reuters：Tesla第四季交付51.1萬輛，全年交付三年來首次增長",
+          "summary": "Reuters報道Tesla第四季交付511,037輛、按年上升22.2%，全年約184萬輛；第四季數字超過公司此前整理的分析員平均預測481,871輛。第四季儲能部署達20.7GWh。歐洲復甦與中國出口抵銷中國本地銷售疲弱。",
+          "background": "Tesla上年交付約163.6萬輛；投資者亦關注儲能、自動駕駛及盈利能力。此前公司彙編的預測並非正式實績。",
+          "analysis": "交付量反彈利好收入規模，但地區需求分化、售價、折扣及成本可能令盈利表現與交付增幅不同。儲能表現值得留意；目前僅核實Reuters當期數字，未能取得公司同一期原始交付公告。",
+          "development": "新增實績報道，超過此前預測；不能當作盈利已確定改善。",
+          "watch": "Tesla正式季度交付公告、財報與毛利率、中國市場銷量及2027年策略。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/business/media-telecom/tesla-beats-quarterly-delivery-estimates-2027-01-02/",
+              "publishedAt": "2027-01-02T14:21:50Z"
+            },
+            {
+              "name": "Tesla Investor Relations（先前分析員共識）",
+              "url": "https://ir.tesla.com/press-release/delivery-consensus-fourth-quarter-2026",
+              "publishedAt": "2026-12-29"
+            }
+          ]
+        },
+        {
+          "id": "hk-ecommerce-parcel-obstruction-2027",
+          "category": "香港及中國",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "單一來源",
+          "title": "食環署打擊網購包裹阻街，兩日發出14張定額罰款通知書",
+          "summary": "香港電台引述食環署社交專頁指，元旦起展開的方圓行動，截至1月2日下午1時累計發出14張每張6000港元的定額罰款通知書。首日巡視162個地點，發出12張通知書；今日再發兩張。",
+          "background": "政府於12月28日宣布新年起分階段處理200多個重點地點，針對公共地方大量分派及擺放包裹造成阻塞。",
+          "analysis": "短期執法有助公共通行；物流公司或需調整分派及自提點安排。初步巡查不代表所有問題已消失，也需觀察阻街問題是否轉移。",
+          "development": "新增次日巡查與累計罰單數；數據來自香港電台引述署方。",
+          "watch": "後續執法數據、室內自提設施及其對物流行業營運的影響。",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1883784-20270102.htm?archive_date=2027-01-02",
+              "publishedAt": "2027-01-02T18:14:00+08:00"
+            },
+            {
+              "name": "香港政府新聞網（計劃公告）",
+              "url": "https://www.news.gov.hk/chi/2026/12/20261228/20261228_182532_638.html",
+              "publishedAt": "2026-12-28"
+            }
+          ]
+        },
+        {
+          "id": "epl-title-race-2026-27",
+          "category": "體育",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "英超白禮頓4比2挫曼聯，暫升聯賽第二",
+          "summary": "白禮頓主場4比2擊敗曼聯，19場37分，暫落後少賽一場的阿仙奴4分，領先曼城2分。曼聯19場17分，兩連勝告終，聯賽作客六連敗。",
+          "background": "白禮頓今季是歐洲賽資格競逐者；曼聯聖誕兩連勝一度改善排名。",
+          "analysis": "白禮頓顯示爭取前列位置的實力，但各隊賽程及場次不一，尚不能據半季表現斷定爭冠格局；曼聯防守穩定性及客場表現仍是挑戰。",
+          "development": "新增本場終場結果；本時段其他未完場賽事不作結果推測。",
+          "watch": "阿仙奴其後比賽、1月3日曼城對熱刺及曼聯下輪對紐卡素。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/sports/soccer/brighton-end-manchester-utd-revival-with-thumping-home-win-move-second-2027-01-02/",
+              "publishedAt": "2027-01-02T14:49:09Z"
+            },
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/football/live/2027/jan/02/brighton-v-manchester-united-premier-league-live-score-updates",
+              "publishedAt": "2027-01-02T14:36:08Z"
+            }
+          ]
+        }
+      ],
+      "note": "23:00 Night Digest；實際截稿及發布準備時間 23:03:42 HKT。主要研究窗口自18:08:13 HKT已發布版本起，另補錄此前未涵蓋的重要進展。",
+      "dailyRecap": [
+        "中東：全日核心是美以恢復軍事行動、伊朗反擊及外交分歧，IAEA收到核安全通報；目前仍有未獨立核實的聲稱。",
+        "經濟：霍爾木茲航運及能源港口運作受阻，周末油價報價上升；正式市場反應須等交易恢復。航空服務亦受干擾。",
+        "AI：中國人工智能法草案公開諮詢，美國先進晶片出口法案據Reuters已成法，伊利諾州前沿AI安全法生效；美國國會加強AI安全監管的政治意向升溫。",
+        "金融：孟加拉卡轉錢包逐筆雙重驗證、馬來西亞借記卡新規、香港銀行修例；馬耳他BOV及荷蘭BNG服務中斷值得跟進，印度央行推數碼化措施。",
+        "香港與民生：警惕假冒反詐騙協調中心網站；香港社區藥物名冊運作及冬季流感走勢持續觀察，中國醫保及汽車安全新規實施。",
+        "體育：白禮頓暫列英超第二；世界飛鏢錦標賽進入最後階段。"
+      ],
+      "tomorrowWatch": [
+        "1月3日美國新一屆國會開會；留意戰爭權力、撥款及AI監管議程。",
+        "聯合國安理會是否正式安排伊朗緊急會議，及區域外交斡旋、IAEA後續確認；此前擬議外長會談是否仍舉行。",
+        "QatarEnergy復運、伊拉克石油出口官方確認、霍爾木茲航運及航空安排；周一亞洲開市前觀察原油、LNG、匯率及避險資產風險，不預設價格。",
+        "確認俄烏第三輪停火實際日期及雙方承諾。",
+        "跟進跨境付款服務與銀行網絡事故恢復，尤其BNG替代付款安排及1月4日原門戶復運評估。",
+        "英超1月3日車路士對紐卡素、曼城對熱刺；留意1月2日其餘比賽正式結果及飛鏢錦標賽決賽。"
+      ]
     }
   ]
 }
