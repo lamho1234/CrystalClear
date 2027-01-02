@@ -338,6 +338,200 @@
         }
       ],
       "note": "08:00 Morning Brief延後發布。研究窗口由2027-01-01 23:12:25 HKT至2027-01-02 08:11:47 HKT（實際截稿）；另補錄此前未涵蓋的重要政策及事故。"
+    },
+    {
+      "slot": "12:00",
+      "publishedAt": "2027-01-02T12:03:25+08:00",
+      "summary": "伊朗戰事波及海灣國家，沙特要求重啟斡旋，美方今晚將舉行記者會；杜拜民航登機及印度國際航班受干擾。香港警方警告假冒反詐騙協調中心網站；補錄中國人工智能法草案公開諮詢，另追蹤香港社區藥物名冊及英超第四位變動。",
+      "importance": 5,
+      "highlights": [
+        "伊朗戰事外溢至海灣國家，沙特要求停止升級並重啟斡旋。",
+        "Emirates暫停杜拜出發航班登機手續，印度航空公司亦調整航班。",
+        "中國人工智能法草案公開諮詢至1月29日；並非已生效法律。",
+        "香港警方發現假冒反詐騙協調中心網站，提醒市民勿提供個人及銀行資料。"
+      ],
+      "stories": [
+        {
+          "id": "iran-hormuz-diplomacy",
+          "category": "國際政治及地緣政治",
+          "importance": 5,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "伊朗戰事波及更多海灣國家，沙特要求恢復外交斡旋",
+          "summary": "沙特國防部確認攔截來自伊朗的攻擊，並保留回應權利；卡塔爾亦通報正在應對空中威脅，約旦及阿聯酋通報安全風險。沙特外交部呼籲停止升級並重啟卡塔爾、巴基斯坦斡旋。以色列總理Gadi Eisenkot表示軍事行動可能持續一段時間；特朗普預定香港時間今晚22:00舉行記者會。伊朗最高領袖Mojtaba Khamenei目前安危未獲可靠確認。",
+          "background": "今晨已報道美以恢復大型軍事行動；美伊談判因核計劃、制裁及霍爾木茲海峽航行問題長期陷入僵局。",
+          "analysis": "新增區域風險已由預警轉為周邊政府確認受到威脅，海灣國家既需要自衛，亦希望避免能源、航運和民航活動受長期干擾。美以強調核安全理由，伊朗否認尋求核武；美國新一屆民主黨控制的國會亦有意推動限制戰事的立法，結果仍未知。能源供應及運費面臨上升風險，但尚無假期後市場價格驗證。",
+          "development": "沙特、卡塔爾等國的公開通報、沙特要求重啟斡旋及美方公布記者會安排，均較早報有實質新增。",
+          "watch": "今晚美方記者會、區域政府後續官方聲明、伊朗領導層可靠消息、斡旋可否恢復、霍爾木茲海峽商船通行及下個交易日能源市場。",
+          "sources": [
+            {
+              "name": "Reuters（沙特國防部聲明）",
+              "url": "https://www.reuters.com/world/middle-east/saudi-arabia-says-it-intercepts-five-missiles-launched-iran-reserves-right-2027-01-02/",
+              "publishedAt": "2027-01-02T03:01:30Z"
+            },
+            {
+              "name": "Arab News（沙特外交部聲明）",
+              "url": "https://www.arabnews.com/saudi-arabia/saudi-arabia-calls-for-end-of-escalation-as-us-israel-launch-large-scale-attack-on-iran-3018533",
+              "publishedAt": "2027-01-02T03:19:00+03:00"
+            },
+            {
+              "name": "The Guardian（實時更新）",
+              "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
+              "publishedAt": "2027-01-01"
+            },
+            {
+              "name": "Associated Press（局勢綜述）",
+              "url": "https://apnews.com/article/iran-trump-strikes-war-where-things-stand-3a8d6e7932bd765ac519cd7775c17223",
+              "publishedAt": "2027-01-01T19:57:37Z"
+            },
+            {
+              "name": "Reuters（美方記者會安排）",
+              "url": "https://www.reuters.com/world/europe/iran-renews-threats-hit-global-economy-if-us-strikes-again-2027-01-01/",
+              "publishedAt": "2027-01-01T22:29:03Z"
+            }
+          ]
+        },
+        {
+          "id": "iran-conflict-gulf-aviation-disruption-2027",
+          "category": "商業及企業動態",
+          "importance": 4,
+          "status": "突發",
+          "confidence": "多方來源確認",
+          "title": "阿聯酋航空暫停杜拜出發航班登機手續，印度航空公司亦調整航班",
+          "summary": "Emirates宣布暫停在杜拜出發航班的登機手續，請旅客在另行通知前不要前往機場。華爾街日報引述Flightradar24資料指多班航機已延誤或改道。Air India及IndiGo亦因中東空域限制提醒旅客部分國際航班延誤、改道或取消。",
+          "background": "海灣航空樞紐連接歐洲、亞洲及非洲，區內航空公司已受持續多月的戰事及空域限制影響。",
+          "analysis": "本次新增的是實際營運中斷，不只是風險預測。航空公司可能面對航機調配、機組工時、燃油及旅客重訂成本上升；經海灣轉機的旅客亦可能錯失接駁航班。暫停登機手續不等同所有航班已取消，個別航班仍須以航空公司即時通知為準。",
+          "development": "Emirates公布臨時措施，Air India及IndiGo發出運作提示，航班追蹤資料亦顯示延誤及改道。",
+          "watch": "登機手續何時恢復、航空公司改期和退款安排、個別航班狀況、機場及民航部門公告。",
+          "sources": [
+            {
+              "name": "ARN News Centre（引述Emirates公告）",
+              "url": "https://www.arnnewscentre.ae/en/news/uae/emirates-temporarily-suspends-flight-check-ins/",
+              "publishedAt": "2027-01-02T06:47:00+04:00"
+            },
+            {
+              "name": "The Wall Street Journal",
+              "url": "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/gulf-airlines-face-another-blow-as-iran-war-escalates-faIWaUdDIBKorB9Liv0N",
+              "publishedAt": "2027-01-02T03:18:49Z"
+            },
+            {
+              "name": "The Indian Express（航空公司聲明）",
+              "url": "https://indianexpress.com/article/india/iran-war-air-india-indigo-flight-delays-cancellations-passenger-advisory-11030223/",
+              "publishedAt": "2027-01-02T09:03:00+05:30"
+            }
+          ]
+        },
+        {
+          "id": "china-artificial-intelligence-law-draft-2026",
+          "category": "AI、科技及網絡安全",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "補錄：中國公布人工智能法草案，公開諮詢至1月29日",
+          "summary": "中國人大常委會初次審議後於12月31日發布人工智能法草案，共6章81條。草案擬建立分類分級治理、全生命周期安全管理、透明度及追溯責任，規範AI智能體等應用，並支持算力、人才、數據及產業創新。公開徵求意見至2027年1月29日；草案尚未通過或生效。",
+          "background": "此前中國已有生成式AI、演算法等專項規範；這是擬建立跨行業綜合性法律框架的重要一步。",
+          "analysis": "企業可望有較統一的治理框架，但高風險AI、部署者與供應商責任、服務備案及跨境數據等實際要求仍取決於最終條文與配套規則。草案同時鼓勵技術發展及就業支持，不能簡化為單向收緊。金融、交通、醫療等受規管應用尤其需要留意後續行業細則。",
+          "development": "補錄12月31日公開的草案文本及1月1日多家媒體的詳細報道；並非本日上午新公布的法律。",
+          "watch": "1月29日諮詢截止、修訂稿、審議進度、公布及生效時間、不同風險等級的具體責任。",
+          "sources": [
+            {
+              "name": "新華社（司法部普法平台）",
+              "url": "https://legalinfo.moj.gov.cn/zhfxfzzx/fzzxyw/202612/t20261228_543518.html",
+              "publishedAt": "2026-12-28"
+            },
+            {
+              "name": "NPC Observer（草案原文及立法追蹤）",
+              "url": "https://npcobserver.com/2026/12/31/china-ai-law-draft-npc/",
+              "publishedAt": "2026-12-31"
+            },
+            {
+              "name": "財新",
+              "url": "https://china.caixin.com/2027-01-01/102521315.html",
+              "publishedAt": "2027-01-01T12:05:27+08:00"
+            },
+            {
+              "name": "Associated Press",
+              "url": "https://apnews.com/article/china-proposal-ai-regulations-law-security-e34d158cbfe2de7c2b17d6243a0eba77",
+              "publishedAt": "2027-01-01"
+            }
+          ]
+        },
+        {
+          "id": "hk-adcc-impersonation-website-2027",
+          "category": "銀行、金融科技及支付",
+          "importance": 4,
+          "status": "突發",
+          "confidence": "官方確認",
+          "title": "香港警方警告假冒反詐騙協調中心網站，防騙服務本身成欺詐誘餌",
+          "summary": "香港警方今早表示發現假冒反詐騙協調中心（ADCC）的網站，意圖誘騙市民提供個人資料。警方指真正官方網址為www.adcc.gov.hk，提醒市民勿於可疑網站提供報案資料、銀行資料或密碼。曾提交資料者應盡快報案，可致電防騙易18222查詢。公報未披露受害人數或損失金額。",
+          "background": "冒認權威機構屬社交工程手法；冒充反騙渠道尤其可能接觸原本正尋求協助的市民。",
+          "analysis": "對金融機構而言，僅提醒客戶提防假銀行網頁並不足夠，應同時關注冒認執法部門、政府及退款服務的欺詐。可疑資料外洩可能導致後續冒認或未經授權交易，但今次尚未有資料證明實際損失。",
+          "development": "警方於今天09:00正式發出警告，確認該網站並非官方渠道。",
+          "watch": "警方會否通報進一步涉案網站、受害情況、金融機構警示及網站移除措施。",
+          "sources": [
+            {
+              "name": "香港特區政府新聞公報（警方）",
+              "url": "https://www.info.gov.hk/gia/general/202701/02/P2027010200069.htm",
+              "publishedAt": "2027-01-02T09:00:00+08:00"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://gbcode.rthk.hk/TuniS/news.rthk.hk/rthk/en/component/k2/1883739-20270102.htm?spTabChangeable=0",
+              "publishedAt": "2027-01-02T09:45:00+08:00"
+            }
+          ]
+        },
+        {
+          "id": "hk-community-drug-formulary-2026",
+          "category": "科學、醫療及健康",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "香港社區藥物名冊首數日運作暢順，當局估計多數慢病患者可由資助抵銷藥費",
+          "summary": "醫務衞生局策略採購統籌處總監張偉麟今早在香港電台指，涵蓋151項藥物的社區藥物名冊推出數日，初期運作整體暢順。他估計計入每年200港元第一層藥物資助後，逾九成計劃病人可毋須實際支付藥費；並預期一至兩年後名冊可增至200種藥物。這是當局估算及展望，非已完成的成效統計。",
+          "background": "名冊於12月30日推出，第一層非專利藥物每項每周共付2港元，第二層每項每周30港元。",
+          "analysis": "以可負擔的社區藥物支援家庭醫生，有望降低慢病患者長期用藥負擔及減少公營醫院壓力；成效仍需觀察實際自付額、供藥穩定性、電子平台、病人可及性及醫患經驗。",
+          "development": "當局就推出後數日的運作、預計病人實際負擔及日後擴展方向提供具體說明。",
+          "watch": "實際服務使用數據、藥費及配藥情況、名冊擴充和社區藥房計劃。",
+          "sources": [
+            {
+              "name": "香港電台（當局訪問）",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1883740-20270102.htm",
+              "publishedAt": "2027-01-02T09:34:00+08:00"
+            },
+            {
+              "name": "基層醫療署計劃常見問題",
+              "url": "https://www.primaryhealthcare.gov.hk/cdcc/tc/hp/faq.html"
+            }
+          ]
+        },
+        {
+          "id": "epl-top-four-race-2026-27",
+          "category": "體育",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "補錄：列斯聯3比1擊敗愛華頓，暫升英超第四位",
+          "summary": "列斯聯在2027年首場英超賽事主場3比1擊敗愛華頓，賽後憑得失球差壓過利物浦，暫列第四。領隊Daniel Farke剛續約至2029年；球隊在聯賽上半季末段展現爭取歐洲賽資格的競爭力。",
+          "background": "列斯聯賽前30分、位列第五，歐洲賽資格仍有激烈競爭。",
+          "analysis": "升上第四反映球隊近期表現及主場優勢，但目前排名只是同輪其他賽事未全部結束時的快照，並不代表已鎖定歐聯資格。",
+          "development": "補錄今早較早時間的已完場賽事結果，並非午段新開賽。",
+          "watch": "本輪餘下英超賽事及列斯聯下一輪主場對曼城的比賽。",
+          "sources": [
+            {
+              "name": "Leeds United官方賽後報道",
+              "url": "https://www.leedsunited.com/en/news/farke-on-leeds-united-performance-and-calvert-lewins-fire-against-former-club-everton",
+              "publishedAt": "2027-01-01"
+            },
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/en/component/k2/1883734-20270102.htm",
+              "publishedAt": "2027-01-02T07:20:00+08:00"
+            }
+          ]
+        }
+      ],
+      "note": "12:00 Midday Update；實際截稿及準備發布時間：2027-01-02T12:03:25+08:00（香港時間）。研究窗口自今早08:11:47已發布報告起，另補錄此前未報的重要AI立法與體育消息。"
     }
   ]
 }
