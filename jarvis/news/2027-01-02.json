@@ -1,0 +1,343 @@
+{
+  "schemaVersion": 1,
+  "date": "2027-01-02",
+  "editions": [
+    {
+      "slot": "08:00",
+      "publishedAt": "2027-01-02T08:11:47+08:00",
+      "summary": "美國與以色列確認恢復對伊朗大型軍事行動，伊方稱反擊；英國撤走駐伊工作人員，能源航運與區域安全風險升高。美國公開古巴情報評估，古方承認製造無人機但稱防禦性質；俄烏跨年停火屆滿，加沙傷亡通報再上調，克什米爾雪崩警方確認72死、10人失蹤。補錄孟加拉卡轉手機錢包逐筆2FA及同名核對延期、馬耳他BOV釣魚警示、內地汽車安全及醫保新規、伊利諾州AI安全法；印度ICICI數碼銀行恢復、南加州Rose Bowl賽事延期。",
+      "importance": 5,
+      "highlights": [
+        "美以確認恢復對伊朗大型軍事行動；海灣能源與航運風險上升，伊方反擊情況仍待核實。",
+        "美國公開古巴情報評估，未認定古巴正準備攻擊美國；俄烏停火屆滿、加沙停火執行再受壓。",
+        "孟加拉央行據報要求卡轉錢包每筆2FA，同名核對合規期限延至3月底；BOV網銀仍未恢復並警告釣魚騙案。",
+        "中國汽車安全及醫保新規、伊利諾州AI安全法元旦正式生效，作為前一期遺漏重大政策的補錄。"
+      ],
+      "stories": [
+        {
+          "id": "iran-hormuz-diplomacy",
+          "category": "國際政治及地緣政治",
+          "importance": 5,
+          "status": "突發",
+          "confidence": "官方確認",
+          "title": "美國與以色列確認恢復對伊朗大型軍事行動，中東局勢急劇升級",
+          "summary": "美國總統特朗普公開確認美方對伊朗採取新軍事行動；以軍亦確認兩國聯合行動。Reuters及AP分別報道，AP記者在德黑蘭確認聽到爆炸，伊朗國營媒體稱已作出反擊。英國外交部因安全形勢暫時撤走在伊朗的工作人員；首相Burnham要求特朗普考慮軍事行動以外方案。反擊規模、實際損害及人員傷亡尚待核實。",
+          "background": "此前數月，美伊談判因核計劃、霍爾木茲海峽航行及制裁問題停滯。昨晚伊朗曾公布擬召集區域六國外長會議。",
+          "analysis": "美以宣稱行動旨在遏制伊朗軍事及核能力，伊朗否認尋求核武。新局勢增加海灣航運、能源供應、區域民航及保險成本的不確定性。美國國會即將換屆，軍費審批與監督亦可能成為重要變數。現時尚未有假期後市場價格驗證，不宜將油價上漲視作已發生。",
+          "development": "由昨日外交斡旋及可能採取行動的消息，轉為美以雙方公開確認恢復重大軍事行動。英方撤員及外交勸阻亦已獲確認。",
+          "watch": "伊朗及周邊國家正式聲明、海峽實際通航狀況、民航及海運公告、區域六國會議是否仍能舉行、下個交易日能源市場價格。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/europe/iran-renews-threats-hit-global-economy-if-us-strikes-again-2027-01-01/",
+              "publishedAt": "2027-01-01T22:29:03Z"
+            },
+            {
+              "name": "Associated Press",
+              "url": "https://apnews.com/article/3bc20ac4ffa4604c708d16c3c0dfce1a",
+              "publishedAt": "2027-01-01T22:41:08Z"
+            },
+            {
+              "name": "英國外交部旅遊警示",
+              "url": "https://www.gov.uk/foreign-travel-advice/iran"
+            },
+            {
+              "name": "ITV News",
+              "url": "https://www.itv.com/news/2027-01-01/burnham-urged-trump-to-consider-alternatives-to-military-action-against-iran",
+              "publishedAt": "2027-01-01T23:12:00Z"
+            }
+          ]
+        },
+        {
+          "id": "us-cuba-pressure-2026",
+          "category": "國際政治及地緣政治",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "美國公布部分對古巴情報評估；古巴確認製造無人機，強調防禦性質",
+          "summary": "Reuters及CBS News分別報道，美國情報官員向國會送交解密評估，指古巴無人系統發展依賴中國等國的支援。古巴相關設施負責人向媒體確認曾生產無人機，但堅稱用於防禦。中國駐美使館表示中古合作不針對第三方。公開評估未認定古巴正準備攻擊美國。",
+          "background": "美方較早將對古巴的軍事行動解釋為國家安全需要；國會議員已質疑所稱威脅的迫切性。",
+          "analysis": "情報文件的公開與古方承認製造活動，是較此前匿名消息更具體的證據；但具備軍事技術不等同有即時攻擊意圖。美方安全論據、古方主權及防禦論述仍有分歧，國會監督及外交對話可能影響後續政策。",
+          "development": "此前關於情報依據的匿名報道，現有部分官方解密評估及古方公開回應可供比較；具體支援程度及意圖未獨立證實。",
+          "watch": "美國國會簡報、進一步解密文件、古巴及中國正式回應以及外交降溫安排。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/china/cuba-nicaragua-depending-china-drone-systems-us-intelligence-says-2027-01-01/",
+              "publishedAt": "2027-01-01T15:49:28Z"
+            },
+            {
+              "name": "CBS News",
+              "url": "https://www.cbsnews.com/news/intelligence-officials-declassify-cuba-drone-program-details-congress/",
+              "publishedAt": "2027-01-01T12:47:00-05:00"
+            }
+          ]
+        },
+        {
+          "id": "ukraine-holiday-ceasefire-2026",
+          "category": "國際政治及地緣政治",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "俄烏跨年48小時停火屆滿，基輔等地再響警報",
+          "summary": "Reuters報道，跨年停火屆滿後，烏克蘭首都及其他地區發出空襲警報，部分警報其後解除。Anadolu亦確認停火期結束。雙方互指違反安排，相關指控仍難以全面獨立核實；警報出現不等於確認發生新的襲擊。",
+          "background": "跨年停火為節日三輪有限停火安排之一，Reuters報道期間未有遠程攻擊紀錄，但局部衝突指控仍存在。",
+          "analysis": "有限停火可暫時降低重大遠程攻擊風險，但缺乏持久和解及互信。後續重點是停火監察能否轉化為更長期安排，民用能源和公共服務能否維持。",
+          "development": "停火正式屆滿並恢復警報，並非單純重報停火期間的指控。",
+          "watch": "俄烏及美方監察機制公告、下輪東正教聖誕停火安排及實際執行情況。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/authorities-issue-then-lift-missile-alerts-kyiv-after-new-year-ceasefire-expires-2027-01-01/",
+              "publishedAt": "2027-01-01T21:53:22Z"
+            },
+            {
+              "name": "Anadolu Agency",
+              "url": "https://www.aa.com.tr/en/eurasia/new-years-ceasefire-between-russia-ukraine-expires/4178354",
+              "publishedAt": "2027-01-01"
+            }
+          ]
+        },
+        {
+          "id": "gaza-aid-access-eisenkot-2026",
+          "category": "國際政治及地緣政治",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "加沙元旦傷亡通報再上調，巴方副總統警告停火與重建受阻",
+          "summary": "香港電台凌晨引述最新消息，元旦加沙死亡通報較昨日下午再增加。以軍稱其行動針對武裝組織成員；AP引述醫療人員報道平民受害。巴勒斯坦副總統謝赫譴責襲擊，要求以方遵守停火，並表示援助、重建及選舉受到阻礙。",
+          "background": "加沙停火與解除武裝、物資准入及重建計劃長期存在分歧。",
+          "analysis": "以方安全理由與巴方人道及政治要求仍難協調。傷亡上升與選舉推遲風險可能削弱停火信任，但各方責任、個別身份及統計仍有待核實。",
+          "development": "繼昨晚初步報道後，新增當局較高的傷亡通報及副總統對選舉、援助的公開警告。",
+          "watch": "停火監察、醫療及救援統計、援助通行安排、以巴雙方對選舉的實際決定。",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1883725-20270102.htm?archive_date=2027-01-02",
+              "publishedAt": "2027-01-02T03:43:00+08:00"
+            },
+            {
+              "name": "Associated Press（ABC7轉載）",
+              "url": "https://abc7news.com/post/israel-gaza-war-news-today-stark-new-year-palestinians-strip-israeli-strikes-kill-least-18/20218738/",
+              "publishedAt": "2027-01-01"
+            }
+          ]
+        },
+        {
+          "id": "india-kashmir-heavy-snow-disruption-2026",
+          "category": "國際政治及地緣政治",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "印控克什米爾雪崩救援：警方確認72人死亡、10人失蹤",
+          "summary": "AFP經CNA引述印度警方最新聲明，克什米爾山區連串雪崩已確認72人死亡、至少10人失蹤。Reuters同時報道嚴重積雪和低溫繼續阻礙救援；其更新引用AFP的死亡統計，並非第二次獨立核對數字。",
+          "background": "極端冬季風暴使部分偏遠村落與外界失去聯絡，前期救援及撤離已開始。",
+          "analysis": "災情在偏遠山區更難快速掌握，交通、通訊及醫療運送能力是目前關鍵；剩餘失蹤者及受災範圍仍可能變化。",
+          "development": "地方警方已公布較完整的最新搜救統計，比前一期的救援進展更明確。",
+          "watch": "最新搜救人數、交通及通訊復原、氣象部門後續風雪預警。",
+          "sources": [
+            {
+              "name": "AFP／CNA",
+              "url": "https://www.channelnewsasia.com/asia/india-kashmir-avalanche-death-toll-rises-72-and-10-missing-6746121",
+              "publishedAt": "2027-01-01"
+            },
+            {
+              "name": "Reuters（MarketScreener轉載；死亡數字引自AFP）",
+              "url": "https://in.marketscreener.com/news/deep-snow-bad-weather-hamper-rescue-efforts-at-indian-kashmir-avalanche-site-ce7959d9dc89f021",
+              "publishedAt": "2027-01-02T01:02:00+05:30"
+            }
+          ]
+        },
+        {
+          "id": "china-vehicle-safety-standards-2027",
+          "category": "香港及中國",
+          "importance": 4,
+          "status": "一般",
+          "confidence": "官方確認",
+          "title": "補錄：內地汽車門把手及L2駕駛輔助強制標準元旦生效",
+          "summary": "中國兩項汽車強制標準於1月1日實施：GB 48001—2026就車門的機械解鎖及緊急開門安全提出要求；GB 47955—2026就L2組合駕駛輔助的人機交互、駕駛員監測、數據記錄等設安全基線。產品適用時間依型式批准及標準過渡安排而定，非所有已上路車輛即時改裝。",
+          "background": "工信部2026年已公告相關標準，目的在提升新型車門和輔助駕駛系統的安全性。",
+          "analysis": "硬件冗餘及安全測試增加開發和認證成本，有助降低失電時不能開門以及將輔助駕駛誤當自動駕駛的風險。對車企而言，新標準也可能使不同車型上市時間出現變化。",
+          "development": "補錄1月1日正式實施的兩項新國標，並非昨日車輛召回消息。",
+          "watch": "各車型的過渡期、型式批准申報、車企軟硬件更新及監管執行情況。",
+          "sources": [
+            {
+              "name": "中國工信部",
+              "url": "https://www.miit.gov.cn/xwfb/mtbd/wzbd/art/2026/art_0235344fc3904e31ae57b3ac2f6b312f.html"
+            },
+            {
+              "name": "澎湃新聞",
+              "url": "https://www.thepaper.cn/newsDetail_forward_34821929",
+              "publishedAt": "2027-01-01T07:48:00+08:00"
+            },
+            {
+              "name": "財聯社",
+              "url": "https://www.cls.cn/detail/2579159",
+              "publishedAt": "2027-01-01T11:26:00+08:00"
+            }
+          ]
+        },
+        {
+          "id": "bangladesh-card-mfs-2fa-2027",
+          "category": "銀行、金融科技及支付",
+          "importance": 4,
+          "status": "一般",
+          "confidence": "多方來源確認",
+          "title": "補錄：孟加拉卡轉手機錢包逐筆強制雙重驗證，同名核對期限延至3月底",
+          "summary": "《The Daily Star》及《Daily Observer》報道，孟加拉央行12月31日新通知要求銀行卡向個人MFS錢包增值（Add Money）每筆均須雙重驗證（2FA），此前5月通告第2項的落實期限延至2027年3月31日；其餘要求維持。已查閱5月原始通告，第2項是核實錢包與持卡人為同名；第3項為交易標識為資金轉移並讓發卡行識別受益錢包。此次新通知官方原文尚未取得。",
+          "background": "原5月通告另設首次綁卡的臨時測試轉帳及等候制度，後續通知分階段調整執行期限。",
+          "analysis": "逐筆身份驗證、同名核對和受益人可見性分別處理不同欺詐風險。發卡行、收單機構、錢包營運商須協調資料傳遞、交易分類、授權及拒付責任；不能將某一項延期解讀為所有控制要求同步延期。",
+          "development": "12月31日公布的逐筆2FA及延後部分合規期限，昨日尚未納入報告。",
+          "watch": "新央行通知原文、同名核對技術標準、相關交易分類的執行細則及各銀行實施公告。",
+          "sources": [
+            {
+              "name": "The Daily Observer",
+              "url": "https://observerbd.com/news/617577",
+              "publishedAt": "2026-12-31T20:00:00+06:00"
+            },
+            {
+              "name": "The Daily Star",
+              "url": "https://www.thedailystar.net/business/economy/news/banks-get-more-time-strengthen-card-mfs-security-4374916",
+              "publishedAt": "2027-01-01"
+            },
+            {
+              "name": "Bangladesh Bank 5月19日原始通告",
+              "url": "https://www.bb.org.bd/mediaroom/circulars/psd/may192026psd-103.pdf#page=1",
+              "publishedAt": "2026-05-19"
+            }
+          ]
+        },
+        {
+          "id": "malta-bov-cyber-incident-2026",
+          "category": "銀行、金融科技及支付",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "馬耳他BOV網銀仍中斷，銀行警告冒充安全更新的短訊騙案",
+          "summary": "Bank of Valletta元旦更新稱，仍未全面恢復數碼銀行服務，1月2日15家分行延長至12:30，1月4日同批分行延至18:00（馬耳他時間）；ATM網絡運作正常。銀行提醒有冒充銀行的釣魚短訊和仿冒網站，另稱部分卡交易撤銷正按既有處理控制進行。",
+          "background": "此前銀行確認SWIFT及部分第三方付款恢復，但網銀與手機銀行服務仍受限。",
+          "analysis": "事故本身與隨後冒充銀行的社交工程騙案是不同風險。保留實體付款及ATM只能緩解部分客戶不便；須另處理卡交易撤銷、對帳、客戶通知及補償。",
+          "development": "補錄元旦新增分行安排及銀行對釣魚陷阱、卡交易撤銷的說明；目前未有全面復常時間。",
+          "watch": "官方復常公告、受影響資料範圍、假冒訊息及未授權交易的後續核實。",
+          "sources": [
+            {
+              "name": "The Malta Independent",
+              "url": "https://www.independent.com.mt/articles/2027-01-01/local-news/BOV-extends-branch-opening-hours-again-as-it-continues-recovery-from-cyber-incident-6736295886",
+              "publishedAt": "2027-01-01T14:54:00+01:00"
+            },
+            {
+              "name": "Times of Malta",
+              "url": "https://timesofmalta.com/article/click-fraudulent-links-steal-data-bov-warns.1139334",
+              "publishedAt": "2027-01-01"
+            }
+          ]
+        },
+        {
+          "id": "us-illinois-ai-safety-measures-2027",
+          "category": "AI、科技及網絡安全",
+          "importance": 4,
+          "status": "一般",
+          "confidence": "官方確認",
+          "title": "補錄：伊利諾州前沿AI安全法元旦生效，要求重大事故通報及安全計劃",
+          "summary": "伊利諾州緊急事務管理及國土安全機構確認Artificial Intelligence Safety Measures Act於1月1日生效，受規管的大型前沿AI開發者須提交有效披露聲明，定期更新並依規通報。FT報道嚴重安全事故須72小時內通報，2028年1月起另須第三方安全計劃審計。",
+          "background": "紐約州RAISE Act已於昨日報告；伊利諾州新法是獨立州級制度，並非紐約規例的重報。",
+          "analysis": "州級規則並行增加跨州AI企業合規成本，尤其事故定義、歸責、證據保存和報告流程。第三方審計可提供外部驗證，但實際效用仍取決於審計範圍、監管與執行。",
+          "development": "補錄伊利諾州獨立的生效及披露安排，補足此前只報道紐約州的資訊。",
+          "watch": "州方實施指引、第三方審計標準、聯邦與州級規管權限爭議。",
+          "sources": [
+            {
+              "name": "Illinois IEMA-OHS",
+              "url": "https://iemaohs.illinois.gov/hs/ai-safety-measures-act.html"
+            },
+            {
+              "name": "Financial Times",
+              "url": "https://www.ft.com/content/470ddea8-5ff0-41c5-9807-4b1a2f30723d",
+              "publishedAt": "2027-01-01T11:17:08Z"
+            }
+          ]
+        },
+        {
+          "id": "china-healthcare-security-reform-2027",
+          "category": "科學、醫療及健康",
+          "importance": 4,
+          "status": "一般",
+          "confidence": "官方確認",
+          "title": "補錄：中國《醫療保障法》及新版醫保目錄實施，新增107種藥品",
+          "summary": "內地《醫療保障法》自2027年1月1日起施行，同日2026版基本醫保藥品目錄正式落地，新增107種藥品、總數達3,331種。國家醫保局確認首次納入CAR-T細胞治療藥品瑞基奧侖賽注射液；商業健康保險創新藥目錄亦更新。報銷仍依適應症、支付條件及地方執行。",
+          "background": "新法建立醫療保障體系、基金、服務及監督的法律框架。年度藥品目錄則是具體支付政策。",
+          "analysis": "新增醫保藥品有望降低合資格患者負擔，但談判價格、醫院採購能力、地方支付比例與患者條件決定實際可及性。創新療法納入亦增加基金支付與成本評估需要。",
+          "development": "兩項政策元旦正式生效；此前公布的政策在本次補錄其執行日。",
+          "watch": "地方醫保配套、定點醫院採購及支付條件、醫保基金實際支付及患者可及性。",
+          "sources": [
+            {
+              "name": "最高人民法院轉載新華社主席令",
+              "url": "https://www.court.gov.cn/xinshidai/xiangqing/509971.html",
+              "publishedAt": "2026-08-28T19:29:22+08:00"
+            },
+            {
+              "name": "國家醫療保障局",
+              "url": "https://www.nhsa.gov.cn/art/2026/12/25/art_14_23757.html",
+              "publishedAt": "2026-12-25"
+            },
+            {
+              "name": "澎湃新聞",
+              "url": "https://www.thepaper.cn/newsDetail_forward_34822380",
+              "publishedAt": "2027-01-01T07:58:00+08:00"
+            }
+          ]
+        },
+        {
+          "id": "india-icici-technical-outage-2026",
+          "category": "銀行、金融科技及支付",
+          "importance": 3,
+          "status": "一般",
+          "confidence": "多方來源確認",
+          "title": "補錄：印度ICICI網銀及手機銀行已恢復，銀行稱屬內部技術故障",
+          "summary": "Mint及The Tech Outlook引述ICICI Bank公告，12月31日影響部分數碼銀行客戶的服務中斷已恢復。銀行表示原因是內部技術問題，並否認與網絡入侵相關。",
+          "background": "印度多家銀行近期通報不同類型的技術事故及網安威脅，不能將個別系統中斷直接歸類為入侵。",
+          "analysis": "故障訊息可能引發錯誤安全推論；事故分類應以銀行技術取證及監管通報為基礎。恢復後仍需確認失敗交易及重複扣款等問題是否妥善處理。",
+          "development": "1月1日銀行確認數碼服務全面恢復，補錄此前未報道的事件。",
+          "watch": "銀行後續根因說明、受影響交易的對帳及客戶投訴。",
+          "sources": [
+            {
+              "name": "Mint",
+              "url": "https://www.livemint.com/technology/tech-news/icici-bank-outage-resolved-imobile-app-and-digital-banking-services-fully-restored-after-december-31-disruption-11798787043744.html",
+              "publishedAt": "2027-01-01T12:39:00+05:30"
+            },
+            {
+              "name": "The Tech Outlook",
+              "url": "https://www.thetechoutlook.com/news/security/icici-bank-confirms-all-digital-banking-services-are-now-fully-functional-following-yesterdays-outage-rules-out-any-cyber-breach/",
+              "publishedAt": "2027-01-01"
+            }
+          ]
+        },
+        {
+          "id": "us-california-winter-storm-2027",
+          "category": "體育",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "南加州冬季風暴令Rose Bowl美式足球賽首度延期",
+          "summary": "College Football Playoff主辦方確認，原定元旦的Rose Bowl大學美式足球季後賽因強降雨、洪水及公共安全風險延期至1月2日13:00太平洋時間。AP指這是賽事首次延期；此前玫瑰巡遊亦已延期。",
+          "background": "昨日夜報曾報道南加州風暴及玫瑰巡遊延期，但當時未有此場比賽的正式改期消息。",
+          "analysis": "主辦方優先考慮公共交通、場地運作及救援資源，並非競技因素。風暴的實際緩和情況仍是賽事重開的前提。",
+          "development": "新增重大賽事的正式延期決定及新賽程。",
+          "watch": "主辦方賽事確認、道路狀況及公共安全部門天氣預警。",
+          "sources": [
+            {
+              "name": "College Football Playoff官方公告",
+              "url": "https://collegefootballplayoff.com/news/2027/1/1/QF-Rose-update",
+              "publishedAt": "2027-01-01"
+            },
+            {
+              "name": "Associated Press",
+              "url": "https://apnews.com/article/6e392f4bf79f7eae06686fb62b675eb9",
+              "publishedAt": "2027-01-01T19:07:29Z"
+            }
+          ]
+        }
+      ],
+      "note": "08:00 Morning Brief延後發布。研究窗口由2027-01-01 23:12:25 HKT至2027-01-02 08:11:47 HKT（實際截稿）；另補錄此前未涵蓋的重要政策及事故。"
+    }
+  ]
+}
