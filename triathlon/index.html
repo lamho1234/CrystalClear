@@ -189,6 +189,13 @@ weeks[4].daily=weeks[4].daily||{};
 weeks[4].daily["2027-01-01"]={"date":"2027-01-01","summary":"重新同步所有運動類別，無新增紀錄；本週累積1課、5.04km、33:30。","analysis":"30 Dec跑步分段再次核實，首末完整公里7:10及6:04/km；配速不同，不能判定心率漂移。上週同期4課、2:04:48，本週記錄時數較少。FTP設定195W，非實測。","advice":"週末若精神及雙腿良好，優先30–45分鐘輕鬆單車，主課105–120W、RPE2–3；如有足球則避免疊加長課。可選20–30分鐘輕鬆泳技術。不補課、不測FTP，正式課表及週結不變。"};
 // DAILY_W4_20270101_END
 
+// DAILY_W4_20270102_BEGIN
+weeks[4]=weeks[4]||{};
+weeks[4].actual={"totalMinutes":183,"swimKm":0,"bikeKm":60.4,"runKm":9.05,"sessions":3,"completion":"Plan pending · not assessable","notes":"截至2 Jan 17:58 HKT：3課，精確總時間3:02:48；單車60.40km／2:05:03（68.4%），跑步9.05km／57:45（31.6%）。28–29 Dec、31 Dec、1 Jan及其他運動類別無紀錄，不等於確認休息。正式課表尚待確認，不計算完成率。","logs":[["30 Dec","Outdoor run","5.04 km","33:30",140],["2 Jan","Outdoor cycling","60.40 km","2:05:03",129],["2 Jan","Outdoor run","4.01 km","24:15",153]]};
+weeks[4].daily=weeks[4].daily||{};
+weeks[4].daily["2027-01-02"]={"date":"2027-01-02","summary":"新增60.40km單車及4.01km跑步，兩課相隔約9分鐘，屬接近brick的連續訓練。累積3課、3:02:48。","analysis":"單車均功率174W、NP206W、VI1.18、踏頻87rpm；以195W設定計IF約1.06，兩小時NP高於設定FTP，需核實功率及FTP，不據此上調。主要約6km分段均功率174–217W，後段一組217W；輸出波動較大。跑步均配速6:03/km、步頻171，四公里5:47／5:57／6:11／6:15，步幅由1.03降至0.94m，不能單憑分段確定疲勞原因。","advice":"週日優先休息或15–25分鐘輕鬆步行；若完全舒適可選15–20分鐘輕鬆泳技術，不做長課、間歇或補課。正式課表及週日週結不變。"};
+// DAILY_W4_20270102_END
+
 const ms=86400000,rt=Date.parse(race.date+'T00:00:00Z'),st=Date.parse(race.start+'T00:00:00Z');
 const esc=s=>String(s??'').replace(/[&<>"']/g,x=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[x]));
 const fmt=new Intl.DateTimeFormat('en-GB',{day:'numeric',month:'short',timeZone:'UTC'});
