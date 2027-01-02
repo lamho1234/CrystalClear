@@ -532,6 +532,281 @@
         }
       ],
       "note": "12:00 Midday Update；實際截稿及準備發布時間：2027-01-02T12:03:25+08:00（香港時間）。研究窗口自今早08:11:47已發布報告起，另補錄此前未報的重要AI立法與體育消息。"
+    },
+    {
+      "slot": "18:00",
+      "publishedAt": "2027-01-02T18:08:13+08:00",
+      "summary": "IAEA收到伊朗核安全通報，未有場外輻射升高報告；卡塔爾願繼續斡旋，中方呼籲停止軍事行動。霍爾木茲通行支援據報暫停，IG周末WTI報價升近8%（非正式結算價）。Reuters更新稱美國先進晶片出口限制成法；Emirates逐步復運但部分航班仍取消。補錄荷蘭BNG付款門戶至少停至1月4日及ING替代安排、印度央行數碼措施、Bank of Maharashtra年結餘額異常、立陶宛歐盟輪值主席任期、香港冬季流感專家評估及世界飛鏢錦標賽四強。",
+      "importance": 5,
+      "highlights": [
+        "IAEA收到核監管通報，暫無場外輻射升高報告，未等同獨立安全確認；區域外交斡旋持續。",
+        "中東航運保障據報受限，油價周末報價反映風險升高；Emirates逐步復運。",
+        "Reuters更新指美國高階晶片出口限制法案成法，正式法律編號與執行細則待核實。",
+        "金融業補錄：荷蘭BNG與ING替代付款安排、RBI集中數碼呈報與查詢、印度銀行年結餘額異常。"
+      ],
+      "stories": [
+        {
+          "id": "iran-hormuz-diplomacy",
+          "category": "國際政治及地緣政治",
+          "importance": 5,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "伊朗核安全通報送達IAEA；卡塔爾願繼續斡旋，中方呼籲停止軍事行動",
+          "summary": "國際原子能機構（IAEA）確認收到伊朗核監管機構的事故通報，當中稱核設施遇襲後暫未錄得場外輻射水平升高。伊朗總統Pezeshkian表示將堅決回應；卡塔爾外交部表明願與巴基斯坦等夥伴繼續協助斡旋，呼籲伊朗停止對區內國家的攻擊。印度總理Modi呼籲各方克制；中國外交部譴責美以軍事行動並要求停火。伊朗外長稱最高領袖仍在世，惟其安危未獲獨立核實。",
+          "background": "今早美國、以色列確認恢復對伊朗的大型軍事行動，中午已有海灣國家通報安全事件。",
+          "analysis": "IAEA收到正式報告，不等於已完成獨立核安全檢查；不能由暫無場外輻射升高報告推斷所有設施均安全。伊朗強調回應，美以主張安全目標，區內國家及其他外交夥伴則力求阻止擴大。核風險、民用基礎設施及外交協商能否延續是關鍵。",
+          "development": "由午間的區域安全升級，進展至核監管通報及卡塔爾、中國、印度的新增公開外交表態。",
+          "watch": "IAEA獨立監測和後續核安全報告、外交斡旋安排、美方原定香港時間22:00記者會；勿把未核實領導人消息當事實。",
+          "sources": [
+            {
+              "name": "IAEA NEWS（伊朗核監管機構通報）",
+              "url": "https://www-news.iaea.org/ErfView.aspx?mId=fc647500-5466-4c6b-8ce3-34982566a26e",
+              "publishedAt": "2027-01-02"
+            },
+            {
+              "name": "Reuters（更新稿）",
+              "url": "https://www.reuters.com/world/middle-east/un-watchdog-iaea-seeks-nuclear-safety-information-iran-2027-01-02/",
+              "publishedAt": "2027-01-02"
+            },
+            {
+              "name": "The Guardian（1月2日即時更新）",
+              "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
+              "publishedAt": "2027-01-02"
+            },
+            {
+              "name": "Dawn（卡塔爾外交部聲明）",
+              "url": "https://www.dawn.com/news/2055492",
+              "publishedAt": "2027-01-02"
+            }
+          ]
+        },
+        {
+          "id": "iran-hormuz-shipping-energy-risk-2027",
+          "category": "全球經濟及金融市場",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "霍爾木茲航運保障據報暫停，周末WTI報價升近8%",
+          "summary": "Bloomberg經Reuters轉述及《華爾街日報》分別引述消息稱，美方暫停向霍爾木茲海峽商船提供部分通行支援；截至截稿未見正式全面封航公告。Reuters指IG交易平台周末西德州原油（WTI）報價升近8%；這不是常規交易所原油期貨正式結算價。",
+          "background": "2026年底原油價格已反映一定程度中東風險；新一輪戰事增加航運與能源供應的不確定性。",
+          "analysis": "即使實際出口量未立即減少，航運風險、保險及船舶租賃成本上升亦可能推高到岸能源價格。能源進口國、航空公司及製造商面對通脹和成本壓力；產油國在高價環境亦可能因出口受阻失去收益。周末流動性及報價機制與正式市場不同，不能直接預告周一升幅。",
+          "development": "午間的宏觀風險現有具體航運支援報道及周末價格訊號，未能證實海峽全面封閉或實物供應損失。",
+          "watch": "官方海事通告、實際船舶通行及能源出口數據、周一Brent和WTI正式市場報價、保費變化。",
+          "sources": [
+            {
+              "name": "Reuters（引述Bloomberg）",
+              "url": "https://www.reuters.com/world/middle-east/us-military-suspends-hormuz-transit-support-shipping-companies-bloomberg-news-2027-01-02/",
+              "publishedAt": "2027-01-02T08:21:37Z"
+            },
+            {
+              "name": "The Wall Street Journal",
+              "url": "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/u-s-navy-suspends-guidance-for-tankers-crossing-hormuz-XKtFk8H7x6XE9nAPQaqQ",
+              "publishedAt": "2027-01-02T08:57:21Z"
+            },
+            {
+              "name": "Reuters（能源市場）",
+              "url": "https://www.reuters.com/business/energy/renewed-attacks-iran-put-fresh-upward-pressure-oil-prices-2027-01-02/",
+              "publishedAt": "2027-01-02T04:25:27Z"
+            }
+          ]
+        },
+        {
+          "id": "us-ai-chip-export-tracking-2026",
+          "category": "AI、科技及網絡安全",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "單一來源",
+          "title": "Reuters更新：美國先進晶片出口限制法案在無總統簽署下成法",
+          "summary": "Reuters更新報道稱，特朗普在限期前既未簽署亦未否決《Export Controls Modernization Act of 2026》，法案因此成法。法案要求加強先進晶片出口管制、晶片追蹤及相關製造設備限制。美國政府出版局已公開國會通過的S.6088文本；截至截稿尚未獨立核實正式公布的Public Law編號。",
+          "background": "12月31日已報道中國晶片廠對外國設備與維修的依賴及法案預計成法。",
+          "analysis": "政策目標是減少晶片非法轉運及規避管制；企業將面對額外追蹤、合規及供應鏈驗證成本。中國可能採取反制措施，但未見此刻已正式實施的新反制公告。法案成法與具體監管執行日期並不相同。",
+          "development": "與12月31日的預期不同，Reuters現報道立法程序已完成；該程序結果暫按單一來源處理。",
+          "watch": "正式Public Law紀錄、BIS實施規則及生效日、中國正式回應、晶片與設備商披露。",
+          "sources": [
+            {
+              "name": "Reuters（1月2日更新）",
+              "url": "https://www.reuters.com/legal/government/us-chip-curbs-china-set-become-law-risking-renewed-trade-tensions-2027-01-01/",
+              "publishedAt": "2027-01-01T14:31:40Z"
+            },
+            {
+              "name": "U.S. Government Publishing Office（國會通過文本）",
+              "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm"
+            }
+          ]
+        },
+        {
+          "id": "iran-conflict-gulf-aviation-disruption-2027",
+          "category": "商業及企業動態",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "Emirates逐步恢復杜拜航班，英航確認取消多班中東服務",
+          "summary": "Emirates於香港時間16:25更新公告，稱正與當局合作逐步恢復正常航班，但1月2日至3日仍有取消服務，部分涉及倫敦、歐洲、亞洲及澳洲等航線。受影響旅客可查閱改訂及退款選項。British Airways向媒體確認取消部分倫敦往返中東航班。",
+          "background": "午間Emirates已暫停杜拜出發登機手續，其他航空公司亦有航班調整。",
+          "analysis": "逐步復運不代表所有航班或轉機已恢復；航班網絡受空域限制、機組安排、飛機調度及安全評估共同影響，延誤可能傳導至其他地區。旅客退款和替代交通需求或增加航空公司及旅遊代理的服務壓力。",
+          "development": "由暫停登機更新至逐步復運及具體取消、改訂與退款安排。",
+          "watch": "航空公司逐班公告、1月3日航班、轉機銜接及退款處理；勿將部分復運視作全面恢復。",
+          "sources": [
+            {
+              "name": "Emirates（官方旅遊公告）",
+              "url": "https://www.emirates.com/uk/english/help/travel-updates/",
+              "publishedAt": "2027-01-02T12:25:00+04:00"
+            },
+            {
+              "name": "The Guardian（英航發言人）",
+              "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
+              "publishedAt": "2027-01-02"
+            }
+          ]
+        },
+        {
+          "id": "netherlands-bank-cyber-incidents-dec-2026",
+          "category": "銀行、金融科技及支付",
+          "importance": 4,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "補錄：荷蘭BNG付款門戶至少停至1月4日，與ING開通替代付款安排",
+          "summary": "BNG Bank於12月31日當地15:00公告，因網安事件暫停的Mijn BNG門戶至少至1月4日仍不可用。銀行稱已知有緊急付款問題的客戶均找到替代方案，包括使用其他銀行帳戶、地方政府互助及BNG與ING協作的快速開戶安排；已開始為部分客戶安排。入帳、貸款及庫務服務仍運作。",
+          "background": "此前已報道荷蘭數家銀行限制數碼服務，荷蘭央行稱未發現整體支付系統廣泛中斷。BNG服務包括地方政府等公共機構。",
+          "analysis": "核心支付清算可運作與客戶可否輸入、授權及查閱付款是不同問題。跨銀行替代安排可降低福利及其他緊急付款的民生影響，但仍須處理授權、對帳、重複付款及服務恢復後的積壓。尚不能確認全面復常。",
+          "development": "補錄先前版本未列明的官方復常下限及ING合作方案。",
+          "watch": "BNG下次公告定於1月4日12:00荷蘭時間（香港19:00）；留意付款門戶重開、服務積壓與監管通報。",
+          "sources": [
+            {
+              "name": "BNG Bank（英語官方公告）",
+              "url": "https://www.bngbank.nl/en/news/temporary-disruption-to-mybng-access",
+              "publishedAt": "2026-12-31T15:00:00+01:00"
+            },
+            {
+              "name": "BNG Bank（荷蘭語官方公告）",
+              "url": "https://www.bngbank.nl/nieuws/verstoring-bereikbaarheid-mijn-bng-bank",
+              "publishedAt": "2026-12-31T15:00:00+01:00"
+            }
+          ]
+        },
+        {
+          "id": "eu-lithuania-council-presidency-2027",
+          "category": "美國及歐洲",
+          "importance": 3,
+          "status": "一般",
+          "confidence": "官方確認",
+          "title": "補錄：立陶宛接任歐盟理事會輪值主席國，安全及資本市場整合列優先事項",
+          "summary": "立陶宛自2027年1月1日至6月30日擔任歐盟理事會輪值主席國。官方工作綱領涵蓋支援烏克蘭、加強歐洲防務及經濟安全、磋商2028至2034年歐盟多年財政框架，以及推進Savings and Investments Union（SIU）與減少監管行政負擔。",
+          "analysis": "輪值主席國負責推動理事會議程及協調成員國，不可單方面訂立歐盟法律；相關預算、金融改革及防務安排仍取決於成員國及歐盟機構的談判結果。",
+          "development": "元旦開始新任期，補錄官方政策綱領。",
+          "watch": "上半年歐盟預算談判、資本市場整合立法、歐英關係及對烏克蘭政策。",
+          "sources": [
+            {
+              "name": "EU Council Lithuanian Presidency（官方綱領）",
+              "url": "https://lithuanian-presidency.consilium.europa.eu/en/programme/programme-of-the-lithuanian-presidency/"
+            }
+          ]
+        },
+        {
+          "id": "india-rbi-digital-initiatives-2027",
+          "category": "銀行、金融科技及支付",
+          "importance": 3,
+          "status": "一般",
+          "confidence": "官方確認",
+          "title": "補錄：印度央行推四項數碼化措施，統一銀行監管報告及無人認領存款查詢",
+          "summary": "RBI元旦推出Unified LBS Portal，整合36個地方銀行協調委員會門戶；UDGAM 2.0集中提供40家銀行的無人認領存款查詢，擬逐步擴展；PRAVAAH Reports Module支援定期及事件觸發的監管報告網上提交，並推出新版央行網站。",
+          "analysis": "集中報告及搜尋可降低重複呈報成本，改善存款人資訊可達性，但資料準確性、身份驗證、存取權限及業務連續性仍重要。這些措施並非推出新的零售清算或卡支付網絡。",
+          "development": "補錄1月1日正式公告及1月2日媒體報道。",
+          "watch": "銀行接入進度、查詢後的認領流程、報告遷移安排及數據品質。",
+          "sources": [
+            {
+              "name": "Reserve Bank of India（官方公告）",
+              "url": "https://media.rbi.org.in/press-releases/2027-01/pr-1838-reserve-bank-of-india-launches-four-key-digital-initiatives.pdf",
+              "publishedAt": "2027-01-01"
+            },
+            {
+              "name": "The Times of India",
+              "url": "https://timesofindia.indiatimes.com/business/india-business/rbi-launches-4-digital-initiatives-to-simplify-banking-what-changes-for-banks-and-customers/articleshow/137237753.cms",
+              "publishedAt": "2027-01-02"
+            }
+          ]
+        },
+        {
+          "id": "india-bank-maharashtra-balance-display-2027",
+          "category": "銀行、金融科技及支付",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "多方來源確認",
+          "title": "補錄：Bank of Maharashtra部分帳戶可用餘額顯示為零，銀行指年結處理延遲",
+          "summary": "印度部分Bank of Maharashtra客戶在收到薪金入帳通知後發現可用餘額顯示為零。銀行解釋，12月31日的日終（EOD）處理耗時超預期，導致系統運作延遲；銀行稱系統安全及完整性未受影響，並正處理相關帳項。暫無獨立核實所有受影響帳戶已全面修正，亦未確認此次事故有資金損失。",
+          "background": "該行此前曾披露另一宗網安事件，本次餘額異常不應在未有證據下與其混同。",
+          "analysis": "帳面或可用餘額顯示錯誤可使客戶不能正常使用資金，年結轉換、重作帳項及交易對帳應獨立驗證。銀行安全聲明不代表全數交易已核對。",
+          "development": "補錄元旦事件及2日的多家媒體跟進。",
+          "watch": "受影響帳戶數量、對帳完成及服務恢復的正式確認、是否有實際支付失敗或賠償。",
+          "sources": [
+            {
+              "name": "The Times of India",
+              "url": "https://timesofindia.indiatimes.com/city/pune/days-after-rs-92-54-crore-cyber-heist-zero-balance-shocks-bank-of-maharashtra-customers-on-first-day-of-2027-lender-says-year-end-processing-delay-caused-discrepancy/articleshow/137233220.cms",
+              "publishedAt": "2027-01-02T05:52:00+05:30"
+            },
+            {
+              "name": "The Indian Express",
+              "url": "https://indianexpress.com/article/cities/mumbai/zero-balance-in-bank-of-maharashtra-accounts-triggers-panic-among-mantralaya-employees-11030058/",
+              "publishedAt": "2027-01-02"
+            },
+            {
+              "name": "NDTV Profit（引述銀行公開聲明）",
+              "url": "https://www.ndtvprofit.com/india/systems-secure-functioning-normally-bank-of-maharashtra-after-mantralaya-employees-accounts-show-zero-balance-12537996",
+              "publishedAt": "2027-01-01"
+            }
+          ]
+        },
+        {
+          "id": "hk-influenza-winter-2026",
+          "category": "科學、醫療及健康",
+          "importance": 3,
+          "status": "分析",
+          "confidence": "單一來源",
+          "title": "補錄：港大孔繁毅料冬季流感尚未見頂，或持續至農曆新年後",
+          "summary": "港大內科學系教授孔繁毅接受電台訪問時表示，香港冬季流感或尚未達高峰，學校復課及農曆新年活動可能使流感再持續4至6星期；他提及瑪麗醫院病床使用率已逾100%，主要流行甲型H1。此為專家判斷及其報述，而非新官方全港病床統計。",
+          "background": "12月31日衞生防護中心報告已顯示流感陽性率上升及公院流感入院率增加。",
+          "analysis": "專家預測提示醫療需求及學校感染風險可能持續，但實際峰值受病毒傳播、免疫、疫苗接種及人群接觸模式影響。需以其後官方監測驗證。",
+          "development": "補錄今日上午專家對疫情時間及醫療壓力的新評估。",
+          "watch": "衞生防護中心每周陽性率、兒童及長者重症、院舍及學校爆發情況。",
+          "sources": [
+            {
+              "name": "香港電台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1883748-20270102.htm",
+              "publishedAt": "2027-01-02T10:41:00+08:00"
+            },
+            {
+              "name": "衞生防護中心（上一期監測，背景）",
+              "url": "https://www.chp.gov.hk/files/pdf/covid_flux_week52_31_12_2026_eng.pdf",
+              "publishedAt": "2026-12-31"
+            }
+          ]
+        },
+        {
+          "id": "pdc-world-darts-championship-2027",
+          "category": "體育",
+          "importance": 3,
+          "status": "持續發展",
+          "confidence": "官方確認",
+          "title": "世界飛鏢錦標賽四強落實，Littler對Humphries",
+          "summary": "PDC公布世界錦標賽八強結果：衛冕冠軍Luke Littler以5比3擊敗Rob Cross，Luke Humphries以5比1擊敗Andrew Gilding；Ross Smith及Ryan Joyce亦晉身四強。準決賽由英國時間1月2日19:30起舉行（香港1月3日03:30）。",
+          "analysis": "Littler正尋求連續第三屆冠軍，但須越過曾在2024年決賽擊敗他的Humphries；另一場準決賽兩位球手均首次晉身此階段，結果仍未知。",
+          "development": "四強對賽正式落實，補錄元旦賽果及今日跟進。",
+          "watch": "兩場準決賽結果及1月3日英國時間決賽。",
+          "sources": [
+            {
+              "name": "Professional Darts Corporation（賽事官方）",
+              "url": "https://www.pdc.tv/news/2027/january/01/littler-and-humphries-set-up-mouthwatering-semi-final-showdown",
+              "publishedAt": "2027-01-01"
+            },
+            {
+              "name": "Sky Sports",
+              "url": "https://www.skysports.com/darts/news/13622245/world-darts-championship-2027-schedule-fixtures-results-and-order-of-play-from-alexandra-palace-as-luke-littler-defends-title6",
+              "publishedAt": "2027-01-01T22:54:00Z"
+            }
+          ]
+        }
+      ],
+      "note": "18:00 Evening Brief；實際截稿及準備發布時間 2027-01-02T18:08:13+08:00。主要研究窗口自12:03:25 HKT午間版至截稿，另補錄此前未收錄的重要實質發展。"
     }
   ]
 }
